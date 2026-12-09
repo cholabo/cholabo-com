@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>75 章 熟慮期間と単純承認｜民法の教科書｜ちょらぼ</title>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C34PHRSJN4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-C34PHRSJN4");
+  </script>
+<meta name="description" content="土地家屋調査士試験の無料教科書（民法・相続）。75 章「熟慮期間と単純承認」。熟慮期間／承認・放棄の取消し／単純承認と法定単純承認">
+<meta name="robots" content="index,follow">
+<meta name="bingbot" content="noindex">
+<link rel="canonical" href="https://cholabo.com/kyokasho/c59_06.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ちょらぼ">
+<meta property="og:title" content="75 章 熟慮期間と単純承認｜ちょらぼ教科書">
+<meta property="og:description" content="土地家屋調査士試験の無料教科書（民法・相続）。75 章「熟慮期間と単純承認」。熟慮期間／承認・放棄の取消し／単純承認と法定単純承認">
+<meta property="og:url" content="https://cholabo.com/kyokasho/c59_06.html">
+<meta property="og:image" content="https://cholabo.com/ogimage.png"><meta property="og:locale" content="ja_JP">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>/* 教科書の段の見た目（build/kyokasho_kyo.py が各章に埋め込む）。2026-11-20
+   方針: 色は 3 つまで（緑＝決まり、金＝見方、藍＝基本の考え）。枠線と色面を減らし、余白と文字の大きさで区別する。 */
+:root{
+  --paper:#f6f4ef; --sheet:#fff; --ink:#22262b; --sub:#6b7078; --faint:#9a9ea5; --line:#e7e3da;
+  --green:#1d6b57; --green-w:#eef5f1; --gold:#9a6d12; --gold-w:#fbf5e4; --indigo:#434c9c; --indigo-w:#f1f2fa;
+  --maru:#c0392b; --batsu:#2b4bb0;
+  --serif:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+  --sans:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic UI","Noto Sans JP",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.95;-webkit-font-smoothing:antialiased;font-feature-settings:"palt"}
+a{color:var(--green)}
+main{max-width:700px;margin:0 auto;padding:0 16px 80px}
+
+/* 上の帯: いまの章と、どこまで読んだか */
+.bar{position:sticky;top:0;z-index:10;background:rgba(246,244,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:700px;margin:0 auto;padding:10px 16px 9px;display:flex;align-items:baseline;gap:10px;font-size:13px;color:var(--sub)}
+.bar b{font-family:var(--serif);font-size:15px;color:var(--ink);letter-spacing:.04em}
+.bar .now{margin-left:auto;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:55%}
+.bar .prog{height:2px;background:transparent}.bar .prog i{display:block;height:2px;width:0;background:var(--green);transition:width .1s linear}
+
+/* 章の頭 */
+.hero{padding:44px 4px 20px}
+.hero .kick{font-size:12.5px;letter-spacing:.18em;color:var(--green);font-weight:700}
+.hero h1{font-family:var(--serif);font-size:38px;font-weight:700;letter-spacing:.08em;line-height:1.3;margin:6px 0 10px}
+.hero .sub{color:var(--sub);font-size:15px;line-height:1.8;margin:0 0 16px}
+.hero .stat{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--sub);padding-top:14px;border-top:1px solid var(--line)}
+.hero .stat b{font-family:var(--serif);font-size:20px;color:var(--ink);margin-right:3px;font-weight:700}
+.hero .iri{display:block;margin-top:14px;font-size:13px;line-height:1.6;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:8px 14px;background:var(--sheet)}
+.hero .iri:before{content:"先に読む";display:block;font-size:11px;letter-spacing:.12em;color:var(--faint)}
+.hero .iri:after{content:" ›";color:var(--green)}
+
+.sheet{background:var(--sheet);border-radius:18px;padding:26px 24px 24px;margin:18px 0;box-shadow:0 1px 2px rgba(40,35,20,.04),0 8px 24px -12px rgba(40,35,20,.10)}
+.sheet.fig0{padding:18px 24px 14px}
+.figcap{font-size:12.5px;color:var(--sub);text-align:center;line-height:1.7;margin:6px 0 0}
+.fig{display:block;margin:16px auto;max-width:100%;height:auto}
+
+.toc{padding:18px 24px}
+.toc .t{font-size:12px;letter-spacing:.14em;color:var(--faint)}
+.toc ol{list-style:none;margin:6px 0 0;padding:0;counter-reset:t}
+.toc li{counter-increment:t;border-top:1px solid var(--line)}.toc li:first-child{border-top:0}
+.toc a{display:flex;gap:12px;align-items:baseline;padding:9px 0;color:var(--ink);text-decoration:none;font-size:15px}
+.toc a:before{content:counter(t);font-family:var(--serif);font-size:15px;color:var(--green);width:1.2em;text-align:center}
+.toc a .n{margin-left:auto;font-size:12px;color:var(--faint)}
+
+/* 節 */
+.sheet h2{font-family:var(--serif);font-size:23px;font-weight:700;letter-spacing:.05em;line-height:1.5;margin:0 0 14px;display:flex;gap:12px;align-items:center}
+.sheet h2 .num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font-family:var(--sans);font-size:14px;font-weight:700;display:grid;place-items:center;letter-spacing:0}
+.sheet.yomi h2 .num{background:var(--faint)}
+.sheet.yomi h2:after{content:"読みもの";font-family:var(--sans);font-size:11px;font-weight:400;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:0 9px;letter-spacing:.08em}
+.sheet h3{font-size:15px;margin:22px 0 4px;color:var(--sub)}
+p{margin:14px 0}
+.koe,.hook{margin:18px 0 10px}
+
+/* 決まりの文 */
+.rule{position:relative;margin:16px 0 8px;padding:14px 16px 9px 20px;background:var(--green-w);border-radius:12px;font-weight:600;font-size:16.5px;line-height:1.85}
+.rule:before{content:"";position:absolute;left:8px;top:16px;bottom:14px;width:3px;border-radius:2px;background:var(--green)}
+.rule .meta{display:block;margin-top:5px;font-size:11.5px;font-weight:400;color:var(--faint);line-height:1.6}
+.rule .meta a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+.rule .meta summary{cursor:pointer;list-style:none}.rule .meta summary::-webkit-details-marker{display:none}
+.rule .meta .kq{color:var(--green);font-weight:600;white-space:nowrap;margin-left:2px}
+.rule .meta .kq:after{content:" ▾"}.rule .meta[open] .kq:after{content:" ▴"}
+.rule .meta ul{list-style:none;margin:8px 0 6px;padding:10px 12px;background:#fff;border-radius:10px;font-size:13px;color:#4a4f57;line-height:1.75}
+.rule .meta li{margin:0 0 10px}.rule .meta li:last-child{margin:0}
+.rule .meta .lab{font-weight:700;color:var(--green);text-decoration:none}
+.rule .meta .ans{font-weight:700;margin-left:4px}.rule .meta .o{color:var(--maru)}.rule .meta .x{color:var(--batsu)}
+.ctx{color:var(--faint)}
+
+/* 理由 */
+.why2{margin:6px 0 12px 20px;font-size:14.5px;color:#4a4f57;line-height:1.85}
+.why2 b,.why2 summary{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--green);margin-right:8px}
+.why2.tatamu{margin-top:0}.why2.tatamu summary{cursor:pointer;list-style:none;display:inline-block;color:var(--faint);font-weight:400;letter-spacing:.06em}
+.why2.tatamu summary::-webkit-details-marker{display:none}
+.why2.tatamu summary:after{content:" ▾"}.why2.tatamu[open] summary:after{content:" ▴"}
+.why2.tatamu[open] summary{display:block;color:var(--green);font-weight:700;letter-spacing:.12em}
+
+/* 出題・あとでつながる */
+.deru,.ato{margin:12px 0;padding:10px 0 0;border-top:1px dashed var(--line);font-size:13.5px;color:#4a4f57;line-height:1.8}
+.deru b,.ato b{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;margin-right:8px;color:var(--green)}
+.ato b{color:var(--sub)}
+.deru .labs{display:block;font-size:11.5px;color:var(--faint);margin-top:2px}.deru .labs a{color:var(--faint);text-underline-offset:3px}
+
+/* 見方・基本の考え */
+.back,.kangae{margin:16px 0;padding:12px 16px;border-radius:12px;font-size:14.5px;line-height:1.85}
+.back{background:var(--gold-w)}.back a{color:var(--gold);font-weight:700;text-decoration:none;font-size:14.5px}
+.kangae{background:var(--indigo-w)}.kangae b{color:var(--indigo)}.kangae a{font-size:12px;color:var(--indigo);margin-left:6px;text-decoration:none;white-space:nowrap}
+
+/* 確かめ */
+.q{margin:20px 0 6px;padding:16px 18px 14px;border:1.5px solid var(--line);border-radius:16px;background:#fdfcfa}
+.q>b{display:inline-block;font-size:11px;letter-spacing:.14em;color:#fff;background:var(--ink);border-radius:999px;padding:1px 11px;margin-bottom:6px;font-weight:700}
+.q br:first-of-type{display:none}
+.q .btns{display:flex;gap:10px;margin-top:10px}
+.q button{flex:1;height:46px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-size:20px;font-family:var(--sans);color:var(--ink);cursor:pointer;transition:background .15s,border-color .15s}
+.q button:hover{border-color:#bbb}
+.q.done button.ok{background:#e4f3ea;border-color:#7dbf9c;font-weight:700}
+.q.done button.ng{background:#fbe3e1;border-color:#e3a39c}
+.chu{display:block;color:#9a6d12;font-size:12.5px;line-height:1.7;margin-top:2px}
+.kakomon .q{margin:14px 0 4px}.kakomon .q>b{background:var(--green)}
+.q .kr{display:block;margin:6px 0 4px;padding-left:10px;border-left:3px solid var(--line);color:var(--ink)}.q a.ap{font-size:12.5px;color:var(--green);text-decoration:none;font-weight:700}
+.q .ans{display:none;margin-top:10px;font-size:14px;line-height:1.8;color:#4a4f57}.q.done .ans{display:block}
+
+/* まとめ・表 */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.7;margin:10px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+thead th,tr:first-child th{font-size:12px;color:var(--sub);font-weight:700;letter-spacing:.06em;border-bottom:1.5px solid var(--ink)}
+tr:not(:first-child) th:first-child{color:var(--sub);font-weight:600;white-space:nowrap}
+table{table-layout:auto;word-break:break-all;overflow-wrap:anywhere}
+.matome h2 .num{background:var(--ink)}
+.shiten{margin:6px 0 18px;padding:14px 16px 8px;border-radius:12px;background:var(--green-w)}
+.shiten h3{margin:0 0 6px;font-size:12px;color:var(--green);letter-spacing:.08em}
+.shiten ol{margin:0;padding-left:1.3em}.shiten li{margin:0 0 10px;font-size:14.5px;line-height:1.85}
+.shiten li b{display:block}
+/* 過去問に出ていない決まり（11/24 夜）: 最初の畳んだ版の見た目で、畳まない。灰色の小さな札に、決まりの文を箇条で */
+.hoka{margin:22px 0 4px;padding:12px 16px 8px;border-radius:12px;background:var(--paper)}
+.hoka .hoka-t{font-size:14px;font-weight:700;color:var(--sub)}
+.hoka p{font-size:13px;color:var(--sub);line-height:1.8;margin:6px 0 8px}
+.hoka ul{margin:0;padding-left:1.2em}.hoka li{font-size:14px;line-height:1.85;margin:0 0 8px}
+.hoka li .src{font-size:11.5px;color:var(--faint);white-space:nowrap}.hoka li .src a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+
+.foot{display:flex;justify-content:space-between;gap:12px;margin:26px 0 10px;font-size:14px}
+.foot a,.foot span{flex:1;padding:14px 16px;border-radius:14px;background:var(--sheet);text-decoration:none;color:var(--ink);box-shadow:0 1px 2px rgba(40,35,20,.04)}
+.foot small{display:block;font-size:11px;color:var(--faint);letter-spacing:.1em}
+.foot .next{text-align:right}.foot span{color:var(--faint)}
+.note{font-size:12px;color:var(--faint);line-height:1.8;margin:18px 4px}
+small{color:var(--sub)}
+
+@media (max-width:480px){
+  body{font-size:15.5px}.hero{padding-top:30px}.hero h1{font-size:31px}
+  .sheet{padding:22px 18px 20px;border-radius:16px}.sheet h2{font-size:20.5px}
+  .rule{font-size:16px}
+}
+.rule.saikei{background:#f6f5f1}.rule.saikei:before{background:var(--faint)}.rule .meta .sk{color:var(--sub)}
+.kj{display:flex;gap:10px;flex-wrap:wrap}.kj a{font-size:13.5px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 14px;color:var(--green);background:#fff}
+.sheet h3{font-size:13px;letter-spacing:.1em;color:var(--sub);margin:26px 0 2px;padding-top:14px;border-top:1px solid var(--line)}
+.saki{font-size:12px;color:var(--sub);margin:-2px 0 10px 20px}.saki:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:6px;vertical-align:1px}
+td.grp{font-size:12.5px;font-weight:700;color:var(--green);letter-spacing:.04em;padding-top:16px;border-bottom:1px solid var(--green)}
+table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:38%}
+/* スマホ幅の表（11/22 管理人「スマホだとやたら縦長になる」）: 行の見出しを折り返し、列の幅を決める。札の余白にはみ出して幅をかせぐ。列の数の class（c2〜c5）は build が付ける */
+@media (max-width:520px){
+  table{table-layout:fixed;font-size:13px;line-height:1.6;width:calc(100% + 20px);margin:10px -10px;word-break:normal;line-break:strict}
+  th,td{padding:8px 5px}
+  thead th,tr:first-child th{font-size:11.5px;letter-spacing:0}
+  tr:not(:first-child) th:first-child,table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:auto}
+  table.c2 tr:first-child>:first-child{width:30%}
+  table.c2.sakai tr:first-child>:first-child{width:38%}
+  table.c3 tr:first-child>:first-child{width:23%}
+  table.c4 tr:first-child>:first-child{width:25%}
+  table.c5 tr:first-child>:first-child{width:22%}
+  table.c3,table.c4,table.c5{font-size:12.5px}
+}
+
+/* 用語の小窓 */
+.yg{border-bottom:1px dotted currentColor;cursor:help}
+.yg:focus-visible{outline:2px solid #6b8e4e;outline-offset:2px;border-radius:3px}
+#ygp{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;width:min(560px,calc(100% - 24px));max-height:60vh;overflow:auto;background:#fffdf6;color:#222;border:1px solid #cfc7b0;border-radius:14px;padding:14px 16px 12px;box-shadow:0 10px 34px rgba(0,0,0,.2);z-index:60;font-size:14px;line-height:1.75}
+#ygp[hidden]{display:none}
+#ygp b{display:block;font-size:15px;margin-bottom:4px}
+#ygp p{margin:0 0 6px}
+#ygp p.e{color:#555;font-size:13px}
+#ygp a.c{display:block;margin:2px 0 0;font-size:13px;color:#1d6b57;text-decoration:none;font-weight:700}
+#ygp button{display:block;margin:6px 0 0 auto;border:1px solid #cfc7b0;background:#fff;border-radius:8px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}
+
+/* ことばの箱（まぎらわしい語を並べて説明する） */
+dl.kotoba{margin:18px 0;padding:12px 16px 6px;background:#f7f5ee;border:1px solid #e3ddc9;border-radius:12px}
+dl.kotoba .kt{font-size:12px;letter-spacing:.12em;color:#7a6f52;margin-bottom:6px}
+dl.kotoba dt{font-weight:700;margin-top:8px}
+dl.kotoba dd{margin:2px 0 8px;line-height:1.8}
+
+/* 話の場面 */
+.bamen{margin:34px 0 12px;padding-top:18px;border-top:1px solid #e6e1d2;font-family:"Shippori Mincho",serif;font-weight:700;font-size:19px;line-height:1.5}
+.bamen > span:first-child{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-size:12px;font-weight:500;letter-spacing:.14em;color:#8a7a4f;margin-bottom:2px}
+h2 + .bamen{border-top:0;padding-top:0;margin-top:14px}
+p.ketsu{margin:14px 0;padding:10px 14px;border-left:4px solid #c9a44a;background:#fbf7ea;border-radius:0 10px 10px 0;font-weight:500}
+.sheet > .bamen:first-child{border-top:0;padding-top:0;margin-top:4px}
+/* 11/26 過去問の無い単元のまとめ: 区切りは場面と同じ、札は欄と同じ見た目（場面の中なので、上の余白だけ詰める） */
+.hoka.fuda{margin:14px 0 4px}
+.bamen.tangen > span:first-child{color:var(--sub)}
+/* 11/27 見本: 2 周目に回す所（過去問に出ていない単元のまとめ・章末の欄）を、題だけ出して折りたたむ */
+details.tatamu{margin:26px 0 10px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper)}
+details.tatamu > summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:10px;padding:12px 14px;font-size:15px;line-height:1.5}
+details.tatamu > summary::-webkit-details-marker{display:none}
+details.tatamu > summary:after{content:"開く";margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu[open] > summary:after{content:"閉じる"}
+details.tatamu > summary .nishu{flex:none;font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff}
+details.tatamu > summary b{font-family:"Shippori Mincho",serif;font-size:16px}
+details.tatamu > summary em{font-style:normal;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu .tatamu-in{padding:0 14px 12px}
+details.tatamu .tatamu-in > p.koe:first-child{margin-top:4px}
+details.tatamu .hoka.fuda{background:#fff}
+.toc a .n{margin-left:auto}
+details.tatamu.ko{margin:14px 0 4px}
+details.tatamu.ko > summary b{font-family:inherit;font-size:14px;font-weight:700;color:var(--sub)}
+.nishu-note{margin:14px 0 0;padding:10px 14px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper);font-size:14px;line-height:1.8;color:var(--sub)}
+.nishu-note .nishu{font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff;margin-right:8px;white-space:nowrap}
+.sheet.matome > details.tatamu{margin:0}
+</style>
+<div class="bar"><div class="in"><a href="/" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">トップ</a><a href="./" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">目次</a><span>民法</span><b>熟慮期間と単純承認</b><span class="now"></span></div><div class="prog"><i></i></div></div>
+<main>
+<header class="hero"><div class="kick">教科書　民法</div><h1>熟慮期間と単純承認</h1>
+<p class="sub">相続人は、相続を受け入れるか、断るかを、決められた期間の中で選びます。その期間の数え方、選ぶまでの管理、選んだあとで変えられるか、受け入れたものとみなされる場合を見ます。</p>
+<div class="stat"><span><b>5</b>決まり</span><span><b>6</b>過去問の肢</span><span><b>5</b>確かめ</span></div>
+</header>
+<nav class="sheet toc"><div class="t">この章の流れ</div><ol><li><a href="#b1">熟慮期間は相続人ごと</a></li><li><a href="#b2">熟慮期間の中の管理</a></li><li><a href="#b3">放棄の取消し</a></li><li><a href="#b4">期間内に何もしない</a></li><li><a href="#b5">保存行為</a></li><li><a href="#kakomon">この章の過去問を解く<span class="n">6 肢</span></a></li></ol></nav>
+<section class="sheet" id="s1">
+<div class="bamen" id="b1"><span>場面 1</span>熟慮期間は相続人ごと</div><svg class="fig" viewBox="0 0 320 331" width="320" role="img" aria-label="田中さんが亡くなり、妻はその日に、長男は 2 か月後に知った。4 か月後、妻の期間は過ぎ、長男の期間は残っている" data-obi="長男の期間が残っていれば、二人で一緒に、財産の限度で受け入れる承認ができる"><line x1="132.0" y1="84.0" x2="109.0" y2="131.7" stroke="#22262b" stroke-width="5.5"/><line x1="132.0" y1="84.0" x2="109.0" y2="131.7" stroke="#fff" stroke-width="2.3"/><path d="M106.0,138.0 L105.8,125.7 L115.7,130.5 z" fill="#22262b"/><line x1="188.0" y1="84.0" x2="211.0" y2="131.7" stroke="#22262b" stroke-width="5.5"/><line x1="188.0" y1="84.0" x2="211.0" y2="131.7" stroke="#fff" stroke-width="2.3"/><path d="M214.0,138.0 L204.3,130.5 L214.2,125.7 z" fill="#22262b"/><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="160.0" cy="15" r="8.5"/><path d="M145.0,42 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="160.0" y="60.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">田中さん</text><text x="160.0" y="75.0" font-size="10.5" text-anchor="middle" fill="#6b7078">亡くなった</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="84.0" cy="143" r="8.5"/><path d="M69.0,170 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="84.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">妻</text><text x="84.0" y="203.0" font-size="10.5" text-anchor="middle" fill="#6b7078">相続人</text><rect x="37.0" y="210" width="77.0" height="19" rx="9.5" fill="#eef5f1" stroke="#1d6b57" stroke-width="1.2"/><text x="75.5" y="223.5" font-size="10.5" text-anchor="middle" font-weight="700" fill="#1d6b57">期間が過ぎた</text><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="236.0" cy="143" r="8.5"/><path d="M221.0,170 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="236.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">長男</text><text x="236.0" y="203.0" font-size="10.5" text-anchor="middle" fill="#6b7078">相続人</text><rect x="206.0" y="210" width="66.5" height="19" rx="9.5" fill="#eef5f1" stroke="#1d6b57" stroke-width="1.2"/><text x="239.2" y="223.5" font-size="10.5" text-anchor="middle" font-weight="700" fill="#1d6b57">まだ期間内</text><text x="108.0" y="115.0" font-size="11.5" text-anchor="end" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">相続</text><text x="212.0" y="115.0" font-size="11.5" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">相続</text><text x="160.0" y="254.0" font-size="11" text-anchor="middle" fill="#22262b">妻は亡くなった日に知り、長男は 2 か月後に知った</text><text x="160.0" y="269.0" font-size="11" text-anchor="middle" fill="#22262b">亡くなってから 4 か月後</text><rect x="6" y="277" width="308" height="48" rx="8" fill="#f6f4ef"/><text x="16.0" y="296.5" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="297.0" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">長男の期間が残っていれば、二人で一緒に、</text><text x="179.0" y="315.0" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">財産の限度で受け入れる承認ができる</text></svg><p class="koe">田中さんが亡くなりました。相続人は、妻と長男です。妻は、田中さんが亡くなったその日に、そのことを知りました。長男は、外国で暮らしていて、田中さんが亡くなったことを知ったのは、2 か月後でした。</p><p class="koe">相続人は、相続を受け入れるか、断るかを選べます。受け入れ方は二つです。家や預金も借金も、被相続人の権利と義務を、限りなく引き継いで受け入れることを、<b>単純承認</b>と呼びます。相続で得た財産の限度でだけ、被相続人の債務などを払うことにして受け入れることを、<b>限定承認</b>と呼びます。預金が 100 万円で借金が 300 万円なら、限定承認をした相続人は、100 万円の限度で払えば足ります。この二つをまとめて、相続の<b>承認</b>と呼びます。</p><p class="koe">はじめから相続人にならなかったことにするのが、相続放棄（<b>相続の放棄</b>）でした（無権代理と相続の章）。</p><p class="koe">相続人は、自分のために相続の開始があったことを知った時から 3 か月以内に、単純承認・限定承認・相続の放棄のどれかをしなければなりません。この期間を<b>熟慮期間</b>と呼びます。熟慮期間は、利害関係人や検察官の請求で、家庭裁判所が延ばす（伸長する）ことができます。</p><p class="koe">田中さんが亡くなってから 4 か月がたちました。妻は、熟慮期間が過ぎています。長男は、知ってから 2 か月なので、まだ期間が残っています。相続人が数人あるときは、限定承認は、共同相続人の全員が共同してしなければなりません。妻と長男は、二人で一緒に、限定承認をすることができるでしょうか。</p><p class="ketsu">できます。熟慮期間は、相続人ごとに、それぞれが知った時から数えます。長男の期間が残っている間は、妻と長男の全員が共同して、限定承認をすることができます。</p><p class="koe">限定承認は、共同相続人の全員でしかできません。そして、熟慮期間は、相続人ごとに、それぞれが知った時から数えます。だから、一人の期間が過ぎていても、ほかの相続人の期間が残っている間は、全員が共同して、限定承認をすることができます。</p><p class="koe">期間内に何もしないと、単純承認をしたものとみなされる、という決まりもあります（この章の場面 4 で見ます）。それでも、期間の過ぎた妻も、長男の期間が残っている間は、全員でする限定承認に加わることができます。</p><p class="koe">次の決まりの「起算」は、期間を数え始めることです。</p><div class="rule" id="minpo-sozoku-jukuryo-kikan">熟慮期間は各相続人が知った時から起算され、相続人ごとに別々に進行する。<details class="meta"><summary><a href="https://cholabo.jp/jobun/minpo915.html" target="_blank" rel="noopener" title="民法915条1項">民法915条1項</a>・<a href="https://cholabo.jp/jobun/minpo923.html" target="_blank" rel="noopener" title="民法923条">民法923条</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=R7-3-オ&mode=year" target="_blank" rel="noopener">R7-3-オ</a>　共同相続人のうちの一人について相続の放棄又は承認をすべき期間が経過した場合であっても、他の相続人について相続の放棄又は承認をすべき期間が経過していないときは、当該共同相続人の全員が共同して限定承認をすることができる。 <span class="ans o">◯</span></li></ul></details></div><div class="q"><b>確かめ</b><div>相続人は妻と次男で、妻は亡くなった日に、次男は 1 か月後に知った。亡くなって 3 か月半の今、妻の期間は過ぎたが、二人は一緒に限定承認をすることができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。熟慮期間は、相続人ごとに、知った時から数えます。次男の期間は、知ってから 3 か月の間、残っています。その間は、二人が共同して限定承認をすることができます。</div></div><div class="bamen" id="b2"><span>場面 2</span>熟慮期間の中の管理</div><p class="koe">田中さんが亡くなりました。田中さんの妻はすでに亡くなっていて、ただ一人の子の長男が相続人です。田中さんには、家と土地のほかに、借金もあるようです。長男は、相続を承認するか放棄するか、まだ決めていません。その間、田中さんの家は、空き家になっています。</p><p class="koe">長男は、承認か放棄をするまでの間、この家を、どれだけの注意をもって管理しなければならないでしょうか。</p><p class="ketsu">自分の財産と同じだけの注意で、管理しなければなりません。承認か放棄をすれば、この決まりによる義務は終わります（限定承認や放棄のあとに、別の決まりで管理や保存の義務が残ることがあります）。</p><p class="koe">頼まれて他人の事務を処理する受任者は、その立場の人に求められる注意（善良な管理者の注意）を払うのでした（復代理・代理権の消滅の章）。他人の物を預かる人には、ふつう、この重い注意が求められます。しかし、田中さんの家は、長男のものになるかどうか、まだ決まっていない財産です。だから、他人の物として重い注意を求めるのではなく、自分の財産と同じだけの注意で足りるとされています。相続人が、もともと持っている自分の財産を、固有財産と呼びます。次の決まりの「固有財産におけるのと同一の注意」は、自分の財産を扱うときと同じ注意、という意味です。</p><div class="rule" id="minpo-sozoku-kanri-chui-918">相続人は、承認又は放棄をするまでの間、その固有財産におけるのと同一の注意をもって相続財産を管理しなければならない。<details class="meta"><summary><a href="https://cholabo.jp/jobun/minpo918.html" target="_blank" rel="noopener" title="民法918条">民法918条</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=R7-3-イ&mode=year" target="_blank" rel="noopener">R7-3-イ</a>　相続人は、相続の承認又は放棄をするまでの期間中、その固有財産におけるのと同一の注意をもって、相続財産を管理しなければならない。 <span class="ans o">◯</span></li></ul></details></div><div class="q"><b>確かめ</b><div>父が亡くなり、ただ一人の相続人の長女は、承認するか放棄するかをまだ決めていない。その間、長女は、父の家を、自分の財産と同じだけの注意で管理すれば足りる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。まだ自分のものになるか決まっていない財産なので、他人の物を預かる人のような重い注意ではなく、自分の財産と同じだけの注意で足ります。</div></div><div class="bamen" id="b3"><span>場面 3</span>放棄の取消し</div><svg class="fig" viewBox="0 0 320 293" width="320" role="img" aria-label="妻が長男をおどして、長男に相続の放棄をさせた" data-obi="長男は、強迫を理由に、放棄を取り消すことができる"><line x1="132.0" y1="84.0" x2="109.0" y2="131.7" stroke="#22262b" stroke-width="5.5"/><line x1="132.0" y1="84.0" x2="109.0" y2="131.7" stroke="#fff" stroke-width="2.3"/><path d="M106.0,138.0 L105.8,125.7 L115.7,130.5 z" fill="#22262b"/><line x1="188.0" y1="84.0" x2="211.0" y2="131.7" stroke="#22262b" stroke-width="5.5"/><line x1="188.0" y1="84.0" x2="211.0" y2="131.7" stroke="#fff" stroke-width="2.3"/><path d="M214.0,138.0 L204.3,130.5 L214.2,125.7 z" fill="#22262b"/><line x1="105.0" y1="156.0" x2="207.0" y2="156.0" stroke="#22262b" stroke-width="2"/><path d="M214.0,156.0 L204.0,161.0 L204.0,151.0 z" fill="#22262b"/><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="160.0" cy="15" r="8.5"/><path d="M145.0,42 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="160.0" y="60.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">田中さん</text><text x="160.0" y="75.0" font-size="10.5" text-anchor="middle" fill="#6b7078">亡くなった</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="84.0" cy="143" r="8.5"/><path d="M69.0,170 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="84.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">妻</text><text x="84.0" y="203.0" font-size="10.5" text-anchor="middle" fill="#6b7078">相続人</text><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="236.0" cy="143" r="8.5"/><path d="M221.0,170 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="236.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">長男</text><text x="236.0" y="203.0" font-size="10.5" text-anchor="middle" fill="#6b7078">相続人</text><text x="108.0" y="115.0" font-size="11.5" text-anchor="end" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">相続</text><text x="212.0" y="115.0" font-size="11.5" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">相続</text><text x="159.5" y="143.0" font-size="11" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">① おどして</text><text x="159.5" y="177.0" font-size="10.5" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">放棄させた</text><text x="160.0" y="231.0" font-size="11" text-anchor="middle" fill="#22262b">② 長男は、家庭裁判所に申し出て、放棄をした</text><rect x="6" y="239" width="308" height="48" rx="8" fill="#f6f4ef"/><text x="16.0" y="258.5" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="259.0" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">長男は、強迫を理由に、</text><text x="179.0" y="277.0" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">放棄を取り消すことができる</text></svg><p class="koe">田中さんが亡くなりました。相続人は、妻と長男です。妻は、長男に「相続を放棄しなさい。しないと、ひどい目にあわせる」とおどし、長男は、怖くなって、相続の放棄をしました。相続の放棄は、家庭裁判所に申し出て（<b>申述</b>して）します。</p><p class="koe">長男は、まだ熟慮期間の中にいます。長男は、強迫されたことを理由に、相続の放棄を取り消すことができるでしょうか。</p><p class="ketsu">できます。相続の承認や放棄は、熟慮期間の中でも撤回（いったんしたことを、あとから取りやめること）できません。しかし、強迫や詐欺などを理由とする取消しは、妨げられません。長男は、家庭裁判所に申述して、放棄を取り消すことができます。</p><p class="koe">強迫による意思表示は、取り消すことができるのでした（詐欺・強迫の章）。相続の放棄も同じです。これに対して、強迫も何も無く、気が変わったからやめる、という撤回はできません。いったん決めれば、相続財産をめぐる関係が動き出すからです。</p><div class="rule" id="minpo-sozoku-shonin-houki-tekkai">相続の承認・放棄は熟慮期間内でも撤回することができないが、総則・親族編の規定による取消し（制限行為能力、詐欺・強迫など）をすることは妨げられない。<details class="meta"><summary><a href="https://cholabo.jp/jobun/minpo919.html" target="_blank" rel="noopener" title="民法919条1項">民法919条1項</a>・<a href="https://cholabo.jp/jobun/minpo919.html" target="_blank" rel="noopener" title="民法919条2項">民法919条2項</a>・<a href="https://cholabo.jp/jobun/minpo919.html" target="_blank" rel="noopener" title="民法919条4項">民法919条4項</a>　<span class="kq">過去問 2</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=R4-3-オ&mode=year" target="_blank" rel="noopener">R4-3-オ</a>　<span class="ctx">Aについて相続が開始し、その親族が妻B及び子Cのみである場合の相続に関する。</span> Cが相続の放棄をした場合には、それがBの強迫によるものであっても、Cは、強迫を理由として相続の放棄を取り消すことができない。 <span class="ans x">✕</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H29-3-ア&mode=year" target="_blank" rel="noopener">H29-3-ア</a>　<span class="ctx">相続人がA及びBの2名存在する場合における相続に関する。</span> 相続人Aは、いったん相続の承認をしたが、自己のために相続の開始があったことを知った時から3か月以内であれば、その承認を撤回することができる。 <span class="ans x">✕</span></li></ul></details></div><div class="q"><b>確かめ</b><div>相続人は、いったん相続の承認をしても、自分のために相続の開始があったことを知った時から 3 か月以内であれば、その承認を撤回することができる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。相続の承認や放棄は、熟慮期間の中でも撤回できません。できるのは、強迫や詐欺などを理由とする取消しです。</div></div><div class="bamen" id="b4"><span>場面 4</span>期間内に何もしない</div><svg class="fig" viewBox="0 0 320 112" width="320" role="img" aria-label="長男は、田中さんが亡くなった日に知り、何もしないまま 3 か月が過ぎた" data-obi="長男は、単純承認をしたものとみなされる"><line x1="44.0" y1="42" x2="276.0" y2="42" stroke="#22262b" stroke-width="2"/><line x1="276.0" y1="42" x2="298.0" y2="42" stroke="#22262b" stroke-width="2"/><path d="M306.0,42.0 L296.0,47.0 L296.0,37.0 z" fill="#22262b"/><circle cx="44.0" cy="42" r="6" fill="#f1ead8" stroke="#333" stroke-width="1.3"/><text x="44.0" y="26.0" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">亡くなった日</text><text x="44.0" y="64.0" font-size="10.5" text-anchor="middle" fill="#6b7078">長男が知った</text><circle cx="276.0" cy="42" r="6" fill="#f6dcc8" stroke="#333" stroke-width="1.3"/><text x="276.0" y="26.0" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">3 か月後</text><text x="276.0" y="64.0" font-size="10.5" text-anchor="middle" fill="#6b7078">何もしないまま</text><text x="160.0" y="34.0" font-size="11" text-anchor="middle" fill="#22262b">3 か月</text><rect x="6" y="76" width="308" height="30" rx="8" fill="#f6f4ef"/><text x="16.0" y="95.5" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="96.0" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">長男は、単純承認をしたものとみなされる</text></svg><p class="koe">田中さんが亡くなりました。田中さんの妻はすでに亡くなっていて、ただ一人の子の長男が相続人です。長男は、田中さんが亡くなったその日に、そのことを知りました。</p><p class="koe">長男は、そのまま何もしないで、3 か月が過ぎました。限定承認も、相続の放棄もしていません。長男は、相続を承認したことになるでしょうか。</p><p class="ketsu">なります。相続人が、熟慮期間の中に、限定承認も相続の放棄もしなかったときは、単純承認をしたものとみなされます。</p><p class="koe">このように、法律の決まりによって、単純承認をしたものとみなされることを、法定単純承認と呼びます。単純承認をした相続人は、被相続人の権利と義務を、限りなく（無限に）引き継ぎます。承認するか放棄するかが決まらないままでは、相続財産をあてにする債権者の立場が定まりません。そこで、何もしないことを承認の意思とみて、関係を早く固めるのです。</p><div class="rule" id="minpo-sozoku-tanjun-shonin-kikan">相続人が承認又は放棄をすべき期間内に限定承認又は相続の放棄をしなかったときは、単純承認をしたものとみなされる。<details class="meta"><summary><a href="https://cholabo.jp/jobun/minpo921.html" target="_blank" rel="noopener" title="民法921条2号">民法921条2号</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=R4-3-イ&mode=year" target="_blank" rel="noopener">R4-3-イ</a>　<span class="ctx">Aについて相続が開始し、その親族が妻B及び子Cのみである場合の相続に関する。</span> Bが自己のために相続の開始があったことを知った時から法定の期間内に限定承認又は相続の放棄をしなかった場合には、Bは、単純承認をしたものとみなされる。 <span class="ans o">◯</span></li></ul></details></div><div class="q"><b>確かめ</b><div>相続人が、自分のために相続の開始があったことを知った時から 3 か月以内に、限定承認も相続の放棄もしなかったときは、単純承認をしたものとみなされる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。熟慮期間の中に限定承認も相続の放棄もしなかったときは、単純承認をしたものとみなされます。</div></div><div class="bamen" id="b5"><span>場面 5</span>保存行為</div><p class="koe">田中さんが亡くなりました。田中さんの妻はすでに亡くなっていて、ただ一人の子の長男が相続人です。長男は、田中さんが亡くなったことを知っています。田中さんには借金もあるようなので、長男は、相続の放棄も考えています。</p><p class="koe">その間に、田中さんの家の屋根が台風で壊れ、雨漏りがし始めました。長男は、家が傷まないように、屋根を直してもらいました。長男は、相続財産を処分したとして、単純承認をしたものとみなされるでしょうか。</p><p class="ketsu">みなされません。相続人が相続財産を処分すると、単純承認をしたものとみなされます。ただし、保存行為は除かれます。家が傷むのを防ぐために屋根を直すのは、保存行為です。</p><p class="koe">財産を今のまま守るための行為を、保存行為と呼ぶのでした（不在者の財産管理・失踪の宣告の章）。保存行為のほか、決まった短い期間を超えない賃貸も、除かれます。財産を守るための行為まで承認とみなすと、放棄を考えている長男は、屋根を直すこともできなくなるからです。</p><div class="rule" id="minpo-sozoku-tanjun-shonin-shobun">相続財産を処分すると単純承認とみなされるが、保存行為と短期の賃貸は除く。<details class="meta"><summary><a href="https://cholabo.jp/jobun/minpo921.html" target="_blank" rel="noopener" title="民法921条1号">民法921条1号</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=R7-3-エ&mode=year" target="_blank" rel="noopener">R7-3-エ</a>　相続人が、自己のために相続が開始した事実を知りながら、相続財産の全部又は一部について保存行為をしたときは、単純承認をしたものとみなされる。 <span class="ans x">✕</span></li></ul></details></div><div class="q"><b>確かめ</b><div>相続人が、自分のために相続の開始があったことを知りながら、相続財産について保存行為をしたときは、単純承認をしたものとみなされる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。相続財産を処分すると単純承認とみなされますが、保存行為は除かれます。</div></div></section>
+<section class="sheet matome"><h2 data-t="まとめ"><span class="num">✓</span>この章のまとめ</h2><div class="shiten"><h3>この章を通して</h3><ol><li><b>熟慮期間は、相続人ごとに、知った時から数える。</b>自分のために相続の開始があったことを知った時から 3 か月です（利害関係人や検察官の請求で、家庭裁判所が延ばすことができます）。一人の期間が過ぎても、ほかの相続人の期間が残っていれば、全員が共同して限定承認をすることができます。</li><li><b>決めるまでは、自分の財産と同じ注意で管理する。</b>承認か放棄をするまでの間、相続人は、固有財産におけるのと同一の注意をもって、相続財産を管理します。</li><li><b>一度した承認や放棄は、撤回できない。詐欺・強迫などを理由とする取消しはできる。</b>熟慮期間の中でも、撤回はできません。詐欺や強迫など、総則や親族の編の決まりによる取消しは、妨げられません。</li><li><b>何もしなかったり、財産を処分したりすると、単純承認とみなされる。</b>熟慮期間の中に限定承認も相続の放棄もしないと、単純承認をしたものとみなされます。相続財産を処分したときも同じですが、保存行為と、決まった短い期間を超えない賃貸は、除かれます。</li></ol></div><table class="c2"><tr><th>場面</th><th>結論</th></tr><tr><th>熟慮期間は相続人ごと</th><td>相続人ごとに知った時から数える。ほかの相続人の期間が残っていれば、全員が共同して限定承認ができる</td></tr><tr><th>熟慮期間の中の管理</th><td>承認か放棄をするまで、固有財産におけるのと同一の注意で管理する</td></tr><tr><th>放棄の取消し</th><td>熟慮期間の中でも撤回はできない。強迫などを理由とする取消しはできる</td></tr><tr><th>期間内に何もしない</th><td>限定承認も放棄もしなければ、単純承認とみなす</td></tr><tr><th>保存行為</th><td>相続財産の処分は単純承認とみなすが、保存行為と、決まった短い期間を超えない賃貸は除く</td></tr></table><details class="tatamu"><summary><span class="nishu">2 周目</span><b>出ていない決まり</b><em>決まり 2</em></summary><div class="tatamu-in"><div class="hoka fuda"><p>次の決まりは、これまでの過去問には出ていません。</p><ul><li id="mt-sozoku-shonin-mae-chosa">相続人は、相続の承認又は放棄をする前に、相続財産の調査をすることができる。 <span class="src"><a href="https://cholabo.jp/jobun/minpo915.html" target="_blank" rel="noopener" title="民法915条2項">民法915条2項</a></span></li><li id="mp-sozoku-hotei-tanjun-intoku">相続人が限定承認又は放棄をした後でも、相続財産を隠匿し、ひそかに消費し、又は悪意で相続財産の目録に記載しなかったときは、単純承認をしたものとみなされる（その放棄によって相続人となった者が承認をした後を除く）。 <span class="src"><a href="https://cholabo.jp/jobun/minpo921.html" target="_blank" rel="noopener" title="民法921条3号">民法921条3号</a></span></li></ul></div></div></details></section>
+<section class="sheet kakomon" id="kakomon"><h2 data-t="過去問"><span class="num">問</span>この章の過去問を解く</h2><p class="koe">この章の決まりから出た過去問は 6 肢です（H29〜R7）。◯か✕かを選ぶと、答えと、元になる決まりが出ます。</p><div class="q"><b>R7-3-オ</b><div>共同相続人のうちの一人について相続の放棄又は承認をすべき期間が経過した場合であっても、他の相続人について相続の放棄又は承認をすべき期間が経過していないときは、当該共同相続人の全員が共同して限定承認をすることができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">熟慮期間は各相続人が知った時から起算され、相続人ごとに別々に進行する。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=R7-3-オ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>R7-3-イ</b><div>相続人は、相続の承認又は放棄をするまでの期間中、その固有財産におけるのと同一の注意をもって、相続財産を管理しなければならない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">相続人は、承認又は放棄をするまでの間、その固有財産におけるのと同一の注意をもって相続財産を管理しなければならない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=R7-3-イ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>R4-3-オ</b><div><span class="ctx">Aについて相続が開始し、その親族が妻B及び子Cのみである場合の相続に関する。</span> Cが相続の放棄をした場合には、それがBの強迫によるものであっても、Cは、強迫を理由として相続の放棄を取り消すことができない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">相続の承認・放棄は熟慮期間内でも撤回することができないが、総則・親族編の規定による取消し（制限行為能力、詐欺・強迫など）をすることは妨げられない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=R4-3-オ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H29-3-ア</b><div><span class="ctx">相続人がA及びBの2名存在する場合における相続に関する。</span> 相続人Aは、いったん相続の承認をしたが、自己のために相続の開始があったことを知った時から3か月以内であれば、その承認を撤回することができる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">相続の承認・放棄は熟慮期間内でも撤回することができないが、総則・親族編の規定による取消し（制限行為能力、詐欺・強迫など）をすることは妨げられない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H29-3-ア&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>R4-3-イ</b><div><span class="ctx">Aについて相続が開始し、その親族が妻B及び子Cのみである場合の相続に関する。</span> Bが自己のために相続の開始があったことを知った時から法定の期間内に限定承認又は相続の放棄をしなかった場合には、Bは、単純承認をしたものとみなされる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">相続人が承認又は放棄をすべき期間内に限定承認又は相続の放棄をしなかったときは、単純承認をしたものとみなされる。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=R4-3-イ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>R7-3-エ</b><div>相続人が、自己のために相続が開始した事実を知りながら、相続財産の全部又は一部について保存行為をしたときは、単純承認をしたものとみなされる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">相続財産を処分すると単純承認とみなされるが、保存行為と短期の賃貸は除く。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=R7-3-エ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div></section>
+<div class="foot"><a class="prev" href="c59_05.html"><small>前</small>相続・遺贈と登記</a><a class="next" href="c59_07.html"><small>次の章</small>限定承認・相続の放棄・相続人の不存在</a></div>
+
+<section class="sheet koe-box" id="koe">
+<style>
+.koe-box{margin-top:28px}
+.koe-box h2{font-family:var(--serif);font-size:18px;margin:0 0 6px}
+.koe-box p{font-size:14px;color:var(--sub);margin:0 0 10px}
+.koe-box textarea{width:100%;min-height:96px;font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);resize:vertical}
+.koe-box button{margin-top:8px;font:inherit;font-weight:700;font-size:14px;padding:8px 18px;border-radius:999px;border:1px solid var(--green);background:var(--green);color:#fff;cursor:pointer}
+.koe-box button:disabled{opacity:.5}
+.koe-box .st{font-size:13px;color:var(--sub);margin-top:6px;min-height:1.4em}
+a[data-mada]{pointer-events:none;opacity:.55}
+a[data-mada] small:after{content:"（準備中）"}
+</style>
+<h2>分かりにくい所・誤りを教えてください</h2>
+<p>作成中の公開版です。分かりにくい所や誤りに気づいたら、場面や節の番号を添えて送ってください（名前は要りません）。</p>
+<form id="koe-form"><textarea id="koe-t" maxlength="500" placeholder="例）節 2 の「〜」が分かりにくい"></textarea><br><button id="koe-b" type="submit">送る</button><div class="st" id="koe-s" aria-live="polite"></div></form>
+<script>
+(function(){
+  var f=document.getElementById('koe-form'),t=document.getElementById('koe-t'),b=document.getElementById('koe-b'),s=document.getElementById('koe-s');
+  f.addEventListener('submit',function(e){e.preventDefault();var v=t.value.trim();if(!v){s.textContent='書いてから送ってください。';return;}
+    b.disabled=true;s.textContent='送信中…';
+    fetch('https://script.google.com/macros/s/AKfycbykTsPoM-VFHtSWZUmS-TTqZyi7gtJd637B94mw5i_rDgeNtd6_XCRLLTQQ7Z6Fj_x9/exec',{method:'POST',mode:'no-cors',body:new URLSearchParams({questionId:'教科書-c59_06',comment:v.slice(0,500)})})
+      .then(function(){t.value='';s.textContent='送りました。ありがとうございます。';if(window.gtag)gtag('event','kyokasho_koe',{chapter:'c59_06'});})
+      .catch(function(){s.textContent='送れませんでした。通信状態を確かめて、もう一度お試しください。';b.disabled=false;});});
+  document.querySelectorAll('.q button').forEach(function(x){x.addEventListener('click',function(){var q=x.closest('.q');if(q.dataset.sent)return;q.dataset.sent='1';
+    if(window.gtag)gtag('event','kyokasho_kakunin',{chapter:'c59_06',seikai:x.hasAttribute('data-ok')?'1':'0'});});});
+})();
+</script>
+</section>
+</main>
+<script>window.YG={"alias": {"意思表示": "ishi-hyoji", "詐欺": "sagi-kyohaku", "取消し": "torikeshi-muko", "代理権": "dairinin-dairiken", "無権代理": "mukendairi", "制限行為能力": "seigen-koi-noryokusha", "隠匿": "intoku", "行為能力": "seigen-koi-noryokusha", "相続人": "sozoku-sozokunin", "親族": "shinzoku-shinto", "悪意": "zeni-akui", "強迫": "sagi-kyohaku", "利害関係人": "rigai-kankeinin", "債権": "saimusha", "債権者": "saimusha", "賃貸": "chinshakuken", "管理": "hozon-koi", "保存行為": "hozon-koi", "取り消す": "torikeshi-muko", "善良な管理者の注意": "zenkan-chuui", "被相続人": "hisouzokunin", "共同相続": "kyoudou-souzoku", "共同相続人": "kyoudou-souzoku", "遺贈": "izo", "相続放棄": "sozoku-hoki", "相続の承認": "gentei-shonin", "撤回": "tekkai", "相続の放棄": "sozoku-hoki", "限定承認": "gentei-shonin", "代理": "dairinin-dairiken", "家庭裁判所": "k:家庭裁判所", "検察官": "k:検察官", "みなす": "k:みなす", "相続の開始": "k:相続の開始", "放棄": "k:放棄", "不在者": "k:不在者", "失踪の宣告": "k:失踪の宣告", "復代理": "k:復代理", "受任者": "k:受任者", "管理者": "k:管理者", "相続財産": "k:相続財産", "申述": "k:申述"}, "ent": {"saimusha": {"t": "債務者・債権者", "m": "債務者は、相手に対して物を渡す・お金を払うなどの義務（債務）を負う人。その相手で、それを求めることができる人が債権者。", "e": "贈与の約束なら、物をあげる側が債務者、もらう側が債権者。債務者が約束どおりにしないとき、債権者は損害賠償を請求できる。停止条件付法律行為は、条件が単に債務者の意思のみに係るときは無効になる。", "c": "c55_21.html", "ct": "28 章「時効の援用・放棄」"}, "shinzoku-shinto": {"t": "親族・親等", "m": "親族は、六親等内の血族、配偶者、三親等内の姻族。親等は親族間の世代の数で数え、兄弟姉妹やおじ・おばのような傍系は、一方から共通の祖先までさかのぼり、そこから他方まで下る世代の数で数える。", "e": "親と子は一親等、祖父母・孫・兄弟姉妹は二親等、おじ・おば・甥・姪は三親等、いとこは四親等。登記官は、自分の四親等内の親族が申請人である登記をすることができない（登記官の除斥）。", "c": "c58_01.html", "ct": "67 章「親族と婚姻」"}, "kyoudou-souzoku": {"t": "共同相続", "m": "相続人が二人以上いて、一緒に相続すること。その相続人を共同相続人という。", "e": "共同相続人の一人が単独名義の登記をして第三者に譲渡しても、他の共同相続人は自分の持分を登記なしで対抗できる。建物の滅失の登記に、他の共同相続人の同意を証する情報を付ける規定はない。", "c": "c55_18.html", "ct": "23 章「無権代理と相続」"}, "ishi-hyoji": {"t": "意思表示", "m": "ある法律上の効果を望む意思を外に表すこと。契約の申込みと承諾、取消し、追認、遺言などはすべて意思表示。", "e": "AがBに「この土地を売る」と言うのが意思表示。詐欺・強迫によってされた意思表示は取り消せる（民法96条1項）。相手方が正当な理由なく到達を妨げたときは、通常到達すべきだった時に到達したものとみなす（民法97条2項）。", "c": "c55_02.html", "ct": "2 章「権利能力・意思能力」"}, "sagi-kyohaku": {"t": "詐欺・強迫", "m": "詐欺はだまして意思表示をさせること、強迫はおどして意思表示をさせること。どちらも取り消せるが、第三者の保護に差がある。", "e": "詐欺の取消しは取消し前の善意無過失の第三者に対抗できないが、強迫の取消しは善意の第三者にも対抗できる（民法96条3項）。第三者が詐欺をしたときは相手方が知り得た場合だけ取り消せるが、第三者の強迫なら相手方の善悪を問わず取り消せる（同条2項）。", "c": "c55_14b.html", "ct": "16 章「詐欺・強迫」"}, "dairinin-dairiken": {"t": "代理人・代理権", "m": "代理人は、本人に代わって行為をする人で、その権限を代理権という。代理人が代理権の範囲内でした行為（代理行為）は、本人について効果を生じる。", "e": "民法では、本人の死亡や、代理人の死亡・後見開始の審判で代理権が消える。本人が後見開始の審判を受けても、代理権は消えない。代理人が自分や第三者の利益のために代理権を使い、相手方がそれを知り又は知り得たときは、無権代理とみなす。", "c": "c55_04.html", "ct": "4 章「成年被後見人」"}, "zenkan-chuui": {"t": "善良な管理者の注意", "m": "委任の受任者が委任事務を処理するときや、留置権者が留置物を占有するときに求められる注意。", "e": "本人の指名に従って復代理人を選んだ場合でも、代理人は善良な管理者の注意をもって委任事務を処理する義務を負い続ける。"}, "sozoku-hoki": {"t": "相続放棄", "m": "相続人が家庭裁判所に申述して、相続をしないと決めること。放棄した人は初めから相続人でなかったものとみなされ、その子は代襲しない。", "e": "熟慮期間（知った時から3か月）内に家庭裁判所に申述する（民法915条・938条）。各相続人が単独ででき、他の相続人の承諾は要らない。一度した放棄は期間内でも撤回できない（民法919条1項）。放棄の効果は登記なしで第三者にも及ぶ（最判昭42.1.20）。", "c": "c55_18.html", "ct": "23 章「無権代理と相続」"}, "hisouzokunin": {"t": "被相続人", "m": "相続で、財産を受け継がれる側の人。被相続人の子や配偶者などが相続人になる。", "e": "被相続人は、遺言で遺産の分割の方法を定めたり、相続開始から5年を超えない期間で分割を禁じたりできる。被相続人の占有で取得時効が完成していても、共同相続人の1人が援用できるのは自分の相続分の限度まで。", "c": "c55_02.html", "ct": "2 章「権利能力・意思能力」"}, "rigai-kankeinin": {"t": "利害関係人", "m": "ある事柄に利害関係を持つ人。審査請求では、審査請求人以外で、処分の根拠法令から見てその処分に利害関係がある人をいう。", "e": "審査請求に理由があるとき、法務局又は地方法務局の長は、審査請求人と登記上の利害関係人に通知する。利害関係人でも、条文が請求できる人として挙げていなければ請求できない。", "c": "c55_07.html", "ct": "7 章「不在者の財産管理・失踪の宣告」"}, "tekkai": {"t": "撤回", "m": "一度した意思表示や申請を、後から自分の意思でやめること。無かったことにする「取消し」と違い、そこまでの効力を認めたうえで先の効力を止める。", "e": "遺言はいつでも撤回できる（民法1022条）。相続の承認や放棄は熟慮期間内でも撤回できない（民法919条1項）。登記の申請の撤回は取下げで、撤回のための取下げには別に委任が要る。", "c": "c57_05.html", "ct": "62 章「契約の成立と解除」"}, "intoku": {"t": "隠匿", "m": "「いんとく」と読む。外から分からないように隠すこと。占有では「公然」の反対で、人に分からないように占有している状態をいう。", "e": "10 年の取得時効で占有の開始時にあればよいのは善意無過失で、「平穏に、かつ、公然と」の占有は 10 年間必要。途中で占有が隠匿になれば、10 年間占有を続けても時効で取得できない。", "c": "c55_22.html", "ct": "30 章「取得時効の要件」"}, "zeni-akui": {"t": "善意・悪意", "m": "善意は「その事実を知らないこと」、悪意は「知っていること」。良い悪いの意味ではない。善意無過失は、知らなかったことに落ち度もないこと。", "e": "詐欺による取消しは、取消し前に現れた善意でかつ過失がない第三者には対抗できない（民法96条3項）。強迫の取消しは善意の第三者にも対抗できる。代理人が契約したときの善意・悪意は代理人について判断する（民法101条1項）。", "c": "c55_06.html", "ct": "6 章「制限行為能力者の相手方の保護」"}, "chinshakuken": {"t": "賃借権", "m": "賃料を払って他人の物を使用・収益できる債権。登記をすれば、その不動産について物権を取得した者その他の第三者に対抗できる。", "e": "民法の肢では、抵当権に対抗できない賃借権は競売の買受人にも対抗できない、共有物を目的とする賃貸借契約の解除は保存行為ではなく管理行為にあたる（判例）といった形で出る。登記では、賃借権の登記がある土地は合筆できない（存続期間が過ぎていても登記が残っていれば同じ。登記のない賃借権や使用貸借は制限にならない）、合体では同じ賃借権が合体前の両方の建物にあっても存続登記に当たらず申請情報の内容にもしない、区分建物では一棟の建物の敷地について登記された賃借権も敷地利用権になりうる、といった場面で出る。"}, "torikeshi-muko": {"t": "取消しと無効", "m": "無効は、初めから効力が無いこと（だれでも主張できる）。取消しは、いったん有効だったものを取消権者が取り消すことで初めから無効になること（取り消すまでは有効）。", "e": "通謀虚偽表示は無効（民法94条1項）、詐欺・強迫や制限行為能力者の行為は取り消せる（民法96条1項・5条2項）。取消権は追認できる時から5年、行為の時から20年で消える（民法126条）。", "c": "c55_03.html", "ct": "3 章「未成年者」"}, "hozon-koi": {"t": "保存行為・管理行為・変更行為", "m": "共有物について、現状を守る行為が保存行為（各共有者が一人でできる）、使い方を決めるのが管理（持分の価格の過半数）、形や性質を変えるのが変更（全員の同意。ただし軽微な変更は過半数）。", "e": "不実の登記の抹消請求、無権原の占有者への明渡請求、地積の更正の登記、合体による登記等は保存行為。賃貸借の解除、分筆・合筆の登記は管理（軽微変更）。建物の取壊しや売却は変更・処分で全員。", "c": "c55_07.html", "ct": "7 章「不在者の財産管理・失踪の宣告」"}, "gentei-shonin": {"t": "限定承認・単純承認", "m": "単純承認は相続財産を借金ごと全部引き継ぐこと。限定承認は、相続で得た財産の範囲でだけ借金を払うと留保して承認すること（相続人全員で共同してする）。", "e": "熟慮期間内に限定承認も放棄もしなければ単純承認したものとみなされる（民法921条2号）。相続財産を処分しても単純承認とみなされるが、保存行為と短期の賃貸は除く（同条1号）。限定承認は共同相続人の全員が共同してのみできる（民法923条）。"}, "sozoku-sozokunin": {"t": "相続・相続人", "m": "相続は、亡くなった人（被相続人）の地位を相続人が受け継ぐこと。「相続人その他の一般承継人」のように、一般承継の一つに当たる。", "e": "表題部所有者や所有権の登記名義人が亡くなると、相続人は相続の登記をせずに、その人が申請できた表示の登記を申請できる。表題部所有者や所有権の登記名義人の相続人も、地図の区画や地番の誤りの訂正を申し出られる。", "c": "c55_00.html", "ct": "0 章「民法の全体像」"}, "mukendairi": {"t": "無権代理", "m": "代理権が無いのに代理人として契約をすること。本人が追認しなければ本人に効力は生じない。追認されるまでは宙ぶらりんで、相手方は取り消せる。", "e": "Bが代理権も無いのにAの代理人としてAの土地をCに売った場合、Aが追認すれば有効、拒絶すれば無効。Bが後にAを単独で相続すると追認を拒絶できない。無権代理人は相手方に履行または損害賠償の責任を負う（民法117条）。", "c": "c55_15b.html", "ct": "19 章「自己契約・双方代理と代理権の濫用」"}, "seigen-koi-noryokusha": {"t": "制限行為能力者", "m": "一人で完全に有効な法律行為をする能力（行為能力）が制限されている人。未成年者・成年被後見人・被保佐人・被補助人の四つ。一人でした行為は取り消せる（範囲は種類による）。", "e": "未成年者が親の同意なくした売買は取り消せる（民法5条2項）。制限行為能力を理由とする取消しは善意の第三者にも対抗できる。制限行為能力者でも代理人にはなれ、その代理行為は行為能力の制限を理由に取り消せない（民法102条）。", "c": "c55_03.html", "ct": "3 章「未成年者」"}, "izo": {"t": "遺贈", "m": "遺言で財産を無償で与えること。もらう人が受遺者。相続人でない人にもできる。遺贈による不動産の取得は、登記がなければ第三者に対抗できない。", "e": "Aが遺言で友人Bに土地を遺贈したとき、Bは登記をしないと相続人の債権者などの第三者に対抗できない（最判昭39.3.6）。負担付遺贈の受遺者は目的物の価額を超えない限度で負担を履行する（民法1002条）。", "c": "c59_03.html", "ct": "72 章「相続の効力と相続分」"}, "k:家庭裁判所": {"t": "家庭裁判所", "m": "家庭や親族の争い・相続などの事件を扱う裁判所。", "c": "c59_01.html", "ct": "70 章「相続人」"}, "k:検察官": {"t": "検察官", "m": "公益の代表者として、婚姻の取消しなどを請求できる国の役人。", "c": "c58_01.html", "ct": "67 章「親族と婚姻」"}, "k:みなす": {"t": "みなす", "m": "実際がどうであっても、法律の上ではそう扱うことです。反対の証拠を出しても、覆りません。", "c": "c55_02.html", "ct": "2 章「権利能力・意思能力」"}, "k:相続の開始": {"t": "相続の開始", "m": "相続は、人が亡くなった時に始まります。これを相続の開始と呼びます（くわしくは、相続人の章で見ます）。", "c": "c56_11.html", "ct": "42 章「占有の承継と、占有者の権利・義務」"}, "k:放棄": {"t": "放棄", "m": "人の力では防げない出来事を不可抗力と呼び、権利を持つ人が、自分からその権利を手放すことを放棄と呼びます。", "c": "c56_20.html", "ct": "51 章「地上権・永小作権」"}, "k:不在者": {"t": "不在者", "m": "住所を去って、すぐには戻る見込みのない人を、不在者と呼びます。", "c": "c55_07.html", "ct": "7 章「不在者の財産管理・失踪の宣告」"}, "k:失踪の宣告": {"t": "失踪の宣告", "m": "生死が分からない人を、家庭裁判所が、亡くなったものとして扱うことにする手続。", "c": "c55_07.html", "ct": "7 章「不在者の財産管理・失踪の宣告」"}, "k:復代理": {"t": "復代理", "m": "代理人が、自分に任された行為をさせるために、さらに代理人を選ぶことを復代理と呼び、選ばれた人を復代理人と呼びます。", "c": "c55_15c.html", "ct": "20 章「復代理・代理権の消滅」"}, "k:受任者": {"t": "受任者", "m": "高橋さんは佐藤さんが指名した人ですが、不動産業者は、高橋さんがまじめに務めないと知りながら、佐藤さんに知らせず、やめさせもしなかったからです。委任を受けた人を、受任者と呼びます。", "c": "c55_15c.html", "ct": "20 章「復代理・代理権の消滅」"}, "k:管理者": {"t": "管理者", "m": "共有者に選ばれて、共有物の管理をする人を、共有物の管理者、略して管理者と呼びます。", "c": "c56_17.html", "ct": "48 章「共有（持分・使用・管理）」"}, "k:相続財産": {"t": "相続財産", "m": "相続で引き継がれる財産を、相続財産と呼びます。", "c": "c59_01.html", "ct": "70 章「相続人」"}, "k:申述": {"t": "申述", "m": "家庭裁判所に申し出ること。"}}, "skip": ["不動産", "一不動産一登記記録", "非課税"]}</script>
+<script>document.querySelectorAll('.q button').forEach(b=>b.addEventListener('click',()=>{const q=b.closest('.q');q.classList.add('done');q.querySelectorAll('button').forEach(x=>x.classList.toggle('ok',x.hasAttribute('data-ok')));if(!b.hasAttribute('data-ok'))b.classList.add('ng');}));
+const bar=document.querySelector('.bar .prog i'),now=document.querySelector('.bar .now'),hs=[...document.querySelectorAll('.sheet h2')];
+function upd(){const d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?100*d.scrollTop/m:0)+'%';let c='';for(const x of hs){if(x.getBoundingClientRect().top<120)c=x.dataset.t||'';}now.textContent=c;}
+addEventListener('scroll',upd,{passive:true});upd();
+// 用語の小窓。本文に出てくる用語集の語（やさしい版と同じ用語集）に点線を引き、押すと意味を下に出す。
+// 同じ語は、場面ごと（場面の無い章は節ごと）に最初の 1 回。見出し・リンク・ボタン・過去問の一覧・図・表の見出しの中は対象にしない。
+// 太字（その場で教えている語）には点線を引かず、その場面ではもう引かない。教科書の章で教えた語は、小窓に「教えた章」へのリンクが出る。
+(function () {
+  if (!window.YG) return;
+  const A = YG.alias, E = YG.ent;
+  const SK = new Set(YG.skip || []);   // 中に用語を含むが別の語（不動産の中の「動産」など）。先に食わせて、小窓にしない
+  const ks = Object.keys(A).concat([...SK]).sort((a, b) => b.length - a.length);
+  if (!ks.length) return;
+  const re = new RegExp(ks.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g');
+  const NG = 'a,button,summary,.meta,.labs,svg,h1,h2,h3,th,.bamen,.yg,.saki,nav,.stat,.kick,script,style';
+  document.querySelectorAll('.hero,.sheet').forEach(sec => {
+    let seen = new Set();
+    const w = document.createTreeWalker(sec, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+      acceptNode: n => n.nodeType === 1
+        ? (n.classList.contains('bamen') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP)   // 場面の区切りだけ拾う
+        : ((n.parentElement && n.parentElement.closest(NG)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT)
+    });
+    const ns = []; while (w.nextNode()) ns.push(w.currentNode);
+    ns.forEach(n => {
+      if (n.nodeType === 1) { seen = new Set(); return; }   // 場面が変わったら、もう一度引く
+      const s = n.nodeValue; let last = 0, f = null, m; re.lastIndex = 0;
+      const futo = n.parentElement.tagName === 'B';
+      while ((m = re.exec(s))) {
+        if (SK.has(m[0])) continue;
+        const id = A[m[0]]; if (seen.has(id)) continue; seen.add(id);
+        if (futo) continue;
+        f = f || document.createDocumentFragment();
+        f.append(s.slice(last, m.index));
+        const b = document.createElement('span'); b.className = 'yg'; b.tabIndex = 0; b.setAttribute('role', 'button'); b.dataset.y = id; b.textContent = m[0];
+        f.append(b); last = m.index + m[0].length;
+      }
+      if (f) { f.append(s.slice(last)); n.replaceWith(f); }
+    });
+  });
+  const p = document.createElement('div'); p.id = 'ygp'; p.hidden = true; p.setAttribute('role', 'dialog'); document.body.append(p);
+  function show(el) {
+    const e = E[el.dataset.y]; if (!e) return;
+    p.textContent = '';
+    const t = document.createElement('b'); t.textContent = e.t;
+    const m = document.createElement('p'); m.textContent = e.m; p.append(t, m);
+    if (e.e) { const x = document.createElement('p'); x.className = 'e'; x.textContent = e.e; p.append(x); }
+    if (e.c) { const a = document.createElement('a'); a.className = 'c'; a.href = e.c; a.textContent = e.ct + ' で学んだ語 ›'; p.append(a); }
+    const c = document.createElement('button'); c.type = 'button'; c.textContent = '閉じる'; c.addEventListener('click', () => { p.hidden = true; }); p.append(c);
+    p.hidden = false;
+  }
+  document.addEventListener('click', ev => {
+    const y = ev.target.closest('.yg'); if (y) { show(y); return; }
+    if (!ev.target.closest('#ygp')) p.hidden = true;
+  });
+  document.addEventListener('keydown', ev => {
+    if (ev.key === 'Escape') p.hidden = true;
+    if (ev.key === 'Enter' && document.activeElement && document.activeElement.classList.contains('yg')) show(document.activeElement);
+  });
+})();
+</script>
+</html>

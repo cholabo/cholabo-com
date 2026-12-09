@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>34 章 事前通知｜不動産登記法の教科書｜ちょらぼ</title>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C34PHRSJN4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-C34PHRSJN4");
+  </script>
+<meta name="description" content="土地家屋調査士試験の無料教科書（不動産登記法・総則）。34 章「事前通知」。事前通知が要らない場合／事前通知の送り方">
+<meta name="robots" content="index,follow">
+<meta name="bingbot" content="noindex">
+<link rel="canonical" href="https://cholabo.com/kyokasho/c14_1.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ちょらぼ">
+<meta property="og:title" content="34 章 事前通知｜ちょらぼ教科書">
+<meta property="og:description" content="土地家屋調査士試験の無料教科書（不動産登記法・総則）。34 章「事前通知」。事前通知が要らない場合／事前通知の送り方">
+<meta property="og:url" content="https://cholabo.com/kyokasho/c14_1.html">
+<meta property="og:image" content="https://cholabo.com/ogimage.png"><meta property="og:locale" content="ja_JP">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>/* 教科書の段の見た目（build/kyokasho_kyo.py が各章に埋め込む）。2026-11-20
+   方針: 色は 3 つまで（緑＝決まり、金＝見方、藍＝基本の考え）。枠線と色面を減らし、余白と文字の大きさで区別する。 */
+:root{
+  --paper:#f6f4ef; --sheet:#fff; --ink:#22262b; --sub:#6b7078; --faint:#9a9ea5; --line:#e7e3da;
+  --green:#1d6b57; --green-w:#eef5f1; --gold:#9a6d12; --gold-w:#fbf5e4; --indigo:#434c9c; --indigo-w:#f1f2fa;
+  --maru:#c0392b; --batsu:#2b4bb0;
+  --serif:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+  --sans:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic UI","Noto Sans JP",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.95;-webkit-font-smoothing:antialiased;font-feature-settings:"palt"}
+a{color:var(--green)}
+main{max-width:700px;margin:0 auto;padding:0 16px 80px}
+
+/* 上の帯: いまの章と、どこまで読んだか */
+.bar{position:sticky;top:0;z-index:10;background:rgba(246,244,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:700px;margin:0 auto;padding:10px 16px 9px;display:flex;align-items:baseline;gap:10px;font-size:13px;color:var(--sub)}
+.bar b{font-family:var(--serif);font-size:15px;color:var(--ink);letter-spacing:.04em}
+.bar .now{margin-left:auto;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:55%}
+.bar .prog{height:2px;background:transparent}.bar .prog i{display:block;height:2px;width:0;background:var(--green);transition:width .1s linear}
+
+/* 章の頭 */
+.hero{padding:44px 4px 20px}
+.hero .kick{font-size:12.5px;letter-spacing:.18em;color:var(--green);font-weight:700}
+.hero h1{font-family:var(--serif);font-size:38px;font-weight:700;letter-spacing:.08em;line-height:1.3;margin:6px 0 10px}
+.hero .sub{color:var(--sub);font-size:15px;line-height:1.8;margin:0 0 16px}
+.hero .stat{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--sub);padding-top:14px;border-top:1px solid var(--line)}
+.hero .stat b{font-family:var(--serif);font-size:20px;color:var(--ink);margin-right:3px;font-weight:700}
+.hero .iri{display:block;margin-top:14px;font-size:13px;line-height:1.6;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:8px 14px;background:var(--sheet)}
+.hero .iri:before{content:"先に読む";display:block;font-size:11px;letter-spacing:.12em;color:var(--faint)}
+.hero .iri:after{content:" ›";color:var(--green)}
+
+.sheet{background:var(--sheet);border-radius:18px;padding:26px 24px 24px;margin:18px 0;box-shadow:0 1px 2px rgba(40,35,20,.04),0 8px 24px -12px rgba(40,35,20,.10)}
+.sheet.fig0{padding:18px 24px 14px}
+.figcap{font-size:12.5px;color:var(--sub);text-align:center;line-height:1.7;margin:6px 0 0}
+.fig{display:block;margin:16px auto;max-width:100%;height:auto}
+
+.toc{padding:18px 24px}
+.toc .t{font-size:12px;letter-spacing:.14em;color:var(--faint)}
+.toc ol{list-style:none;margin:6px 0 0;padding:0;counter-reset:t}
+.toc li{counter-increment:t;border-top:1px solid var(--line)}.toc li:first-child{border-top:0}
+.toc a{display:flex;gap:12px;align-items:baseline;padding:9px 0;color:var(--ink);text-decoration:none;font-size:15px}
+.toc a:before{content:counter(t);font-family:var(--serif);font-size:15px;color:var(--green);width:1.2em;text-align:center}
+.toc a .n{margin-left:auto;font-size:12px;color:var(--faint)}
+
+/* 節 */
+.sheet h2{font-family:var(--serif);font-size:23px;font-weight:700;letter-spacing:.05em;line-height:1.5;margin:0 0 14px;display:flex;gap:12px;align-items:center}
+.sheet h2 .num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font-family:var(--sans);font-size:14px;font-weight:700;display:grid;place-items:center;letter-spacing:0}
+.sheet.yomi h2 .num{background:var(--faint)}
+.sheet.yomi h2:after{content:"読みもの";font-family:var(--sans);font-size:11px;font-weight:400;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:0 9px;letter-spacing:.08em}
+.sheet h3{font-size:15px;margin:22px 0 4px;color:var(--sub)}
+p{margin:14px 0}
+.koe,.hook{margin:18px 0 10px}
+
+/* 決まりの文 */
+.rule{position:relative;margin:16px 0 8px;padding:14px 16px 9px 20px;background:var(--green-w);border-radius:12px;font-weight:600;font-size:16.5px;line-height:1.85}
+.rule:before{content:"";position:absolute;left:8px;top:16px;bottom:14px;width:3px;border-radius:2px;background:var(--green)}
+.rule .meta{display:block;margin-top:5px;font-size:11.5px;font-weight:400;color:var(--faint);line-height:1.6}
+.rule .meta a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+.rule .meta summary{cursor:pointer;list-style:none}.rule .meta summary::-webkit-details-marker{display:none}
+.rule .meta .kq{color:var(--green);font-weight:600;white-space:nowrap;margin-left:2px}
+.rule .meta .kq:after{content:" ▾"}.rule .meta[open] .kq:after{content:" ▴"}
+.rule .meta ul{list-style:none;margin:8px 0 6px;padding:10px 12px;background:#fff;border-radius:10px;font-size:13px;color:#4a4f57;line-height:1.75}
+.rule .meta li{margin:0 0 10px}.rule .meta li:last-child{margin:0}
+.rule .meta .lab{font-weight:700;color:var(--green);text-decoration:none}
+.rule .meta .ans{font-weight:700;margin-left:4px}.rule .meta .o{color:var(--maru)}.rule .meta .x{color:var(--batsu)}
+.ctx{color:var(--faint)}
+
+/* 理由 */
+.why2{margin:6px 0 12px 20px;font-size:14.5px;color:#4a4f57;line-height:1.85}
+.why2 b,.why2 summary{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--green);margin-right:8px}
+.why2.tatamu{margin-top:0}.why2.tatamu summary{cursor:pointer;list-style:none;display:inline-block;color:var(--faint);font-weight:400;letter-spacing:.06em}
+.why2.tatamu summary::-webkit-details-marker{display:none}
+.why2.tatamu summary:after{content:" ▾"}.why2.tatamu[open] summary:after{content:" ▴"}
+.why2.tatamu[open] summary{display:block;color:var(--green);font-weight:700;letter-spacing:.12em}
+
+/* 出題・あとでつながる */
+.deru,.ato{margin:12px 0;padding:10px 0 0;border-top:1px dashed var(--line);font-size:13.5px;color:#4a4f57;line-height:1.8}
+.deru b,.ato b{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;margin-right:8px;color:var(--green)}
+.ato b{color:var(--sub)}
+.deru .labs{display:block;font-size:11.5px;color:var(--faint);margin-top:2px}.deru .labs a{color:var(--faint);text-underline-offset:3px}
+
+/* 見方・基本の考え */
+.back,.kangae{margin:16px 0;padding:12px 16px;border-radius:12px;font-size:14.5px;line-height:1.85}
+.back{background:var(--gold-w)}.back a{color:var(--gold);font-weight:700;text-decoration:none;font-size:14.5px}
+.kangae{background:var(--indigo-w)}.kangae b{color:var(--indigo)}.kangae a{font-size:12px;color:var(--indigo);margin-left:6px;text-decoration:none;white-space:nowrap}
+
+/* 確かめ */
+.q{margin:20px 0 6px;padding:16px 18px 14px;border:1.5px solid var(--line);border-radius:16px;background:#fdfcfa}
+.q>b{display:inline-block;font-size:11px;letter-spacing:.14em;color:#fff;background:var(--ink);border-radius:999px;padding:1px 11px;margin-bottom:6px;font-weight:700}
+.q br:first-of-type{display:none}
+.q .btns{display:flex;gap:10px;margin-top:10px}
+.q button{flex:1;height:46px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-size:20px;font-family:var(--sans);color:var(--ink);cursor:pointer;transition:background .15s,border-color .15s}
+.q button:hover{border-color:#bbb}
+.q.done button.ok{background:#e4f3ea;border-color:#7dbf9c;font-weight:700}
+.q.done button.ng{background:#fbe3e1;border-color:#e3a39c}
+.chu{display:block;color:#9a6d12;font-size:12.5px;line-height:1.7;margin-top:2px}
+.kakomon .q{margin:14px 0 4px}.kakomon .q>b{background:var(--green)}
+.q .kr{display:block;margin:6px 0 4px;padding-left:10px;border-left:3px solid var(--line);color:var(--ink)}.q a.ap{font-size:12.5px;color:var(--green);text-decoration:none;font-weight:700}
+.q .ans{display:none;margin-top:10px;font-size:14px;line-height:1.8;color:#4a4f57}.q.done .ans{display:block}
+
+/* まとめ・表 */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.7;margin:10px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+thead th,tr:first-child th{font-size:12px;color:var(--sub);font-weight:700;letter-spacing:.06em;border-bottom:1.5px solid var(--ink)}
+tr:not(:first-child) th:first-child{color:var(--sub);font-weight:600;white-space:nowrap}
+table{table-layout:auto;word-break:break-all;overflow-wrap:anywhere}
+.matome h2 .num{background:var(--ink)}
+.shiten{margin:6px 0 18px;padding:14px 16px 8px;border-radius:12px;background:var(--green-w)}
+.shiten h3{margin:0 0 6px;font-size:12px;color:var(--green);letter-spacing:.08em}
+.shiten ol{margin:0;padding-left:1.3em}.shiten li{margin:0 0 10px;font-size:14.5px;line-height:1.85}
+.shiten li b{display:block}
+/* 過去問に出ていない決まり（11/24 夜）: 最初の畳んだ版の見た目で、畳まない。灰色の小さな札に、決まりの文を箇条で */
+.hoka{margin:22px 0 4px;padding:12px 16px 8px;border-radius:12px;background:var(--paper)}
+.hoka .hoka-t{font-size:14px;font-weight:700;color:var(--sub)}
+.hoka p{font-size:13px;color:var(--sub);line-height:1.8;margin:6px 0 8px}
+.hoka ul{margin:0;padding-left:1.2em}.hoka li{font-size:14px;line-height:1.85;margin:0 0 8px}
+.hoka li .src{font-size:11.5px;color:var(--faint);white-space:nowrap}.hoka li .src a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+
+.foot{display:flex;justify-content:space-between;gap:12px;margin:26px 0 10px;font-size:14px}
+.foot a,.foot span{flex:1;padding:14px 16px;border-radius:14px;background:var(--sheet);text-decoration:none;color:var(--ink);box-shadow:0 1px 2px rgba(40,35,20,.04)}
+.foot small{display:block;font-size:11px;color:var(--faint);letter-spacing:.1em}
+.foot .next{text-align:right}.foot span{color:var(--faint)}
+.note{font-size:12px;color:var(--faint);line-height:1.8;margin:18px 4px}
+small{color:var(--sub)}
+
+@media (max-width:480px){
+  body{font-size:15.5px}.hero{padding-top:30px}.hero h1{font-size:31px}
+  .sheet{padding:22px 18px 20px;border-radius:16px}.sheet h2{font-size:20.5px}
+  .rule{font-size:16px}
+}
+.rule.saikei{background:#f6f5f1}.rule.saikei:before{background:var(--faint)}.rule .meta .sk{color:var(--sub)}
+.kj{display:flex;gap:10px;flex-wrap:wrap}.kj a{font-size:13.5px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 14px;color:var(--green);background:#fff}
+.sheet h3{font-size:13px;letter-spacing:.1em;color:var(--sub);margin:26px 0 2px;padding-top:14px;border-top:1px solid var(--line)}
+.saki{font-size:12px;color:var(--sub);margin:-2px 0 10px 20px}.saki:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:6px;vertical-align:1px}
+td.grp{font-size:12.5px;font-weight:700;color:var(--green);letter-spacing:.04em;padding-top:16px;border-bottom:1px solid var(--green)}
+table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:38%}
+/* スマホ幅の表（11/22 管理人「スマホだとやたら縦長になる」）: 行の見出しを折り返し、列の幅を決める。札の余白にはみ出して幅をかせぐ。列の数の class（c2〜c5）は build が付ける */
+@media (max-width:520px){
+  table{table-layout:fixed;font-size:13px;line-height:1.6;width:calc(100% + 20px);margin:10px -10px;word-break:normal;line-break:strict}
+  th,td{padding:8px 5px}
+  thead th,tr:first-child th{font-size:11.5px;letter-spacing:0}
+  tr:not(:first-child) th:first-child,table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:auto}
+  table.c2 tr:first-child>:first-child{width:30%}
+  table.c2.sakai tr:first-child>:first-child{width:38%}
+  table.c3 tr:first-child>:first-child{width:23%}
+  table.c4 tr:first-child>:first-child{width:25%}
+  table.c5 tr:first-child>:first-child{width:22%}
+  table.c3,table.c4,table.c5{font-size:12.5px}
+}
+
+/* 用語の小窓 */
+.yg{border-bottom:1px dotted currentColor;cursor:help}
+.yg:focus-visible{outline:2px solid #6b8e4e;outline-offset:2px;border-radius:3px}
+#ygp{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;width:min(560px,calc(100% - 24px));max-height:60vh;overflow:auto;background:#fffdf6;color:#222;border:1px solid #cfc7b0;border-radius:14px;padding:14px 16px 12px;box-shadow:0 10px 34px rgba(0,0,0,.2);z-index:60;font-size:14px;line-height:1.75}
+#ygp[hidden]{display:none}
+#ygp b{display:block;font-size:15px;margin-bottom:4px}
+#ygp p{margin:0 0 6px}
+#ygp p.e{color:#555;font-size:13px}
+#ygp a.c{display:block;margin:2px 0 0;font-size:13px;color:#1d6b57;text-decoration:none;font-weight:700}
+#ygp button{display:block;margin:6px 0 0 auto;border:1px solid #cfc7b0;background:#fff;border-radius:8px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}
+
+/* ことばの箱（まぎらわしい語を並べて説明する） */
+dl.kotoba{margin:18px 0;padding:12px 16px 6px;background:#f7f5ee;border:1px solid #e3ddc9;border-radius:12px}
+dl.kotoba .kt{font-size:12px;letter-spacing:.12em;color:#7a6f52;margin-bottom:6px}
+dl.kotoba dt{font-weight:700;margin-top:8px}
+dl.kotoba dd{margin:2px 0 8px;line-height:1.8}
+
+/* 話の場面 */
+.bamen{margin:34px 0 12px;padding-top:18px;border-top:1px solid #e6e1d2;font-family:"Shippori Mincho",serif;font-weight:700;font-size:19px;line-height:1.5}
+.bamen > span:first-child{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-size:12px;font-weight:500;letter-spacing:.14em;color:#8a7a4f;margin-bottom:2px}
+h2 + .bamen{border-top:0;padding-top:0;margin-top:14px}
+p.ketsu{margin:14px 0;padding:10px 14px;border-left:4px solid #c9a44a;background:#fbf7ea;border-radius:0 10px 10px 0;font-weight:500}
+.sheet > .bamen:first-child{border-top:0;padding-top:0;margin-top:4px}
+/* 11/26 過去問の無い単元のまとめ: 区切りは場面と同じ、札は欄と同じ見た目（場面の中なので、上の余白だけ詰める） */
+.hoka.fuda{margin:14px 0 4px}
+.bamen.tangen > span:first-child{color:var(--sub)}
+/* 11/27 見本: 2 周目に回す所（過去問に出ていない単元のまとめ・章末の欄）を、題だけ出して折りたたむ */
+details.tatamu{margin:26px 0 10px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper)}
+details.tatamu > summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:10px;padding:12px 14px;font-size:15px;line-height:1.5}
+details.tatamu > summary::-webkit-details-marker{display:none}
+details.tatamu > summary:after{content:"開く";margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu[open] > summary:after{content:"閉じる"}
+details.tatamu > summary .nishu{flex:none;font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff}
+details.tatamu > summary b{font-family:"Shippori Mincho",serif;font-size:16px}
+details.tatamu > summary em{font-style:normal;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu .tatamu-in{padding:0 14px 12px}
+details.tatamu .tatamu-in > p.koe:first-child{margin-top:4px}
+details.tatamu .hoka.fuda{background:#fff}
+.toc a .n{margin-left:auto}
+details.tatamu.ko{margin:14px 0 4px}
+details.tatamu.ko > summary b{font-family:inherit;font-size:14px;font-weight:700;color:var(--sub)}
+.nishu-note{margin:14px 0 0;padding:10px 14px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper);font-size:14px;line-height:1.8;color:var(--sub)}
+.nishu-note .nishu{font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff;margin-right:8px;white-space:nowrap}
+.sheet.matome > details.tatamu{margin:0}
+</style>
+<div class="bar"><div class="in"><a href="/" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">トップ</a><a href="./" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">目次</a><span>不動産登記法</span><b>事前通知</b><span class="now"></span></div><div class="prog"><i></i></div></div>
+<main>
+<header class="hero"><div class="kick">教科書　不動産登記法</div><h1>事前通知</h1>
+<p class="sub">登記識別情報を出せない申請で、登記官が登記名義人にする事前通知の決まりです。事前通知をしなくてよい場合と、事前通知の送り方を見ます。</p>
+<div class="stat"><span><b>11</b>決まり</span><span><b>6</b>過去問の肢</span><span><b>6</b>確かめ</span></div>
+</header>
+<nav class="sheet toc"><div class="t">この章の流れ</div><ol><li><a href="#s1">事前通知が要らない場合<span class="n">決まり 5</span></a></li><li><a href="#s2">事前通知の送り方<span class="n">決まり 6</span></a></li><li><a href="#kakomon">この章の過去問を解く<span class="n">6 肢</span></a></li></ol></nav>
+<section class="sheet" id="s1"><h2 data-t="1　事前通知が要らない場合"><span class="num">1</span>事前通知が要らない場合</h2>
+<p class="koe">登記識別情報を出せないときは、登記官が登記名義人に事前通知をするのでした（登記識別情報を提供できないときの章）。事前通知をしたら、決まった期間内に登記名義人から申出がない限り、登記官はその登記をすることができません。</p><p class="koe">決まりの文では、事前通知を受ける登記名義人を「登記義務者」と書いています。表示に関する登記では、登記識別情報を出すべき登記名義人のことです。この節で決めるのは、事前通知をしなくてよい場合です。</p><h3>要らない場合</h3><p class="koe">事前通知が原則で、例外が 2 つあります。1 つは、資格者代理人（調査士のように、登記の申請の代理を仕事にできる代理人）が本人確認情報を出し、登記官がその内容を相当と認めたときです。もう 1 つは、申請書（代理人が申請するときは委任状）に、申請人が登記名義人であることを確かめる公証人の認証を受け、登記官がその内容を相当と認めたときです。</p><div class="rule" id="jizen-jogai">事前通知が要らなくなるのは、本人確認情報と公証人の認証の二つの場合である。<details class="meta"><summary><a href="https://cholabo.jp/jobun/ho23.html" target="_blank" rel="noopener" title="法23条1項">法23条1項</a>・<a href="https://cholabo.jp/jobun/ho23.html" target="_blank" rel="noopener" title="法23条4項1号">法23条4項1号</a>・<a href="https://cholabo.jp/jobun/ho23.html" target="_blank" rel="noopener" title="法23条4項2号">法23条4項2号</a>　<span class="kq">過去問 2</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H28-4-イ&mode=year" target="_blank" rel="noopener">H28-4-イ</a>　申請人が登記識別情報を提供することができないことにつき正当な理由がある場合は、事前通知又は資格者代理人による本人確認情報の提供のいずれかの方法によらなければ、登記の申請をすることができない。 <span class="ans x">✕</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H19-17-イ&mode=year" target="_blank" rel="noopener">H19-17-イ</a>　資格者代理人によって申請がされた場合であって、資格者代理人が本人確認情報を提供し、かつ、その内容が相当であるときは、登記官は、登記義務者に対して事前通知をする必要はない。 <span class="ans o">◯</span></li></ul></details></div><p class="koe">本人を確かめる手当ては、事前通知と合わせて 3 つになります。誤りの肢は、「事前通知か本人確認情報のどちらかによらなければ申請できない」とした形で出ています。公証人の認証が抜けています。</p><p class="koe">本人確認情報は、事前通知を省くための道です。登記官が内容を相当と認めなければ、例外が働かないだけです。原則に戻って、事前通知をします。</p><div class="rule" id="jizen-sotou-denai">本人確認情報が相当と認められないときは、却下ではなく事前通知になる。<details class="meta"><summary><a href="https://cholabo.jp/jobun/ho23.html" target="_blank" rel="noopener" title="法23条4項1号">法23条4項1号</a>・<a href="https://cholabo.jp/jobun/ho23.html" target="_blank" rel="noopener" title="法23条1項">法23条1項</a>・<a href="https://cholabo.jp/jobun/junsoku49.html" target="_blank" rel="noopener" title="準則49条4項">準則49条4項</a>　<span class="kq">過去問 2</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H30-7-ア&mode=year" target="_blank" rel="noopener">H30-7-ア</a>　資格者代理人が本人確認情報を提供して登記を申請した場合において、登記官がその本人確認情報の内容を相当と認めることができないときは、当該申請は、直ちに却下される。 <span class="ans x">✕</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H25-6-イ&mode=year" target="_blank" rel="noopener">H25-6-イ</a>　土地家屋調査士Aが本人確認情報を提供して登記の申請をしたものの、登記官が当該本人確認情報の内容を相当と認めることができない場合には、当該申請は、直ちに却下される。 <span class="ans x">✕</span></li></ul></details></div><div class="back"><a href="c01_00b.html">登記官の気持ちで見る</a>：本人確認情報を信用できないなら、登記官は、登記名義人本人に事前通知で聞けば足ります。申請そのものを止める理由にはなりません。</div><p class="koe">誤りの肢は、本人確認情報が相当と認められないときは「直ちに却下される」とした形で出ています。</p><div class="hoka fuda"><div class="hoka-t">過去問に出ていない決まり（3）</div><ul><li id="jizen-shikko-tsuika">資格者が代理して申請し、添付した登記識別情報が失効していたときは本人確認情報を追完すれば足り、追完されなければ事前通知の方法による。 <span class="src"><span title="登記研究705号173頁">登記研究705号173頁</span></span></li><li id="jizen-igon-shikkosha">遺言執行者に指定されている司法書士が、自身が申請権限を有する登記義務者であることを証明するために本人確認情報を作成して提供しても、事前通知は省略されない。 <span class="src"><span title="登記研究745号127頁">登記研究745号127頁</span></span></li><li id="jizen-shomei-shomeisho-fuka">海外に住む日本人が登記識別情報を提供できない場合でも、日本領事の署名証明書を本人確認情報とすることはできない。 <span class="src"><span title="登記研究714号197頁">登記研究714号197頁</span></span></li></ul></div><div class="q"><b>確かめ</b><div>登記識別情報を出せない申請は、事前通知か、資格者代理人の本人確認情報のどちらかによらなければならない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。公証人の認証を受けて、登記官が相当と認めたときも、事前通知はされません。</div></div><div class="q"><b>確かめ</b><div>資格者代理人が出した本人確認情報を、登記官が相当と認めなかったときは、事前通知がされる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。例外が働かず、原則の事前通知に戻ります。</div></div><div class="q"><b>確かめ</b><div>資格者代理人が出した本人確認情報を、登記官が相当と認めなかったときは、その申請は却下される。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。却下ではなく、事前通知になります。</div></div></section>
+<section class="sheet" id="s2"><h2 data-t="2　事前通知の送り方"><span class="num">2</span>事前通知の送り方</h2>
+<p class="koe">この節で決めるのは、事前通知をだれに宛てて、どうやって送るかと、申出がないときにどうなるかです。</p><h3>宛先</h3><p class="koe">事前通知は、登記名義人本人に書面を送って、本人が申請を知っているかを確かめる仕組みです。だから、宛先は登記名義人本人です。外国に住んでいても、本人に送るのが前提です。そのぶん、申出の期間を長くしてあります（事前通知への申出の章）。</p><div class="rule" id="jizen-atesaki-honnin">事前通知は登記義務者本人に宛てて送付するもので、資格者代理人に対して行うよう申し立てる制度はない。<details class="meta"><summary><a href="https://cholabo.jp/jobun/kisoku70.html" target="_blank" rel="noopener" title="規則70条1項3号">規則70条1項3号</a>・<a href="https://cholabo.jp/jobun/kisoku70.html" target="_blank" rel="noopener" title="規則70条8項">規則70条8項</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H19-17-オ&mode=year" target="_blank" rel="noopener">H19-17-オ</a>　登記義務者が海外にあるなど正当な理由がある場合には、事前通知を資格者代理人に対して行うようにする旨の申立てをすることができる。 <span class="ans x">✕</span></li></ul></details></div><p class="koe">宛先を、申請を代理する資格者代理人に変えるよう申し立てる決まりはありません。誤りの肢は、「登記名義人が海外にいるなど正当な理由があれば、資格者代理人に事前通知をするよう申し立てられる」とした形で出ています。</p><h3>郵便の種類</h3><p class="koe">送り方は、登記名義人が人か法人か、外国に住所があるかで分かれます。本人限定受取郵便は、名宛人本人にだけ渡す郵便です。</p><table class="c3"><tr><th>登記名義人</th><th>宛先</th><th>送り方</th></tr><tr><th>自然人（人）</th><td>本人の住所</td><td>本人限定受取郵便など</td></tr><tr><th rowspan="2">法人</th><td>主たる事務所（本店に当たる事務所）</td><td>書留郵便など</td></tr><tr><td>代表者の住所（申請人から申出があったとき）</td><td>本人限定受取郵便など</td></tr><tr><th>外国に住所がある</th><td>本人の住所</td><td>書留郵便など</td></tr></table><p class="koe">人の住所と、法人の代表者の住所に宛てるときは、本人限定受取郵便などです。法人の主たる事務所に宛てるときと、外国に宛てるときは、書留郵便などです。</p><h3>申出がないとき</h3><p class="koe">事前通知を受けた登記名義人が、決まった期間内に申出をしないと、申請は却下されます。期間内に申出がないことが、それだけで却下の理由として挙がっています。</p><div class="rule" id="r8-5-a">事前通知をした場合に、定められた期間内に登記義務者からの申出がないときは、その申請は却下される。<details class="meta"><summary><a href="https://cholabo.jp/jobun/ho25.html" target="_blank" rel="noopener" title="法25条10号">法25条10号</a>・<a href="https://cholabo.jp/jobun/ho23.html" target="_blank" rel="noopener" title="法23条1項">法23条1項</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=R8-5-ア&mode=year" target="_blank" rel="noopener">R8-5-ア</a>　合筆の登記の申請について登記官が事前通知をした後、登記名義人から法定の期間内にその申請の内容が真実である旨の申出がされなかった場合であっても、登記官が申請人となるべき者以外の者が申請していると疑うに足りる相当な理由がないときは、当該申請は、却下されない。 <span class="ans x">✕</span></li></ul></details></div><p class="koe">誤りの肢は、申出がなくても、「申請人となるべき者以外の者が申請していると疑う相当な理由がなければ、却下されない」とした形で出ています。疑う理由のある・なしは、関わりません。疑う相当な理由があるときに登記官がする調べは、登記官の本人確認調査の章で見ます。</p><div class="hoka fuda"><div class="hoka-t">過去問に出ていない決まり（4）</div><ul><li id="jb-junsoku-jizen-atesaki-fuki">事前通知書の送付で、申請人から申請情報の住所に「何アパート内」「何某方」などと付記して送ってほしいとの申出があれば、それに応じてよい（法人の代表者の住所にあてて送るときも同じ）。 <span class="src"><a href="https://cholabo.jp/jobun/junsoku44.html" target="_blank" rel="noopener" title="準則44条1項">準則44条1項</a>・<a href="https://cholabo.jp/jobun/junsoku44.html" target="_blank" rel="noopener" title="準則44条2項">準則44条2項</a></span></li><li id="jizen-gaikoku-dairinin">登記義務者が外国に住所を有するときの事前通知は、権限ある官署の作成した証書で不動産の管理処分等一切の権限を授権されたことを証明した代理人宛てにすることができる。 <span class="src"><span title="昭35.6.16民事甲1411号">昭35.6.16民事甲1411号</span>・<span title="登記研究692号211頁">登記研究692号211頁</span></span></li><li id="jizen-honnin-gentei-dainin">本人限定受取郵便による事前通知では、名宛人に代わって受け取ることができる者（代人）を指定して送付することはできない。 <span class="src"><span title="登記研究796号125頁">登記研究796号125頁</span>・<a href="https://cholabo.jp/jobun/kisoku70.html" target="_blank" rel="noopener" title="規則70条1項">規則70条1項</a></span></li><li id="jb-junsoku-jizen-saihasso">事前通知書が受取人不明で返送されたときは、申出の期間の満了前に申請人から再発送の申出があれば応じてよく、その場合も期間は最初に発送した日から数える。 <span class="src"><a href="https://cholabo.jp/jobun/junsoku45.html" target="_blank" rel="noopener" title="準則45条">準則45条</a></span></li></ul></div><div class="q"><b>確かめ</b><div>登記名義人が外国に住んでいるときは、申し立てれば、事前通知を資格者代理人に宛てて送ってもらえる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。事前通知は登記名義人本人に宛てて送ります。代理人に送るよう申し立てる決まりはありません。</div></div><div class="q"><b>確かめ</b><div>登記名義人が人であるときの事前通知は、本人限定受取郵便などで送る。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。名宛人本人にだけ渡す郵便などで送ります。</div></div><div class="q"><b>確かめ</b><div>事前通知をした後、期間内に登記名義人から申出がなかったときは、申請は却下される。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。申出がないことだけで、却下の理由になります。</div></div></section>
+<section class="sheet kakomon" id="kakomon"><h2 data-t="過去問"><span class="num">問</span>この章の過去問を解く</h2><p class="koe">この章の決まりから出た過去問は 6 肢です（H19〜R8）。◯か✕かを選ぶと、答えと、元になる決まりが出ます。</p><div class="q"><b>H28-4-イ</b><div>申請人が登記識別情報を提供することができないことにつき正当な理由がある場合は、事前通知又は資格者代理人による本人確認情報の提供のいずれかの方法によらなければ、登記の申請をすることができない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">事前通知が要らなくなるのは、本人確認情報と公証人の認証の二つの場合である。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H28-4-イ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H19-17-イ</b><div>資格者代理人によって申請がされた場合であって、資格者代理人が本人確認情報を提供し、かつ、その内容が相当であるときは、登記官は、登記義務者に対して事前通知をする必要はない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">事前通知が要らなくなるのは、本人確認情報と公証人の認証の二つの場合である。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H19-17-イ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H30-7-ア</b><div>資格者代理人が本人確認情報を提供して登記を申請した場合において、登記官がその本人確認情報の内容を相当と認めることができないときは、当該申請は、直ちに却下される。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">本人確認情報が相当と認められないときは、却下ではなく事前通知になる。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H30-7-ア&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H25-6-イ</b><div>土地家屋調査士Aが本人確認情報を提供して登記の申請をしたものの、登記官が当該本人確認情報の内容を相当と認めることができない場合には、当該申請は、直ちに却下される。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">本人確認情報が相当と認められないときは、却下ではなく事前通知になる。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H25-6-イ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H19-17-オ</b><div>登記義務者が海外にあるなど正当な理由がある場合には、事前通知を資格者代理人に対して行うようにする旨の申立てをすることができる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">事前通知は登記義務者本人に宛てて送付するもので、資格者代理人に対して行うよう申し立てる制度はない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H19-17-オ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>R8-5-ア</b><div>合筆の登記の申請について登記官が事前通知をした後、登記名義人から法定の期間内にその申請の内容が真実である旨の申出がされなかった場合であっても、登記官が申請人となるべき者以外の者が申請していると疑うに足りる相当な理由がないときは、当該申請は、却下されない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">事前通知をした場合に、定められた期間内に登記義務者からの申出がないときは、その申請は却下される。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=R8-5-ア&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div></section>
+<div class="foot"><a class="prev" href="c13_5.html"><small>前</small>登記識別情報の失効と証明</a><a class="next" href="c14_2.html"><small>次の章</small>事前通知への申出</a></div>
+
+<section class="sheet koe-box" id="koe">
+<style>
+.koe-box{margin-top:28px}
+.koe-box h2{font-family:var(--serif);font-size:18px;margin:0 0 6px}
+.koe-box p{font-size:14px;color:var(--sub);margin:0 0 10px}
+.koe-box textarea{width:100%;min-height:96px;font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);resize:vertical}
+.koe-box button{margin-top:8px;font:inherit;font-weight:700;font-size:14px;padding:8px 18px;border-radius:999px;border:1px solid var(--green);background:var(--green);color:#fff;cursor:pointer}
+.koe-box button:disabled{opacity:.5}
+.koe-box .st{font-size:13px;color:var(--sub);margin-top:6px;min-height:1.4em}
+a[data-mada]{pointer-events:none;opacity:.55}
+a[data-mada] small:after{content:"（準備中）"}
+</style>
+<h2>分かりにくい所・誤りを教えてください</h2>
+<p>作成中の公開版です。分かりにくい所や誤りに気づいたら、場面や節の番号を添えて送ってください（名前は要りません）。</p>
+<form id="koe-form"><textarea id="koe-t" maxlength="500" placeholder="例）節 2 の「〜」が分かりにくい"></textarea><br><button id="koe-b" type="submit">送る</button><div class="st" id="koe-s" aria-live="polite"></div></form>
+<script>
+(function(){
+  var f=document.getElementById('koe-form'),t=document.getElementById('koe-t'),b=document.getElementById('koe-b'),s=document.getElementById('koe-s');
+  f.addEventListener('submit',function(e){e.preventDefault();var v=t.value.trim();if(!v){s.textContent='書いてから送ってください。';return;}
+    b.disabled=true;s.textContent='送信中…';
+    fetch('https://script.google.com/macros/s/AKfycbykTsPoM-VFHtSWZUmS-TTqZyi7gtJd637B94mw5i_rDgeNtd6_XCRLLTQQ7Z6Fj_x9/exec',{method:'POST',mode:'no-cors',body:new URLSearchParams({questionId:'教科書-c14_1',comment:v.slice(0,500)})})
+      .then(function(){t.value='';s.textContent='送りました。ありがとうございます。';if(window.gtag)gtag('event','kyokasho_koe',{chapter:'c14_1'});})
+      .catch(function(){s.textContent='送れませんでした。通信状態を確かめて、もう一度お試しください。';b.disabled=false;});});
+  document.querySelectorAll('.q button').forEach(function(x){x.addEventListener('click',function(){var q=x.closest('.q');if(q.dataset.sent)return;q.dataset.sent='1';
+    if(window.gtag)gtag('event','kyokasho_kakunin',{chapter:'c14_1',seikai:x.hasAttribute('data-ok')?'1':'0'});});});
+})();
+</script>
+</section>
+</main>
+<script>window.YG={"alias": {"代理人": "dairinin-dairiken", "動産": "fudosan-dosan", "登記名義": "shoyuken-toki-meiginin", "管理": "hozon-koi", "登記名義人": "shoyuken-toki-meiginin", "遺言": "igon", "公証人": "koushounin", "遺言執行者": "igon-shikkosha", "代理": "dairinin-dairiken", "合筆": "bunpitsu-gappitsu", "土地家屋調査士": "shikakusha-dairinin", "委任状": "dairi-kengen", "却下": "kyakka-torisage", "記名": "shomei-kimei-oin", "署名": "shomei-kimei-oin", "申請書": "shinsei-joho", "表示に関する登記": "hyoji-kenri-toki", "登記義務者": "touki-gimusha", "登記識別情報": "toki-shikibetsu", "本人確認情報": "honnin-kakunin-joho", "申請情報": "shinsei-joho", "申出": "moushide", "資格者代理人": "shikakusha-dairinin", "本人確認調査": "honnin-kakunin-chosa", "種類": "shurui-kozo", "主たる事務所": "jimusho", "執行": "k:執行", "法人": "k:法人", "満了": "k:満了", "自然人": "k:自然人", "代表者": "k:代表者", "本人": "k:本人", "正当な理由": "k:正当な理由", "添付": "k:添付", "証人": "k:証人", "証書": "k:証書", "不動産登記法": "k:不動産登記法", "事前通知": "jizen-tsuchi"}, "ent": {"shoyuken-toki-meiginin": {"t": "所有権の登記名義人", "m": "権利部（甲区）に所有権の登記（保存・移転）がされていて、そこに所有者として記録されている人。", "e": "所有権の登記がある土地の合筆や建物の合併では、登記名義人が申請人で、登記識別情報も要る。表題部所有者と違い、所有権証明情報は要らない（すでに登記で公示されているから）。", "c": "c13_3.html", "ct": "31 章「登記識別情報の提供」"}, "moushide": {"t": "申出", "m": "登記所に対して「こうしてほしい」と言うこと。申請と違って、それ自体で登記をさせる力は無く、登記官が職権で動くきっかけになる。", "e": "地図訂正の申出（規則16条）、不正登記防止申出（準則33条）。地図訂正は申出に基づいて登記官が職権で行うので、申出できるのは表題部所有者・所有権の登記名義人とその一般承継人。", "c": "c04_3.html", "ct": "13 章「地図訂正の申出情報と添付情報」"}, "toki-shikibetsu": {"t": "登記識別情報", "m": "所有権などの登記名義人になったときに登記所から通知される12桁の符号。次にその名義人として登記を申請するとき、本人であることの確認に使う。", "e": "表示に関する登記で要るのは、所有権の登記がある土地の合筆、建物の合併、合体（法22条・令8条）。分筆・分割・区分には要らない。持っていなければ事前通知か資格者代理人の本人確認情報による。平成17年より前は登記済証（権利証）が同じ役目だった。", "c": "c06_2.html", "ct": "17 章「申請書類と帳簿の保存期間」"}, "jimusho": {"t": "事務所（主たる・従たる）", "m": "調査士は事務所を一つだけ設ける。調査士法人は主たる事務所のほかに従たる事務所を置け、各事務所には常駐する社員が要る。", "e": "調査士は二以上の事務所を設けられない（調査士規則）。調査士法人の従たる事務所を新しく設けるには、その事務所に常駐する社員が必要。"}, "honnin-kakunin-joho": {"t": "本人確認情報", "m": "登記識別情報を提供できないとき、資格者代理人（土地家屋調査士など）が申請人本人に会って本人だと確認した結果をまとめた書面。事前通知の代わりになる。", "e": "運転免許証などで本人を確認し、その経過を書く。申請のためだけに作った書面なので原本還付できない。", "c": "c13_4.html", "ct": "32 章「登記識別情報を提供できないとき」"}, "touki-gimusha": {"t": "登記義務者", "m": "権利に関する登記をすることで、登記上、直接に不利益を受ける登記名義人。間接に不利益を受けるだけの登記名義人は含まない。", "e": "権利に関する登記の申請は、法令に別段の定めがある場合を除き、登記権利者と登記義務者が共同でする。登記識別情報を出せないとき、登記官は原則として、登記義務者に申請があったことなどを通知する。"}, "igon-shikkosha": {"t": "遺言執行者", "m": "遺言の内容を実現するために手続をする人。遺言で指定するか、その指定を第三者に委託できる。", "e": "遺言で廃除の意思が示されたときは、遺言執行者が家庭裁判所に廃除を請求する（民法893条）。一人でも数人でも指定できる（民法1006条）。", "c": "c59_01.html", "ct": "70 章「相続人」"}, "dairi-kengen": {"t": "代理権限証明情報", "m": "代理人が申請するとき、その権限があることを示す書類。", "e": "調査士が代理するなら申請人からの委任状。未成年者の親権者や成年後見人（法定代理人）なら戸籍や後見登記の登記事項証明書。法人の代表者なら会社法人等番号か登記事項証明書。委任状は申請のためだけに作った書面なので原本還付できない。", "c": "c10_1.html", "ct": "24 章「記名押印と印鑑証明書」"}, "honnin-kakunin-chosa": {"t": "本人確認調査", "m": "申請人となるべき者以外の者が申請していると疑うに足りる相当な理由があるとき、登記官が申請人の本人確認をする調査（法24条）。準則33条1項が「相当な理由」に当たる場合を列挙する。", "e": "捜査機関から不正事件のおそれの通報があったとき、不正登記防止申出があったとき、前の住所への通知に対して異議の申出があったとき、登記識別情報の誤りによる補正・取下げ・却下が複数回あったとき。住所変更の登記が3か月以内にされたこと自体は挙げられていない。"}, "koushounin": {"t": "公証人", "m": "申請書や委任状などの書面に認証をする人。公正証書遺言も、遺言者が公証人に口授してする。", "e": "申請人が署名した書面に公証人の認証を受ければ、記名押印は要らない。事前通知が要らなくなる場合の一つが、公証人の認証を受けたとき。", "c": "c59_09.html", "ct": "78 章「公正証書遺言・特別の方式・検認」"}, "shikakusha-dairinin": {"t": "資格者代理人", "m": "土地家屋調査士や司法書士など、法律で登記の代理を業として認められた専門家。", "e": "表示に関する登記の代理は土地家屋調査士の仕事。登記識別情報を出せないときの本人確認情報を作れる。電子申請では、調査士が原本を確認して報告する方法（調査士報告方式）で書面の原本提示を省ける。"}, "shurui-kozo": {"t": "建物の種類・構造", "m": "種類は建物の主な用途（居宅・店舗・事務所・共同住宅・倉庫など）、構造は材料・屋根・階数（木造かわらぶき2階建など）。", "e": "店舗を居宅に改装すれば種類変更、屋根をかわらからスレートにふき替えれば構造変更で、いずれも1月以内に表題部の変更の登記を申請する。区分建物の専有部分の構造には屋根を書かない。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "kyakka-torisage": {"t": "却下・取下げ", "m": "却下は、申請に不備があり補正もされないときに登記官が申請を退けること。取下げは、申請人が自分で申請を引っ込めること。民法の時効で出てくる「訴えの却下」は登記の却下とは別で、裁判所が訴えを要件を欠くとして中身を判断せずに退けること。", "e": "添付情報が足りないときは、登記官が補正の期間を定めて直させ、直らなければ却下する。取下げは登記が完了する前まででき、書面申請なら添付書面が返される。却下されたときの決定書は交付され、審査請求ができる。裁判上の請求が、権利が確定しないまま却下や取下げで終わったときは、その終了の時から6か月を経過するまで時効は完成しない（H28-1-ウ）。", "c": "c55_09.html", "ct": "9 章「権利能力なき社団」"}, "shinsei-joho": {"t": "申請情報", "m": "登記を申請するときに登記所に提供する、申請の中身の情報（申請人、登記の目的、不動産の表示、登記原因など）。書面申請なら申請書に書く事項。どの登記にも共通の事項は、申請人の氏名又は名称及び住所、代理人によるときは代理人の氏名又は名称及び住所、登記の目的、不動産の表示（建物なら所在・家屋番号・種類・構造・床面積など）。令別表の各項の申請情報欄は、これに加えてその登記で特に書く事項を定めたもの。", "e": "分筆の登記なら分筆後の各土地の地積などが申請情報（令別表8項）。共有者が持分の過半数で分筆するときは申請人の持分も書く。登記識別情報を提供できない理由も申請情報の内容になる（令3条12号）。", "c": "c01_00c.html", "ct": "2 章「手続の入口」"}, "hozon-koi": {"t": "保存行為・管理行為・変更行為", "m": "共有物について、現状を守る行為が保存行為（各共有者が一人でできる）、使い方を決めるのが管理（持分の価格の過半数）、形や性質を変えるのが変更（全員の同意。ただし軽微な変更は過半数）。", "e": "不実の登記の抹消請求、無権原の占有者への明渡請求、地積の更正の登記、合体による登記等は保存行為。賃貸借の解除、分筆・合筆の登記は管理（軽微変更）。建物の取壊しや売却は変更・処分で全員。", "c": "c01_00b.html", "ct": "1 章「4 つの見方」"}, "shomei-kimei-oin": {"t": "署名・記名押印", "m": "どれも書面に名前を記す方法で、法令は署名・記名押印・記名を分けて求める。申請書や委任状は記名押印が原則で、署名したときは押印が要らない場合がある。", "e": "委任状に申請人が記名しただけなら、押印は欠かせない。委任による代理人が申請書に署名したときは、申請書への記名押印は要らない。建物図面・各階平面図は、申請人が記名し、作成者が署名か記名押印をする。", "c": "c10_1.html", "ct": "24 章「記名押印と印鑑証明書」"}, "bunpitsu-gappitsu": {"t": "分筆・合筆", "m": "分筆は一筆の土地を二筆以上に分けること、合筆は数筆の土地を一筆にすること。どちらも登記記録の上の話で、土地そのものは変わらない。", "e": "土地の一部を売るために分筆する。隣り合う自分の土地二筆を一筆にまとめる。合筆には制限が多く、接続していない、地目や地番区域が違う、所有者や持分が違う、所有権の登記の有無が違う、抵当権などの登記がある土地は合筆できない（承諾書で外すこともできない）。分筆には地積測量図、合筆には登記識別情報が要る。"}, "dairinin-dairiken": {"t": "代理人・代理権", "m": "代理人は、本人に代わって行為をする人で、その権限を代理権という。代理人が代理権の範囲内でした行為（代理行為）は、本人について効果を生じる。", "e": "民法では、本人の死亡や、代理人の死亡・後見開始の審判で代理権が消える。本人が後見開始の審判を受けても、代理権は消えない。代理人が自分や第三者の利益のために代理権を使い、相手方がそれを知り又は知り得たときは、無権代理とみなす。", "c": "c55_14b.html", "ct": "16 章「詐欺・強迫」"}, "fudosan-dosan": {"t": "不動産・動産", "m": "不動産は、民法では土地とその定着物、不動産登記法では土地か建物をいう。動産は不動産と区別される物で、民法の加工の規定は動産についてのもの。", "e": "建物に改装を加えても加工の規定は使えず、改装部分は建物の所有者のものになる。動産の物権の譲渡は、引渡しが無いと第三者に対抗できない。", "c": "c55_10.html", "ct": "10 章「物」"}, "hyoji-kenri-toki": {"t": "表示に関する登記・権利に関する登記", "m": "表示に関する登記は、不動産がどこにどんな形であるか（所在・地番・地目・地積、種類・構造・床面積）を表題部に記録するもの。権利に関する登記は、所有権（甲区）や抵当権など（乙区）を権利部に記録するもの。", "e": "土地家屋調査士が代理するのは表示に関する登記、司法書士が代理するのは権利に関する登記。表示に関する登記は申請義務があり、登記官が職権でもできる。登録免許税は原則かからない（分筆・合筆など一部を除く）。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "igon": {"t": "遺言", "m": "死後の財産の行き先などを、法律の方式に従って生前に定めておく一方的な意思表示。自筆証書（全文・日付・氏名を自書し押印）、公正証書などの方式がある。15歳になれば一人でできる。", "e": "「年月吉日」の日付は無効（最判昭54.5.31）。押印は指印でもよい。二人以上が同じ証書でした遺言は無効（民法975条）。後の遺言が前の遺言と抵触すれば、その部分は撤回したものとみなす（民法1023条）。「相続させる」遺言は遺産分割方法の指定で、死亡時に当然に承継される。", "c": "c59_08.html", "ct": "77 章「遺言の能力と方式・自筆証書遺言」"}, "k:執行": {"t": "執行", "m": "裁判所の手続で、債務者の財産を差し押さえて売るなどして、債権を実現すること。", "c": "c57_03.html", "ct": "60 章「連帯債務と保証」"}, "k:法人": {"t": "法人", "m": "法律の規定によって成立し、基本となるきまり（定款など）で定めた目的の範囲内で、権利を持ち義務を負う、人以外のもの。会社など。", "c": "c55_02.html", "ct": "2 章「権利能力・意思能力」"}, "k:満了": {"t": "満了", "m": "期間を数え始める日を起算日、期間が終わることを満了と呼びます。", "c": "c55_20b.html", "ct": "27 章「期限・期間」"}, "k:自然人": {"t": "自然人", "m": "生身の人のこと。法人と区別するときの呼び方。", "c": "c55_08.html", "ct": "8 章「法人」"}, "k:代表者": {"t": "代表者", "m": "法人のために行為をする人を代表者と呼び、株式会社の代表者を代表取締役と呼びます。", "c": "c55_08.html", "ct": "8 章「法人」"}, "k:本人": {"t": "本人", "m": "代わりに法律行為をしてもらう人を本人、本人に代わって法律行為をする人を代理人と呼びます。", "c": "c55_14b.html", "ct": "16 章「詐欺・強迫」"}, "k:正当な理由": {"t": "正当な理由", "m": "もっともな理由。", "c": "c55_14c.html", "ct": "17 章「意思表示の到達と受領能力」"}, "k:添付": {"t": "添付", "m": "付合・混和・加工をまとめて、添付と呼びます。", "c": "c56_16.html", "ct": "47 章「所有権の取得（無主物・付合・加工）」"}, "k:証人": {"t": "証人", "m": "遺言に立ち会う人。", "c": "c59_09.html", "ct": "78 章「公正証書遺言・特別の方式・検認」"}, "k:証書": {"t": "証書", "m": "権利や事実などを書き表した書面。", "c": "c59_08.html", "ct": "77 章「遺言の能力と方式・自筆証書遺言」"}, "k:不動産登記法": {"t": "不動産登記法", "m": "不動産の表示と、不動産についての権利を、登記で公示するための仕組みを定める法律。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "jizen-tsuchi": {"t": "事前通知", "m": "登記識別情報を提供せずに申請があったとき、登記官が登記名義人本人に「この申請でよいか」を郵便で問い合わせる手続。", "e": "所有権の登記がある土地の合筆で登記識別情報を出せないとき、名義人に本人限定受取郵便で通知が届き、期間内に申出があって初めて登記される。資格者代理人の本人確認情報があれば省ける。", "c": "c13_4.html", "ct": "32 章「登記識別情報を提供できないとき」"}}, "skip": ["不動産", "一不動産一登記記録", "非課税"]}</script>
+<script>document.querySelectorAll('.q button').forEach(b=>b.addEventListener('click',()=>{const q=b.closest('.q');q.classList.add('done');q.querySelectorAll('button').forEach(x=>x.classList.toggle('ok',x.hasAttribute('data-ok')));if(!b.hasAttribute('data-ok'))b.classList.add('ng');}));
+const bar=document.querySelector('.bar .prog i'),now=document.querySelector('.bar .now'),hs=[...document.querySelectorAll('.sheet h2')];
+function upd(){const d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?100*d.scrollTop/m:0)+'%';let c='';for(const x of hs){if(x.getBoundingClientRect().top<120)c=x.dataset.t||'';}now.textContent=c;}
+addEventListener('scroll',upd,{passive:true});upd();
+// 用語の小窓。本文に出てくる用語集の語（やさしい版と同じ用語集）に点線を引き、押すと意味を下に出す。
+// 同じ語は、場面ごと（場面の無い章は節ごと）に最初の 1 回。見出し・リンク・ボタン・過去問の一覧・図・表の見出しの中は対象にしない。
+// 太字（その場で教えている語）には点線を引かず、その場面ではもう引かない。教科書の章で教えた語は、小窓に「教えた章」へのリンクが出る。
+(function () {
+  if (!window.YG) return;
+  const A = YG.alias, E = YG.ent;
+  const SK = new Set(YG.skip || []);   // 中に用語を含むが別の語（不動産の中の「動産」など）。先に食わせて、小窓にしない
+  const ks = Object.keys(A).concat([...SK]).sort((a, b) => b.length - a.length);
+  if (!ks.length) return;
+  const re = new RegExp(ks.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g');
+  const NG = 'a,button,summary,.meta,.labs,svg,h1,h2,h3,th,.bamen,.yg,.saki,nav,.stat,.kick,script,style';
+  document.querySelectorAll('.hero,.sheet').forEach(sec => {
+    let seen = new Set();
+    const w = document.createTreeWalker(sec, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+      acceptNode: n => n.nodeType === 1
+        ? (n.classList.contains('bamen') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP)   // 場面の区切りだけ拾う
+        : ((n.parentElement && n.parentElement.closest(NG)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT)
+    });
+    const ns = []; while (w.nextNode()) ns.push(w.currentNode);
+    ns.forEach(n => {
+      if (n.nodeType === 1) { seen = new Set(); return; }   // 場面が変わったら、もう一度引く
+      const s = n.nodeValue; let last = 0, f = null, m; re.lastIndex = 0;
+      const futo = n.parentElement.tagName === 'B';
+      while ((m = re.exec(s))) {
+        if (SK.has(m[0])) continue;
+        const id = A[m[0]]; if (seen.has(id)) continue; seen.add(id);
+        if (futo) continue;
+        f = f || document.createDocumentFragment();
+        f.append(s.slice(last, m.index));
+        const b = document.createElement('span'); b.className = 'yg'; b.tabIndex = 0; b.setAttribute('role', 'button'); b.dataset.y = id; b.textContent = m[0];
+        f.append(b); last = m.index + m[0].length;
+      }
+      if (f) { f.append(s.slice(last)); n.replaceWith(f); }
+    });
+  });
+  const p = document.createElement('div'); p.id = 'ygp'; p.hidden = true; p.setAttribute('role', 'dialog'); document.body.append(p);
+  function show(el) {
+    const e = E[el.dataset.y]; if (!e) return;
+    p.textContent = '';
+    const t = document.createElement('b'); t.textContent = e.t;
+    const m = document.createElement('p'); m.textContent = e.m; p.append(t, m);
+    if (e.e) { const x = document.createElement('p'); x.className = 'e'; x.textContent = e.e; p.append(x); }
+    if (e.c) { const a = document.createElement('a'); a.className = 'c'; a.href = e.c; a.textContent = e.ct + ' で学んだ語 ›'; p.append(a); }
+    const c = document.createElement('button'); c.type = 'button'; c.textContent = '閉じる'; c.addEventListener('click', () => { p.hidden = true; }); p.append(c);
+    p.hidden = false;
+  }
+  document.addEventListener('click', ev => {
+    const y = ev.target.closest('.yg'); if (y) { show(y); return; }
+    if (!ev.target.closest('#ygp')) p.hidden = true;
+  });
+  document.addEventListener('keydown', ev => {
+    if (ev.key === 'Escape') p.hidden = true;
+    if (ev.key === 'Enter' && document.activeElement && document.activeElement.classList.contains('yg')) show(document.activeElement);
+  });
+})();
+</script>
+</html>

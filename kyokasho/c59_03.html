@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>72 章 相続の効力と相続分｜民法の教科書｜ちょらぼ</title>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C34PHRSJN4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-C34PHRSJN4");
+  </script>
+<meta name="description" content="土地家屋調査士試験の無料教科書（民法・相続）。72 章「相続の効力と相続分」。相続財産の範囲／共同相続と債権・債務／法定相続分／特別受益と寄与分">
+<meta name="robots" content="index,follow">
+<meta name="bingbot" content="noindex">
+<link rel="canonical" href="https://cholabo.com/kyokasho/c59_03.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ちょらぼ">
+<meta property="og:title" content="72 章 相続の効力と相続分｜ちょらぼ教科書">
+<meta property="og:description" content="土地家屋調査士試験の無料教科書（民法・相続）。72 章「相続の効力と相続分」。相続財産の範囲／共同相続と債権・債務／法定相続分／特別受益と寄与分">
+<meta property="og:url" content="https://cholabo.com/kyokasho/c59_03.html">
+<meta property="og:image" content="https://cholabo.com/ogimage.png"><meta property="og:locale" content="ja_JP">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>/* 教科書の段の見た目（build/kyokasho_kyo.py が各章に埋め込む）。2026-11-20
+   方針: 色は 3 つまで（緑＝決まり、金＝見方、藍＝基本の考え）。枠線と色面を減らし、余白と文字の大きさで区別する。 */
+:root{
+  --paper:#f6f4ef; --sheet:#fff; --ink:#22262b; --sub:#6b7078; --faint:#9a9ea5; --line:#e7e3da;
+  --green:#1d6b57; --green-w:#eef5f1; --gold:#9a6d12; --gold-w:#fbf5e4; --indigo:#434c9c; --indigo-w:#f1f2fa;
+  --maru:#c0392b; --batsu:#2b4bb0;
+  --serif:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+  --sans:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic UI","Noto Sans JP",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.95;-webkit-font-smoothing:antialiased;font-feature-settings:"palt"}
+a{color:var(--green)}
+main{max-width:700px;margin:0 auto;padding:0 16px 80px}
+
+/* 上の帯: いまの章と、どこまで読んだか */
+.bar{position:sticky;top:0;z-index:10;background:rgba(246,244,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:700px;margin:0 auto;padding:10px 16px 9px;display:flex;align-items:baseline;gap:10px;font-size:13px;color:var(--sub)}
+.bar b{font-family:var(--serif);font-size:15px;color:var(--ink);letter-spacing:.04em}
+.bar .now{margin-left:auto;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:55%}
+.bar .prog{height:2px;background:transparent}.bar .prog i{display:block;height:2px;width:0;background:var(--green);transition:width .1s linear}
+
+/* 章の頭 */
+.hero{padding:44px 4px 20px}
+.hero .kick{font-size:12.5px;letter-spacing:.18em;color:var(--green);font-weight:700}
+.hero h1{font-family:var(--serif);font-size:38px;font-weight:700;letter-spacing:.08em;line-height:1.3;margin:6px 0 10px}
+.hero .sub{color:var(--sub);font-size:15px;line-height:1.8;margin:0 0 16px}
+.hero .stat{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--sub);padding-top:14px;border-top:1px solid var(--line)}
+.hero .stat b{font-family:var(--serif);font-size:20px;color:var(--ink);margin-right:3px;font-weight:700}
+.hero .iri{display:block;margin-top:14px;font-size:13px;line-height:1.6;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:8px 14px;background:var(--sheet)}
+.hero .iri:before{content:"先に読む";display:block;font-size:11px;letter-spacing:.12em;color:var(--faint)}
+.hero .iri:after{content:" ›";color:var(--green)}
+
+.sheet{background:var(--sheet);border-radius:18px;padding:26px 24px 24px;margin:18px 0;box-shadow:0 1px 2px rgba(40,35,20,.04),0 8px 24px -12px rgba(40,35,20,.10)}
+.sheet.fig0{padding:18px 24px 14px}
+.figcap{font-size:12.5px;color:var(--sub);text-align:center;line-height:1.7;margin:6px 0 0}
+.fig{display:block;margin:16px auto;max-width:100%;height:auto}
+
+.toc{padding:18px 24px}
+.toc .t{font-size:12px;letter-spacing:.14em;color:var(--faint)}
+.toc ol{list-style:none;margin:6px 0 0;padding:0;counter-reset:t}
+.toc li{counter-increment:t;border-top:1px solid var(--line)}.toc li:first-child{border-top:0}
+.toc a{display:flex;gap:12px;align-items:baseline;padding:9px 0;color:var(--ink);text-decoration:none;font-size:15px}
+.toc a:before{content:counter(t);font-family:var(--serif);font-size:15px;color:var(--green);width:1.2em;text-align:center}
+.toc a .n{margin-left:auto;font-size:12px;color:var(--faint)}
+
+/* 節 */
+.sheet h2{font-family:var(--serif);font-size:23px;font-weight:700;letter-spacing:.05em;line-height:1.5;margin:0 0 14px;display:flex;gap:12px;align-items:center}
+.sheet h2 .num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font-family:var(--sans);font-size:14px;font-weight:700;display:grid;place-items:center;letter-spacing:0}
+.sheet.yomi h2 .num{background:var(--faint)}
+.sheet.yomi h2:after{content:"読みもの";font-family:var(--sans);font-size:11px;font-weight:400;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:0 9px;letter-spacing:.08em}
+.sheet h3{font-size:15px;margin:22px 0 4px;color:var(--sub)}
+p{margin:14px 0}
+.koe,.hook{margin:18px 0 10px}
+
+/* 決まりの文 */
+.rule{position:relative;margin:16px 0 8px;padding:14px 16px 9px 20px;background:var(--green-w);border-radius:12px;font-weight:600;font-size:16.5px;line-height:1.85}
+.rule:before{content:"";position:absolute;left:8px;top:16px;bottom:14px;width:3px;border-radius:2px;background:var(--green)}
+.rule .meta{display:block;margin-top:5px;font-size:11.5px;font-weight:400;color:var(--faint);line-height:1.6}
+.rule .meta a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+.rule .meta summary{cursor:pointer;list-style:none}.rule .meta summary::-webkit-details-marker{display:none}
+.rule .meta .kq{color:var(--green);font-weight:600;white-space:nowrap;margin-left:2px}
+.rule .meta .kq:after{content:" ▾"}.rule .meta[open] .kq:after{content:" ▴"}
+.rule .meta ul{list-style:none;margin:8px 0 6px;padding:10px 12px;background:#fff;border-radius:10px;font-size:13px;color:#4a4f57;line-height:1.75}
+.rule .meta li{margin:0 0 10px}.rule .meta li:last-child{margin:0}
+.rule .meta .lab{font-weight:700;color:var(--green);text-decoration:none}
+.rule .meta .ans{font-weight:700;margin-left:4px}.rule .meta .o{color:var(--maru)}.rule .meta .x{color:var(--batsu)}
+.ctx{color:var(--faint)}
+
+/* 理由 */
+.why2{margin:6px 0 12px 20px;font-size:14.5px;color:#4a4f57;line-height:1.85}
+.why2 b,.why2 summary{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--green);margin-right:8px}
+.why2.tatamu{margin-top:0}.why2.tatamu summary{cursor:pointer;list-style:none;display:inline-block;color:var(--faint);font-weight:400;letter-spacing:.06em}
+.why2.tatamu summary::-webkit-details-marker{display:none}
+.why2.tatamu summary:after{content:" ▾"}.why2.tatamu[open] summary:after{content:" ▴"}
+.why2.tatamu[open] summary{display:block;color:var(--green);font-weight:700;letter-spacing:.12em}
+
+/* 出題・あとでつながる */
+.deru,.ato{margin:12px 0;padding:10px 0 0;border-top:1px dashed var(--line);font-size:13.5px;color:#4a4f57;line-height:1.8}
+.deru b,.ato b{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;margin-right:8px;color:var(--green)}
+.ato b{color:var(--sub)}
+.deru .labs{display:block;font-size:11.5px;color:var(--faint);margin-top:2px}.deru .labs a{color:var(--faint);text-underline-offset:3px}
+
+/* 見方・基本の考え */
+.back,.kangae{margin:16px 0;padding:12px 16px;border-radius:12px;font-size:14.5px;line-height:1.85}
+.back{background:var(--gold-w)}.back a{color:var(--gold);font-weight:700;text-decoration:none;font-size:14.5px}
+.kangae{background:var(--indigo-w)}.kangae b{color:var(--indigo)}.kangae a{font-size:12px;color:var(--indigo);margin-left:6px;text-decoration:none;white-space:nowrap}
+
+/* 確かめ */
+.q{margin:20px 0 6px;padding:16px 18px 14px;border:1.5px solid var(--line);border-radius:16px;background:#fdfcfa}
+.q>b{display:inline-block;font-size:11px;letter-spacing:.14em;color:#fff;background:var(--ink);border-radius:999px;padding:1px 11px;margin-bottom:6px;font-weight:700}
+.q br:first-of-type{display:none}
+.q .btns{display:flex;gap:10px;margin-top:10px}
+.q button{flex:1;height:46px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-size:20px;font-family:var(--sans);color:var(--ink);cursor:pointer;transition:background .15s,border-color .15s}
+.q button:hover{border-color:#bbb}
+.q.done button.ok{background:#e4f3ea;border-color:#7dbf9c;font-weight:700}
+.q.done button.ng{background:#fbe3e1;border-color:#e3a39c}
+.chu{display:block;color:#9a6d12;font-size:12.5px;line-height:1.7;margin-top:2px}
+.kakomon .q{margin:14px 0 4px}.kakomon .q>b{background:var(--green)}
+.q .kr{display:block;margin:6px 0 4px;padding-left:10px;border-left:3px solid var(--line);color:var(--ink)}.q a.ap{font-size:12.5px;color:var(--green);text-decoration:none;font-weight:700}
+.q .ans{display:none;margin-top:10px;font-size:14px;line-height:1.8;color:#4a4f57}.q.done .ans{display:block}
+
+/* まとめ・表 */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.7;margin:10px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+thead th,tr:first-child th{font-size:12px;color:var(--sub);font-weight:700;letter-spacing:.06em;border-bottom:1.5px solid var(--ink)}
+tr:not(:first-child) th:first-child{color:var(--sub);font-weight:600;white-space:nowrap}
+table{table-layout:auto;word-break:break-all;overflow-wrap:anywhere}
+.matome h2 .num{background:var(--ink)}
+.shiten{margin:6px 0 18px;padding:14px 16px 8px;border-radius:12px;background:var(--green-w)}
+.shiten h3{margin:0 0 6px;font-size:12px;color:var(--green);letter-spacing:.08em}
+.shiten ol{margin:0;padding-left:1.3em}.shiten li{margin:0 0 10px;font-size:14.5px;line-height:1.85}
+.shiten li b{display:block}
+/* 過去問に出ていない決まり（11/24 夜）: 最初の畳んだ版の見た目で、畳まない。灰色の小さな札に、決まりの文を箇条で */
+.hoka{margin:22px 0 4px;padding:12px 16px 8px;border-radius:12px;background:var(--paper)}
+.hoka .hoka-t{font-size:14px;font-weight:700;color:var(--sub)}
+.hoka p{font-size:13px;color:var(--sub);line-height:1.8;margin:6px 0 8px}
+.hoka ul{margin:0;padding-left:1.2em}.hoka li{font-size:14px;line-height:1.85;margin:0 0 8px}
+.hoka li .src{font-size:11.5px;color:var(--faint);white-space:nowrap}.hoka li .src a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+
+.foot{display:flex;justify-content:space-between;gap:12px;margin:26px 0 10px;font-size:14px}
+.foot a,.foot span{flex:1;padding:14px 16px;border-radius:14px;background:var(--sheet);text-decoration:none;color:var(--ink);box-shadow:0 1px 2px rgba(40,35,20,.04)}
+.foot small{display:block;font-size:11px;color:var(--faint);letter-spacing:.1em}
+.foot .next{text-align:right}.foot span{color:var(--faint)}
+.note{font-size:12px;color:var(--faint);line-height:1.8;margin:18px 4px}
+small{color:var(--sub)}
+
+@media (max-width:480px){
+  body{font-size:15.5px}.hero{padding-top:30px}.hero h1{font-size:31px}
+  .sheet{padding:22px 18px 20px;border-radius:16px}.sheet h2{font-size:20.5px}
+  .rule{font-size:16px}
+}
+.rule.saikei{background:#f6f5f1}.rule.saikei:before{background:var(--faint)}.rule .meta .sk{color:var(--sub)}
+.kj{display:flex;gap:10px;flex-wrap:wrap}.kj a{font-size:13.5px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 14px;color:var(--green);background:#fff}
+.sheet h3{font-size:13px;letter-spacing:.1em;color:var(--sub);margin:26px 0 2px;padding-top:14px;border-top:1px solid var(--line)}
+.saki{font-size:12px;color:var(--sub);margin:-2px 0 10px 20px}.saki:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:6px;vertical-align:1px}
+td.grp{font-size:12.5px;font-weight:700;color:var(--green);letter-spacing:.04em;padding-top:16px;border-bottom:1px solid var(--green)}
+table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:38%}
+/* スマホ幅の表（11/22 管理人「スマホだとやたら縦長になる」）: 行の見出しを折り返し、列の幅を決める。札の余白にはみ出して幅をかせぐ。列の数の class（c2〜c5）は build が付ける */
+@media (max-width:520px){
+  table{table-layout:fixed;font-size:13px;line-height:1.6;width:calc(100% + 20px);margin:10px -10px;word-break:normal;line-break:strict}
+  th,td{padding:8px 5px}
+  thead th,tr:first-child th{font-size:11.5px;letter-spacing:0}
+  tr:not(:first-child) th:first-child,table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:auto}
+  table.c2 tr:first-child>:first-child{width:30%}
+  table.c2.sakai tr:first-child>:first-child{width:38%}
+  table.c3 tr:first-child>:first-child{width:23%}
+  table.c4 tr:first-child>:first-child{width:25%}
+  table.c5 tr:first-child>:first-child{width:22%}
+  table.c3,table.c4,table.c5{font-size:12.5px}
+}
+
+/* 用語の小窓 */
+.yg{border-bottom:1px dotted currentColor;cursor:help}
+.yg:focus-visible{outline:2px solid #6b8e4e;outline-offset:2px;border-radius:3px}
+#ygp{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;width:min(560px,calc(100% - 24px));max-height:60vh;overflow:auto;background:#fffdf6;color:#222;border:1px solid #cfc7b0;border-radius:14px;padding:14px 16px 12px;box-shadow:0 10px 34px rgba(0,0,0,.2);z-index:60;font-size:14px;line-height:1.75}
+#ygp[hidden]{display:none}
+#ygp b{display:block;font-size:15px;margin-bottom:4px}
+#ygp p{margin:0 0 6px}
+#ygp p.e{color:#555;font-size:13px}
+#ygp a.c{display:block;margin:2px 0 0;font-size:13px;color:#1d6b57;text-decoration:none;font-weight:700}
+#ygp button{display:block;margin:6px 0 0 auto;border:1px solid #cfc7b0;background:#fff;border-radius:8px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}
+
+/* ことばの箱（まぎらわしい語を並べて説明する） */
+dl.kotoba{margin:18px 0;padding:12px 16px 6px;background:#f7f5ee;border:1px solid #e3ddc9;border-radius:12px}
+dl.kotoba .kt{font-size:12px;letter-spacing:.12em;color:#7a6f52;margin-bottom:6px}
+dl.kotoba dt{font-weight:700;margin-top:8px}
+dl.kotoba dd{margin:2px 0 8px;line-height:1.8}
+
+/* 話の場面 */
+.bamen{margin:34px 0 12px;padding-top:18px;border-top:1px solid #e6e1d2;font-family:"Shippori Mincho",serif;font-weight:700;font-size:19px;line-height:1.5}
+.bamen > span:first-child{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-size:12px;font-weight:500;letter-spacing:.14em;color:#8a7a4f;margin-bottom:2px}
+h2 + .bamen{border-top:0;padding-top:0;margin-top:14px}
+p.ketsu{margin:14px 0;padding:10px 14px;border-left:4px solid #c9a44a;background:#fbf7ea;border-radius:0 10px 10px 0;font-weight:500}
+.sheet > .bamen:first-child{border-top:0;padding-top:0;margin-top:4px}
+/* 11/26 過去問の無い単元のまとめ: 区切りは場面と同じ、札は欄と同じ見た目（場面の中なので、上の余白だけ詰める） */
+.hoka.fuda{margin:14px 0 4px}
+.bamen.tangen > span:first-child{color:var(--sub)}
+/* 11/27 見本: 2 周目に回す所（過去問に出ていない単元のまとめ・章末の欄）を、題だけ出して折りたたむ */
+details.tatamu{margin:26px 0 10px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper)}
+details.tatamu > summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:10px;padding:12px 14px;font-size:15px;line-height:1.5}
+details.tatamu > summary::-webkit-details-marker{display:none}
+details.tatamu > summary:after{content:"開く";margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu[open] > summary:after{content:"閉じる"}
+details.tatamu > summary .nishu{flex:none;font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff}
+details.tatamu > summary b{font-family:"Shippori Mincho",serif;font-size:16px}
+details.tatamu > summary em{font-style:normal;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu .tatamu-in{padding:0 14px 12px}
+details.tatamu .tatamu-in > p.koe:first-child{margin-top:4px}
+details.tatamu .hoka.fuda{background:#fff}
+.toc a .n{margin-left:auto}
+details.tatamu.ko{margin:14px 0 4px}
+details.tatamu.ko > summary b{font-family:inherit;font-size:14px;font-weight:700;color:var(--sub)}
+.nishu-note{margin:14px 0 0;padding:10px 14px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper);font-size:14px;line-height:1.8;color:var(--sub)}
+.nishu-note .nishu{font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff;margin-right:8px;white-space:nowrap}
+.sheet.matome > details.tatamu{margin:0}
+</style>
+<div class="bar"><div class="in"><a href="/" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">トップ</a><a href="./" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">目次</a><span>民法</span><b>相続の効力と相続分</b><span class="now"></span></div><div class="prog"><i></i></div></div>
+<main>
+<header class="hero"><div class="kick">教科書　民法</div><h1>相続の効力と相続分</h1>
+<p class="sub">相続人は、被相続人の権利と義務を引き継ぎます。相続人が数人いるとき、それぞれがどれだけ引き継ぐのか（相続分）と、お金の債権や現金がどう分かれるのかを見ます。</p>
+<div class="stat"><span><b>13</b>決まり</span><span><b>4</b>過去問の肢</span><span><b>4</b>確かめ</span></div>
+</header>
+<nav class="sheet toc"><div class="t">この章の流れ</div><ol><li><a href="#b51">相続の効力と相続財産の範囲</a></li><li><a href="#b1">配偶者と兄弟姉妹の法定相続分</a></li><li><a href="#b2">一部の相続人の相続分の指定</a></li><li><a href="#b3">可分債権の相続</a></li><li><a href="#b4">相続財産の金銭</a></li><li><a href="#b52">特別受益と寄与分</a></li><li><a href="#kakomon">この章の過去問を解く<span class="n">4 肢</span></a></li></ol></nav>
+<section class="sheet" id="s1">
+<div class="bamen tangen" id="b51"><span>まとめ</span>相続の効力と相続財産の範囲</div><p class="koe">田中さんが亡くなり、妻と長男が相続人になりました。田中さんの家や預金も、借りたお金を返す義務も、妻と長男が引き継ぎます。相続人は、相続の開始の時から、被相続人の財産に属した一切の権利と義務を引き継ぐのです。ただし、被相続人の一身に専属したものは引き継ぎません（取消し・解除・相続と登記の章）。その人だけに結び付いたものです。相続で引き継がれる財産が、相続財産でした（相続人の章）。</p><p class="koe">相続人が数人あるときは、相続財産は、その共有に属します。田中さんの家は、妻と長男の共有になります。相続財産を分ける割合を相続分と言い、この章で見ていきます。各相続人は、自分の相続分に応じて、被相続人の権利と義務を引き継ぎます。なお、家系図・仏壇・お墓（系譜・祭具・墳墓）は、相続の一般の決まりによらず、祖先をまつる役目を中心になって務める人（祖先の祭祀を主宰する人）が引き継ぎます。その人は、被相続人の指定があればそれで、無ければ慣習で決まります。</p><div class="hoka fuda"><div class="hoka-t">この単元の条文（1）</div><ul><li id="mt-sozoku-kyodo-sozoku-kyoyu">相続人が数人あるときは、相続財産は共同相続人の共有に属する。 <span class="src"><a href="https://cholabo.jp/jobun/minpo898.html" target="_blank" rel="noopener" title="民法898条1項">民法898条1項</a></span></li></ul></div><details class="tatamu ko"><summary><span class="nishu">2 周目</span><b>ほかの条文</b><em>3 つ</em></summary><div class="tatamu-in"><div class="hoka fuda"><div class="hoka-t">相続人が数人いるとき（1）</div><ul><li id="mp-sozoku-sozokubun-shokei">共同相続人は、各自の相続分に応じて被相続人の権利義務を承継する。 <span class="src"><span title="民法899条">民法899条</span></span></li></ul></div><div class="hoka fuda"><div class="hoka-t">一般の相続の決まりによらないもの（2）</div><ul><li id="mt-sozoku-hokenkin-sozokunin-koyu">生命保険契約で保険金受取人を被保険者の相続人と指定したときは、特段の事情のない限り、保険金請求権は契約の効力発生と同時に相続人となるべき者の固有の財産となり、被保険者の遺産には属さない。 <span class="src"><a href="https://cholabo.jp/jobun/minpo896.html" target="_blank" rel="noopener" title="民法896条">民法896条</a>・<span title="最判昭48.6.29">最判昭48.6.29</span></span></li><li id="mp-sozoku-saishi-zaisan">系譜・祭具・墳墓の所有権は、相続の一般の定めによらず、被相続人の指定した者があればその者が、なければ慣習に従って祖先の祭祀を主宰すべき者が承継し、慣習が明らかでないときは家庭裁判所が定める。 <span class="src"><span title="民法897条1項">民法897条1項</span>・<span title="民法897条2項">民法897条2項</span></span></li></ul></div></div></details><div class="bamen" id="b1"><span>場面 1</span>配偶者と兄弟姉妹の法定相続分</div><svg class="fig" viewBox="0 0 320 284" width="320" role="img" aria-label="田中さんが亡くなり、妻と兄が相続人になった" data-obi="妻が 4 分の 3、兄が 4 分の 1"><line x1="132.0" y1="84.0" x2="79.1" y2="133.2" stroke="#22262b" stroke-width="5.5"/><line x1="132.0" y1="84.0" x2="79.1" y2="133.2" stroke="#fff" stroke-width="2.3"/><path d="M74.0,138.0 L78.3,126.5 L85.8,134.5 z" fill="#22262b"/><line x1="188.0" y1="84.0" x2="240.9" y2="133.2" stroke="#22262b" stroke-width="5.5"/><line x1="188.0" y1="84.0" x2="240.9" y2="133.2" stroke="#fff" stroke-width="2.3"/><path d="M246.0,138.0 L234.2,134.5 L241.7,126.5 z" fill="#22262b"/><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="52.0" cy="143" r="8.5"/><path d="M37.0,170 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="52.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">妻</text><rect x="28.6" y="196" width="46.8" height="19" rx="9.5" fill="#eef5f1" stroke="#1d6b57" stroke-width="1.2"/><text x="52.0" y="209.5" font-size="10.5" text-anchor="middle" font-weight="700" fill="#1d6b57">4分の3</text><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="160.0" cy="15" r="8.5"/><path d="M145.0,42 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="160.0" y="60.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">田中さん</text><text x="160.0" y="75.0" font-size="10.5" text-anchor="middle" fill="#6b7078">亡くなった</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="268.0" cy="143" r="8.5"/><path d="M253.0,170 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="268.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">兄</text><rect x="244.6" y="196" width="46.8" height="19" rx="9.5" fill="#eef5f1" stroke="#1d6b57" stroke-width="1.2"/><text x="268.0" y="209.5" font-size="10.5" text-anchor="middle" font-weight="700" fill="#1d6b57">4分の1</text><text x="92.0" y="115.0" font-size="11.5" text-anchor="end" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">相続</text><text x="228.0" y="115.0" font-size="11.5" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">相続</text><text x="160.0" y="240.0" font-size="11" text-anchor="middle" fill="#22262b">田中さんには子がなく、父母と祖父母は先に死亡</text><rect x="6" y="248" width="308" height="30" rx="8" fill="#f6f4ef"/><text x="16.0" y="267.5" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="268.0" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">妻が 4 分の 3、兄が 4 分の 1</text></svg><p class="koe">田中さんには、子がいません。田中さんの父母と祖父母は、すでに亡くなっています。田中さんが亡くなり、妻と、兄の二人が相続人になりました。田中さんの兄弟姉妹は、この兄だけです。</p><p class="koe">兄の法定相続分は、どれだけでしょうか。</p><p class="ketsu">4 分の 1 です。配偶者と兄弟姉妹が相続人のときは、配偶者の相続分は 4 分の 3、兄弟姉妹の相続分は 4 分の 1 です。兄弟姉妹は兄一人なので、兄は 4 分の 1 をそのまま受けます。</p><p class="koe">法律で決まっている相続分が、法定相続分でした（共有物の分割と、所有者の分からない土地の章）。配偶者と一緒に相続するのがだれかで、割合が変わります。</p><table class="c3"><tr><th>相続人</th><th>配偶者の相続分</th><th>ほかの相続人の相続分</th></tr><tr><th>配偶者と子</th><td>2 分の 1</td><td>子が 2 分の 1</td></tr><tr><th>配偶者と直系尊属</th><td>3 分の 2</td><td>直系尊属が 3 分の 1</td></tr><tr><th>配偶者と兄弟姉妹</th><td>4 分の 3</td><td>兄弟姉妹が 4 分の 1</td></tr></table><p class="koe">子・直系尊属・兄弟姉妹が数人いるときは、それぞれの相続分は等しくなります。たとえば、相続人が配偶者と子 2 人なら、配偶者が 2 分の 1、子が 4 分の 1 ずつです。ただし、父母の一方だけを同じくする兄弟姉妹の相続分は、父母の双方を同じくする兄弟姉妹の相続分の 2 分の 1 です。</p><div class="rule" id="minpo-sozoku-hotei-sozokubun-kyodai">相続人が配偶者と兄弟姉妹であるときは、配偶者の相続分は4分の3、兄弟姉妹の相続分は4分の1である。<details class="meta"><summary><a href="https://cholabo.jp/jobun/minpo900.html" target="_blank" rel="noopener" title="民法900条3号">民法900条3号</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=R3-3-ア&mode=year" target="_blank" rel="noopener">R3-3-ア</a>　<span class="ctx">教授：まず、法定相続分の算定について考えてみましょう。被相続人Xの相続人が配偶者Aと兄Bのみであるときは、Bの法定相続分はどうなりますか。</span> Bの法定相続分は4分の1となります。 <span class="ans o">◯</span></li></ul></details></div><div class="q"><b>確かめ</b><div>鈴木さんが亡くなり、妻と妹の二人が相続人になった。妻の法定相続分は 4 分の 3 である。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。配偶者と兄弟姉妹が相続人のときは、配偶者が 4 分の 3、兄弟姉妹が 4 分の 1 です。妻が 4 分の 3、妹が 4 分の 1 を受けます。</div></div><div class="bamen" id="b2"><span>場面 2</span>一部の相続人の相続分の指定</div><svg class="fig" viewBox="0 0 320 302" width="320" role="img" aria-label="田中さんが遺言で長男の相続分だけを決めて亡くなった。子は長男・次男・三男" data-obi="一部の相続人だけの指定も有効。次男と三男は、法定相続分の決まりによる"><line x1="132.0" y1="84.0" x2="79.1" y2="133.2" stroke="#22262b" stroke-width="5.5"/><line x1="132.0" y1="84.0" x2="79.1" y2="133.2" stroke="#fff" stroke-width="2.3"/><path d="M74.0,138.0 L78.3,126.5 L85.8,134.5 z" fill="#22262b"/><line x1="160.0" y1="81.0" x2="160.0" y2="124.0" stroke="#22262b" stroke-width="5.5"/><line x1="160.0" y1="81.0" x2="160.0" y2="124.0" stroke="#fff" stroke-width="2.3"/><path d="M160.0,131.0 L154.5,120.0 L165.5,120.0 z" fill="#22262b"/><line x1="188.0" y1="84.0" x2="240.9" y2="133.2" stroke="#22262b" stroke-width="5.5"/><line x1="188.0" y1="84.0" x2="240.9" y2="133.2" stroke="#fff" stroke-width="2.3"/><path d="M246.0,138.0 L234.2,134.5 L241.7,126.5 z" fill="#22262b"/><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="160.0" cy="15" r="8.5"/><path d="M145.0,42 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="160.0" y="60.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">田中さん</text><text x="160.0" y="75.0" font-size="10.5" text-anchor="middle" fill="#6b7078">亡くなった</text><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="52.0" cy="143" r="8.5"/><path d="M37.0,170 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="52.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">長男</text><rect x="2.0" y="196" width="88.8" height="19" rx="9.5" fill="#eef5f1" stroke="#1d6b57" stroke-width="1.2"/><text x="46.4" y="209.5" font-size="10.5" text-anchor="middle" font-weight="700" fill="#1d6b57">2分の1（遺言）</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="160.0" cy="143" r="8.5"/><path d="M145.0,170 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="160.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">次男</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="268.0" cy="143" r="8.5"/><path d="M253.0,170 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="268.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">三男</text><text x="92.0" y="115.0" font-size="11.5" text-anchor="end" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b"></text><text x="171.0" y="110.0" font-size="11.5" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b"></text><text x="228.0" y="115.0" font-size="11.5" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b"></text><text x="160.0" y="240.0" font-size="11" text-anchor="middle" fill="#22262b">遺言で、長男の相続分だけを決めた</text><rect x="6" y="248" width="308" height="48" rx="8" fill="#f6f4ef"/><text x="16.0" y="267.5" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="268.0" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">一部の相続人だけの指定も有効。</text><text x="179.0" y="286.0" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">次男と三男は、法定相続分の決まりによる</text></svg><p class="koe">田中さんの妻は、すでに亡くなっています。子は、長男・次男・三男の三人です。田中さんは、遺言（亡くなったあとに財産をどうするかなどを決めておく意思表示）で、「長男の相続分を 2 分の 1 とする」とだけ決めました。次男と三男の相続分は、決めていません。</p><p class="koe">田中さんが亡くなりました。このように、一部の相続人の相続分だけを決めた遺言は、有効でしょうか。</p><p class="ketsu">有効です。被相続人は、遺言で、一部の相続人の相続分だけを決めることができます。次男と三男の相続分は、法定相続分の決まりによって定まります。</p><p class="koe">被相続人は、法定相続分の決まりにかかわらず、遺言で、共同相続人の相続分を決めることができます。決めることを、第三者に任せる（委託する）こともできます。これを、<b>相続分の指定</b>と呼びます。</p><div class="rule" id="minpo-sozoku-sozokubun-shitei">遺言で一部の相続人の相続分だけを定めてもよく、他の者は法定相続分による。<details class="meta"><summary><a href="https://cholabo.jp/jobun/minpo902.html" target="_blank" rel="noopener" title="民法902条1項">民法902条1項</a>・<a href="https://cholabo.jp/jobun/minpo902.html" target="_blank" rel="noopener" title="民法902条2項">民法902条2項</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H27-3-イ&mode=year" target="_blank" rel="noopener">H27-3-イ</a>　被相続人は、遺言で、共同相続人中の一人又は数人の相続分のみを定めることはできない。 <span class="ans x">✕</span></li></ul></details></div><div class="q"><b>確かめ</b><div>子が三人いる父が、遺言で「長女の相続分を 3 分の 1 とする」とだけ決め、ほかの二人の相続分は決めなかった。この遺言は有効である。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。遺言で、一部の相続人の相続分だけを決めることができます。ほかの二人の相続分は、法定相続分の決まりによって定まります。</div></div><div class="bamen" id="b3"><span>場面 3</span>可分債権の相続</div><svg class="fig" viewBox="0 0 320 281" width="320" role="img" aria-label="鈴木さんに 400 万円を貸していた田中さんが亡くなり、妻・長男・次男が相続人になった" data-ketsu="長男→鈴木さん｜○｜返すよう求められる" data-obi="長男は、鈴木さんに、自分の分の 100 万円を求められる"><line x1="143.0" y1="138.0" x2="243.8" y2="87.2" stroke="#22262b" stroke-width="3"/><path d="M250.0,84.0 L242.7,93.9 L237.7,84.0 z" fill="#22262b"/><circle cx="196.5" cy="111.0" r="10" fill="#1d6b57"/><circle cx="196.5" cy="111.0" r="4.6" fill="none" stroke="#fff" stroke-width="2.2"/><text x="211.5" y="115.0" font-size="11.5" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">返すよう求められる</text><line x1="142.0" y1="28.0" x2="249.0" y2="28.0" stroke="#22262b" stroke-width="2"/><path d="M256.0,28.0 L246.0,33.0 L246.0,23.0 z" fill="#22262b"/><line x1="93.0" y1="84.0" x2="67.3" y2="131.8" stroke="#22262b" stroke-width="5.5"/><line x1="93.0" y1="84.0" x2="67.3" y2="131.8" stroke="#fff" stroke-width="2.3"/><path d="M64.0,138.0 L64.4,125.7 L74.0,130.9 z" fill="#22262b"/><line x1="121.0" y1="81.0" x2="121.0" y2="124.0" stroke="#22262b" stroke-width="5.5"/><line x1="121.0" y1="81.0" x2="121.0" y2="124.0" stroke="#fff" stroke-width="2.3"/><path d="M121.0,131.0 L115.5,120.0 L126.5,120.0 z" fill="#22262b"/><line x1="149.0" y1="84.0" x2="173.8" y2="131.8" stroke="#22262b" stroke-width="5.5"/><line x1="149.0" y1="84.0" x2="173.8" y2="131.8" stroke="#fff" stroke-width="2.3"/><path d="M177.0,138.0 L167.1,130.8 L176.8,125.7 z" fill="#22262b"/><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="121.0" cy="15" r="8.5"/><path d="M106.0,42 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="121.0" y="60.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">田中さん</text><text x="121.0" y="75.0" font-size="10.5" text-anchor="middle" fill="#6b7078">亡くなった</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="278.0" cy="15" r="8.5"/><path d="M263.0,42 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="278.0" y="60.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">鈴木さん</text><text x="278.0" y="75.0" font-size="10.5" text-anchor="middle" fill="#6b7078">お金を借りた</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="42.0" cy="143" r="8.5"/><path d="M27.0,170 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="42.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">妻</text><rect x="15.7" y="196" width="52.6" height="19" rx="9.5" fill="#eef5f1" stroke="#1d6b57" stroke-width="1.2"/><text x="42.0" y="209.5" font-size="10.5" text-anchor="middle" font-weight="700" fill="#1d6b57">200万円</text><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="121.0" cy="143" r="8.5"/><path d="M106.0,170 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="121.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">長男</text><rect x="94.7" y="196" width="52.6" height="19" rx="9.5" fill="#eef5f1" stroke="#1d6b57" stroke-width="1.2"/><text x="121.0" y="209.5" font-size="10.5" text-anchor="middle" font-weight="700" fill="#1d6b57">100万円</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="199.0" cy="143" r="8.5"/><path d="M184.0,170 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="199.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">次男</text><rect x="172.7" y="196" width="52.6" height="19" rx="9.5" fill="#eef5f1" stroke="#1d6b57" stroke-width="1.2"/><text x="199.0" y="209.5" font-size="10.5" text-anchor="middle" font-weight="700" fill="#1d6b57">100万円</text><text x="199.0" y="15.0" font-size="11" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">400万円を貸した</text><text x="67.5" y="115.0" font-size="11.5" text-anchor="end" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b"></text><text x="132.0" y="110.0" font-size="11.5" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b"></text><text x="174.0" y="115.0" font-size="11.5" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b"></text><rect x="6" y="227" width="308" height="48" rx="8" fill="#f6f4ef"/><text x="16.0" y="246.5" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="247.0" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">長男は、鈴木さんに、</text><text x="179.0" y="265.0" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">自分の分の 100 万円を求められる</text></svg><p class="koe">田中さんは、鈴木さんに 400 万円を貸していました。田中さんが亡くなり、妻・長男・次男の三人が相続人になりました。遺言は、ありません。三人の法定相続分は、妻が 2 分の 1、長男と次男が 4 分の 1 ずつです。</p><p class="koe">遺産をどう分けるか（遺産分割）は、まだ決まっていません。長男は、鈴木さんに、自分の分として 100 万円を返すよう求めることができるでしょうか。</p><p class="ketsu">できます。貸したお金を返してもらう債権のように、分けられる債権は、相続の開始の時に、当然に相続分に応じて分かれます。長男は、遺産分割を待たずに、100 万円の債権を一人で持ちます。</p><p class="koe">目的を分けられる債権を、可分債権と呼びます。目的が分けられる債権を数人が持つときは、それぞれが分かれた権利を持つのでした（保証の章のはじめ）。400 万円の債権は、妻が 200 万円、長男と次男が 100 万円ずつ、初めから自分だけの債権として持ちます。</p><p class="koe">銀行の預金は、違います。普通預金・定期預金などの預貯金債権は、相続の開始と同時に当然に相続分に応じて分かれることはなく、遺産分割の対象になります。</p><div class="rule" id="minpo-sozoku-kabun-saiken">相続財産中の可分債権は、相続開始の時に法律上当然に分割され、各共同相続人がその相続分に応じて権利を承継する（預貯金債権は当然には分割されない）。<details class="meta"><summary><a href="https://cholabo.jp/jobun/minpo896.html" target="_blank" rel="noopener" title="民法896条">民法896条</a>・<span title="最判昭29.4.8">最判昭29.4.8</span>・<span title="最大決平28.12.19">最大決平28.12.19</span>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H28-3-イ&mode=year" target="_blank" rel="noopener">H28-3-イ</a>　相続財産中に可分債権があるときは、その債権は相続開始の時に法律上当然分割され、各共同相続人がその相続分に応じて権利を承継する。 <span class="ans o">◯</span></li></ul></details></div><div class="q"><b>確かめ</b><div>相続財産中に可分債権があるときは、その債権は、遺産の分割がされるまでは共同相続人全員に帰属し、各共同相続人は、その相続分に応じた権利を単独で行使することができない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。可分債権は、相続の開始の時に、当然に相続分に応じて分かれます。各相続人は、自分の分を一人で行使できます。</div></div><div class="bamen" id="b4"><span>場面 4</span>相続財産の金銭</div><svg class="fig" viewBox="0 0 320 346" width="320" role="img" aria-label="田中さんが残した現金 300 万円を長男が保管している。次男が自分の相続分を求めた" data-ketsu="次男→長男｜✕｜求められない" data-obi="次男は、遺産分割の前に、相続分の金銭を求められない"><path d="M236.0,210.0 Q160.0,251.3 90.2,213.3" fill="none" stroke="#22262b" stroke-width="3"/><path d="M84.0,210.0 L96.3,210.4 L91.0,220.1 z" fill="#22262b"/><circle cx="160.0" cy="230.6" r="10" fill="#c0392b"/><path d="M155.8,226.4 l8.4,8.4 M164.2,226.4 l-8.4,8.4" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><text x="160.0" y="253.6" font-size="11.5" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">求められない</text><line x1="132.0" y1="84.0" x2="109.0" y2="131.7" stroke="#22262b" stroke-width="5.5"/><line x1="132.0" y1="84.0" x2="109.0" y2="131.7" stroke="#fff" stroke-width="2.3"/><path d="M106.0,138.0 L105.8,125.7 L115.7,130.5 z" fill="#22262b"/><line x1="188.0" y1="84.0" x2="211.0" y2="131.7" stroke="#22262b" stroke-width="5.5"/><line x1="188.0" y1="84.0" x2="211.0" y2="131.7" stroke="#fff" stroke-width="2.3"/><path d="M214.0,138.0 L204.3,130.5 L214.2,125.7 z" fill="#22262b"/><line x1="215.0" y1="156.0" x2="113.0" y2="156.0" stroke="#22262b" stroke-width="2"/><path d="M106.0,156.0 L116.0,151.0 L116.0,161.0 z" fill="#22262b"/><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="160.0" cy="15" r="8.5"/><path d="M145.0,42 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="160.0" y="60.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">田中さん</text><text x="160.0" y="75.0" font-size="10.5" text-anchor="middle" fill="#6b7078">亡くなった</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="84.0" cy="143" r="8.5"/><path d="M69.0,170 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="84.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">長男</text><text x="84.0" y="203.0" font-size="10.5" text-anchor="middle" fill="#6b7078">現金を保管</text><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="236.0" cy="143" r="8.5"/><path d="M221.0,170 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="236.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">次男</text><text x="108.0" y="115.0" font-size="11.5" text-anchor="end" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b"></text><text x="212.0" y="115.0" font-size="11.5" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b"></text><text x="160.5" y="143.0" font-size="11" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">150万円を求める</text><text x="160.0" y="283.6" font-size="11" text-anchor="middle" fill="#22262b">遺産分割は、まだ決まっていない</text><rect x="6" y="292" width="308" height="48" rx="8" fill="#f6f4ef"/><text x="16.0" y="311.1" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="311.6" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">次男は、遺産分割の前に、</text><text x="179.0" y="329.6" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">相続分の金銭を求められない</text></svg><p class="koe">田中さんの妻は、すでに亡くなっています。子は、長男と次男の二人で、法定相続分は 2 分の 1 ずつです。田中さんが亡くなった時、家に現金が 300 万円ありました。この現金は、長男が保管しています。</p><p class="koe">遺産分割は、まだ決まっていません。次男は、長男に「自分の相続分の 150 万円を渡してほしい」と求めることができるでしょうか。</p><p class="ketsu">できません。相続財産の金銭は、遺産分割まで、相続人の共有のまま残ります。次男は、遺産分割の前に、保管している長男に、自分の相続分に当たる金銭を渡すよう求めることはできません。</p><p class="koe">相続人が数人あるときは、相続財産は共有になるのでした（この章の最初のまとめ）。民法でいう物は、形のある物でした（物の章）。現金も、形のある物です。金銭は、債権ではなく物なので、可分債権のように当然に分かれることはありません。</p><div class="rule" id="minpo-sozoku-kinsen-kyoyu">相続財産の金銭は共有のまま遺産分割の対象に残り、分割前に支払を求められない。<details class="meta"><summary><a href="https://cholabo.jp/jobun/minpo898.html" target="_blank" rel="noopener" title="民法898条1項">民法898条1項</a>・<span title="最判平4.4.10">最判平4.4.10</span>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H28-3-ウ&mode=year" target="_blank" rel="noopener">H28-3-ウ</a>　相続人は、遺産の分割までの間は、相続開始の時に存した金銭を相続財産として保管している他の相続人に対して、自己の相続分に相当する金銭の支払を求めることはできない。 <span class="ans o">◯</span></li></ul></details></div><div class="q"><b>確かめ</b><div>相続人は、遺産の分割までの間でも、相続開始の時に存した金銭を相続財産として保管している他の相続人に対して、自己の相続分に相当する金銭の支払を求めることができる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。相続財産の金銭は、遺産分割まで共有のまま残ります。分割の前に、自分の相続分に当たる金銭の支払を求めることはできません。</div></div><div class="bamen tangen" id="b52"><span>まとめ</span>特別受益と寄与分</div><p class="koe">田中さんが亡くなり、長男と次男が相続人になりました。残った財産は 2,000 万円です。長男は、生前の田中さんから、家を建てるもとでとして 1,000 万円の贈与を受けていました。このように、共同相続人の中に、被相続人から遺贈（遺言で財産を与えること）を受けたり、婚姻・養子縁組のため、または生計の資本として贈与を受けたりした人がいることがあります。生計の資本は、暮らしを立てるもとでのことです。この遺贈や贈与を特別受益と呼びます。</p><p class="koe">このときは、贈与の 1,000 万円を加えた 3,000 万円を相続財産とみなし、相続分は 1,500 万円ずつです。長男は、贈与の分を引いた 500 万円を、次男は 1,500 万円を受けます。</p><p class="koe">反対に、被相続人の事業を手伝ったり、病気の世話（療養看護）をしたりして、被相続人の財産の維持や増加に特別の寄与をした相続人には、その人の相続分に一定の額を加えます。この額を寄与分と呼びます。相続の開始から 10 年を過ぎてからする遺産分割では、原則として、どちらも考えに入れません。</p><table class="c3"><tr><th></th><th>どんな共同相続人か</th><th>その人の相続分</th></tr><tr><th>特別受益</th><td>遺贈や、婚姻・養子縁組・生計の資本としての贈与を受けた人</td><td>贈与の価額を加えて算定した相続分から、遺贈・贈与の価額を引いた残り</td></tr><tr><th>寄与分</th><td>被相続人の財産の維持・増加に特別の寄与をした人</td><td>寄与分を引いて算定した相続分に、寄与分を加えた額</td></tr></table><details class="tatamu ko"><summary><span class="nishu">2 周目</span><b>この単元の条文</b><em>5 つ</em></summary><div class="tatamu-in"><div class="hoka fuda"><div class="hoka-t">特別受益と寄与分（4）</div><ul><li id="minpo-sozoku-tokubetsu-jueki">共同相続人中に遺贈を受け、又は婚姻・養子縁組・生計の資本として贈与を受けた者があるときは、相続開始時の財産の価額にその贈与の価額を加えたものを相続財産とみなし、法定相続分などで算定した相続分からその遺贈・贈与の価額を控除した残額をその者の相続分とする。 <span class="src"><span title="民法903条1項">民法903条1項</span></span></li><li id="mt-sozoku-kiyobun-santei">共同相続人中に、被相続人の事業に関する労務の提供又は財産上の給付、被相続人の療養看護その他の方法により被相続人の財産の維持又は増加について特別の寄与をした者があるときは、相続開始の時の財産の価額から共同相続人の協議で定めたその者の寄与分を控除したものを相続財産とみなし、算定した相続分に寄与分を加えた額をその者の相続分とする。 <span class="src"><span title="民法904条の2第1項">民法904条の2第1項</span></span></li><li id="mt-sozoku-kiyobun-kyogi-kasai">寄与分を定める共同相続人の協議が調わないとき、又は協議をすることができないときは、遺産の分割を家庭裁判所に請求した場合又は相続の開始後に認知された者が価額の支払を請求する場合に限り、寄与をした者の請求により、家庭裁判所が寄与分を定める。 <span class="src"><span title="民法904条の2第2項">民法904条の2第2項</span>・<span title="民法904条の2第4項">民法904条の2第4項</span></span></li><li id="mp-sozoku-10nen-keika-bunkatsu">相続開始の時から十年を経過した後にする遺産の分割には、特別受益と寄与分の定めは適用されない（十年を経過する前に相続人が家庭裁判所に分割を請求したときなどを除く）。 <span class="src"><span title="民法904条の3">民法904条の3</span></span></li></ul></div><div class="hoka fuda"><div class="hoka-t">共有持分との関係（1）</div><ul><li id="mt-sozoku-kyoyu-mochibun-sozokubun">相続財産について共有に関する規定を適用するときは、法定相続分・代襲相続人の相続分・遺言で指定された相続分により算定した相続分を各相続人の共有持分とし、特別受益や寄与分による修正は加えない。 <span class="src"><a href="https://cholabo.jp/jobun/minpo898.html" target="_blank" rel="noopener" title="民法898条2項">民法898条2項</a></span></li></ul></div></div></details></section>
+<section class="sheet matome"><h2 data-t="まとめ"><span class="num">✓</span>この章のまとめ</h2><div class="shiten"><h3>この章を通して</h3><ol><li><b>相続人が数人いれば、相続財産は共有になる。</b>各相続人は、自分の相続分に応じて、被相続人の権利と義務を引き継ぎます。</li><li><b>法定相続分は、だれと一緒に相続するかで決まる。</b>配偶者と子なら 2 分の 1 ずつ、配偶者と直系尊属なら 3 分の 2 と 3 分の 1、配偶者と兄弟姉妹なら 4 分の 3 と 4 分の 1 です。同じ順位の人が数人いれば、相続分は等しくなります（父母の一方だけを同じくする兄弟姉妹は、父母の双方を同じくする兄弟姉妹の 2 分の 1）。</li><li><b>遺言で、相続分を決められる。</b>一部の相続人の相続分だけを決めてもよく、ほかの相続人は法定相続分の決まりによります。</li><li><b>分けられる債権は相続の時に分かれるが、預貯金債権と金銭は当然には分かれない。</b>お金の貸付けのような可分債権は、相続の開始の時に、当然に相続分に応じて分かれます。預貯金債権と、相続財産の金銭は、当然には分かれず、遺産分割の対象になります（預貯金は、一定の額までなら、分割の前でも一人で払戻しを受けられます）。</li></ol></div><table class="c2"><tr><th>場面</th><th>結論</th></tr><tr><th>配偶者と兄弟姉妹</th><td>配偶者が 4 分の 3、兄弟姉妹が 4 分の 1。兄弟姉妹が一人なら、4 分の 1 をそのまま受ける</td></tr><tr><th>一部の相続人の相続分の指定</th><td>遺言で一部の相続人の相続分だけを定めてよい。ほかの相続人は法定相続分の決まりによる</td></tr><tr><th>可分債権</th><td>相続の開始の時に当然に分かれ、各相続人が相続分に応じて承継する（預貯金債権は当然には分かれない）</td></tr><tr><th>相続財産の金銭</th><td>遺産分割まで共有のまま。分割の前に、保管する相続人に相続分の支払を求められない</td></tr></table><details class="tatamu"><summary><span class="nishu">2 周目</span><b>出ていない決まり</b><em>決まり 3</em></summary><div class="tatamu-in"><div class="hoka fuda"><p>次の決まりは、これまでの過去問には出ていません。</p><ul><li id="mt-sozoku-yochokin-tandoku-koshi">各共同相続人は、遺産に属する預貯金債権のうち、相続開始の時の債権額の3分の1に自己の法定相続分（代襲相続人の相続分を含む。）を乗じた額（債務者ごとに法務省令で定める額が上限）については遺産分割前でも単独で権利を行使でき、行使した分は遺産の一部の分割によって取得したものとみなされる。 <span class="src"><a href="https://cholabo.jp/jobun/minpo909_2.html" target="_blank" rel="noopener" title="民法909条の2">民法909条の2</a></span></li><li id="mt-sozoku-rentai-saimu-bunkatsu">連帯債務者の一人が死亡して相続人が数人あるときは、各相続人は被相続人の債務を相続分に応じて分割して承継し、その承継した範囲で本来の債務者とともに連帯債務者となる。 <span class="src"><span title="民法899条">民法899条</span>・<span title="最判昭34.6.19">最判昭34.6.19</span></span></li><li id="mp-sozoku-shitei-saikensha">遺言で相続分の指定がされた場合でも、相続債権者は各共同相続人に対し法定相続分に応じて権利を行使することができるが、債権者が指定相続分に応じた債務の承継を承認したときはこの限りでない。 <span class="src"><span title="民法902条の2">民法902条の2</span></span></li></ul></div></div></details></section>
+<section class="sheet kakomon" id="kakomon"><h2 data-t="過去問"><span class="num">問</span>この章の過去問を解く</h2><p class="koe">この章の決まりから出た過去問は 4 肢です（H27〜R3）。◯か✕かを選ぶと、答えと、元になる決まりが出ます。</p><div class="q"><b>R3-3-ア</b><div><span class="ctx">教授：まず、法定相続分の算定について考えてみましょう。被相続人Xの相続人が配偶者Aと兄Bのみであるときは、Bの法定相続分はどうなりますか。</span> Bの法定相続分は4分の1となります。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">相続人が配偶者と兄弟姉妹であるときは、配偶者の相続分は4分の3、兄弟姉妹の相続分は4分の1である。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=R3-3-ア&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H27-3-イ</b><div>被相続人は、遺言で、共同相続人中の一人又は数人の相続分のみを定めることはできない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">遺言で一部の相続人の相続分だけを定めてもよく、他の者は法定相続分による。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H27-3-イ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H28-3-イ</b><div>相続財産中に可分債権があるときは、その債権は相続開始の時に法律上当然分割され、各共同相続人がその相続分に応じて権利を承継する。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">相続財産中の可分債権は、相続開始の時に法律上当然に分割され、各共同相続人がその相続分に応じて権利を承継する（預貯金債権は当然には分割されない）。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H28-3-イ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H28-3-ウ</b><div>相続人は、遺産の分割までの間は、相続開始の時に存した金銭を相続財産として保管している他の相続人に対して、自己の相続分に相当する金銭の支払を求めることはできない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">相続財産の金銭は共有のまま遺産分割の対象に残り、分割前に支払を求められない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H28-3-ウ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div></section>
+<div class="foot"><a class="prev" href="c59_02.html"><small>前</small>代襲相続</a><a class="next" href="c59_04.html"><small>次の章</small>遺産分割</a></div>
+
+<section class="sheet koe-box" id="koe">
+<style>
+.koe-box{margin-top:28px}
+.koe-box h2{font-family:var(--serif);font-size:18px;margin:0 0 6px}
+.koe-box p{font-size:14px;color:var(--sub);margin:0 0 10px}
+.koe-box textarea{width:100%;min-height:96px;font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);resize:vertical}
+.koe-box button{margin-top:8px;font:inherit;font-weight:700;font-size:14px;padding:8px 18px;border-radius:999px;border:1px solid var(--green);background:var(--green);color:#fff;cursor:pointer}
+.koe-box button:disabled{opacity:.5}
+.koe-box .st{font-size:13px;color:var(--sub);margin-top:6px;min-height:1.4em}
+a[data-mada]{pointer-events:none;opacity:.55}
+a[data-mada] small:after{content:"（準備中）"}
+</style>
+<h2>分かりにくい所・誤りを教えてください</h2>
+<p>作成中の公開版です。分かりにくい所や誤りに気づいたら、場面や節の番号を添えて送ってください（名前は要りません）。</p>
+<form id="koe-form"><textarea id="koe-t" maxlength="500" placeholder="例）節 2 の「〜」が分かりにくい"></textarea><br><button id="koe-b" type="submit">送る</button><div class="st" id="koe-s" aria-live="polite"></div></form>
+<script>
+(function(){
+  var f=document.getElementById('koe-form'),t=document.getElementById('koe-t'),b=document.getElementById('koe-b'),s=document.getElementById('koe-s');
+  f.addEventListener('submit',function(e){e.preventDefault();var v=t.value.trim();if(!v){s.textContent='書いてから送ってください。';return;}
+    b.disabled=true;s.textContent='送信中…';
+    fetch('https://script.google.com/macros/s/AKfycbykTsPoM-VFHtSWZUmS-TTqZyi7gtJd637B94mw5i_rDgeNtd6_XCRLLTQQ7Z6Fj_x9/exec',{method:'POST',mode:'no-cors',body:new URLSearchParams({questionId:'教科書-c59_03',comment:v.slice(0,500)})})
+      .then(function(){t.value='';s.textContent='送りました。ありがとうございます。';if(window.gtag)gtag('event','kyokasho_koe',{chapter:'c59_03'});})
+      .catch(function(){s.textContent='送れませんでした。通信状態を確かめて、もう一度お試しください。';b.disabled=false;});});
+  document.querySelectorAll('.q button').forEach(function(x){x.addEventListener('click',function(){var q=x.closest('.q');if(q.dataset.sent)return;q.dataset.sent='1';
+    if(window.gtag)gtag('event','kyokasho_kakunin',{chapter:'c59_03',seikai:x.hasAttribute('data-ok')?'1':'0'});});});
+})();
+</script>
+</section>
+</main>
+<script>window.YG={"alias": {"意思表示": "ishi-hyoji", "第三者": "daisansha", "取消し": "torikeshi-muko", "債務者": "saimusha", "相続人": "sozoku-sozokunin", "代襲": "daishu-sozoku", "承継": "hokatsu-shokei", "保証": "hosho-saimu", "共有": "kyoyu", "持分": "mochibun", "共有物": "kyoyu", "順位": "jun-i", "債権": "saimusha", "債権者": "saimusha", "法定相続分": "hotei-sozokubun", "共有持分": "mochibun", "遺産の分割": "isan-bunkatsu", "被相続人": "hisouzokunin", "共同相続": "kyoudou-souzoku", "共同相続人": "kyoudou-souzoku", "遺贈": "izo", "遺言": "igon", "遺産分割": "isan-bunkatsu", "可分債権": "kabun-saiken", "代襲相続": "daishu-sozoku", "代襲相続人": "daishu-sozoku", "縁組": "engumi", "直系尊属": "chokkei", "相続債権者": "sozoku-saikensha", "家庭裁判所": "k:家庭裁判所", "可分": "k:可分", "祭祀": "k:祭祀", "価額": "k:価額", "相続の開始": "k:相続の開始", "契約": "k:契約", "目的": "k:目的", "相続分": "hotei-sozokubun", "共有物の分割": "k:共有物の分割", "給付": "k:給付", "連帯債務": "k:連帯債務", "連帯債務者": "k:連帯債務者", "贈与": "k:贈与", "配偶者": "k:配偶者", "直系": "k:直系", "尊属": "k:尊属", "養子縁組": "k:養子縁組", "養子": "k:養子", "婚姻": "k:婚姻", "認知": "k:認知", "相続財産": "k:相続財産", "相続分の指定": "k:相続分の指定", "系譜": "k:系譜", "祭具": "k:祭具", "墳墓": "k:墳墓", "生計の資本": "k:生計の資本"}, "ent": {"saimusha": {"t": "債務者・債権者", "m": "債務者は、相手に対して物を渡す・お金を払うなどの義務（債務）を負う人。その相手で、それを求めることができる人が債権者。", "e": "贈与の約束なら、物をあげる側が債務者、もらう側が債権者。債務者が約束どおりにしないとき、債権者は損害賠償を請求できる。停止条件付法律行為は、条件が単に債務者の意思のみに係るときは無効になる。", "c": "c55_21.html", "ct": "28 章「時効の援用・放棄」"}, "kyoyu": {"t": "共有", "m": "一つの物を複数の人が持分の割合で所有すること。何をどこまで一人でできるかは、保存行為（一人）・管理（持分の価格の過半数）・変更（全員）で分かれる。", "e": "共有者の一人でも、無権原の占有者に明渡しを請求できる（保存行為）。共有物の賃貸借の解除は過半数で決める（管理）。共有者の一人が単独で占有していても、他の共有者は当然には明渡しを請求できない。不動産登記の分筆・合筆は「管理」、合体による登記等は「保存行為」に当たる。", "c": "c56_17.html", "ct": "48 章「共有（持分・使用・管理）」"}, "kabun-saiken": {"t": "可分債権", "m": "金銭の支払を求める債権のように、分けて行使できる債権。債権者が数人いるときは、別段の意思表示がなければ、各債権者が等しい割合で権利を持つ。", "e": "亡くなった人が他人に貸していたお金の返還請求権は、相続開始の時に法律上当然に分割され、各相続人が相続分に応じて承継する（最判昭29.4.8）。相続分が2分の1ずつの相続人2人なら、100万円の貸金を50万円ずつ、それぞれが自分で請求できる。"}, "kyoudou-souzoku": {"t": "共同相続", "m": "相続人が二人以上いて、一緒に相続すること。その相続人を共同相続人という。", "e": "共同相続人の一人が単独名義の登記をして第三者に譲渡しても、他の共同相続人は自分の持分を登記なしで対抗できる。建物の滅失の登記に、他の共同相続人の同意を証する情報を付ける規定はない。", "c": "c55_18.html", "ct": "23 章「無権代理と相続」"}, "sozoku-saikensha": {"t": "相続債権者", "m": "相続財産に属する債務の債権者。亡くなった人にお金を貸していた人など、亡くなった人に対して債権を持っていた人のこと。", "e": "相続人が限定承認をしたときは、限定承認をした後5日以内に、相続債権者と受遺者に対して、期間内に請求を申し出るよう公告する。期間が過ぎたら、申し出た相続債権者と知れている相続債権者に債権額の割合で弁済する。受遺者への弁済は、相続債権者に弁済した後でなければできない。"}, "jun-i": {"t": "順位", "m": "同じ不動産についての権利どうしの順番。例えば数個の質権の順位は、登記の前後で決まる。相続では、相続人になる順番の意味でも使う。", "e": "後順位抵当権者は、時効を援用できる者に含まれない。"}, "ishi-hyoji": {"t": "意思表示", "m": "ある法律上の効果を望む意思を外に表すこと。契約の申込みと承諾、取消し、追認、遺言などはすべて意思表示。", "e": "AがBに「この土地を売る」と言うのが意思表示。詐欺・強迫によってされた意思表示は取り消せる（民法96条1項）。相手方が正当な理由なく到達を妨げたときは、通常到達すべきだった時に到達したものとみなす（民法97条2項）。", "c": "c55_02.html", "ct": "2 章「権利能力・意思能力」"}, "mochibun": {"t": "持分", "m": "共有者それぞれが共有物について持つ割合。持分は自由に処分でき、持分だけに抵当権を設定することもできる。「持分の価格の過半数」は、頭数ではなく持分の割合で数える。", "e": "持分3分の1ずつのA・B・Cなら、AとBで過半数になる。共有地の分筆は持分の価格の過半数の共有者から申請でき、持分2分の1のAは他方の承諾書を付けても単独では申請できない。持分の譲受人は、登記がなければ他の共有者にも持分の取得を対抗できない。", "c": "c56_17.html", "ct": "48 章「共有（持分・使用・管理）」"}, "daishu-sozoku": {"t": "代襲相続", "m": "相続人になるはずだった子や兄弟姉妹が、相続開始前に死亡・欠格・廃除で相続権を失ったとき、その子（孫・甥姪）が代わりに相続すること。相続放棄では代襲しない。", "e": "AよりBが先に死んでいれば、Bの子CがBの代わりにAを相続する（民法887条2項）。Bが相続放棄をしたときはCは代襲しない。兄弟姉妹の代襲は甥・姪までの一代限り（民法889条2項）。直系尊属には代襲の仕組みがない。", "c": "c55_02.html", "ct": "2 章「権利能力・意思能力」"}, "hisouzokunin": {"t": "被相続人", "m": "相続で、財産を受け継がれる側の人。被相続人の子や配偶者などが相続人になる。", "e": "被相続人は、遺言で遺産の分割の方法を定めたり、相続開始から5年を超えない期間で分割を禁じたりできる。被相続人の占有で取得時効が完成していても、共同相続人の1人が援用できるのは自分の相続分の限度まで。", "c": "c55_02.html", "ct": "2 章「権利能力・意思能力」"}, "chokkei": {"t": "直系尊属・直系卑属", "m": "直系は、親子の関係でたどれる親族。自分より上の世代（父母・祖父母）が直系尊属、下の世代（子・孫）が直系卑属。", "e": "相続では、子やその代襲者がいないときに直系尊属が相続人になり、親等の近い者が先になる。父母がいないときの祖父母は、父母を代襲するのではなく、自分が直系尊属として相続人になる。子を代襲できるのは被相続人の直系卑属である者に限られる。", "c": "c59_02.html", "ct": "71 章「代襲相続」"}, "hosho-saimu": {"t": "保証債務", "m": "主たる債務者がその債務を履行しないときに、保証人が代わって履行する責任を負う債務。保証契約は書面（内容を記録した電磁的記録を含む）でしなければ効力を生じない。", "e": "調査士試験では時効と多数当事者の場面で出る。連帯保証人が自分の保証債務を承認しても、主たる債務の時効の完成は妨げられない（連帯保証人について生じた事由は、更改・相殺・混同など準用される規定の場合を除いて主たる債務者に効力を及ぼさない）。そして主たる債務の消滅時効が完成すれば、保証人は正当な利益を有する者としてこれを援用し、請求を拒める、という肢。", "c": "c57_03.html", "ct": "60 章「連帯債務と保証」"}, "hotei-sozokubun": {"t": "法定相続分", "m": "遺言で相続分の指定が無いときに、民法が定める相続分。配偶者と子なら2分の1ずつ、配偶者と直系尊属なら3分の2と3分の1、配偶者と兄弟姉妹なら4分の3と4分の1。", "e": "相続人が妻と兄のとき、妻4分の3・兄4分の1（民法900条3号）。遺言で一部の相続人の相続分だけ定めてもよく、残りは法定相続分による（民法902条）。法定相続分を超える部分は登記がなければ第三者に対抗できない（民法899条の2）。", "c": "c56_19.html", "ct": "50 章「共有物の分割と、所有者の分からない土地」"}, "isan-bunkatsu": {"t": "遺産分割", "m": "共同相続で共有になった遺産を、相続人の間で誰が何を取るか決めて分けること。協議・調停・審判による。分割の効果は相続開始の時にさかのぼる。", "e": "一筆の土地を分筆して各相続人が一筆ずつ取る遺産分割調停が成立したときは、協力しない相続人に代位して分筆の登記を申請できる。協議の後に全員が合意すれば解除してやり直せるが、協議で負担した債務の不履行を理由に一人が解除することはできない（最判平元.2.9）。被相続人は遺言で5年以内の分割禁止ができる。", "c": "c56_05.html", "ct": "37 章「取消し・解除・相続と登記」"}, "torikeshi-muko": {"t": "取消しと無効", "m": "無効は、初めから効力が無いこと（だれでも主張できる）。取消しは、いったん有効だったものを取消権者が取り消すことで初めから無効になること（取り消すまでは有効）。", "e": "通謀虚偽表示は無効（民法94条1項）、詐欺・強迫や制限行為能力者の行為は取り消せる（民法96条1項・5条2項）。取消権は追認できる時から5年、行為の時から20年で消える（民法126条）。", "c": "c55_03.html", "ct": "3 章「未成年者」"}, "hokatsu-shokei": {"t": "包括承継", "m": "相続や合併のように、権利義務を丸ごと引き継ぐこと。引き継ぐ人が包括承継人（一般承継人）。売買のように個別の権利だけを引き継ぐ特定承継と区別する。", "e": "相続人は被相続人の地位をそのまま引き継ぐので、被相続人から土地を買った人に対して相続人は「第三者」ではなく、買主は登記なしで対抗できる。仮装名義人の相続人も第三者に当たらない。不動産登記では、相続人は被相続人名義のまま表示に関する登記を申請できる（法30条）。"}, "engumi": {"t": "縁組", "m": "養子縁組のこと。縁組の日から、養子と、養親やその血族との間に、血族と同じ親族関係が生じる。", "e": "養子は、縁組の日から養親の親とも血族と同じ関係になるので、養親が先に死亡していれば、養親の親の代襲相続人になる。", "c": "c58_01.html", "ct": "67 章「親族と婚姻」"}, "daisansha": {"t": "第三者", "m": "当事者以外の人。ただし条文ごとに範囲が違う。民法177条の「第三者」は、登記が無いことを主張する正当な利益のある人に限られ、無権原の占有者や前の所有者は含まない。", "e": "AからBへの売買の後にAから同じ土地を買ったCは177条の第三者（Bは登記がないと負ける）。土地を不法に占有しているDは第三者でない（Bは登記がなくても明渡しを請求できる）。", "c": "c55_06.html", "ct": "6 章「制限行為能力者の相手方の保護」"}, "igon": {"t": "遺言", "m": "死後の財産の行き先などを、法律の方式に従って生前に定めておく一方的な意思表示。自筆証書（全文・日付・氏名を自書し押印）、公正証書などの方式がある。15歳になれば一人でできる。", "e": "「年月吉日」の日付は無効（最判昭54.5.31）。押印は指印でもよい。二人以上が同じ証書でした遺言は無効（民法975条）。後の遺言が前の遺言と抵触すれば、その部分は撤回したものとみなす（民法1023条）。「相続させる」遺言は遺産分割方法の指定で、死亡時に当然に承継される。"}, "sozoku-sozokunin": {"t": "相続・相続人", "m": "相続は、亡くなった人（被相続人）の地位を相続人が受け継ぐこと。「相続人その他の一般承継人」のように、一般承継の一つに当たる。", "e": "表題部所有者や所有権の登記名義人が亡くなると、相続人は相続の登記をせずに、その人が申請できた表示の登記を申請できる。表題部所有者や所有権の登記名義人の相続人も、地図の区画や地番の誤りの訂正を申し出られる。", "c": "c55_00.html", "ct": "0 章「民法の全体像」"}, "izo": {"t": "遺贈", "m": "遺言で財産を無償で与えること。もらう人が受遺者。相続人でない人にもできる。遺贈による不動産の取得は、登記がなければ第三者に対抗できない。", "e": "Aが遺言で友人Bに土地を遺贈したとき、Bは登記をしないと相続人の債権者などの第三者に対抗できない（最判昭39.3.6）。負担付遺贈の受遺者は目的物の価額を超えない限度で負担を履行する（民法1002条）。"}, "k:家庭裁判所": {"t": "家庭裁判所", "m": "家庭や親族の争い・相続などの事件を扱う裁判所。", "c": "c59_01.html", "ct": "70 章「相続人」"}, "k:可分": {"t": "可分", "m": "分けられること。お金の支払のように、分けても性質が変わらないこと。", "c": "c57_02.html", "ct": "59 章「債権者代位権と詐害行為取消権」"}, "k:祭祀": {"t": "祭祀", "m": "祖先をまつること。"}, "k:価額": {"t": "価額", "m": "物や財産を、お金に見積もった額。"}, "k:相続の開始": {"t": "相続の開始", "m": "相続は、人が亡くなった時に始まります。これを相続の開始と呼びます（くわしくは、相続人の章で見ます）。", "c": "c56_11.html", "ct": "42 章「占有の承継と、占有者の権利・義務」"}, "k:契約": {"t": "契約", "m": "契約は、申込みと承諾という、向かい合う二つの意思表示が合うことで成り立つ法律行為です。", "c": "c55_11.html", "ct": "11 章「法律行為」"}, "k:目的": {"t": "目的", "m": "法律で「目的」と言うときは、「ねらい」の意味ではなく、契約や権利の対象を指すことがあります。対象になっている物を、目的物と呼びます。この売買の目的物は、畑です。", "c": "c55_11.html", "ct": "11 章「法律行為」"}, "k:共有物の分割": {"t": "共有物の分割", "m": "共有をやめて、共有物を各共有者に分けること。", "c": "c56_19.html", "ct": "50 章「共有物の分割と、所有者の分からない土地」"}, "k:給付": {"t": "給付", "m": "車を渡すことのように、債務者がすべき行為を給付、給付をして債務の中身を実現することを履行と呼びます。", "c": "c57_01.html", "ct": "58 章「債権とは・債務不履行」"}, "k:連帯債務": {"t": "連帯債務", "m": "分けられる債務でも、何人かが、それぞれ全部を払う形で負うことがあります。これを連帯債務と呼びます。", "c": "c57_03.html", "ct": "60 章「連帯債務と保証」"}, "k:連帯債務者": {"t": "連帯債務者", "m": "分けられる債務を、何人かが、法令の規定や意思表示によって連帯して負うことを連帯債務と呼び、その一人一人を連帯債務者と呼びます。", "c": "c57_03.html", "ct": "60 章「連帯債務と保証」"}, "k:贈与": {"t": "贈与", "m": "一方が、ある財産をただで（無償で）相手方に与える意思を表示し、相手方が受諾をすることで成り立つ契約を贈与と呼びます。", "c": "c57_06.html", "ct": "63 章「贈与・売買・買戻し」"}, "k:配偶者": {"t": "配偶者", "m": "夫婦の一方から見た他方。", "c": "c58_01.html", "ct": "67 章「親族と婚姻」"}, "k:直系": {"t": "直系", "m": "親子や祖父母と孫のように、世代が上下にまっすぐつながる関係を直系、兄弟姉妹のように同じ祖先から分かれた関係を傍系と呼びます。", "c": "c58_01.html", "ct": "67 章「親族と婚姻」"}, "k:尊属": {"t": "尊属", "m": "父母や祖父母のように、自分より前の世代の血族を尊属、子や孫のように、後の世代の血族を卑属と呼びます。", "c": "c58_01.html", "ct": "67 章「親族と婚姻」"}, "k:養子縁組": {"t": "養子縁組", "m": "親子でない人との間に、法律の上の親子の関係をつくることを養子縁組、縮めて縁組と呼びます。", "c": "c58_01.html", "ct": "67 章「親族と婚姻」"}, "k:養子": {"t": "養子", "m": "親子でない人との間に、法律の上の親子の関係をつくることを養子縁組、縮めて縁組と呼びます。子となる人が養子、親となる人が養親です。", "c": "c58_01.html", "ct": "67 章「親族と婚姻」"}, "k:婚姻": {"t": "婚姻", "m": "法律の上で夫婦になることを婚姻と呼びます。", "c": "c58_01.html", "ct": "67 章「親族と婚姻」"}, "k:認知": {"t": "認知", "m": "父又は母が、嫡出でない子（婚姻していない男女の間に生まれた子）を自分の子と認めることを認知と呼びます。", "c": "c58_02.html", "ct": "68 章「親子（実子と養子）」"}, "k:相続財産": {"t": "相続財産", "m": "相続で引き継がれる財産を、相続財産と呼びます。", "c": "c59_01.html", "ct": "70 章「相続人」"}, "k:相続分の指定": {"t": "相続分の指定", "m": "決めることを、第三者に任せる（委託する）こともできます。これを、相続分の指定と呼びます。"}, "k:系譜": {"t": "系譜", "m": "家系図など、先祖からのつながりを記したもの。"}, "k:祭具": {"t": "祭具", "m": "仏壇や位牌など、祖先をまつるための道具。"}, "k:墳墓": {"t": "墳墓", "m": "お墓。"}, "k:生計の資本": {"t": "生計の資本", "m": "暮らしを立てるためのもとでとなる財産。"}}, "skip": ["不動産", "一不動産一登記記録", "非課税"]}</script>
+<script>document.querySelectorAll('.q button').forEach(b=>b.addEventListener('click',()=>{const q=b.closest('.q');q.classList.add('done');q.querySelectorAll('button').forEach(x=>x.classList.toggle('ok',x.hasAttribute('data-ok')));if(!b.hasAttribute('data-ok'))b.classList.add('ng');}));
+const bar=document.querySelector('.bar .prog i'),now=document.querySelector('.bar .now'),hs=[...document.querySelectorAll('.sheet h2')];
+function upd(){const d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?100*d.scrollTop/m:0)+'%';let c='';for(const x of hs){if(x.getBoundingClientRect().top<120)c=x.dataset.t||'';}now.textContent=c;}
+addEventListener('scroll',upd,{passive:true});upd();
+// 用語の小窓。本文に出てくる用語集の語（やさしい版と同じ用語集）に点線を引き、押すと意味を下に出す。
+// 同じ語は、場面ごと（場面の無い章は節ごと）に最初の 1 回。見出し・リンク・ボタン・過去問の一覧・図・表の見出しの中は対象にしない。
+// 太字（その場で教えている語）には点線を引かず、その場面ではもう引かない。教科書の章で教えた語は、小窓に「教えた章」へのリンクが出る。
+(function () {
+  if (!window.YG) return;
+  const A = YG.alias, E = YG.ent;
+  const SK = new Set(YG.skip || []);   // 中に用語を含むが別の語（不動産の中の「動産」など）。先に食わせて、小窓にしない
+  const ks = Object.keys(A).concat([...SK]).sort((a, b) => b.length - a.length);
+  if (!ks.length) return;
+  const re = new RegExp(ks.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g');
+  const NG = 'a,button,summary,.meta,.labs,svg,h1,h2,h3,th,.bamen,.yg,.saki,nav,.stat,.kick,script,style';
+  document.querySelectorAll('.hero,.sheet').forEach(sec => {
+    let seen = new Set();
+    const w = document.createTreeWalker(sec, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+      acceptNode: n => n.nodeType === 1
+        ? (n.classList.contains('bamen') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP)   // 場面の区切りだけ拾う
+        : ((n.parentElement && n.parentElement.closest(NG)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT)
+    });
+    const ns = []; while (w.nextNode()) ns.push(w.currentNode);
+    ns.forEach(n => {
+      if (n.nodeType === 1) { seen = new Set(); return; }   // 場面が変わったら、もう一度引く
+      const s = n.nodeValue; let last = 0, f = null, m; re.lastIndex = 0;
+      const futo = n.parentElement.tagName === 'B';
+      while ((m = re.exec(s))) {
+        if (SK.has(m[0])) continue;
+        const id = A[m[0]]; if (seen.has(id)) continue; seen.add(id);
+        if (futo) continue;
+        f = f || document.createDocumentFragment();
+        f.append(s.slice(last, m.index));
+        const b = document.createElement('span'); b.className = 'yg'; b.tabIndex = 0; b.setAttribute('role', 'button'); b.dataset.y = id; b.textContent = m[0];
+        f.append(b); last = m.index + m[0].length;
+      }
+      if (f) { f.append(s.slice(last)); n.replaceWith(f); }
+    });
+  });
+  const p = document.createElement('div'); p.id = 'ygp'; p.hidden = true; p.setAttribute('role', 'dialog'); document.body.append(p);
+  function show(el) {
+    const e = E[el.dataset.y]; if (!e) return;
+    p.textContent = '';
+    const t = document.createElement('b'); t.textContent = e.t;
+    const m = document.createElement('p'); m.textContent = e.m; p.append(t, m);
+    if (e.e) { const x = document.createElement('p'); x.className = 'e'; x.textContent = e.e; p.append(x); }
+    if (e.c) { const a = document.createElement('a'); a.className = 'c'; a.href = e.c; a.textContent = e.ct + ' で学んだ語 ›'; p.append(a); }
+    const c = document.createElement('button'); c.type = 'button'; c.textContent = '閉じる'; c.addEventListener('click', () => { p.hidden = true; }); p.append(c);
+    p.hidden = false;
+  }
+  document.addEventListener('click', ev => {
+    const y = ev.target.closest('.yg'); if (y) { show(y); return; }
+    if (!ev.target.closest('#ygp')) p.hidden = true;
+  });
+  document.addEventListener('keydown', ev => {
+    if (ev.key === 'Escape') p.hidden = true;
+    if (ev.key === 'Enter' && document.activeElement && document.activeElement.classList.contains('yg')) show(document.activeElement);
+  });
+})();
+</script>
+</html>

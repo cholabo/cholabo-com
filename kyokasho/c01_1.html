@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3 章 登記のしくみ｜不動産登記法の教科書｜ちょらぼ</title>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C34PHRSJN4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-C34PHRSJN4");
+  </script>
+<meta name="description" content="土地家屋調査士試験の無料教科書（不動産登記法・総則）。3 章「登記のしくみ」。登記の対象と仕組み／申請の義務と罰則">
+<meta name="robots" content="index,follow">
+<meta name="bingbot" content="noindex">
+<link rel="canonical" href="https://cholabo.com/kyokasho/c01_1.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ちょらぼ">
+<meta property="og:title" content="3 章 登記のしくみ｜ちょらぼ教科書">
+<meta property="og:description" content="土地家屋調査士試験の無料教科書（不動産登記法・総則）。3 章「登記のしくみ」。登記の対象と仕組み／申請の義務と罰則">
+<meta property="og:url" content="https://cholabo.com/kyokasho/c01_1.html">
+<meta property="og:image" content="https://cholabo.com/ogimage.png"><meta property="og:locale" content="ja_JP">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>/* 教科書の段の見た目（build/kyokasho_kyo.py が各章に埋め込む）。2026-11-20
+   方針: 色は 3 つまで（緑＝決まり、金＝見方、藍＝基本の考え）。枠線と色面を減らし、余白と文字の大きさで区別する。 */
+:root{
+  --paper:#f6f4ef; --sheet:#fff; --ink:#22262b; --sub:#6b7078; --faint:#9a9ea5; --line:#e7e3da;
+  --green:#1d6b57; --green-w:#eef5f1; --gold:#9a6d12; --gold-w:#fbf5e4; --indigo:#434c9c; --indigo-w:#f1f2fa;
+  --maru:#c0392b; --batsu:#2b4bb0;
+  --serif:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+  --sans:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic UI","Noto Sans JP",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.95;-webkit-font-smoothing:antialiased;font-feature-settings:"palt"}
+a{color:var(--green)}
+main{max-width:700px;margin:0 auto;padding:0 16px 80px}
+
+/* 上の帯: いまの章と、どこまで読んだか */
+.bar{position:sticky;top:0;z-index:10;background:rgba(246,244,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:700px;margin:0 auto;padding:10px 16px 9px;display:flex;align-items:baseline;gap:10px;font-size:13px;color:var(--sub)}
+.bar b{font-family:var(--serif);font-size:15px;color:var(--ink);letter-spacing:.04em}
+.bar .now{margin-left:auto;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:55%}
+.bar .prog{height:2px;background:transparent}.bar .prog i{display:block;height:2px;width:0;background:var(--green);transition:width .1s linear}
+
+/* 章の頭 */
+.hero{padding:44px 4px 20px}
+.hero .kick{font-size:12.5px;letter-spacing:.18em;color:var(--green);font-weight:700}
+.hero h1{font-family:var(--serif);font-size:38px;font-weight:700;letter-spacing:.08em;line-height:1.3;margin:6px 0 10px}
+.hero .sub{color:var(--sub);font-size:15px;line-height:1.8;margin:0 0 16px}
+.hero .stat{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--sub);padding-top:14px;border-top:1px solid var(--line)}
+.hero .stat b{font-family:var(--serif);font-size:20px;color:var(--ink);margin-right:3px;font-weight:700}
+.hero .iri{display:block;margin-top:14px;font-size:13px;line-height:1.6;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:8px 14px;background:var(--sheet)}
+.hero .iri:before{content:"先に読む";display:block;font-size:11px;letter-spacing:.12em;color:var(--faint)}
+.hero .iri:after{content:" ›";color:var(--green)}
+
+.sheet{background:var(--sheet);border-radius:18px;padding:26px 24px 24px;margin:18px 0;box-shadow:0 1px 2px rgba(40,35,20,.04),0 8px 24px -12px rgba(40,35,20,.10)}
+.sheet.fig0{padding:18px 24px 14px}
+.figcap{font-size:12.5px;color:var(--sub);text-align:center;line-height:1.7;margin:6px 0 0}
+.fig{display:block;margin:16px auto;max-width:100%;height:auto}
+
+.toc{padding:18px 24px}
+.toc .t{font-size:12px;letter-spacing:.14em;color:var(--faint)}
+.toc ol{list-style:none;margin:6px 0 0;padding:0;counter-reset:t}
+.toc li{counter-increment:t;border-top:1px solid var(--line)}.toc li:first-child{border-top:0}
+.toc a{display:flex;gap:12px;align-items:baseline;padding:9px 0;color:var(--ink);text-decoration:none;font-size:15px}
+.toc a:before{content:counter(t);font-family:var(--serif);font-size:15px;color:var(--green);width:1.2em;text-align:center}
+.toc a .n{margin-left:auto;font-size:12px;color:var(--faint)}
+
+/* 節 */
+.sheet h2{font-family:var(--serif);font-size:23px;font-weight:700;letter-spacing:.05em;line-height:1.5;margin:0 0 14px;display:flex;gap:12px;align-items:center}
+.sheet h2 .num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font-family:var(--sans);font-size:14px;font-weight:700;display:grid;place-items:center;letter-spacing:0}
+.sheet.yomi h2 .num{background:var(--faint)}
+.sheet.yomi h2:after{content:"読みもの";font-family:var(--sans);font-size:11px;font-weight:400;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:0 9px;letter-spacing:.08em}
+.sheet h3{font-size:15px;margin:22px 0 4px;color:var(--sub)}
+p{margin:14px 0}
+.koe,.hook{margin:18px 0 10px}
+
+/* 決まりの文 */
+.rule{position:relative;margin:16px 0 8px;padding:14px 16px 9px 20px;background:var(--green-w);border-radius:12px;font-weight:600;font-size:16.5px;line-height:1.85}
+.rule:before{content:"";position:absolute;left:8px;top:16px;bottom:14px;width:3px;border-radius:2px;background:var(--green)}
+.rule .meta{display:block;margin-top:5px;font-size:11.5px;font-weight:400;color:var(--faint);line-height:1.6}
+.rule .meta a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+.rule .meta summary{cursor:pointer;list-style:none}.rule .meta summary::-webkit-details-marker{display:none}
+.rule .meta .kq{color:var(--green);font-weight:600;white-space:nowrap;margin-left:2px}
+.rule .meta .kq:after{content:" ▾"}.rule .meta[open] .kq:after{content:" ▴"}
+.rule .meta ul{list-style:none;margin:8px 0 6px;padding:10px 12px;background:#fff;border-radius:10px;font-size:13px;color:#4a4f57;line-height:1.75}
+.rule .meta li{margin:0 0 10px}.rule .meta li:last-child{margin:0}
+.rule .meta .lab{font-weight:700;color:var(--green);text-decoration:none}
+.rule .meta .ans{font-weight:700;margin-left:4px}.rule .meta .o{color:var(--maru)}.rule .meta .x{color:var(--batsu)}
+.ctx{color:var(--faint)}
+
+/* 理由 */
+.why2{margin:6px 0 12px 20px;font-size:14.5px;color:#4a4f57;line-height:1.85}
+.why2 b,.why2 summary{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--green);margin-right:8px}
+.why2.tatamu{margin-top:0}.why2.tatamu summary{cursor:pointer;list-style:none;display:inline-block;color:var(--faint);font-weight:400;letter-spacing:.06em}
+.why2.tatamu summary::-webkit-details-marker{display:none}
+.why2.tatamu summary:after{content:" ▾"}.why2.tatamu[open] summary:after{content:" ▴"}
+.why2.tatamu[open] summary{display:block;color:var(--green);font-weight:700;letter-spacing:.12em}
+
+/* 出題・あとでつながる */
+.deru,.ato{margin:12px 0;padding:10px 0 0;border-top:1px dashed var(--line);font-size:13.5px;color:#4a4f57;line-height:1.8}
+.deru b,.ato b{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;margin-right:8px;color:var(--green)}
+.ato b{color:var(--sub)}
+.deru .labs{display:block;font-size:11.5px;color:var(--faint);margin-top:2px}.deru .labs a{color:var(--faint);text-underline-offset:3px}
+
+/* 見方・基本の考え */
+.back,.kangae{margin:16px 0;padding:12px 16px;border-radius:12px;font-size:14.5px;line-height:1.85}
+.back{background:var(--gold-w)}.back a{color:var(--gold);font-weight:700;text-decoration:none;font-size:14.5px}
+.kangae{background:var(--indigo-w)}.kangae b{color:var(--indigo)}.kangae a{font-size:12px;color:var(--indigo);margin-left:6px;text-decoration:none;white-space:nowrap}
+
+/* 確かめ */
+.q{margin:20px 0 6px;padding:16px 18px 14px;border:1.5px solid var(--line);border-radius:16px;background:#fdfcfa}
+.q>b{display:inline-block;font-size:11px;letter-spacing:.14em;color:#fff;background:var(--ink);border-radius:999px;padding:1px 11px;margin-bottom:6px;font-weight:700}
+.q br:first-of-type{display:none}
+.q .btns{display:flex;gap:10px;margin-top:10px}
+.q button{flex:1;height:46px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-size:20px;font-family:var(--sans);color:var(--ink);cursor:pointer;transition:background .15s,border-color .15s}
+.q button:hover{border-color:#bbb}
+.q.done button.ok{background:#e4f3ea;border-color:#7dbf9c;font-weight:700}
+.q.done button.ng{background:#fbe3e1;border-color:#e3a39c}
+.chu{display:block;color:#9a6d12;font-size:12.5px;line-height:1.7;margin-top:2px}
+.kakomon .q{margin:14px 0 4px}.kakomon .q>b{background:var(--green)}
+.q .kr{display:block;margin:6px 0 4px;padding-left:10px;border-left:3px solid var(--line);color:var(--ink)}.q a.ap{font-size:12.5px;color:var(--green);text-decoration:none;font-weight:700}
+.q .ans{display:none;margin-top:10px;font-size:14px;line-height:1.8;color:#4a4f57}.q.done .ans{display:block}
+
+/* まとめ・表 */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.7;margin:10px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+thead th,tr:first-child th{font-size:12px;color:var(--sub);font-weight:700;letter-spacing:.06em;border-bottom:1.5px solid var(--ink)}
+tr:not(:first-child) th:first-child{color:var(--sub);font-weight:600;white-space:nowrap}
+table{table-layout:auto;word-break:break-all;overflow-wrap:anywhere}
+.matome h2 .num{background:var(--ink)}
+.shiten{margin:6px 0 18px;padding:14px 16px 8px;border-radius:12px;background:var(--green-w)}
+.shiten h3{margin:0 0 6px;font-size:12px;color:var(--green);letter-spacing:.08em}
+.shiten ol{margin:0;padding-left:1.3em}.shiten li{margin:0 0 10px;font-size:14.5px;line-height:1.85}
+.shiten li b{display:block}
+/* 過去問に出ていない決まり（11/24 夜）: 最初の畳んだ版の見た目で、畳まない。灰色の小さな札に、決まりの文を箇条で */
+.hoka{margin:22px 0 4px;padding:12px 16px 8px;border-radius:12px;background:var(--paper)}
+.hoka .hoka-t{font-size:14px;font-weight:700;color:var(--sub)}
+.hoka p{font-size:13px;color:var(--sub);line-height:1.8;margin:6px 0 8px}
+.hoka ul{margin:0;padding-left:1.2em}.hoka li{font-size:14px;line-height:1.85;margin:0 0 8px}
+.hoka li .src{font-size:11.5px;color:var(--faint);white-space:nowrap}.hoka li .src a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+
+.foot{display:flex;justify-content:space-between;gap:12px;margin:26px 0 10px;font-size:14px}
+.foot a,.foot span{flex:1;padding:14px 16px;border-radius:14px;background:var(--sheet);text-decoration:none;color:var(--ink);box-shadow:0 1px 2px rgba(40,35,20,.04)}
+.foot small{display:block;font-size:11px;color:var(--faint);letter-spacing:.1em}
+.foot .next{text-align:right}.foot span{color:var(--faint)}
+.note{font-size:12px;color:var(--faint);line-height:1.8;margin:18px 4px}
+small{color:var(--sub)}
+
+@media (max-width:480px){
+  body{font-size:15.5px}.hero{padding-top:30px}.hero h1{font-size:31px}
+  .sheet{padding:22px 18px 20px;border-radius:16px}.sheet h2{font-size:20.5px}
+  .rule{font-size:16px}
+}
+.rule.saikei{background:#f6f5f1}.rule.saikei:before{background:var(--faint)}.rule .meta .sk{color:var(--sub)}
+.kj{display:flex;gap:10px;flex-wrap:wrap}.kj a{font-size:13.5px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 14px;color:var(--green);background:#fff}
+.sheet h3{font-size:13px;letter-spacing:.1em;color:var(--sub);margin:26px 0 2px;padding-top:14px;border-top:1px solid var(--line)}
+.saki{font-size:12px;color:var(--sub);margin:-2px 0 10px 20px}.saki:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:6px;vertical-align:1px}
+td.grp{font-size:12.5px;font-weight:700;color:var(--green);letter-spacing:.04em;padding-top:16px;border-bottom:1px solid var(--green)}
+table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:38%}
+/* スマホ幅の表（11/22 管理人「スマホだとやたら縦長になる」）: 行の見出しを折り返し、列の幅を決める。札の余白にはみ出して幅をかせぐ。列の数の class（c2〜c5）は build が付ける */
+@media (max-width:520px){
+  table{table-layout:fixed;font-size:13px;line-height:1.6;width:calc(100% + 20px);margin:10px -10px;word-break:normal;line-break:strict}
+  th,td{padding:8px 5px}
+  thead th,tr:first-child th{font-size:11.5px;letter-spacing:0}
+  tr:not(:first-child) th:first-child,table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:auto}
+  table.c2 tr:first-child>:first-child{width:30%}
+  table.c2.sakai tr:first-child>:first-child{width:38%}
+  table.c3 tr:first-child>:first-child{width:23%}
+  table.c4 tr:first-child>:first-child{width:25%}
+  table.c5 tr:first-child>:first-child{width:22%}
+  table.c3,table.c4,table.c5{font-size:12.5px}
+}
+
+/* 用語の小窓 */
+.yg{border-bottom:1px dotted currentColor;cursor:help}
+.yg:focus-visible{outline:2px solid #6b8e4e;outline-offset:2px;border-radius:3px}
+#ygp{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;width:min(560px,calc(100% - 24px));max-height:60vh;overflow:auto;background:#fffdf6;color:#222;border:1px solid #cfc7b0;border-radius:14px;padding:14px 16px 12px;box-shadow:0 10px 34px rgba(0,0,0,.2);z-index:60;font-size:14px;line-height:1.75}
+#ygp[hidden]{display:none}
+#ygp b{display:block;font-size:15px;margin-bottom:4px}
+#ygp p{margin:0 0 6px}
+#ygp p.e{color:#555;font-size:13px}
+#ygp a.c{display:block;margin:2px 0 0;font-size:13px;color:#1d6b57;text-decoration:none;font-weight:700}
+#ygp button{display:block;margin:6px 0 0 auto;border:1px solid #cfc7b0;background:#fff;border-radius:8px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}
+
+/* ことばの箱（まぎらわしい語を並べて説明する） */
+dl.kotoba{margin:18px 0;padding:12px 16px 6px;background:#f7f5ee;border:1px solid #e3ddc9;border-radius:12px}
+dl.kotoba .kt{font-size:12px;letter-spacing:.12em;color:#7a6f52;margin-bottom:6px}
+dl.kotoba dt{font-weight:700;margin-top:8px}
+dl.kotoba dd{margin:2px 0 8px;line-height:1.8}
+
+/* 話の場面 */
+.bamen{margin:34px 0 12px;padding-top:18px;border-top:1px solid #e6e1d2;font-family:"Shippori Mincho",serif;font-weight:700;font-size:19px;line-height:1.5}
+.bamen > span:first-child{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-size:12px;font-weight:500;letter-spacing:.14em;color:#8a7a4f;margin-bottom:2px}
+h2 + .bamen{border-top:0;padding-top:0;margin-top:14px}
+p.ketsu{margin:14px 0;padding:10px 14px;border-left:4px solid #c9a44a;background:#fbf7ea;border-radius:0 10px 10px 0;font-weight:500}
+.sheet > .bamen:first-child{border-top:0;padding-top:0;margin-top:4px}
+/* 11/26 過去問の無い単元のまとめ: 区切りは場面と同じ、札は欄と同じ見た目（場面の中なので、上の余白だけ詰める） */
+.hoka.fuda{margin:14px 0 4px}
+.bamen.tangen > span:first-child{color:var(--sub)}
+/* 11/27 見本: 2 周目に回す所（過去問に出ていない単元のまとめ・章末の欄）を、題だけ出して折りたたむ */
+details.tatamu{margin:26px 0 10px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper)}
+details.tatamu > summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:10px;padding:12px 14px;font-size:15px;line-height:1.5}
+details.tatamu > summary::-webkit-details-marker{display:none}
+details.tatamu > summary:after{content:"開く";margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu[open] > summary:after{content:"閉じる"}
+details.tatamu > summary .nishu{flex:none;font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff}
+details.tatamu > summary b{font-family:"Shippori Mincho",serif;font-size:16px}
+details.tatamu > summary em{font-style:normal;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu .tatamu-in{padding:0 14px 12px}
+details.tatamu .tatamu-in > p.koe:first-child{margin-top:4px}
+details.tatamu .hoka.fuda{background:#fff}
+.toc a .n{margin-left:auto}
+details.tatamu.ko{margin:14px 0 4px}
+details.tatamu.ko > summary b{font-family:inherit;font-size:14px;font-weight:700;color:var(--sub)}
+.nishu-note{margin:14px 0 0;padding:10px 14px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper);font-size:14px;line-height:1.8;color:var(--sub)}
+.nishu-note .nishu{font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff;margin-right:8px;white-space:nowrap}
+.sheet.matome > details.tatamu{margin:0}
+</style>
+<div class="bar"><div class="in"><a href="/" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">トップ</a><a href="./" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">目次</a><span>不動産登記法</span><b>登記のしくみ</b><span class="now"></span></div><div class="prog"><i></i></div></div>
+<main>
+<header class="hero"><div class="kick">教科書　不動産登記法</div><h1>登記のしくみ</h1>
+<p class="sub">登記できる物と、登記記録・登記官の決まり、表示に関する登記を申請しなければならない人と期間の決まりです。</p>
+<div class="stat"><span><b>11</b>決まり</span><span><b>1</b>過去問の肢</span><span><b>5</b>確かめ</span></div>
+</header>
+<nav class="sheet toc"><div class="t">この章の流れ</div><ol><li><a href="#s1">登記の対象と仕組み<span class="n">決まり 8</span></a></li><li><a href="#s2">申請の義務と罰則<span class="n">決まり 3</span></a></li><li><a href="#kakomon">この章の過去問を解く<span class="n">1 肢</span></a></li></ol></nav>
+<section class="sheet" id="s1"><h2 data-t="1　登記の対象と仕組み"><span class="num">1</span>登記の対象と仕組み</h2>
+<p class="koe">登記のきほんの章で、登記記録の作りと、登記をする人（登記官）を見ました。ここからは、その仕組みを、決まりとして見ていきます。</p><p class="koe">この節で決めるのは、何を登記できるかと、登記記録・登記官についての決まりです。</p><h3>登記できる物</h3><p class="koe">不動産登記法で不動産と言うときは、土地と建物のことでした（登記のきほんの章）。これは、ただの呼び方の決まりではありません。土地でも建物でもない物について登記を求める申請は、登記すべきものでないとして、却下されます。</p><div class="rule" id="fudosan-teigi-tochi-tatemono">不動産登記法でいう不動産は土地又は建物であり、不動産以外のものについての登記を目的とする申請は、登記すべきものでないときとして却下される。<div class="meta"><a href="https://cholabo.jp/jobun/ho2.html" target="_blank" rel="noopener" title="法2条1号">法2条1号</a>・<span title="令20条1号">令20条1号</span>・<a href="https://cholabo.jp/jobun/ho25.html" target="_blank" rel="noopener" title="法25条13号">法25条13号</a></div></div><p class="koe">登記できる権利も、法律が挙げたものに限られるのでした。所有権・地上権・地役権・抵当権・賃借権などです。法律に挙がっていない権利は、登記できません。</p><h3>登記記録と不動産番号</h3><p class="koe">登記は、登記官が登記簿に登記事項を記録してするのでした。登記記録は、表題部と権利部に分けて作るのでした。登記官は、登記所に勤める法務事務官の中から、法務局や地方法務局の長が指定した人でした（どれも、登記のきほんの章）。</p><p class="koe">表題部には、所在・地番などのほかに、その不動産を見分けるための番号も記録されます。土地なら地番、建物なら家屋番号がありますが、それとは別に、登記官が一筆・一個ごとに付ける符号です。これを<b>不動産番号</b>と呼びます。</p><div class="rule" id="jb-kisoku-fudosan-bango">不動産番号は、不動産を識別するために登記官が一筆の土地又は一個の建物ごとに表題部に記録する番号・記号その他の符号である。<div class="meta"><span title="規則90条">規則90条</span>・<span title="規則1条8号">規則1条8号</span>・<a href="https://cholabo.jp/jobun/ho27.html" target="_blank" rel="noopener" title="法27条4号">法27条4号</a></div></div><p class="koe">申請情報に不動産番号を書くと、所在や地番などを書くのを省けることがあります（くわしくは、申請情報の章で見ます）。</p><h3>登記官の除斥</h3><p class="koe">登記官と決まった関係にある人が申請人のときは、その登記官は、その登記をすることができません。これを、登記官の除斥と呼びます。</p><p class="koe">外れるのは、申請人が、登記官本人か、その配偶者か、四親等内の親族のときです。姪（三親等）も入ります。離婚した元の配偶者のように、以前にそうだった人も含みます。これらの人が、申請人を代表して申請するときも同じです。</p><div class="rule" id="jb-ho-tokikan-joseki">登記官本人又はその配偶者・四親等内の親族（過去にそうであった者を含む）が登記の申請人であるとき、又はこれらの者が申請人を代表して申請するときは、その登記官はその登記をすることができない。<details class="meta"><summary><a href="https://cholabo.jp/jobun/ho10.html" target="_blank" rel="noopener" title="法10条">法10条</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=R8-19-イ&mode=year" target="_blank" rel="noopener">R8-19-イ</a>　登記官は、当該登記官の姪が申請人である地目の変更の登記の申請に基づく登記をすることができない。 <span class="ans o">◯</span></li></ul></details></div><p class="koe">表示に関する登記か、権利に関する登記かで、違いはありません。地目の変更の登記でも、登記官はその登記をすることができません。</p><div class="hoka fuda"><div class="hoka-t">過去問に出ていない決まり（5）</div><ul><li id="hoppo-ryodo">北方領土地域内の不動産は、客観的現況を公示するという登記の機能が阻害されているので、不動産登記法に基づく登記の対象となる不動産に当たらない。 <span class="src"><span title="札幌高判平11.1.26">札幌高判平11.1.26</span>・<span title="最判平16.2.24">最判平16.2.24</span></span></li><li id="iriai-touki-fuka">入会権は不動産登記法に規定がないので、登記することができない権利である。 <span class="src"><span title="明34.4.15民刑434号">明34.4.15民刑434号</span>・<a href="https://cholabo.jp/jobun/ho3.html" target="_blank" rel="noopener" title="法3条">法3条</a></span></li><li id="tochi-hoki-fuka">土地の一部に崩壊のおそれがあり補修に多額の費用がかかるという理由で土地の所有権を放棄することは許されず、所有権を放棄した者が単独でその旨の登記を申請することもできない。 <span class="src"><span title="昭41.8.27民事甲1953号">昭41.8.27民事甲1953号</span>・<span title="昭57.5.11民三3292号">昭57.5.11民三3292号</span></span></li><li id="hyodaibu-shoyusha-taiko-nashi">表題部所有者の登記は、第三者に所有権を対抗するための登記ではないが、表題部に所有者を記録する登記官の行為は、その者に所有権の保存の登記を申請できる地位を与えるので、抗告訴訟の対象となる行政処分に当たる。 <span class="src"><span title="東京地判昭43.2.26">東京地判昭43.2.26</span>・<span title="最判平9.3.11">最判平9.3.11</span>・<a href="https://cholabo.jp/jobun/minpo177.html" target="_blank" rel="noopener" title="民法177条">民法177条</a></span></li><li id="touki-keishiki-kakutei">既存の登記は実体上効力が無くても形式上の効力を失うわけではなく、登記官はそれを無視して登記をすることはできない（分筆の際に地上権の登記があればその効力にかかわらず転写する）。 <span class="src"><span title="大判大7.12.3">大判大7.12.3</span></span></li></ul></div><div class="q"><b>確かめ</b><div>登記官の四親等内の親族が申請人である登記の申請があったときは、その登記官は、その登記をすることができない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。本人・配偶者・四親等内の親族（以前にそうだった人を含む）が申請人のときは、その登記をすることができません。</div></div><div class="q"><b>確かめ</b><div>登記官の元の配偶者が申請人であるときは、今は配偶者でないので、その登記官がその登記をすることができる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。以前に配偶者だった人も含みます。その登記官は、その登記をすることができません。</div></div><div class="q"><b>確かめ</b><div>不動産番号は、登記官が、一筆の土地・一個の建物ごとに、表題部に記録する符号である。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。不動産を見分けるために、表題部に記録する符号です。</div></div></section>
+<section class="sheet" id="s2"><h2 data-t="2　申請の義務と罰則"><span class="num">2</span>申請の義務と罰則</h2>
+<p class="koe">この節で決めるのは、表示に関する登記のうち、申請しなければならない登記と、申請を怠ったときの制裁です。</p><p class="koe">現地で起きたことを登記記録に写す報告的登記は、決まった人が 1 か月以内に申請しなければならないのでした（4 つの見方の章）。放っておくと、登記記録と現地が食い違うからです。</p><div class="rule" id="gen-hokoku-gimu">土地・建物の表題登記、地目・地積や建物の表題部の変更の登記、滅失の登記、合体による登記等は、所有権の取得・変更・滅失・合体の日から1か月以内に申請しなければならない。<div class="meta"><a href="https://cholabo.jp/jobun/ho36.html" target="_blank" rel="noopener" title="法36条">法36条</a>・<a href="https://cholabo.jp/jobun/ho37.html" target="_blank" rel="noopener" title="法37条">法37条</a>・<a href="https://cholabo.jp/jobun/ho42.html" target="_blank" rel="noopener" title="法42条">法42条</a></div></div><p class="koe">期間は、新しく建てた建物の所有権を取得した日・地目が変わった日・建物が無くなった日のように、原因があった日から数えます。合体は、二つ以上の建物が、増築などで一つの建物になることです（くわしくは、建物の合体と申請の義務の章で見ます）。</p><div class="back"><a href="c01_00b.html">報告か、形成か</a>：申請の義務があるのは、起きたことを写す報告的登記です。登記をして初めて土地が分かれる分筆の登記には、申請の期間の決まりがありません。</div><p class="koe">申請の義務がある人が、正当な理由がないのに申請を怠ると、10 万円以下の過料（国に納めさせるお金の制裁）の対象になります。対象になるのは、次の決まりに挙がった申請の義務です。</p><div class="rule" id="karyo-hyoji-shinsei-kettai">表示に関する登記の申請義務を負う者が正当な理由なく申請を怠ったときは、10万円以下の過料に処せられる。対象は、①土地の表題登記、②地目・地積の変更の登記、③土地の滅失の登記、④建物の表題登記（合体前がいずれも表題登記のない建物の合体を含む）、⑤合体による登記等、⑥建物の表題部の変更の登記、⑦建物の滅失の登記、⑧共用部分・団地共用部分である旨の規約を廃止した後の表題登記の申請義務である。<div class="meta"><a href="https://cholabo.jp/jobun/ho164.html" target="_blank" rel="noopener" title="法164条1項">法164条1項</a>・<a href="https://cholabo.jp/jobun/ho36.html" target="_blank" rel="noopener" title="法36条">法36条</a>・<a href="https://cholabo.jp/jobun/ho37.html" target="_blank" rel="noopener" title="法37条1項">法37条1項</a></div></div><p class="koe">並んでいるのは、表題登記・変更の登記・滅失の登記のような、起きたことを写す登記です。分筆や合筆の登記は、申請できる人の決まりがあるだけで、申請の義務が無いので、ここには入りません。共用部分は、マンションの廊下のように、区分所有者が共に使う部分です（くわしくは、共用部分の章で見ます）。</p><div class="hoka fuda"><div class="hoka-t">過去問に出ていない決まり（1）</div><ul><li id="batsu-ryobatsu">法人の代表者や法人・人の代理人・使用人その他の従業者が、その業務に関して虚偽の本人確認情報の提供又は登記官の検査の妨害等の違反行為をしたときは、行為者を罰するほか、その法人又は人にも罰金刑が科される。 <span class="src"><span title="法163条">法163条</span>・<span title="法160条">法160条</span>・<a href="https://cholabo.jp/jobun/ho162.html" target="_blank" rel="noopener" title="法162条">法162条</a></span></li></ul></div><div class="q"><b>確かめ</b><div>土地の地目が変わったときは、表題部所有者か所有権の登記名義人が、変わった日から 1 か月以内に、地目の変更の登記を申請しなければならない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。報告的登記なので、原因があった日から 1 か月以内に申請しなければなりません。</div></div><div class="q"><b>確かめ</b><div>分筆の登記の申請を怠ったときは、10 万円以下の過料の対象になる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。分筆の登記には申請の義務が無いので、過料の対象になりません。</div></div></section>
+<section class="sheet kakomon" id="kakomon"><h2 data-t="過去問"><span class="num">問</span>この章の過去問を解く</h2><p class="koe">この章の決まりから出た過去問は 1 肢です（R8〜R8）。◯か✕かを選ぶと、答えと、元になる決まりが出ます。</p><div class="q"><b>R8-19-イ</b><div>登記官は、当該登記官の姪が申請人である地目の変更の登記の申請に基づく登記をすることができない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">登記官本人又はその配偶者・四親等内の親族（過去にそうであった者を含む）が登記の申請人であるとき、又はこれらの者が申請人を代表して申請するときは、その登記官はその登記をすることができない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=R8-19-イ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div></section>
+<div class="foot"><a class="prev" href="c01_00c.html"><small>前</small>手続の入口</a><a class="next" href="c01_2.html"><small>次の章</small>申請人と申請の方法</a></div>
+
+<section class="sheet koe-box" id="koe">
+<style>
+.koe-box{margin-top:28px}
+.koe-box h2{font-family:var(--serif);font-size:18px;margin:0 0 6px}
+.koe-box p{font-size:14px;color:var(--sub);margin:0 0 10px}
+.koe-box textarea{width:100%;min-height:96px;font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);resize:vertical}
+.koe-box button{margin-top:8px;font:inherit;font-weight:700;font-size:14px;padding:8px 18px;border-radius:999px;border:1px solid var(--green);background:var(--green);color:#fff;cursor:pointer}
+.koe-box button:disabled{opacity:.5}
+.koe-box .st{font-size:13px;color:var(--sub);margin-top:6px;min-height:1.4em}
+a[data-mada]{pointer-events:none;opacity:.55}
+a[data-mada] small:after{content:"（準備中）"}
+</style>
+<h2>分かりにくい所・誤りを教えてください</h2>
+<p>作成中の公開版です。分かりにくい所や誤りに気づいたら、場面や節の番号を添えて送ってください（名前は要りません）。</p>
+<form id="koe-form"><textarea id="koe-t" maxlength="500" placeholder="例）節 2 の「〜」が分かりにくい"></textarea><br><button id="koe-b" type="submit">送る</button><div class="st" id="koe-s" aria-live="polite"></div></form>
+<script>
+(function(){
+  var f=document.getElementById('koe-form'),t=document.getElementById('koe-t'),b=document.getElementById('koe-b'),s=document.getElementById('koe-s');
+  f.addEventListener('submit',function(e){e.preventDefault();var v=t.value.trim();if(!v){s.textContent='書いてから送ってください。';return;}
+    b.disabled=true;s.textContent='送信中…';
+    fetch('https://script.google.com/macros/s/AKfycbykTsPoM-VFHtSWZUmS-TTqZyi7gtJd637B94mw5i_rDgeNtd6_XCRLLTQQ7Z6Fj_x9/exec',{method:'POST',mode:'no-cors',body:new URLSearchParams({questionId:'教科書-c01_1',comment:v.slice(0,500)})})
+      .then(function(){t.value='';s.textContent='送りました。ありがとうございます。';if(window.gtag)gtag('event','kyokasho_koe',{chapter:'c01_1'});})
+      .catch(function(){s.textContent='送れませんでした。通信状態を確かめて、もう一度お試しください。';b.disabled=false;});});
+  document.querySelectorAll('.q button').forEach(function(x){x.addEventListener('click',function(){var q=x.closest('.q');if(q.dataset.sent)return;q.dataset.sent='1';
+    if(window.gtag)gtag('event','kyokasho_kakunin',{chapter:'c01_1',seikai:x.hasAttribute('data-ok')?'1':'0'});});});
+})();
+</script>
+</section>
+</main>
+<script>window.YG={"alias": {"第三者": "daisansha", "対抗": "taiko", "代理人": "dairinin-dairiken", "動産": "fudosan-dosan", "登記名義": "shoyuken-toki-meiginin", "抵当権": "teitoken", "滅失": "messhitsu", "親族": "shinzoku-shinto", "所有権の登記名義人": "shoyuken-toki-meiginin", "四親等内の親族": "shinzoku-shinto", "賃借権": "chinshakuken", "地上権": "chijoken", "増築": "zochiku", "公示": "koushi", "所有権の保存の登記": "hozon-vs-iten", "登記名義人": "shoyuken-toki-meiginin", "地役権": "chiekiken", "入会権": "iriaiken", "規約": "kiyaku", "代理": "dairinin-dairiken", "合筆": "bunpitsu-gappitsu", "却下": "kyakka-torisage", "表題登記": "hyoudai-touki", "記名": "shomei-kimei-oin", "分筆": "bunpitsu-gappitsu", "合体による登記等": "gattai", "所有権の登記": "shoyuken-no-touki", "表題部所有者": "hyodaibu-shoyusha", "表示に関する登記": "hyoji-kenri-toki", "権利に関する登記": "hyoji-kenri-toki", "本人確認情報": "honnin-kakunin-joho", "申請情報": "shinsei-joho", "地目": "chimoku", "表題部": "hyoji-kenri-toki", "滅失の登記": "messhitsu", "不動産番号": "fudosan-bango", "地目の変更の登記": "henko-kosei", "権利部": "hyoji-kenri-toki", "変更の登記": "henko-kosei", "申請義務": "hokoku-keisei", "地目の変更": "henko-kosei", "地積": "chiseki", "地番": "chiban", "現況": "genkyo", "一筆": "ippitsu", "地積の変更": "henko-kosei", "土地の表題登記": "hyoudai-touki", "転写": "tensha", "符号": "fugo-kigo", "区分所有者": "kubun-shoyusha", "家屋番号": "kaoku-bango", "共用部分": "kyoyo-bubun", "表題部の変更の登記": "henko-kosei", "合体": "gattai", "団地": "danchi", "団地共用部分": "danchi", "一筆の土地": "ippitsu", "業務": "gyomu", "使用人": "shiyonin", "罰金": "karyo", "使用": "k:使用", "法人": "k:法人", "放棄": "k:放棄", "対抗する": "k:対抗する", "代表者": "k:代表者", "目的": "k:目的", "本人": "k:本人", "正当な理由": "k:正当な理由", "配偶者": "k:配偶者", "親等": "k:親等", "過料": "k:過料", "行政処分": "k:行政処分", "不動産登記法": "k:不動産登記法", "登記簿": "k:登記簿", "登記事項": "k:登記事項", "所在": "k:所在", "報告的登記": "k:報告的登記"}, "ent": {"zochiku": {"t": "増築", "m": "既存の建物に部分を建て足して床面積が増えること。表題部の変更の登記（原因は「増築」）で、変更後の建物図面・各階平面図と、増えた部分の所有権を証する情報が要る。", "e": "増築部分は建物に付合するので、費用を出した人ではなく建物の所有者が申請人。増築で隣の登記所の管轄区域にまたがっても管轄は元のまま（準則5条）。二つの建物が増築で接続して区分建物の要件を備えたときは、合体ではなく区分建物となった変更の登記。"}, "karyo": {"t": "過料・罰金", "m": "調査士法の罰則。罰金は刑罰、過料は刑罰ではない行政上の制裁。虚偽の申請書で登録を受けた者や非調査士に罰金、届出を怠った法人などに過料。", "e": "登記官の検査を妨げた者は30万円以下の罰金。調査士法人が定款で定めた業務以外を行ったときなどは過料。"}, "henko-kosei": {"t": "変更の登記・更正の登記", "m": "変更の登記は、登記した後に事実が変わったとき（増築、地目が変わった）に記録を直すもの。更正の登記は、登記した時から記録が間違っていたとき（錯誤）に直すもの。", "e": "畑を宅地にしたら地目変更、最初から地積の測り間違いなら地積更正。更正の原因は「錯誤」と書き、いつからの誤りかは問われない。変更は原因の日付（工事完了日など）を書く。図面だけを直す「訂正の申出」とも違う。誤った地積で表題登記がされたなら、地積は登記事項なので地積の更正の登記で直し（地積測量図を添付する）、更正の登記ができる場合は図面の訂正の申出はできない。"}, "fudosan-dosan": {"t": "不動産・動産", "m": "不動産は、民法では土地とその定着物、不動産登記法では土地か建物をいう。動産は不動産と区別される物で、民法の加工の規定は動産についてのもの。", "e": "建物に改装を加えても加工の規定は使えず、改装部分は建物の所有者のものになる。動産の物権の譲渡は、引渡しが無いと第三者に対抗できない。", "c": "c55_10.html", "ct": "10 章「物」"}, "taiko": {"t": "対抗", "m": "自分の権利を相手に対して主張して通すこと。「登記がなければ第三者に対抗できない」は、登記を備えていないと、その権利を第三者に向かって主張できないという意味。", "e": "AがBに土地を売り、その後Cにも売って C が先に登記したときは、BはCに所有権を対抗できない（民法177条）。無権原の占有者や前の所有者は「第三者」に当たらないので、登記が無くても対抗できる。", "c": "c55_06.html", "ct": "6 章「制限行為能力者の相手方の保護」"}, "hyoji-kenri-toki": {"t": "表示に関する登記・権利に関する登記", "m": "表示に関する登記は、不動産がどこにどんな形であるか（所在・地番・地目・地積、種類・構造・床面積）を表題部に記録するもの。権利に関する登記は、所有権（甲区）や抵当権など（乙区）を権利部に記録するもの。", "e": "土地家屋調査士が代理するのは表示に関する登記、司法書士が代理するのは権利に関する登記。表示に関する登記は申請義務があり、登記官が職権でもできる。登録免許税は原則かからない（分筆・合筆など一部を除く）。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "fudosan-bango": {"t": "不動産番号", "m": "登記記録ごとに登記官が付ける13桁の番号。土地なら所在・地番、建物なら所在・家屋番号の代わりに申請情報に書ける。", "e": "申請情報の中の不動産の表示を省くだけの仕組みで、添付情報（他管轄の土地の登記事項証明書など）を省く根拠にはならない。"}, "chiseki": {"t": "地積", "m": "一筆の土地の面積。水平投影面積を平方メートルで表し、宅地と鉱泉地は100分の1平方メートル未満を切り捨て、それ以外で10平方メートルを超える土地は1平方メートル未満を切り捨てる。", "e": "畑215.4766平方メートルなら215、宅地なら215.47。地目が宅地に変わると小数第2位まで書く。登記記録の地積と実測が公差を超えて違えば地積更正の登記をしてから（または一緒に）分筆する。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "fugo-kigo": {"t": "附属建物の符号", "m": "一つの登記記録の中で附属建物を区別するための番号（符号1・符号2…）。分割や合併のときにどの附属建物かを示す目印になり、申請情報の内容にもなる。", "e": "附属建物を分割して別の建物にするときは、分割する附属建物の符号を申請情報に書く（規則34条1項3号）。取り壊した附属建物の符号は再使用しない。建物の分割・区分の図面には分割後の各建物に符号を付す（規則84条）。"}, "chiekiken": {"t": "地役権", "m": "自分の土地（要役地）の便益のために、他人の土地（承役地）を使う権利。通行地役権、引水地役権など。土地の一部にも設定でき、その範囲を登記する。", "e": "承役地の一部に地役権を設定したときは、範囲を申請情報として地役権図面を付ける。一部の地役権者は分筆しなくても登記できるので、所有者に代位して分筆はできない。要役地の側に地役権の登記がある土地は合筆できず、承役地の側にあるだけなら合筆できる。", "c": "c55_23.html", "ct": "32 章「消滅時効」"}, "tensha": {"t": "転写", "m": "登記官が、ある登記記録にある登記を、別の登記記録にそのまま写して記録すること。", "e": "分筆では、分筆前の所有権の登記を分筆後の各土地に転写するだけで、新しい所有権の登記は作られない。乙土地について権利が消滅した旨の登記をするときは、その権利の登記を乙土地に転写しなくてよい。地役権の範囲が分筆後の一方の土地の全部だけになるときは、他方の土地には転写されない。"}, "bunpitsu-gappitsu": {"t": "分筆・合筆", "m": "分筆は一筆の土地を二筆以上に分けること、合筆は数筆の土地を一筆にすること。どちらも登記記録の上の話で、土地そのものは変わらない。", "e": "土地の一部を売るために分筆する。隣り合う自分の土地二筆を一筆にまとめる。合筆には制限が多く、接続していない、地目や地番区域が違う、所有者や持分が違う、所有権の登記の有無が違う、抵当権などの登記がある土地は合筆できない（承諾書で外すこともできない）。分筆には地積測量図、合筆には登記識別情報が要る。", "c": "c55_22.html", "ct": "30 章「取得時効の要件」"}, "hozon-vs-iten": {"t": "所有権の保存の登記と移転の登記", "m": "所有権の保存の登記は、まだ所有権の登記がない不動産に初めて所有権の登記をするもので、表題部所有者やその相続人その他の一般承継人、所有権を有することが確定判決で確認された者、収用で所有権を取得した者しか申請できない（区分建物では表題部所有者から所有権を取得した者も申請でき、敷地権付き区分建物なら敷地権の登記名義人の承諾が要る）。所有権の移転の登記は、すでに所有権の登記がある不動産について、売買や相続などで移った所有権を登記名義人から次の者へ移すもの。", "e": "表題部所有者が変わった（所有権が他人に移った）場合は、表題部の登記として直すことはできず、まず所有権の保存の登記をしたうえで移転の登記の手続による。順次の売買や、共有者の一方が死亡して他方が相続した場合の持分の変更も同じ。相続人は、建物の合併などの表示に関する登記なら、相続による所有権の移転の登記を経ずに被相続人名義のまま申請できる。表題部所有者名義でされた所有権の保存の登記が錯誤で抹消されたときは、表題部の記録も信を置けないので登記記録は全部閉鎖され、あらためて表題登記をする。民法では、所有権の移転の登記をしていない者は第三者に所有権の取得を対抗できない、という形で出る。"}, "kyakka-torisage": {"t": "却下・取下げ", "m": "却下は、申請に不備があり補正もされないときに登記官が申請を退けること。取下げは、申請人が自分で申請を引っ込めること。民法の時効で出てくる「訴えの却下」は登記の却下とは別で、裁判所が訴えを要件を欠くとして中身を判断せずに退けること。", "e": "添付情報が足りないときは、登記官が補正の期間を定めて直させ、直らなければ却下する。取下げは登記が完了する前まででき、書面申請なら添付書面が返される。却下されたときの決定書は交付され、審査請求ができる。裁判上の請求が、権利が確定しないまま却下や取下げで終わったときは、その終了の時から6か月を経過するまで時効は完成しない（H28-1-ウ）。", "c": "c55_09.html", "ct": "9 章「権利能力なき社団」"}, "kiyaku": {"t": "規約", "m": "区分所有者が建物や敷地の管理などについて定める自治のルール。集会の特別決議で設定し、最初の分譲前なら公正証書で定められるものもある。", "e": "規約敷地を定める規約（区分所有法5条1項）が設定されて敷地権が生じたときは、その規約を設定したことを証する情報を付ける（令別表15項）。共用部分である旨の登記にも規約の証明が要る。一部の専有部分についてだけ規約を設定することもできる。"}, "chijoken": {"t": "地上権", "m": "他人の土地に建物や工作物・竹木を持つために、その土地を使う権利（物権）。地代は要素ではなく、定めが無ければ払わなくてよい。", "e": "地上権者は土地所有者の承諾なく地上権を譲渡したり抵当権を設定したりできる。工作物が滅失しても地上権は消えない。地上権者も袋地なら囲繞地通行権を持つ（民法267条）。地代を2年以上滞納すると消滅請求される。", "c": "c55_22b.html", "ct": "31 章「取得時効の対象・効果」"}, "chinshakuken": {"t": "賃借権", "m": "賃料を払って他人の物を使用・収益できる債権。登記をすれば、その不動産について物権を取得した者その他の第三者に対抗できる。", "e": "民法の肢では、抵当権に対抗できない賃借権は競売の買受人にも対抗できない、共有物を目的とする賃貸借契約の解除は保存行為ではなく管理行為にあたる（判例）といった形で出る。登記では、賃借権の登記がある土地は合筆できない（存続期間が過ぎていても登記が残っていれば同じ。登記のない賃借権や使用貸借は制限にならない）、合体では同じ賃借権が合体前の両方の建物にあっても存続登記に当たらず申請情報の内容にもしない、区分建物では一棟の建物の敷地について登記された賃借権も敷地利用権になりうる、といった場面で出る。", "c": "c55_22b.html", "ct": "31 章「取得時効の対象・効果」"}, "shinsei-joho": {"t": "申請情報", "m": "登記を申請するときに登記所に提供する、申請の中身の情報（申請人、登記の目的、不動産の表示、登記原因など）。書面申請なら申請書に書く事項。どの登記にも共通の事項は、申請人の氏名又は名称及び住所、代理人によるときは代理人の氏名又は名称及び住所、登記の目的、不動産の表示（建物なら所在・家屋番号・種類・構造・床面積など）。令別表の各項の申請情報欄は、これに加えてその登記で特に書く事項を定めたもの。", "e": "分筆の登記なら分筆後の各土地の地積などが申請情報（令別表8項）。共有者が持分の過半数で分筆するときは申請人の持分も書く。登記識別情報を提供できない理由も申請情報の内容になる（令3条12号）。", "c": "c01_00c.html", "ct": "2 章「手続の入口」"}, "hyodaibu-shoyusha": {"t": "表題部所有者", "m": "所有権の登記がまだない不動産で、登記記録の表題部に所有者として記録されている人。表題登記のときに所有権を証する情報を出して載る。", "e": "新築した建物の表題登記をしただけで所有権保存の登記をしていない人。分筆や合筆の申請人になれるのは表題部所有者か所有権の登記名義人。所有権保存の登記がされると、以後は所有権の登記名義人として扱われ、表題部所有者の記録は抹消される。", "c": "c55_09.html", "ct": "9 章「権利能力なき社団」"}, "shomei-kimei-oin": {"t": "署名・記名押印", "m": "どれも書面に名前を記す方法で、法令は署名・記名押印・記名を分けて求める。申請書や委任状は記名押印が原則で、署名したときは押印が要らない場合がある。", "e": "委任状に申請人が記名しただけなら、押印は欠かせない。委任による代理人が申請書に署名したときは、申請書への記名押印は要らない。建物図面・各階平面図は、申請人が記名し、作成者が署名か記名押印をする。"}, "ippitsu": {"t": "一筆", "m": "土地を数える単位で、「一筆の土地」のように使う。登記記録は一筆の土地ごとに作られ、地番も一筆の土地ごとに付ける。", "e": "筆界の定義では、「一筆の土地」は表題登記がある一筆の土地をいう。分筆の登記は、一筆の土地を分ける登記である。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "kubun-shoyusha": {"t": "区分所有者", "m": "分譲マンションのように、一棟の建物の中の独立した部分（専有部分）を所有する人。", "e": "各区分所有者は自分の専有部分の表題登記の申請人。共用部分である旨の登記や規約の設定は区分所有者の集会で決める。一棟の建物の表題部を変更する登記は、区分所有者の一人から申請できる。"}, "shinzoku-shinto": {"t": "親族・親等", "m": "親族は、六親等内の血族、配偶者、三親等内の姻族。親等は親族間の世代の数で数え、兄弟姉妹やおじ・おばのような傍系は、一方から共通の祖先までさかのぼり、そこから他方まで下る世代の数で数える。", "e": "親と子は一親等、祖父母・孫・兄弟姉妹は二親等、おじ・おば・甥・姪は三親等、いとこは四親等。登記官は、自分の四親等内の親族が申請人である登記をすることができない（登記官の除斥）。", "c": "c58_01.html", "ct": "67 章「親族と婚姻」"}, "dairinin-dairiken": {"t": "代理人・代理権", "m": "代理人は、本人に代わって行為をする人で、その権限を代理権という。代理人が代理権の範囲内でした行為（代理行為）は、本人について効果を生じる。", "e": "民法では、本人の死亡や、代理人の死亡・後見開始の審判で代理権が消える。本人が後見開始の審判を受けても、代理権は消えない。代理人が自分や第三者の利益のために代理権を使い、相手方がそれを知り又は知り得たときは、無権代理とみなす。", "c": "c55_14b.html", "ct": "16 章「詐欺・強迫」"}, "hokoku-keisei": {"t": "報告的登記・形成的登記", "m": "報告的登記は、現実に起きた変化（新築・滅失・地目の変化・増築・合体）を登記記録に写す登記で、原因の日から1月以内に申請する義務がある。形成的登記は、分筆・合筆・分割・合併のように所有者の意思で登記記録の形を変える登記で、申請義務はない。", "e": "建物を新築したら1月以内に表題登記（怠ると過料）。分筆はしたいときにすればよい。合体は現実の変化なので1月以内。"}, "genkyo": {"t": "現況", "m": "土地や建物の「いまの姿」。表示に関する登記は現況を登記記録に写すものなので、地目や地積は現況で決まり、所有者の希望や書類上の扱いでは決まらない。", "e": "登記記録の地目が畑でも、現に建物の敷地なら地目は宅地で、地目の変更の登記をすべき状態にある。現況が違う二筆は登記上の地目が同じでも合筆できない。地下に鉄道があっても地表が病院なら宅地。"}, "iriaiken": {"t": "入会権", "m": "地域の住民の集団が、山林や原野などの土地を慣習に基づいて共同で利用する権利。土地が集団の共有である「共有の性質を有する入会権」と、他人の土地を利用する「共有の性質を有しない入会権」がある。", "e": "共有の性質を有する入会権は、まず各地方の慣習に従い、慣習で決まらない所に民法の共有の規定を当てる（慣習が先）。だから、役員会の全員一致で処分できるという慣習があれば、それに基づく処分も効力を持つ。共有の性質を有しない入会権は、慣習に従うほか地役権の規定を準用する。入会権は不動産登記法の登記できる権利に入っていないので、入会権そのものは登記できない。", "c": "c56_20b.html", "ct": "52 章「地役権・入会権」"}, "koushi": {"t": "公示", "m": "登記などによって、権利や不動産の状態を示すこと。", "e": "未登記の建物の現況を初めて公示する表題登記は、共有者の1人から申請できる。権原によって植えた立木の所有権も、公示の対抗要件がなければ第三者に対抗できない。", "c": "c56_02.html", "ct": "34 章「不動産の物権変動と登記」"}, "messhitsu": {"t": "滅失", "m": "建物や土地が物理的に無くなること。建物なら取壊し・焼失・倒壊、土地なら海没など。", "e": "建物を取り壊したら、表題部所有者か所有権の登記名義人が1月以内に滅失の登記を申請する。抵当権があっても抵当権者の承諾は要らず、抵当権の登記は登記官が職権で抹消する。区分建物のある一棟の建物が全部滅失したときは、区分所有者の一人から申請できる。", "c": "c01_00b.html", "ct": "1 章「4 つの見方」"}, "daisansha": {"t": "第三者", "m": "当事者以外の人。ただし条文ごとに範囲が違う。民法177条の「第三者」は、登記が無いことを主張する正当な利益のある人に限られ、無権原の占有者や前の所有者は含まない。", "e": "AからBへの売買の後にAから同じ土地を買ったCは177条の第三者（Bは登記がないと負ける）。土地を不法に占有しているDは第三者でない（Bは登記がなくても明渡しを請求できる）。", "c": "c55_06.html", "ct": "6 章「制限行為能力者の相手方の保護」"}, "kyoyo-bubun": {"t": "共用部分", "m": "一棟の建物のうち区分所有者みんなで使う部分。廊下や階段のように構造上当然に共用の部分（法定共用部分）は登記できず、集会所や管理人室のように本来は専有部分になれるものを規約で共用部分にしたもの（規約共用部分）は「共用部分である旨の登記」をする。", "e": "マンションの集会所を規約共用部分にすると、その登記記録の表題部に共用部分である旨が記録され、権利部は閉鎖される。規約を廃止して普通の建物に戻すときは、廃止から1月以内に表題登記を申請する。所有権以外の登記があるときは、その権利者の承諾が要る。"}, "teitoken": {"t": "抵当権", "m": "借金の担保として不動産に設定する権利。占有は移さず、返済がなければ競売してその代金から優先して回収する。設定しても所有者はそのまま使える。", "e": "共有者は自分の持分だけに抵当権を設定できる（他の共有者の同意は要らない）。抵当権の登記がある建物を共用部分とするには抵当権者の承諾が要る。抵当建物が取り壊されて動産になれば抵当権は消える。借地上の建物の抵当権は借地権にも及ぶ。", "c": "c55_14b.html", "ct": "16 章「詐欺・強迫」"}, "chiban": {"t": "地番・地番区域", "m": "地番は一筆ごとに登記官が付ける番号。地番区域は地番を付ける単位で、市町村の字（あざ）や丁目ごとに定める。", "e": "1番の土地を分筆すると1番1と1番2になる（支号）。すでに1番1・1番2があるなら新しい筆は最後の支号の次の1番3。合筆すると若い地番が残る。地番区域が違う土地は合筆できない。合筆や滅失で閉鎖された地番は原則再使用しない。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "shiyonin": {"t": "使用人", "m": "調査士法人が雇っている調査士や補助者など、社員でない従業員。調査士法人は使用人である調査士に業務をさせることができる。", "e": "使用人である調査士は、法人の社員ではないので法人の債務に責任を負わない。社員は法人の業務を他の法人の社員や使用人としてはできない。", "c": "c59_09.html", "ct": "78 章「公正証書遺言・特別の方式・検認」"}, "honnin-kakunin-joho": {"t": "本人確認情報", "m": "登記識別情報を提供できないとき、資格者代理人（土地家屋調査士など）が申請人本人に会って本人だと確認した結果をまとめた書面。事前通知の代わりになる。", "e": "運転免許証などで本人を確認し、その経過を書く。申請のためだけに作った書面なので原本還付できない。"}, "danchi": {"t": "団地", "m": "一団地内に数棟の建物があり、その土地や附属施設を各棟の所有者が共有している集まり。団地内の建物を団地建物所有者の共用にする規約を定めると「団地共用部分」として登記できる。", "e": "団地共用部分である旨の登記の添付情報は、その旨を定めた規約を設定したことを証する情報（令別表18項）。団地共用部分になると単独で取引の対象にならず、権利に関する登記は職権で抹消される（法58条4項）。"}, "kaoku-bango": {"t": "家屋番号", "m": "建物を特定するために登記官が付ける番号。原則として敷地の地番と同じ番号にし、同じ地番に複数の建物があれば「1番1」「1番2」のように支号を付ける。", "e": "分割で附属建物を独立させると、新しい建物には「1番1の2」のような番号が付く。区分建物は「B町一丁目1番1の101」のように町名から書く。合体後の建物には新しい家屋番号が付く。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "shoyuken-toki-meiginin": {"t": "所有権の登記名義人", "m": "権利部（甲区）に所有権の登記（保存・移転）がされていて、そこに所有者として記録されている人。", "e": "所有権の登記がある土地の合筆や建物の合併では、登記名義人が申請人で、登記識別情報も要る。表題部所有者と違い、所有権証明情報は要らない（すでに登記で公示されているから）。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "gyomu": {"t": "業務（調査士の）", "m": "調査士が業として行えること。不動産の表示に関する登記の調査・測量・申請手続の代理、審査請求の代理、筆界特定の手続の代理、筆界に関する民間紛争解決手続の代理（法務大臣の認定を受けた調査士）など（調査士法3条）。", "e": "表示に関する登記の申請代理は業務だが、権利に関する登記の代理は司法書士の仕事で調査士はできない。調査士でない者が業として調査士の業務をすることは禁じられる（非調査士の禁止）。"}, "gattai": {"t": "合体", "m": "別々に登記されている二つ以上の建物が、増築で壁をつなぐなどして物理的に一つの建物になること。合併（登記記録上だけ一つにする）と違い、実際に建物がくっついた場合の話。", "e": "隣り合う甲建物と乙建物の間を増築してつないだ。登記は「合体による登記等」として、合体後の建物の表題登記と合体前の建物の登記の抹消を一の申請でする。所有権の登記がある建物が含まれていれば所有権の登記も併せて申請し、抵当権などは合体後の建物の持分に存続させる（受付番号で特定）。"}, "shoyuken-no-touki": {"t": "所有権の登記", "m": "不動産の所有権についてされた登記。所有権の登記がない不動産では、表題部に所有者が記録され、その人を表題部所有者という。", "e": "所有権の登記がある土地の合筆などでは、登記識別情報の提供が要る。所有権の登記がある建物の合併では、どれか1個の建物の所有権の登記名義人の登記識別情報を出す。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "hyoudai-touki": {"t": "表題登記", "m": "表示に関する登記のうち、その不動産について表題部に最初にされる登記。", "e": "新築した建物の所有権を取得した人は、取得の日から1か月以内に表題登記を申請しなければならない。表題登記がない区分建物を売買で取得した人は、表題登記の申請義務を負わない。建物の表題登記の登記原因及びその日付は「年月日新築」と記録する。", "c": "c55_09.html", "ct": "9 章「権利能力なき社団」"}, "chimoku": {"t": "地目", "m": "土地の主な用途による分類。宅地・田・畑・山林・雑種地など23種類に限られ、土地全体の現況で一筆ごとに定める。", "e": "建物の敷地とその維持に必要な土地は宅地、駐車場は雑種地、学校の敷地は学校用地。造成が終わり近い将来建物が建つことが確実なら着工前でも宅地。地目が変わったら1月以内に地目変更の登記を申請し、一筆の一部だけ変わったら分筆と一緒に申請する。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "k:使用": {"t": "使用", "m": "使用は、自分で使うことです。収益は、人に貸して賃料を得るように、物から利益を得ることです。処分は、「捨てる」の意味ではなく、売る、人にあげる、取り壊すなど、物や権利を手放したり無くしたりすることです。", "c": "c55_01.html", "ct": "1 章「民法の基本原則」"}, "k:法人": {"t": "法人", "m": "法律の規定によって成立し、基本となるきまり（定款など）で定めた目的の範囲内で、権利を持ち義務を負う、人以外のもの。会社など。", "c": "c55_02.html", "ct": "2 章「権利能力・意思能力」"}, "k:放棄": {"t": "放棄", "m": "人の力では防げない出来事を不可抗力と呼び、権利を持つ人が、自分からその権利を手放すことを放棄と呼びます。", "c": "c56_20.html", "ct": "51 章「地上権・永小作権」"}, "k:対抗する": {"t": "対抗する", "m": "自分の権利を、相手に主張して認めさせることです。高橋さんは、鈴木さんに「この土地は私のものです」と言えます。", "c": "c55_06.html", "ct": "6 章「制限行為能力者の相手方の保護」"}, "k:代表者": {"t": "代表者", "m": "法人のために行為をする人を代表者と呼び、株式会社の代表者を代表取締役と呼びます。", "c": "c55_08.html", "ct": "8 章「法人」"}, "k:目的": {"t": "目的", "m": "法律で「目的」と言うときは、「ねらい」の意味ではなく、契約や権利の対象を指すことがあります。対象になっている物を、目的物と呼びます。この売買の目的物は、畑です。", "c": "c55_11.html", "ct": "11 章「法律行為」"}, "k:本人": {"t": "本人", "m": "代わりに法律行為をしてもらう人を本人、本人に代わって法律行為をする人を代理人と呼びます。", "c": "c55_14b.html", "ct": "16 章「詐欺・強迫」"}, "k:正当な理由": {"t": "正当な理由", "m": "もっともな理由。", "c": "c55_14c.html", "ct": "17 章「意思表示の到達と受領能力」"}, "k:配偶者": {"t": "配偶者", "m": "夫婦の一方から見た他方。", "c": "c58_01.html", "ct": "67 章「親族と婚姻」"}, "k:親等": {"t": "親等", "m": "親族の遠さを親等と呼び、世代の数で数えます。", "c": "c58_01.html", "ct": "67 章「親族と婚姻」"}, "k:過料": {"t": "過料", "m": "決まりに反した人に納めさせるお金。", "c": "c59_09.html", "ct": "78 章「公正証書遺言・特別の方式・検認」"}, "k:行政処分": {"t": "行政処分", "m": "国や都道府県などの役所が、法律に基づいて、一方的に人の権利や義務を決めること。", "c": "c59_09.html", "ct": "78 章「公正証書遺言・特別の方式・検認」"}, "k:不動産登記法": {"t": "不動産登記法", "m": "不動産の表示と、不動産についての権利を、登記で公示するための仕組みを定める法律。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "k:登記簿": {"t": "登記簿", "m": "登記記録をおさめる帳簿を、登記簿と呼びます。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "k:登記事項": {"t": "登記事項", "m": "登記は、登記官が、登記簿に登記事項（登記記録として登記すべき事柄）を記録することでします。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "k:所在": {"t": "所在", "m": "土地の所在は、土地のある市・区・郡・町・村と字（あざ。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "k:報告的登記": {"t": "報告的登記", "m": "物置が取り壊されたことは、登記をしてもしなくても、もう起きています。このように、現地で起きたことを、あとから登記記録に写す登記を、報告的登記と呼びます。", "c": "c01_00b.html", "ct": "1 章「4 つの見方」"}}, "skip": ["不動産", "一不動産一登記記録", "非課税"]}</script>
+<script>document.querySelectorAll('.q button').forEach(b=>b.addEventListener('click',()=>{const q=b.closest('.q');q.classList.add('done');q.querySelectorAll('button').forEach(x=>x.classList.toggle('ok',x.hasAttribute('data-ok')));if(!b.hasAttribute('data-ok'))b.classList.add('ng');}));
+const bar=document.querySelector('.bar .prog i'),now=document.querySelector('.bar .now'),hs=[...document.querySelectorAll('.sheet h2')];
+function upd(){const d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?100*d.scrollTop/m:0)+'%';let c='';for(const x of hs){if(x.getBoundingClientRect().top<120)c=x.dataset.t||'';}now.textContent=c;}
+addEventListener('scroll',upd,{passive:true});upd();
+// 用語の小窓。本文に出てくる用語集の語（やさしい版と同じ用語集）に点線を引き、押すと意味を下に出す。
+// 同じ語は、場面ごと（場面の無い章は節ごと）に最初の 1 回。見出し・リンク・ボタン・過去問の一覧・図・表の見出しの中は対象にしない。
+// 太字（その場で教えている語）には点線を引かず、その場面ではもう引かない。教科書の章で教えた語は、小窓に「教えた章」へのリンクが出る。
+(function () {
+  if (!window.YG) return;
+  const A = YG.alias, E = YG.ent;
+  const SK = new Set(YG.skip || []);   // 中に用語を含むが別の語（不動産の中の「動産」など）。先に食わせて、小窓にしない
+  const ks = Object.keys(A).concat([...SK]).sort((a, b) => b.length - a.length);
+  if (!ks.length) return;
+  const re = new RegExp(ks.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g');
+  const NG = 'a,button,summary,.meta,.labs,svg,h1,h2,h3,th,.bamen,.yg,.saki,nav,.stat,.kick,script,style';
+  document.querySelectorAll('.hero,.sheet').forEach(sec => {
+    let seen = new Set();
+    const w = document.createTreeWalker(sec, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+      acceptNode: n => n.nodeType === 1
+        ? (n.classList.contains('bamen') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP)   // 場面の区切りだけ拾う
+        : ((n.parentElement && n.parentElement.closest(NG)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT)
+    });
+    const ns = []; while (w.nextNode()) ns.push(w.currentNode);
+    ns.forEach(n => {
+      if (n.nodeType === 1) { seen = new Set(); return; }   // 場面が変わったら、もう一度引く
+      const s = n.nodeValue; let last = 0, f = null, m; re.lastIndex = 0;
+      const futo = n.parentElement.tagName === 'B';
+      while ((m = re.exec(s))) {
+        if (SK.has(m[0])) continue;
+        const id = A[m[0]]; if (seen.has(id)) continue; seen.add(id);
+        if (futo) continue;
+        f = f || document.createDocumentFragment();
+        f.append(s.slice(last, m.index));
+        const b = document.createElement('span'); b.className = 'yg'; b.tabIndex = 0; b.setAttribute('role', 'button'); b.dataset.y = id; b.textContent = m[0];
+        f.append(b); last = m.index + m[0].length;
+      }
+      if (f) { f.append(s.slice(last)); n.replaceWith(f); }
+    });
+  });
+  const p = document.createElement('div'); p.id = 'ygp'; p.hidden = true; p.setAttribute('role', 'dialog'); document.body.append(p);
+  function show(el) {
+    const e = E[el.dataset.y]; if (!e) return;
+    p.textContent = '';
+    const t = document.createElement('b'); t.textContent = e.t;
+    const m = document.createElement('p'); m.textContent = e.m; p.append(t, m);
+    if (e.e) { const x = document.createElement('p'); x.className = 'e'; x.textContent = e.e; p.append(x); }
+    if (e.c) { const a = document.createElement('a'); a.className = 'c'; a.href = e.c; a.textContent = e.ct + ' で学んだ語 ›'; p.append(a); }
+    const c = document.createElement('button'); c.type = 'button'; c.textContent = '閉じる'; c.addEventListener('click', () => { p.hidden = true; }); p.append(c);
+    p.hidden = false;
+  }
+  document.addEventListener('click', ev => {
+    const y = ev.target.closest('.yg'); if (y) { show(y); return; }
+    if (!ev.target.closest('#ygp')) p.hidden = true;
+  });
+  document.addEventListener('keydown', ev => {
+    if (ev.key === 'Escape') p.hidden = true;
+    if (ev.key === 'Enter' && document.activeElement && document.activeElement.classList.contains('yg')) show(document.activeElement);
+  });
+})();
+</script>
+</html>

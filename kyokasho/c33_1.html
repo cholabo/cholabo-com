@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>85 章 建物の個数｜不動産登記法の教科書｜ちょらぼ</title>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C34PHRSJN4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-C34PHRSJN4");
+  </script>
+<meta name="description" content="土地家屋調査士試験の無料教科書（不動産登記法・建物）。85 章「建物の個数」。建物の個数の決め方">
+<meta name="robots" content="index,follow">
+<meta name="bingbot" content="noindex">
+<link rel="canonical" href="https://cholabo.com/kyokasho/c33_1.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ちょらぼ">
+<meta property="og:title" content="85 章 建物の個数｜ちょらぼ教科書">
+<meta property="og:description" content="土地家屋調査士試験の無料教科書（不動産登記法・建物）。85 章「建物の個数」。建物の個数の決め方">
+<meta property="og:url" content="https://cholabo.com/kyokasho/c33_1.html">
+<meta property="og:image" content="https://cholabo.com/ogimage.png"><meta property="og:locale" content="ja_JP">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>/* 教科書の段の見た目（build/kyokasho_kyo.py が各章に埋め込む）。2026-11-20
+   方針: 色は 3 つまで（緑＝決まり、金＝見方、藍＝基本の考え）。枠線と色面を減らし、余白と文字の大きさで区別する。 */
+:root{
+  --paper:#f6f4ef; --sheet:#fff; --ink:#22262b; --sub:#6b7078; --faint:#9a9ea5; --line:#e7e3da;
+  --green:#1d6b57; --green-w:#eef5f1; --gold:#9a6d12; --gold-w:#fbf5e4; --indigo:#434c9c; --indigo-w:#f1f2fa;
+  --maru:#c0392b; --batsu:#2b4bb0;
+  --serif:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+  --sans:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic UI","Noto Sans JP",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.95;-webkit-font-smoothing:antialiased;font-feature-settings:"palt"}
+a{color:var(--green)}
+main{max-width:700px;margin:0 auto;padding:0 16px 80px}
+
+/* 上の帯: いまの章と、どこまで読んだか */
+.bar{position:sticky;top:0;z-index:10;background:rgba(246,244,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:700px;margin:0 auto;padding:10px 16px 9px;display:flex;align-items:baseline;gap:10px;font-size:13px;color:var(--sub)}
+.bar b{font-family:var(--serif);font-size:15px;color:var(--ink);letter-spacing:.04em}
+.bar .now{margin-left:auto;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:55%}
+.bar .prog{height:2px;background:transparent}.bar .prog i{display:block;height:2px;width:0;background:var(--green);transition:width .1s linear}
+
+/* 章の頭 */
+.hero{padding:44px 4px 20px}
+.hero .kick{font-size:12.5px;letter-spacing:.18em;color:var(--green);font-weight:700}
+.hero h1{font-family:var(--serif);font-size:38px;font-weight:700;letter-spacing:.08em;line-height:1.3;margin:6px 0 10px}
+.hero .sub{color:var(--sub);font-size:15px;line-height:1.8;margin:0 0 16px}
+.hero .stat{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--sub);padding-top:14px;border-top:1px solid var(--line)}
+.hero .stat b{font-family:var(--serif);font-size:20px;color:var(--ink);margin-right:3px;font-weight:700}
+.hero .iri{display:block;margin-top:14px;font-size:13px;line-height:1.6;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:8px 14px;background:var(--sheet)}
+.hero .iri:before{content:"先に読む";display:block;font-size:11px;letter-spacing:.12em;color:var(--faint)}
+.hero .iri:after{content:" ›";color:var(--green)}
+
+.sheet{background:var(--sheet);border-radius:18px;padding:26px 24px 24px;margin:18px 0;box-shadow:0 1px 2px rgba(40,35,20,.04),0 8px 24px -12px rgba(40,35,20,.10)}
+.sheet.fig0{padding:18px 24px 14px}
+.figcap{font-size:12.5px;color:var(--sub);text-align:center;line-height:1.7;margin:6px 0 0}
+.fig{display:block;margin:16px auto;max-width:100%;height:auto}
+
+.toc{padding:18px 24px}
+.toc .t{font-size:12px;letter-spacing:.14em;color:var(--faint)}
+.toc ol{list-style:none;margin:6px 0 0;padding:0;counter-reset:t}
+.toc li{counter-increment:t;border-top:1px solid var(--line)}.toc li:first-child{border-top:0}
+.toc a{display:flex;gap:12px;align-items:baseline;padding:9px 0;color:var(--ink);text-decoration:none;font-size:15px}
+.toc a:before{content:counter(t);font-family:var(--serif);font-size:15px;color:var(--green);width:1.2em;text-align:center}
+.toc a .n{margin-left:auto;font-size:12px;color:var(--faint)}
+
+/* 節 */
+.sheet h2{font-family:var(--serif);font-size:23px;font-weight:700;letter-spacing:.05em;line-height:1.5;margin:0 0 14px;display:flex;gap:12px;align-items:center}
+.sheet h2 .num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font-family:var(--sans);font-size:14px;font-weight:700;display:grid;place-items:center;letter-spacing:0}
+.sheet.yomi h2 .num{background:var(--faint)}
+.sheet.yomi h2:after{content:"読みもの";font-family:var(--sans);font-size:11px;font-weight:400;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:0 9px;letter-spacing:.08em}
+.sheet h3{font-size:15px;margin:22px 0 4px;color:var(--sub)}
+p{margin:14px 0}
+.koe,.hook{margin:18px 0 10px}
+
+/* 決まりの文 */
+.rule{position:relative;margin:16px 0 8px;padding:14px 16px 9px 20px;background:var(--green-w);border-radius:12px;font-weight:600;font-size:16.5px;line-height:1.85}
+.rule:before{content:"";position:absolute;left:8px;top:16px;bottom:14px;width:3px;border-radius:2px;background:var(--green)}
+.rule .meta{display:block;margin-top:5px;font-size:11.5px;font-weight:400;color:var(--faint);line-height:1.6}
+.rule .meta a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+.rule .meta summary{cursor:pointer;list-style:none}.rule .meta summary::-webkit-details-marker{display:none}
+.rule .meta .kq{color:var(--green);font-weight:600;white-space:nowrap;margin-left:2px}
+.rule .meta .kq:after{content:" ▾"}.rule .meta[open] .kq:after{content:" ▴"}
+.rule .meta ul{list-style:none;margin:8px 0 6px;padding:10px 12px;background:#fff;border-radius:10px;font-size:13px;color:#4a4f57;line-height:1.75}
+.rule .meta li{margin:0 0 10px}.rule .meta li:last-child{margin:0}
+.rule .meta .lab{font-weight:700;color:var(--green);text-decoration:none}
+.rule .meta .ans{font-weight:700;margin-left:4px}.rule .meta .o{color:var(--maru)}.rule .meta .x{color:var(--batsu)}
+.ctx{color:var(--faint)}
+
+/* 理由 */
+.why2{margin:6px 0 12px 20px;font-size:14.5px;color:#4a4f57;line-height:1.85}
+.why2 b,.why2 summary{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--green);margin-right:8px}
+.why2.tatamu{margin-top:0}.why2.tatamu summary{cursor:pointer;list-style:none;display:inline-block;color:var(--faint);font-weight:400;letter-spacing:.06em}
+.why2.tatamu summary::-webkit-details-marker{display:none}
+.why2.tatamu summary:after{content:" ▾"}.why2.tatamu[open] summary:after{content:" ▴"}
+.why2.tatamu[open] summary{display:block;color:var(--green);font-weight:700;letter-spacing:.12em}
+
+/* 出題・あとでつながる */
+.deru,.ato{margin:12px 0;padding:10px 0 0;border-top:1px dashed var(--line);font-size:13.5px;color:#4a4f57;line-height:1.8}
+.deru b,.ato b{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;margin-right:8px;color:var(--green)}
+.ato b{color:var(--sub)}
+.deru .labs{display:block;font-size:11.5px;color:var(--faint);margin-top:2px}.deru .labs a{color:var(--faint);text-underline-offset:3px}
+
+/* 見方・基本の考え */
+.back,.kangae{margin:16px 0;padding:12px 16px;border-radius:12px;font-size:14.5px;line-height:1.85}
+.back{background:var(--gold-w)}.back a{color:var(--gold);font-weight:700;text-decoration:none;font-size:14.5px}
+.kangae{background:var(--indigo-w)}.kangae b{color:var(--indigo)}.kangae a{font-size:12px;color:var(--indigo);margin-left:6px;text-decoration:none;white-space:nowrap}
+
+/* 確かめ */
+.q{margin:20px 0 6px;padding:16px 18px 14px;border:1.5px solid var(--line);border-radius:16px;background:#fdfcfa}
+.q>b{display:inline-block;font-size:11px;letter-spacing:.14em;color:#fff;background:var(--ink);border-radius:999px;padding:1px 11px;margin-bottom:6px;font-weight:700}
+.q br:first-of-type{display:none}
+.q .btns{display:flex;gap:10px;margin-top:10px}
+.q button{flex:1;height:46px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-size:20px;font-family:var(--sans);color:var(--ink);cursor:pointer;transition:background .15s,border-color .15s}
+.q button:hover{border-color:#bbb}
+.q.done button.ok{background:#e4f3ea;border-color:#7dbf9c;font-weight:700}
+.q.done button.ng{background:#fbe3e1;border-color:#e3a39c}
+.chu{display:block;color:#9a6d12;font-size:12.5px;line-height:1.7;margin-top:2px}
+.kakomon .q{margin:14px 0 4px}.kakomon .q>b{background:var(--green)}
+.q .kr{display:block;margin:6px 0 4px;padding-left:10px;border-left:3px solid var(--line);color:var(--ink)}.q a.ap{font-size:12.5px;color:var(--green);text-decoration:none;font-weight:700}
+.q .ans{display:none;margin-top:10px;font-size:14px;line-height:1.8;color:#4a4f57}.q.done .ans{display:block}
+
+/* まとめ・表 */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.7;margin:10px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+thead th,tr:first-child th{font-size:12px;color:var(--sub);font-weight:700;letter-spacing:.06em;border-bottom:1.5px solid var(--ink)}
+tr:not(:first-child) th:first-child{color:var(--sub);font-weight:600;white-space:nowrap}
+table{table-layout:auto;word-break:break-all;overflow-wrap:anywhere}
+.matome h2 .num{background:var(--ink)}
+.shiten{margin:6px 0 18px;padding:14px 16px 8px;border-radius:12px;background:var(--green-w)}
+.shiten h3{margin:0 0 6px;font-size:12px;color:var(--green);letter-spacing:.08em}
+.shiten ol{margin:0;padding-left:1.3em}.shiten li{margin:0 0 10px;font-size:14.5px;line-height:1.85}
+.shiten li b{display:block}
+/* 過去問に出ていない決まり（11/24 夜）: 最初の畳んだ版の見た目で、畳まない。灰色の小さな札に、決まりの文を箇条で */
+.hoka{margin:22px 0 4px;padding:12px 16px 8px;border-radius:12px;background:var(--paper)}
+.hoka .hoka-t{font-size:14px;font-weight:700;color:var(--sub)}
+.hoka p{font-size:13px;color:var(--sub);line-height:1.8;margin:6px 0 8px}
+.hoka ul{margin:0;padding-left:1.2em}.hoka li{font-size:14px;line-height:1.85;margin:0 0 8px}
+.hoka li .src{font-size:11.5px;color:var(--faint);white-space:nowrap}.hoka li .src a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+
+.foot{display:flex;justify-content:space-between;gap:12px;margin:26px 0 10px;font-size:14px}
+.foot a,.foot span{flex:1;padding:14px 16px;border-radius:14px;background:var(--sheet);text-decoration:none;color:var(--ink);box-shadow:0 1px 2px rgba(40,35,20,.04)}
+.foot small{display:block;font-size:11px;color:var(--faint);letter-spacing:.1em}
+.foot .next{text-align:right}.foot span{color:var(--faint)}
+.note{font-size:12px;color:var(--faint);line-height:1.8;margin:18px 4px}
+small{color:var(--sub)}
+
+@media (max-width:480px){
+  body{font-size:15.5px}.hero{padding-top:30px}.hero h1{font-size:31px}
+  .sheet{padding:22px 18px 20px;border-radius:16px}.sheet h2{font-size:20.5px}
+  .rule{font-size:16px}
+}
+.rule.saikei{background:#f6f5f1}.rule.saikei:before{background:var(--faint)}.rule .meta .sk{color:var(--sub)}
+.kj{display:flex;gap:10px;flex-wrap:wrap}.kj a{font-size:13.5px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 14px;color:var(--green);background:#fff}
+.sheet h3{font-size:13px;letter-spacing:.1em;color:var(--sub);margin:26px 0 2px;padding-top:14px;border-top:1px solid var(--line)}
+.saki{font-size:12px;color:var(--sub);margin:-2px 0 10px 20px}.saki:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:6px;vertical-align:1px}
+td.grp{font-size:12.5px;font-weight:700;color:var(--green);letter-spacing:.04em;padding-top:16px;border-bottom:1px solid var(--green)}
+table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:38%}
+/* スマホ幅の表（11/22 管理人「スマホだとやたら縦長になる」）: 行の見出しを折り返し、列の幅を決める。札の余白にはみ出して幅をかせぐ。列の数の class（c2〜c5）は build が付ける */
+@media (max-width:520px){
+  table{table-layout:fixed;font-size:13px;line-height:1.6;width:calc(100% + 20px);margin:10px -10px;word-break:normal;line-break:strict}
+  th,td{padding:8px 5px}
+  thead th,tr:first-child th{font-size:11.5px;letter-spacing:0}
+  tr:not(:first-child) th:first-child,table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:auto}
+  table.c2 tr:first-child>:first-child{width:30%}
+  table.c2.sakai tr:first-child>:first-child{width:38%}
+  table.c3 tr:first-child>:first-child{width:23%}
+  table.c4 tr:first-child>:first-child{width:25%}
+  table.c5 tr:first-child>:first-child{width:22%}
+  table.c3,table.c4,table.c5{font-size:12.5px}
+}
+
+/* 用語の小窓 */
+.yg{border-bottom:1px dotted currentColor;cursor:help}
+.yg:focus-visible{outline:2px solid #6b8e4e;outline-offset:2px;border-radius:3px}
+#ygp{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;width:min(560px,calc(100% - 24px));max-height:60vh;overflow:auto;background:#fffdf6;color:#222;border:1px solid #cfc7b0;border-radius:14px;padding:14px 16px 12px;box-shadow:0 10px 34px rgba(0,0,0,.2);z-index:60;font-size:14px;line-height:1.75}
+#ygp[hidden]{display:none}
+#ygp b{display:block;font-size:15px;margin-bottom:4px}
+#ygp p{margin:0 0 6px}
+#ygp p.e{color:#555;font-size:13px}
+#ygp a.c{display:block;margin:2px 0 0;font-size:13px;color:#1d6b57;text-decoration:none;font-weight:700}
+#ygp button{display:block;margin:6px 0 0 auto;border:1px solid #cfc7b0;background:#fff;border-radius:8px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}
+
+/* ことばの箱（まぎらわしい語を並べて説明する） */
+dl.kotoba{margin:18px 0;padding:12px 16px 6px;background:#f7f5ee;border:1px solid #e3ddc9;border-radius:12px}
+dl.kotoba .kt{font-size:12px;letter-spacing:.12em;color:#7a6f52;margin-bottom:6px}
+dl.kotoba dt{font-weight:700;margin-top:8px}
+dl.kotoba dd{margin:2px 0 8px;line-height:1.8}
+
+/* 話の場面 */
+.bamen{margin:34px 0 12px;padding-top:18px;border-top:1px solid #e6e1d2;font-family:"Shippori Mincho",serif;font-weight:700;font-size:19px;line-height:1.5}
+.bamen > span:first-child{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-size:12px;font-weight:500;letter-spacing:.14em;color:#8a7a4f;margin-bottom:2px}
+h2 + .bamen{border-top:0;padding-top:0;margin-top:14px}
+p.ketsu{margin:14px 0;padding:10px 14px;border-left:4px solid #c9a44a;background:#fbf7ea;border-radius:0 10px 10px 0;font-weight:500}
+.sheet > .bamen:first-child{border-top:0;padding-top:0;margin-top:4px}
+/* 11/26 過去問の無い単元のまとめ: 区切りは場面と同じ、札は欄と同じ見た目（場面の中なので、上の余白だけ詰める） */
+.hoka.fuda{margin:14px 0 4px}
+.bamen.tangen > span:first-child{color:var(--sub)}
+/* 11/27 見本: 2 周目に回す所（過去問に出ていない単元のまとめ・章末の欄）を、題だけ出して折りたたむ */
+details.tatamu{margin:26px 0 10px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper)}
+details.tatamu > summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:10px;padding:12px 14px;font-size:15px;line-height:1.5}
+details.tatamu > summary::-webkit-details-marker{display:none}
+details.tatamu > summary:after{content:"開く";margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu[open] > summary:after{content:"閉じる"}
+details.tatamu > summary .nishu{flex:none;font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff}
+details.tatamu > summary b{font-family:"Shippori Mincho",serif;font-size:16px}
+details.tatamu > summary em{font-style:normal;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu .tatamu-in{padding:0 14px 12px}
+details.tatamu .tatamu-in > p.koe:first-child{margin-top:4px}
+details.tatamu .hoka.fuda{background:#fff}
+.toc a .n{margin-left:auto}
+details.tatamu.ko{margin:14px 0 4px}
+details.tatamu.ko > summary b{font-family:inherit;font-size:14px;font-weight:700;color:var(--sub)}
+.nishu-note{margin:14px 0 0;padding:10px 14px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper);font-size:14px;line-height:1.8;color:var(--sub)}
+.nishu-note .nishu{font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff;margin-right:8px;white-space:nowrap}
+.sheet.matome > details.tatamu{margin:0}
+</style>
+<div class="bar"><div class="in"><a href="/" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">トップ</a><a href="./" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">目次</a><span>不動産登記法</span><b>建物の個数</b><span class="now"></span></div><div class="prog"><i></i></div></div>
+<main>
+<header class="hero"><div class="kick">教科書　不動産登記法</div><h1>建物の個数</h1>
+<p class="sub">何を一個の建物として登記するかの決まりです。所有者の意思で個数が変わることと、棟の数え方、独立した建物にできない部分を見ます。</p>
+<div class="stat"><span><b>6</b>決まり</span><span><b>5</b>過去問の肢</span><span><b>3</b>確かめ</span></div>
+</header>
+<nav class="sheet toc"><div class="t">この章の流れ</div><ol><li><a href="#s1">建物の個数の決め方<span class="n">決まり 6</span></a></li><li><a href="#kakomon">この章の過去問を解く<span class="n">5 肢</span></a></li></ol></nav>
+<section class="sheet" id="s1"><h2 data-t="1　建物の個数の決め方"><span class="num">1</span>建物の個数の決め方</h2>
+<p class="koe">登記記録は、建物一個ごとに作るのでした（登記のきほんの章）。一棟の中のどの部分を区分建物にできるかは、前の章で見ました（区分建物の独立性の章）。この節では、何を一個の建物と数えるかを決めます。個数は、建物の形だけでは決まりません。</p><h3>所有者の意思と個数</h3><p class="koe">数棟の建物でも、物置や車庫のように母屋と一体として使うものは、附属建物として、母屋と合わせて一個の建物にできます。附属建物は、母屋（主である建物）と一緒に一個の建物として登記する物置などの建物です（くわしくは、附属建物にできるものの章で見ます）。数棟を一個にするかどうかは、所有者の意思にかかっています。</p><div class="rule" id="kosu-ishi-de-zougen">建物の個数は、物理的現況に変更がなくても申請により増減することがある。<details class="meta"><summary><a href="https://cholabo.jp/jobun/junsoku78.html" target="_blank" rel="noopener" title="準則78条1項">準則78条1項</a>・<a href="https://cholabo.jp/jobun/junsoku78.html" target="_blank" rel="noopener" title="準則78条2項">準則78条2項</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H24-15-ウ&mode=year" target="_blank" rel="noopener">H24-15-ウ</a>　建物の個数は、建物の物理的現況に変更がない場合であっても、表題部所有者又は所有権の登記名義人の登記の申請により、増加し、又は減少することがある。 <span class="ans o">◯</span></li></ul></details></div><p class="koe">出ている肢は、正しい肢です。建物の分割の登記（附属建物を分けて別の一個の建物にする登記）をすれば、一個が二個になります。建物の合併の登記（二個の建物を一個にまとめる登記）をすれば、二個が一個になります。どちらも、建物そのものには手を加えません（くわしくは、建物の分割・区分の登記の申請の章と、建物の合併の登記の申請の章で見ます）。</p><div class="back"><a href="c01_00b.html">報告か、形成か</a>：すでに起きた事実を登記に映すのが報告、登記をして初めて変わるのが形成でした（4 つの見方の章）。建物の分割や合併の登記は、形成です。建物に手を加えずに、登記をして初めて個数が変わります。だから、個数を増やしたり減らしたりするのは、表題部所有者か所有権の登記名義人の申請です。</div><p class="koe">一棟の建物を、区分建物に分けるかどうかも、所有者の意思にかかっています。全部が同じ人のものなら、その人の意思に反しない限り、全体を一個の建物として扱います。</p><div class="rule" id="kosu-ittou-zenbu-ikko">一棟の全部が同一の原始取得者の所有なら、全部を1個として表題登記できる。<details class="meta"><summary><a href="https://cholabo.jp/jobun/junsoku78.html" target="_blank" rel="noopener" title="準則78条2項">準則78条2項</a>・<a href="https://cholabo.jp/jobun/junsoku78.html" target="_blank" rel="noopener" title="準則78条1項">準則78条1項</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H23-19-エ&mode=year" target="_blank" rel="noopener">H23-19-エ</a>　一棟の建物に属する建物の全部が同一の原始取得者の所有に属する場合には、その原始取得者は、その一棟の建物に属する建物の全部を1個の非区分建物としてその表題登記を申請することができる。 <span class="ans o">◯</span></li></ul></details></div><p class="koe">原始取得者は、建物を新しく建てて、最初に所有者になった人です。非区分建物は、区分建物でない建物のことです。この決まりも、正しい肢として出ています。</p><p class="koe">ただし、意思があれば何でも一個にできるわけではありません。社宅として使っている数棟の中高層の集団住宅を、合わせて一個の建物として登記することはできません。</p><h3>棟の数え方</h3><p class="koe">棟（一つながりの建物）を数えるときは、外から見た形だけでなく、構造上・利用上一体かどうかで決めます。地下の部分が構造上・利用上一体なら一棟、連絡通路でつながるだけなら別棟です。</p><svg class="fig" viewBox="0 0 360 176" width="360" role="img" aria-label="左は、地上の二つの建物が地下の部分で一体になっていて一棟。右は、二つの建物が連絡通路でつながっているだけで別棟"><rect x="20" y="40" width="50" height="60" fill="#fff" stroke="#333" stroke-width="2"/><rect x="100" y="40" width="50" height="60" fill="#fff" stroke="#333" stroke-width="2"/><rect x="20" y="100" width="130" height="30" fill="#f1ead8" stroke="#333" stroke-width="2"/><line x1="6" y1="100" x2="164" y2="100" stroke="#8a6d3b" stroke-width="2"/><text x="85" y="120" font-size="11" text-anchor="middle">地下の部分</text><text x="85" y="152" font-size="11" text-anchor="middle">地下で構造上・利用上一体</text><text x="85" y="168" font-size="11" text-anchor="middle">→ 一棟</text><rect x="205" y="40" width="50" height="60" fill="#fff" stroke="#333" stroke-width="2"/><rect x="295" y="40" width="50" height="60" fill="#fff" stroke="#333" stroke-width="2"/><rect x="255" y="58" width="40" height="12" fill="#ddd" stroke="#333"/><text x="275" y="33" font-size="10" text-anchor="middle">連絡通路</text><line x1="196" y1="100" x2="354" y2="100" stroke="#8a6d3b" stroke-width="2"/><text x="275" y="152" font-size="11" text-anchor="middle">連絡通路でつながるだけ</text><text x="275" y="168" font-size="11" text-anchor="middle">→ 別棟</text></svg><table class="c2 sakai"><tr><th>つながり方</th><th>数え方</th></tr><tr><th>地上では数棟に見えるが、地下の部分が構造上・利用上一体になっている</th><td>一棟</td></tr><tr><th>構造上別々の建物が、連絡通路でつながっているだけ</th><td>別棟</td></tr><tr><th>構造上は独立して建てた二つの建物をつないで、外から一棟に見えるようにした。内部を遮るのはシャッターだけで、両者に独立性が無い</th><td>別棟として扱わない（一体の建物）</td></tr><tr><th>それぞれ独立の用途のある二つの建物が、屋根と周壁のある連絡通路でつながっている（つなぎ目に障壁が無い）</th><td>それぞれ一個の建物。通路は、所有者が同じならその意思でどちらかの建物の、所有者が違えば費用を負担した人の建物の床面積に入れる</td></tr></table><h3>独立した建物にできない部分</h3><p class="koe">一棟の建物の中にも、一個の建物として登記できない部分があります。まず、数個の専有部分（区分所有権の目的になる部分。区分建物の独立性の章）に通じる廊下や階段室のように、構造の上で区分所有者が共同で使う部分です。これを、構造上の共用部分と呼びます（くわしくは、共用部分の章で見ます）。</p><div class="rule" id="kyoyo-hotei-kyoyo-bubun">構造上の共用部分は区分所有権の目的とならず、1個の建物として登記できない。<details class="meta"><summary><a href="https://cholabo.jp/jobun/kubun4.html" target="_blank" rel="noopener" title="区分所有法4条1項">区分所有法4条1項</a>・<a href="https://cholabo.jp/jobun/junsoku78.html" target="_blank" rel="noopener" title="準則78条3項">準則78条3項</a>　<span class="kq">過去問 2</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=R1-9-エ&mode=year" target="_blank" rel="noopener">R1-9-エ</a>　数個の専有部分に通ずる廊下で建物の構造上区分所有者の一部の共用に供されるべき建物の部分は、一個の建物として取り扱うことができる。 <span class="ans x">✕</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H24-15-イ&mode=year" target="_blank" rel="noopener">H24-15-イ</a>　区分建物の一棟の建物の内部にある階段室やエレベーター室等、建物の構造上区分所有者の全員の共用に供されるべき建物の部分は、各別に1個の建物として登記することはできない。 <span class="ans o">◯</span></li></ul></details></div><p class="koe">誤りの肢は、「区分所有者の一部の共用に使われる廊下は、一個の建物として扱える」とした形です。全員が共用する部分でも、一部の人が共用する部分でも、一個の建物にはできません。</p><p class="koe">もう一つは、利用上の独立性（その部分だけで住居・店舗などとして使えること。区分建物の独立性の章）を欠く部分です。</p><div class="rule" id="kosu-riyojo-dokuritsusei">共用の階段でしか出入りできないなど利用上の独立性を欠く部分は、別個の建物にできず、分割も区分もできない。<details class="meta"><summary><a href="https://cholabo.jp/jobun/junsoku78.html" target="_blank" rel="noopener" title="準則78条1項">準則78条1項</a>・<a href="https://cholabo.jp/jobun/ho2.html" target="_blank" rel="noopener" title="法2条22号">法2条22号</a>・<span title="区分所有法1条">区分所有法1条</span>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=R1-9-ア&mode=year" target="_blank" rel="noopener">R1-9-ア</a>　<span class="ctx">不動産登記法上の建物の個数に関する。</span> 下の〔立面図略図〕のように、近接して建てられた二棟の建物で、それぞれの2階部分に出入りするためには同一の屋外の階段を用いるほかないときは、この二棟の建物は一個の建物として取り扱われる。<small>（図のある問題）</small> <span class="ans o">◯</span></li></ul></details></div><p class="koe">出ている肢は、正しい肢です。近くに建てた二棟の 2 階に、同じ屋外階段からしか入れないなら、どちらの 2 階も単独では使えないので、二棟は一個の建物として扱います。独立性を欠く部分は、分割の登記や区分の登記（区分建物でない建物を、区分建物に分ける登記）でも、分けて別の建物にできません。</p><div class="hoka fuda"><div class="hoka-t">過去問に出ていない決まり（2）</div><ul><li id="kosu-zochiku-betto-handan">建物に加えた築造部分が従前の建物と一体で1個の建物になるか別個独立の建物になるかは、物理的構造だけでなく、取引や利用の対象として見た建物の状況も考えて決める。 <span class="src"><span title="最判昭39.1.30">最判昭39.1.30</span>・<span title="大判昭7.6.9">大判昭7.6.9</span></span></li><li id="zochiku-dokuritsu-hitei">増築部分が独立の建物と同じ経済上の効用を持つとしても、既設部分が経済上の独立性を失うなら、増築部分を独立の建物とすることはできず、登記をしても独立の建物としての適格性は備わらない。 <span class="src"><span title="最判昭31.10.9">最判昭31.10.9</span></span></li></ul></div><div class="q"><b>確かめ</b><div>建物の個数は、建物に工事を加えない限り、増えたり減ったりすることはない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。建物に手を加えなくても、表題部所有者か所有権の登記名義人の申請（分割・合併の登記）で、個数が増減することがあります。</div></div><div class="q"><b>確かめ</b><div>数個の専有部分に通じる廊下で、区分所有者の一部だけが共用するものは、一個の建物として登記できる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。構造上の共用部分は、全員の共用でも一部の共用でも、一個の建物として登記できません。</div></div><div class="q"><b>確かめ</b><div>近くに建てた二棟の建物で、どちらの 2 階にも同じ屋外階段からしか入れないときは、二棟を一個の建物として扱う。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。どちらの 2 階も単独では使えず、利用上の独立性を欠くので、二棟を別々の建物にはできません。一個の建物として扱います。</div></div></section>
+<section class="sheet kakomon" id="kakomon"><h2 data-t="過去問"><span class="num">問</span>この章の過去問を解く</h2><p class="koe">この章の決まりから出た過去問は 5 肢です（H23〜R1）。◯か✕かを選ぶと、答えと、元になる決まりが出ます。</p><div class="q"><b>H24-15-ウ</b><div>建物の個数は、建物の物理的現況に変更がない場合であっても、表題部所有者又は所有権の登記名義人の登記の申請により、増加し、又は減少することがある。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">建物の個数は、物理的現況に変更がなくても申請により増減することがある。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H24-15-ウ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H23-19-エ</b><div>一棟の建物に属する建物の全部が同一の原始取得者の所有に属する場合には、その原始取得者は、その一棟の建物に属する建物の全部を1個の非区分建物としてその表題登記を申請することができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">一棟の全部が同一の原始取得者の所有なら、全部を1個として表題登記できる。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H23-19-エ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>R1-9-エ</b><div>数個の専有部分に通ずる廊下で建物の構造上区分所有者の一部の共用に供されるべき建物の部分は、一個の建物として取り扱うことができる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">構造上の共用部分は区分所有権の目的とならず、1個の建物として登記できない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=R1-9-エ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H24-15-イ</b><div>区分建物の一棟の建物の内部にある階段室やエレベーター室等、建物の構造上区分所有者の全員の共用に供されるべき建物の部分は、各別に1個の建物として登記することはできない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">構造上の共用部分は区分所有権の目的とならず、1個の建物として登記できない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H24-15-イ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q zu"><b>R1-9-ア</b><div><span class="ctx">不動産登記法上の建物の個数に関する。</span> 下の〔立面図略図〕のように、近接して建てられた二棟の建物で、それぞれの2階部分に出入りするためには同一の屋外の階段を用いるほかないときは、この二棟の建物は一個の建物として取り扱われる。</div><div class="ans" style="display:block">図のある問題です。<a class="ap" href="https://cholabo.jp/quiz.html?start=R1-9-ア&mode=year" target="_blank" rel="noopener">アプリで解く ›</a></div></div></section>
+<div class="foot"><a class="prev" href="c32_4.html"><small>前</small>区分建物の独立性</a><a class="next" href="c33_2.html"><small>次の章</small>附属建物にできるもの</a></div>
+
+<section class="sheet koe-box" id="koe">
+<style>
+.koe-box{margin-top:28px}
+.koe-box h2{font-family:var(--serif);font-size:18px;margin:0 0 6px}
+.koe-box p{font-size:14px;color:var(--sub);margin:0 0 10px}
+.koe-box textarea{width:100%;min-height:96px;font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);resize:vertical}
+.koe-box button{margin-top:8px;font:inherit;font-weight:700;font-size:14px;padding:8px 18px;border-radius:999px;border:1px solid var(--green);background:var(--green);color:#fff;cursor:pointer}
+.koe-box button:disabled{opacity:.5}
+.koe-box .st{font-size:13px;color:var(--sub);margin-top:6px;min-height:1.4em}
+a[data-mada]{pointer-events:none;opacity:.55}
+a[data-mada] small:after{content:"（準備中）"}
+</style>
+<h2>分かりにくい所・誤りを教えてください</h2>
+<p>作成中の公開版です。分かりにくい所や誤りに気づいたら、場面や節の番号を添えて送ってください（名前は要りません）。</p>
+<form id="koe-form"><textarea id="koe-t" maxlength="500" placeholder="例）節 2 の「〜」が分かりにくい"></textarea><br><button id="koe-b" type="submit">送る</button><div class="st" id="koe-s" aria-live="polite"></div></form>
+<script>
+(function(){
+  var f=document.getElementById('koe-form'),t=document.getElementById('koe-t'),b=document.getElementById('koe-b'),s=document.getElementById('koe-s');
+  f.addEventListener('submit',function(e){e.preventDefault();var v=t.value.trim();if(!v){s.textContent='書いてから送ってください。';return;}
+    b.disabled=true;s.textContent='送信中…';
+    fetch('https://script.google.com/macros/s/AKfycbykTsPoM-VFHtSWZUmS-TTqZyi7gtJd637B94mw5i_rDgeNtd6_XCRLLTQQ7Z6Fj_x9/exec',{method:'POST',mode:'no-cors',body:new URLSearchParams({questionId:'教科書-c33_1',comment:v.slice(0,500)})})
+      .then(function(){t.value='';s.textContent='送りました。ありがとうございます。';if(window.gtag)gtag('event','kyokasho_koe',{chapter:'c33_1'});})
+      .catch(function(){s.textContent='送れませんでした。通信状態を確かめて、もう一度お試しください。';b.disabled=false;});});
+  document.querySelectorAll('.q button').forEach(function(x){x.addEventListener('click',function(){var q=x.closest('.q');if(q.dataset.sent)return;q.dataset.sent='1';
+    if(window.gtag)gtag('event','kyokasho_kakunin',{chapter:'c33_1',seikai:x.hasAttribute('data-ok')?'1':'0'});});});
+})();
+</script>
+</section>
+</main>
+<script>window.YG={"alias": {"動産": "fudosan-dosan", "登記名義": "shoyuken-toki-meiginin", "所有権の登記名義人": "shoyuken-toki-meiginin", "区分建物": "kubun-tatemono", "増築": "zochiku", "登記名義人": "shoyuken-toki-meiginin", "表題登記": "hyoudai-touki", "記名": "shomei-kimei-oin", "所有権の登記": "shoyuken-no-touki", "表題部所有者": "hyodaibu-shoyusha", "表題部": "hyoji-kenri-toki", "附属建物": "shu-fuzoku", "建物の合併の登記": "tatemono-gappei", "一棟の建物": "itto-no-tatemono", "建物の合併": "tatemono-gappei", "建物の分割": "tatemono-bunkatsu-kubun", "原始取得": "genshi-shutokusha", "現況": "genkyo", "建物の構造": "shurui-kozo", "主である建物": "shu-fuzoku", "非区分建物": "kubun-tatemono", "構造": "shurui-kozo", "床面積": "yukamenseki", "原始取得者": "genshi-shutokusha", "区分所有者": "kubun-shoyusha", "区分所有権": "kubun-tatemono", "物理的現況": "genkyo", "共用部分": "kyoyo-bubun", "建物の分割の登記": "tatemono-bunkatsu-kubun", "専有部分": "kubun-tatemono", "目的": "k:目的", "不動産登記法": "k:不動産登記法"}, "ent": {"genshi-shutokusha": {"t": "原始取得者", "m": "建物を新築して、最初にその所有権を取得した人。売買などで後から取得した人（転得者）と区別していう。", "e": "区分建物の表題登記を申請できるのは原始取得者で、原始取得者から区分建物を買った人を表題部所有者とする表題登記は申請できない。原始取得者に相続などの一般承継があったときは、相続人などが、亡くなった原始取得者を表題部所有者とする表題登記を申請できる。区分建物でない建物なら、表題登記がないまま所有権を取得した人も、取得の日から1か月以内に表題登記を申請しなければならない。", "c": "c55_22b.html", "ct": "31 章「取得時効の対象・効果」"}, "tatemono-gappei": {"t": "建物の合併", "m": "登記記録上別々の建物を、一個の建物の登記記録にまとめること。建物そのものはそのまま。", "e": "隣の土地の倉庫を、自分の居宅の附属建物にする（附属合併）。隣り合う二つの区分建物を一個の区分建物にする（区分合併、互いに接続していることが要件）。所有者や持分が違う建物、所有権の登記の有無が違う建物、権利の登記がある建物は原則合併できない。", "c": "c15_1.html", "ct": "39 章「却下と補正」"}, "yukamenseki": {"t": "床面積", "m": "建物の各階の広さ。壁や柱の中心線で囲まれた部分の水平投影面積を階ごとに求め、平方メートルの100分の1未満を切り捨てる。", "e": "普通の建物は壁の中心線（壁芯）、区分建物の専有部分は壁の内側線（内法）で測る。天井の高さ1.5m未満の部分や、屋根と壁のない吹き抜けの車寄せは算入しない。床面積が変わる増築や一部取壊しは表題部の変更の登記になる。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "shu-fuzoku": {"t": "主である建物・附属建物", "m": "母屋と物置のように、効用上一体として使われる複数の建物を一個の建物として登記するとき、中心になるのが主である建物、それに従うのが附属建物。附属建物には符号1、2…を付ける。", "e": "居宅（主）と車庫（附属建物符号1）。附属建物を切り離して独立の建物にするのが分割、独立の建物を附属建物にするのが合併（附属合併）。附属建物が別の土地の上にあっても、主である建物と一体なら一個の建物として登記でき、管轄も主である建物の登記所のまま。効用上一体でなければ、近くにあっても附属建物にできない。", "c": "c17_1.html", "ct": "42 章「登録免許税が課される登記」"}, "hyoudai-touki": {"t": "表題登記", "m": "表示に関する登記のうち、その不動産について表題部に最初にされる登記。", "e": "新築した建物の所有権を取得した人は、取得の日から1か月以内に表題登記を申請しなければならない。表題登記がない区分建物を売買で取得した人は、表題登記の申請義務を負わない。建物の表題登記の登記原因及びその日付は「年月日新築」と記録する。", "c": "c55_09.html", "ct": "9 章「権利能力なき社団」"}, "tatemono-bunkatsu-kubun": {"t": "建物の分割・区分", "m": "分割は附属建物を切り離して独立の建物にすること、区分は一個の建物の一部を独立した区分建物にすること。どちらも登記記録の上で建物の個数を増やす。", "e": "居宅の附属建物だった車庫を独立の建物にして売る（分割）。二階建ての建物を一階と二階で別々の区分建物にする（区分。区分建物としての要件＝構造上・利用上の独立性が要る）。分割・区分には登記識別情報は要らない。"}, "shoyuken-toki-meiginin": {"t": "所有権の登記名義人", "m": "権利部（甲区）に所有権の登記（保存・移転）がされていて、そこに所有者として記録されている人。", "e": "所有権の登記がある土地の合筆や建物の合併では、登記名義人が申請人で、登記識別情報も要る。表題部所有者と違い、所有権証明情報は要らない（すでに登記で公示されているから）。", "c": "c07_1.html", "ct": "18 章「登記事項証明書と要約書」"}, "fudosan-dosan": {"t": "不動産・動産", "m": "不動産は、民法では土地とその定着物、不動産登記法では土地か建物をいう。動産は不動産と区別される物で、民法の加工の規定は動産についてのもの。", "e": "建物に改装を加えても加工の規定は使えず、改装部分は建物の所有者のものになる。動産の物権の譲渡は、引渡しが無いと第三者に対抗できない。", "c": "c55_10.html", "ct": "10 章「物」"}, "hyodaibu-shoyusha": {"t": "表題部所有者", "m": "所有権の登記がまだない不動産で、登記記録の表題部に所有者として記録されている人。表題登記のときに所有権を証する情報を出して載る。", "e": "新築した建物の表題登記をしただけで所有権保存の登記をしていない人。分筆や合筆の申請人になれるのは表題部所有者か所有権の登記名義人。所有権保存の登記がされると、以後は所有権の登記名義人として扱われ、表題部所有者の記録は抹消される。", "c": "c55_09.html", "ct": "9 章「権利能力なき社団」"}, "kubun-tatemono": {"t": "区分建物・専有部分", "m": "一棟の建物のうち、構造上区分され、独立して住居や店舗などに使える部分（専有部分）で、それ自体が所有権の対象になる建物。", "e": "マンションの各住戸、二世帯住宅の各世帯部分、ビルの各テナント区画。区分建物の登記記録には一棟の建物の表示と、その専有部分の表示（家屋番号は「町名＋地番の枝番」の形）が載る。床面積は壁の内側の線（内法）で測る。", "c": "c32_4.html", "ct": "84 章「区分建物の独立性」"}, "zochiku": {"t": "増築", "m": "既存の建物に部分を建て足して床面積が増えること。表題部の変更の登記（原因は「増築」）で、変更後の建物図面・各階平面図と、増えた部分の所有権を証する情報が要る。", "e": "増築部分は建物に付合するので、費用を出した人ではなく建物の所有者が申請人。増築で隣の登記所の管轄区域にまたがっても管轄は元のまま（準則5条）。二つの建物が増築で接続して区分建物の要件を備えたときは、合体ではなく区分建物となった変更の登記。"}, "shoyuken-no-touki": {"t": "所有権の登記", "m": "不動産の所有権についてされた登記。所有権の登記がない不動産では、表題部に所有者が記録され、その人を表題部所有者という。", "e": "所有権の登記がある土地の合筆などでは、登記識別情報の提供が要る。所有権の登記がある建物の合併では、どれか1個の建物の所有権の登記名義人の登記識別情報を出す。", "c": "c17_1.html", "ct": "42 章「登録免許税が課される登記」"}, "kubun-shoyusha": {"t": "区分所有者", "m": "分譲マンションのように、一棟の建物の中の独立した部分（専有部分）を所有する人。", "e": "各区分所有者は自分の専有部分の表題登記の申請人。共用部分である旨の登記や規約の設定は区分所有者の集会で決める。一棟の建物の表題部を変更する登記は、区分所有者の一人から申請できる。", "c": "c26_2.html", "ct": "64 章「共有の土地・区分所有の敷地の分筆」"}, "shurui-kozo": {"t": "建物の種類・構造", "m": "種類は建物の主な用途（居宅・店舗・事務所・共同住宅・倉庫など）、構造は材料・屋根・階数（木造かわらぶき2階建など）。", "e": "店舗を居宅に改装すれば種類変更、屋根をかわらからスレートにふき替えれば構造変更で、いずれも1月以内に表題部の変更の登記を申請する。区分建物の専有部分の構造には屋根を書かない。", "c": "c32_1.html", "ct": "81 章「建物と認める要件」"}, "genkyo": {"t": "現況", "m": "土地や建物の「いまの姿」。表示に関する登記は現況を登記記録に写すものなので、地目や地積は現況で決まり、所有者の希望や書類上の扱いでは決まらない。", "e": "登記記録の地目が畑でも、現に建物の敷地なら地目は宅地で、地目の変更の登記をすべき状態にある。現況が違う二筆は登記上の地目が同じでも合筆できない。地下に鉄道があっても地表が病院なら宅地。", "c": "c22_1.html", "ct": "50 章「地目の定め方と田・畑」"}, "hyoji-kenri-toki": {"t": "表示に関する登記・権利に関する登記", "m": "表示に関する登記は、不動産がどこにどんな形であるか（所在・地番・地目・地積、種類・構造・床面積）を表題部に記録するもの。権利に関する登記は、所有権（甲区）や抵当権など（乙区）を権利部に記録するもの。", "e": "土地家屋調査士が代理するのは表示に関する登記、司法書士が代理するのは権利に関する登記。表示に関する登記は申請義務があり、登記官が職権でもできる。登録免許税は原則かからない（分筆・合筆など一部を除く）。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "itto-no-tatemono": {"t": "一棟の建物", "m": "区分建物がその一部になっている建物全体。マンションで言えば建物一棟そのもの。", "e": "区分建物の登記記録の先頭に、一棟の建物の所在・名称・構造・床面積が載る。一棟の建物の表示を変える登記（増築など）は区分所有者の一人から申請できる。一棟に属する区分建物の表題登記は全部まとめて申請する。", "c": "c16.html", "ct": "41 章「登記完了証と完了の通知」"}, "shomei-kimei-oin": {"t": "署名・記名押印", "m": "どれも書面に名前を記す方法で、法令は署名・記名押印・記名を分けて求める。申請書や委任状は記名押印が原則で、署名したときは押印が要らない場合がある。", "e": "委任状に申請人が記名しただけなら、押印は欠かせない。委任による代理人が申請書に署名したときは、申請書への記名押印は要らない。建物図面・各階平面図は、申請人が記名し、作成者が署名か記名押印をする。"}, "kyoyo-bubun": {"t": "共用部分", "m": "一棟の建物のうち区分所有者みんなで使う部分。廊下や階段のように構造上当然に共用の部分（法定共用部分）は登記できず、集会所や管理人室のように本来は専有部分になれるものを規約で共用部分にしたもの（規約共用部分）は「共用部分である旨の登記」をする。", "e": "マンションの集会所を規約共用部分にすると、その登記記録の表題部に共用部分である旨が記録され、権利部は閉鎖される。規約を廃止して普通の建物に戻すときは、廃止から1月以内に表題登記を申請する。所有権以外の登記があるときは、その権利者の承諾が要る。", "c": "c32_4.html", "ct": "84 章「区分建物の独立性」"}, "k:目的": {"t": "目的", "m": "法律で「目的」と言うときは、「ねらい」の意味ではなく、契約や権利の対象を指すことがあります。対象になっている物を、目的物と呼びます。この売買の目的物は、畑です。", "c": "c55_11.html", "ct": "11 章「法律行為」"}, "k:不動産登記法": {"t": "不動産登記法", "m": "不動産の表示と、不動産についての権利を、登記で公示するための仕組みを定める法律。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}}, "skip": ["不動産", "一不動産一登記記録", "非課税"]}</script>
+<script>document.querySelectorAll('.q button').forEach(b=>b.addEventListener('click',()=>{const q=b.closest('.q');q.classList.add('done');q.querySelectorAll('button').forEach(x=>x.classList.toggle('ok',x.hasAttribute('data-ok')));if(!b.hasAttribute('data-ok'))b.classList.add('ng');}));
+const bar=document.querySelector('.bar .prog i'),now=document.querySelector('.bar .now'),hs=[...document.querySelectorAll('.sheet h2')];
+function upd(){const d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?100*d.scrollTop/m:0)+'%';let c='';for(const x of hs){if(x.getBoundingClientRect().top<120)c=x.dataset.t||'';}now.textContent=c;}
+addEventListener('scroll',upd,{passive:true});upd();
+// 用語の小窓。本文に出てくる用語集の語（やさしい版と同じ用語集）に点線を引き、押すと意味を下に出す。
+// 同じ語は、場面ごと（場面の無い章は節ごと）に最初の 1 回。見出し・リンク・ボタン・過去問の一覧・図・表の見出しの中は対象にしない。
+// 太字（その場で教えている語）には点線を引かず、その場面ではもう引かない。教科書の章で教えた語は、小窓に「教えた章」へのリンクが出る。
+(function () {
+  if (!window.YG) return;
+  const A = YG.alias, E = YG.ent;
+  const SK = new Set(YG.skip || []);   // 中に用語を含むが別の語（不動産の中の「動産」など）。先に食わせて、小窓にしない
+  const ks = Object.keys(A).concat([...SK]).sort((a, b) => b.length - a.length);
+  if (!ks.length) return;
+  const re = new RegExp(ks.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g');
+  const NG = 'a,button,summary,.meta,.labs,svg,h1,h2,h3,th,.bamen,.yg,.saki,nav,.stat,.kick,script,style';
+  document.querySelectorAll('.hero,.sheet').forEach(sec => {
+    let seen = new Set();
+    const w = document.createTreeWalker(sec, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+      acceptNode: n => n.nodeType === 1
+        ? (n.classList.contains('bamen') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP)   // 場面の区切りだけ拾う
+        : ((n.parentElement && n.parentElement.closest(NG)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT)
+    });
+    const ns = []; while (w.nextNode()) ns.push(w.currentNode);
+    ns.forEach(n => {
+      if (n.nodeType === 1) { seen = new Set(); return; }   // 場面が変わったら、もう一度引く
+      const s = n.nodeValue; let last = 0, f = null, m; re.lastIndex = 0;
+      const futo = n.parentElement.tagName === 'B';
+      while ((m = re.exec(s))) {
+        if (SK.has(m[0])) continue;
+        const id = A[m[0]]; if (seen.has(id)) continue; seen.add(id);
+        if (futo) continue;
+        f = f || document.createDocumentFragment();
+        f.append(s.slice(last, m.index));
+        const b = document.createElement('span'); b.className = 'yg'; b.tabIndex = 0; b.setAttribute('role', 'button'); b.dataset.y = id; b.textContent = m[0];
+        f.append(b); last = m.index + m[0].length;
+      }
+      if (f) { f.append(s.slice(last)); n.replaceWith(f); }
+    });
+  });
+  const p = document.createElement('div'); p.id = 'ygp'; p.hidden = true; p.setAttribute('role', 'dialog'); document.body.append(p);
+  function show(el) {
+    const e = E[el.dataset.y]; if (!e) return;
+    p.textContent = '';
+    const t = document.createElement('b'); t.textContent = e.t;
+    const m = document.createElement('p'); m.textContent = e.m; p.append(t, m);
+    if (e.e) { const x = document.createElement('p'); x.className = 'e'; x.textContent = e.e; p.append(x); }
+    if (e.c) { const a = document.createElement('a'); a.className = 'c'; a.href = e.c; a.textContent = e.ct + ' で学んだ語 ›'; p.append(a); }
+    const c = document.createElement('button'); c.type = 'button'; c.textContent = '閉じる'; c.addEventListener('click', () => { p.hidden = true; }); p.append(c);
+    p.hidden = false;
+  }
+  document.addEventListener('click', ev => {
+    const y = ev.target.closest('.yg'); if (y) { show(y); return; }
+    if (!ev.target.closest('#ygp')) p.hidden = true;
+  });
+  document.addEventListener('keydown', ev => {
+    if (ev.key === 'Escape') p.hidden = true;
+    if (ev.key === 'Enter' && document.activeElement && document.activeElement.classList.contains('yg')) show(document.activeElement);
+  });
+})();
+</script>
+</html>

@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>20 章 代理による申請と代理権の消滅｜不動産登記法の教科書｜ちょらぼ</title>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C34PHRSJN4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-C34PHRSJN4");
+  </script>
+<meta name="description" content="土地家屋調査士試験の無料教科書（不動産登記法・総則）。20 章「代理による申請と代理権の消滅」。代理人と代理の形／代理権が消える・消えない">
+<meta name="robots" content="index,follow">
+<meta name="bingbot" content="noindex">
+<link rel="canonical" href="https://cholabo.com/kyokasho/c08_1.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ちょらぼ">
+<meta property="og:title" content="20 章 代理による申請と代理権の消滅｜ちょらぼ教科書">
+<meta property="og:description" content="土地家屋調査士試験の無料教科書（不動産登記法・総則）。20 章「代理による申請と代理権の消滅」。代理人と代理の形／代理権が消える・消えない">
+<meta property="og:url" content="https://cholabo.com/kyokasho/c08_1.html">
+<meta property="og:image" content="https://cholabo.com/ogimage.png"><meta property="og:locale" content="ja_JP">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>/* 教科書の段の見た目（build/kyokasho_kyo.py が各章に埋め込む）。2026-11-20
+   方針: 色は 3 つまで（緑＝決まり、金＝見方、藍＝基本の考え）。枠線と色面を減らし、余白と文字の大きさで区別する。 */
+:root{
+  --paper:#f6f4ef; --sheet:#fff; --ink:#22262b; --sub:#6b7078; --faint:#9a9ea5; --line:#e7e3da;
+  --green:#1d6b57; --green-w:#eef5f1; --gold:#9a6d12; --gold-w:#fbf5e4; --indigo:#434c9c; --indigo-w:#f1f2fa;
+  --maru:#c0392b; --batsu:#2b4bb0;
+  --serif:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+  --sans:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic UI","Noto Sans JP",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.95;-webkit-font-smoothing:antialiased;font-feature-settings:"palt"}
+a{color:var(--green)}
+main{max-width:700px;margin:0 auto;padding:0 16px 80px}
+
+/* 上の帯: いまの章と、どこまで読んだか */
+.bar{position:sticky;top:0;z-index:10;background:rgba(246,244,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:700px;margin:0 auto;padding:10px 16px 9px;display:flex;align-items:baseline;gap:10px;font-size:13px;color:var(--sub)}
+.bar b{font-family:var(--serif);font-size:15px;color:var(--ink);letter-spacing:.04em}
+.bar .now{margin-left:auto;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:55%}
+.bar .prog{height:2px;background:transparent}.bar .prog i{display:block;height:2px;width:0;background:var(--green);transition:width .1s linear}
+
+/* 章の頭 */
+.hero{padding:44px 4px 20px}
+.hero .kick{font-size:12.5px;letter-spacing:.18em;color:var(--green);font-weight:700}
+.hero h1{font-family:var(--serif);font-size:38px;font-weight:700;letter-spacing:.08em;line-height:1.3;margin:6px 0 10px}
+.hero .sub{color:var(--sub);font-size:15px;line-height:1.8;margin:0 0 16px}
+.hero .stat{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--sub);padding-top:14px;border-top:1px solid var(--line)}
+.hero .stat b{font-family:var(--serif);font-size:20px;color:var(--ink);margin-right:3px;font-weight:700}
+.hero .iri{display:block;margin-top:14px;font-size:13px;line-height:1.6;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:8px 14px;background:var(--sheet)}
+.hero .iri:before{content:"先に読む";display:block;font-size:11px;letter-spacing:.12em;color:var(--faint)}
+.hero .iri:after{content:" ›";color:var(--green)}
+
+.sheet{background:var(--sheet);border-radius:18px;padding:26px 24px 24px;margin:18px 0;box-shadow:0 1px 2px rgba(40,35,20,.04),0 8px 24px -12px rgba(40,35,20,.10)}
+.sheet.fig0{padding:18px 24px 14px}
+.figcap{font-size:12.5px;color:var(--sub);text-align:center;line-height:1.7;margin:6px 0 0}
+.fig{display:block;margin:16px auto;max-width:100%;height:auto}
+
+.toc{padding:18px 24px}
+.toc .t{font-size:12px;letter-spacing:.14em;color:var(--faint)}
+.toc ol{list-style:none;margin:6px 0 0;padding:0;counter-reset:t}
+.toc li{counter-increment:t;border-top:1px solid var(--line)}.toc li:first-child{border-top:0}
+.toc a{display:flex;gap:12px;align-items:baseline;padding:9px 0;color:var(--ink);text-decoration:none;font-size:15px}
+.toc a:before{content:counter(t);font-family:var(--serif);font-size:15px;color:var(--green);width:1.2em;text-align:center}
+.toc a .n{margin-left:auto;font-size:12px;color:var(--faint)}
+
+/* 節 */
+.sheet h2{font-family:var(--serif);font-size:23px;font-weight:700;letter-spacing:.05em;line-height:1.5;margin:0 0 14px;display:flex;gap:12px;align-items:center}
+.sheet h2 .num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font-family:var(--sans);font-size:14px;font-weight:700;display:grid;place-items:center;letter-spacing:0}
+.sheet.yomi h2 .num{background:var(--faint)}
+.sheet.yomi h2:after{content:"読みもの";font-family:var(--sans);font-size:11px;font-weight:400;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:0 9px;letter-spacing:.08em}
+.sheet h3{font-size:15px;margin:22px 0 4px;color:var(--sub)}
+p{margin:14px 0}
+.koe,.hook{margin:18px 0 10px}
+
+/* 決まりの文 */
+.rule{position:relative;margin:16px 0 8px;padding:14px 16px 9px 20px;background:var(--green-w);border-radius:12px;font-weight:600;font-size:16.5px;line-height:1.85}
+.rule:before{content:"";position:absolute;left:8px;top:16px;bottom:14px;width:3px;border-radius:2px;background:var(--green)}
+.rule .meta{display:block;margin-top:5px;font-size:11.5px;font-weight:400;color:var(--faint);line-height:1.6}
+.rule .meta a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+.rule .meta summary{cursor:pointer;list-style:none}.rule .meta summary::-webkit-details-marker{display:none}
+.rule .meta .kq{color:var(--green);font-weight:600;white-space:nowrap;margin-left:2px}
+.rule .meta .kq:after{content:" ▾"}.rule .meta[open] .kq:after{content:" ▴"}
+.rule .meta ul{list-style:none;margin:8px 0 6px;padding:10px 12px;background:#fff;border-radius:10px;font-size:13px;color:#4a4f57;line-height:1.75}
+.rule .meta li{margin:0 0 10px}.rule .meta li:last-child{margin:0}
+.rule .meta .lab{font-weight:700;color:var(--green);text-decoration:none}
+.rule .meta .ans{font-weight:700;margin-left:4px}.rule .meta .o{color:var(--maru)}.rule .meta .x{color:var(--batsu)}
+.ctx{color:var(--faint)}
+
+/* 理由 */
+.why2{margin:6px 0 12px 20px;font-size:14.5px;color:#4a4f57;line-height:1.85}
+.why2 b,.why2 summary{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--green);margin-right:8px}
+.why2.tatamu{margin-top:0}.why2.tatamu summary{cursor:pointer;list-style:none;display:inline-block;color:var(--faint);font-weight:400;letter-spacing:.06em}
+.why2.tatamu summary::-webkit-details-marker{display:none}
+.why2.tatamu summary:after{content:" ▾"}.why2.tatamu[open] summary:after{content:" ▴"}
+.why2.tatamu[open] summary{display:block;color:var(--green);font-weight:700;letter-spacing:.12em}
+
+/* 出題・あとでつながる */
+.deru,.ato{margin:12px 0;padding:10px 0 0;border-top:1px dashed var(--line);font-size:13.5px;color:#4a4f57;line-height:1.8}
+.deru b,.ato b{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;margin-right:8px;color:var(--green)}
+.ato b{color:var(--sub)}
+.deru .labs{display:block;font-size:11.5px;color:var(--faint);margin-top:2px}.deru .labs a{color:var(--faint);text-underline-offset:3px}
+
+/* 見方・基本の考え */
+.back,.kangae{margin:16px 0;padding:12px 16px;border-radius:12px;font-size:14.5px;line-height:1.85}
+.back{background:var(--gold-w)}.back a{color:var(--gold);font-weight:700;text-decoration:none;font-size:14.5px}
+.kangae{background:var(--indigo-w)}.kangae b{color:var(--indigo)}.kangae a{font-size:12px;color:var(--indigo);margin-left:6px;text-decoration:none;white-space:nowrap}
+
+/* 確かめ */
+.q{margin:20px 0 6px;padding:16px 18px 14px;border:1.5px solid var(--line);border-radius:16px;background:#fdfcfa}
+.q>b{display:inline-block;font-size:11px;letter-spacing:.14em;color:#fff;background:var(--ink);border-radius:999px;padding:1px 11px;margin-bottom:6px;font-weight:700}
+.q br:first-of-type{display:none}
+.q .btns{display:flex;gap:10px;margin-top:10px}
+.q button{flex:1;height:46px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-size:20px;font-family:var(--sans);color:var(--ink);cursor:pointer;transition:background .15s,border-color .15s}
+.q button:hover{border-color:#bbb}
+.q.done button.ok{background:#e4f3ea;border-color:#7dbf9c;font-weight:700}
+.q.done button.ng{background:#fbe3e1;border-color:#e3a39c}
+.chu{display:block;color:#9a6d12;font-size:12.5px;line-height:1.7;margin-top:2px}
+.kakomon .q{margin:14px 0 4px}.kakomon .q>b{background:var(--green)}
+.q .kr{display:block;margin:6px 0 4px;padding-left:10px;border-left:3px solid var(--line);color:var(--ink)}.q a.ap{font-size:12.5px;color:var(--green);text-decoration:none;font-weight:700}
+.q .ans{display:none;margin-top:10px;font-size:14px;line-height:1.8;color:#4a4f57}.q.done .ans{display:block}
+
+/* まとめ・表 */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.7;margin:10px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+thead th,tr:first-child th{font-size:12px;color:var(--sub);font-weight:700;letter-spacing:.06em;border-bottom:1.5px solid var(--ink)}
+tr:not(:first-child) th:first-child{color:var(--sub);font-weight:600;white-space:nowrap}
+table{table-layout:auto;word-break:break-all;overflow-wrap:anywhere}
+.matome h2 .num{background:var(--ink)}
+.shiten{margin:6px 0 18px;padding:14px 16px 8px;border-radius:12px;background:var(--green-w)}
+.shiten h3{margin:0 0 6px;font-size:12px;color:var(--green);letter-spacing:.08em}
+.shiten ol{margin:0;padding-left:1.3em}.shiten li{margin:0 0 10px;font-size:14.5px;line-height:1.85}
+.shiten li b{display:block}
+/* 過去問に出ていない決まり（11/24 夜）: 最初の畳んだ版の見た目で、畳まない。灰色の小さな札に、決まりの文を箇条で */
+.hoka{margin:22px 0 4px;padding:12px 16px 8px;border-radius:12px;background:var(--paper)}
+.hoka .hoka-t{font-size:14px;font-weight:700;color:var(--sub)}
+.hoka p{font-size:13px;color:var(--sub);line-height:1.8;margin:6px 0 8px}
+.hoka ul{margin:0;padding-left:1.2em}.hoka li{font-size:14px;line-height:1.85;margin:0 0 8px}
+.hoka li .src{font-size:11.5px;color:var(--faint);white-space:nowrap}.hoka li .src a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+
+.foot{display:flex;justify-content:space-between;gap:12px;margin:26px 0 10px;font-size:14px}
+.foot a,.foot span{flex:1;padding:14px 16px;border-radius:14px;background:var(--sheet);text-decoration:none;color:var(--ink);box-shadow:0 1px 2px rgba(40,35,20,.04)}
+.foot small{display:block;font-size:11px;color:var(--faint);letter-spacing:.1em}
+.foot .next{text-align:right}.foot span{color:var(--faint)}
+.note{font-size:12px;color:var(--faint);line-height:1.8;margin:18px 4px}
+small{color:var(--sub)}
+
+@media (max-width:480px){
+  body{font-size:15.5px}.hero{padding-top:30px}.hero h1{font-size:31px}
+  .sheet{padding:22px 18px 20px;border-radius:16px}.sheet h2{font-size:20.5px}
+  .rule{font-size:16px}
+}
+.rule.saikei{background:#f6f5f1}.rule.saikei:before{background:var(--faint)}.rule .meta .sk{color:var(--sub)}
+.kj{display:flex;gap:10px;flex-wrap:wrap}.kj a{font-size:13.5px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 14px;color:var(--green);background:#fff}
+.sheet h3{font-size:13px;letter-spacing:.1em;color:var(--sub);margin:26px 0 2px;padding-top:14px;border-top:1px solid var(--line)}
+.saki{font-size:12px;color:var(--sub);margin:-2px 0 10px 20px}.saki:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:6px;vertical-align:1px}
+td.grp{font-size:12.5px;font-weight:700;color:var(--green);letter-spacing:.04em;padding-top:16px;border-bottom:1px solid var(--green)}
+table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:38%}
+/* スマホ幅の表（11/22 管理人「スマホだとやたら縦長になる」）: 行の見出しを折り返し、列の幅を決める。札の余白にはみ出して幅をかせぐ。列の数の class（c2〜c5）は build が付ける */
+@media (max-width:520px){
+  table{table-layout:fixed;font-size:13px;line-height:1.6;width:calc(100% + 20px);margin:10px -10px;word-break:normal;line-break:strict}
+  th,td{padding:8px 5px}
+  thead th,tr:first-child th{font-size:11.5px;letter-spacing:0}
+  tr:not(:first-child) th:first-child,table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:auto}
+  table.c2 tr:first-child>:first-child{width:30%}
+  table.c2.sakai tr:first-child>:first-child{width:38%}
+  table.c3 tr:first-child>:first-child{width:23%}
+  table.c4 tr:first-child>:first-child{width:25%}
+  table.c5 tr:first-child>:first-child{width:22%}
+  table.c3,table.c4,table.c5{font-size:12.5px}
+}
+
+/* 用語の小窓 */
+.yg{border-bottom:1px dotted currentColor;cursor:help}
+.yg:focus-visible{outline:2px solid #6b8e4e;outline-offset:2px;border-radius:3px}
+#ygp{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;width:min(560px,calc(100% - 24px));max-height:60vh;overflow:auto;background:#fffdf6;color:#222;border:1px solid #cfc7b0;border-radius:14px;padding:14px 16px 12px;box-shadow:0 10px 34px rgba(0,0,0,.2);z-index:60;font-size:14px;line-height:1.75}
+#ygp[hidden]{display:none}
+#ygp b{display:block;font-size:15px;margin-bottom:4px}
+#ygp p{margin:0 0 6px}
+#ygp p.e{color:#555;font-size:13px}
+#ygp a.c{display:block;margin:2px 0 0;font-size:13px;color:#1d6b57;text-decoration:none;font-weight:700}
+#ygp button{display:block;margin:6px 0 0 auto;border:1px solid #cfc7b0;background:#fff;border-radius:8px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}
+
+/* ことばの箱（まぎらわしい語を並べて説明する） */
+dl.kotoba{margin:18px 0;padding:12px 16px 6px;background:#f7f5ee;border:1px solid #e3ddc9;border-radius:12px}
+dl.kotoba .kt{font-size:12px;letter-spacing:.12em;color:#7a6f52;margin-bottom:6px}
+dl.kotoba dt{font-weight:700;margin-top:8px}
+dl.kotoba dd{margin:2px 0 8px;line-height:1.8}
+
+/* 話の場面 */
+.bamen{margin:34px 0 12px;padding-top:18px;border-top:1px solid #e6e1d2;font-family:"Shippori Mincho",serif;font-weight:700;font-size:19px;line-height:1.5}
+.bamen > span:first-child{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-size:12px;font-weight:500;letter-spacing:.14em;color:#8a7a4f;margin-bottom:2px}
+h2 + .bamen{border-top:0;padding-top:0;margin-top:14px}
+p.ketsu{margin:14px 0;padding:10px 14px;border-left:4px solid #c9a44a;background:#fbf7ea;border-radius:0 10px 10px 0;font-weight:500}
+.sheet > .bamen:first-child{border-top:0;padding-top:0;margin-top:4px}
+/* 11/26 過去問の無い単元のまとめ: 区切りは場面と同じ、札は欄と同じ見た目（場面の中なので、上の余白だけ詰める） */
+.hoka.fuda{margin:14px 0 4px}
+.bamen.tangen > span:first-child{color:var(--sub)}
+/* 11/27 見本: 2 周目に回す所（過去問に出ていない単元のまとめ・章末の欄）を、題だけ出して折りたたむ */
+details.tatamu{margin:26px 0 10px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper)}
+details.tatamu > summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:10px;padding:12px 14px;font-size:15px;line-height:1.5}
+details.tatamu > summary::-webkit-details-marker{display:none}
+details.tatamu > summary:after{content:"開く";margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu[open] > summary:after{content:"閉じる"}
+details.tatamu > summary .nishu{flex:none;font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff}
+details.tatamu > summary b{font-family:"Shippori Mincho",serif;font-size:16px}
+details.tatamu > summary em{font-style:normal;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu .tatamu-in{padding:0 14px 12px}
+details.tatamu .tatamu-in > p.koe:first-child{margin-top:4px}
+details.tatamu .hoka.fuda{background:#fff}
+.toc a .n{margin-left:auto}
+details.tatamu.ko{margin:14px 0 4px}
+details.tatamu.ko > summary b{font-family:inherit;font-size:14px;font-weight:700;color:var(--sub)}
+.nishu-note{margin:14px 0 0;padding:10px 14px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper);font-size:14px;line-height:1.8;color:var(--sub)}
+.nishu-note .nishu{font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff;margin-right:8px;white-space:nowrap}
+.sheet.matome > details.tatamu{margin:0}
+</style>
+<div class="bar"><div class="in"><a href="/" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">トップ</a><a href="./" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">目次</a><span>不動産登記法</span><b>代理による申請と代理権の消滅</b><span class="now"></span></div><div class="prog"><i></i></div></div>
+<main>
+<header class="hero"><div class="kick">教科書　不動産登記法</div><h1>代理による申請と代理権の消滅</h1>
+<p class="sub">登記の申請を代理人に頼むときの決まりです。だれが代理人になれるかと、頼んだあとで代理権が消えるとき・消えないときを見ます。</p>
+<div class="stat"><span><b>9</b>決まり</span><span><b>13</b>過去問の肢</span><span><b>5</b>確かめ</span></div>
+</header>
+<nav class="sheet toc"><div class="t">この章の流れ</div><ol><li><a href="#s1">代理人と代理の形<span class="n">決まり 3</span></a></li><li><a href="#s2">代理権が消える・消えない<span class="n">決まり 6</span></a></li><li><a href="#kakomon">この章の過去問を解く<span class="n">13 肢</span></a></li></ol></nav>
+<section class="sheet" id="s1"><h2 data-t="1　代理人と代理の形"><span class="num">1</span>代理人と代理の形</h2>
+<p class="koe">調査士は、頼んだ人の代理人として申請の手続をするのでした（手続の入口の章）。代理人が申請するときは、代理人の権限を証する情報を添付情報として出すのでした（添付情報の章）。</p><p class="koe">この節で決めるのは、だれが申請の代理人になれるかと、代理人が二人以上いるときの代理のしかたです。</p><h3>だれが代理人になれるか</h3><p class="koe">登記の申請は、申請情報を出す手続です。未成年者も、自分のしていることが分かる力（意思能力）があれば、一人で申請でき、ほかの人の申請を代理することもできます。</p><div class="rule" id="shinsei-miseinen">未成年者でも意思能力がある限り単独で登記を申請でき、代理人として登記申請を代行することもできる。<div class="meta"><span title="登記研究298号69頁">登記研究298号69頁</span>・<span title="登記研究363号165頁">登記研究363号165頁</span></div></div><p class="koe">民法では、自己契約と双方代理は、原則として代理権の無い人がした行為とみなされるのでした（自己契約・双方代理と代理権の濫用の章）。登記の申請の代理には、この制限がかかりません。申請の当事者の一方が相手方の代理人になることも、一人が双方の代理人になることもできます。</p><div class="rule" id="dairi-sohou-dairi">登記申請の代理には、自己契約・双方代理を無権代理とみなす民法の制限が及ばず、申請当事者の一方が相手方の代理人となることも、同一人が双方の代理人となることもできる。<div class="meta"><span title="大14.9.18民事8559号">大14.9.18民事8559号</span>・<a href="https://cholabo.jp/jobun/minpo108.html" target="_blank" rel="noopener" title="民法108条1項">民法108条1項</a></div></div><h3>代理人が二人以上いるとき</h3><p class="koe">委任状に代理人が二人以上書かれていても、それは、それぞれに代理権を与えたという意味にとどまります。全員そろわなければ代理できない、という縛りは、そう決めたとき（共同代理の定めがあるとき）に初めて生まれます。</p><div class="rule" id="dairi-kyodo-dairi">代理人が複数でも、共同代理の定めがなければ各自が単独で代理できる。<details class="meta"><summary><span title="昭和40.8.31民事甲2476号回答">昭和40.8.31民事甲2476号回答</span>　<span class="kq">過去問 2</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H28-7-ア&mode=year" target="_blank" rel="noopener">H28-7-ア</a>　委任状において、A、B及びCの3人が登記の申請について代理人として選任されていることが明らかである場合には、A、B及びCは、特に共同代理の定めがされていないときであっても、共同して登記の申請の手続を代理しなければならない。 <span class="ans x">✕</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H18-10-オ&mode=year" target="_blank" rel="noopener">H18-10-オ</a>　同一の申請について複数の代理人が選任されている場合、共同代理の定めがない限り、各代理人は単独で申請を代理することができる。 <span class="ans o">◯</span></li></ul></details></div><p class="koe">誤りの肢は、「共同代理の定めがされていなくても、3 人が共同して申請の手続を代理しなければならない」とした形で出ています。</p><div class="q"><b>確かめ</b><div>未成年者は、意思能力があっても、ほかの人の登記の申請を代理することはできない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。意思能力がある限り、未成年者も代理人として申請できます。</div></div><div class="q"><b>確かめ</b><div>委任状に代理人として二人の調査士が書かれていて、共同代理の定めが無いときは、そのうちの一人だけで申請を代理できる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。共同代理の定めが無ければ、それぞれが一人で代理できます。</div></div></section>
+<section class="sheet" id="s2"><h2 data-t="2　代理権が消える・消えない"><span class="num">2</span>代理権が消える・消えない</h2>
+<p class="koe">民法では、本人が死亡すると、代理権は消えるのでした（復代理・代理権の消滅の章）。この節で決めるのは、登記の申請の代理権が、どんな事情で消え、どんな事情では消えないかです。</p><h3>本人の側の事情</h3><p class="koe">登記の申請は、本人が生きているうちに決めたことを、実際の形にするものです。途中で代理人が動けなくなると、申請が宙に浮いてしまいます。そこで、登記の申請を頼まれた代理人の権限は、本人の死亡では消えないと、民法の決まりが直されています。</p><div class="rule" id="dairi-honnin-shibo">登記の申請をする者の委任による代理人の権限は、本人の死亡によっては消滅しない。<details class="meta"><summary><a href="https://cholabo.jp/jobun/ho17.html" target="_blank" rel="noopener" title="法17条1号">法17条1号</a>・<a href="https://cholabo.jp/jobun/ho17.html" target="_blank" rel="noopener" title="法17条">法17条</a>・<a href="https://cholabo.jp/jobun/minpo111.html" target="_blank" rel="noopener" title="民法111条1項1号">民法111条1項1号</a>　<span class="kq">過去問 3</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H28-7-オ&mode=year" target="_blank" rel="noopener">H28-7-オ</a>　所有権の登記名義人から土地の地目の変更の登記の申請の委任を受けた代理人は、当該登記を申請するまでの間に所有権の登記名義人が死亡したときであっても、当該登記を申請することができる。 <span class="ans o">◯</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H22-9-ア&mode=year" target="_blank" rel="noopener">H22-9-ア</a>　土地の分筆の登記の申請の委任をした者がその申請の前に死亡した場合には、代理人は、当該土地の分筆の登記を申請することができない。 <span class="ans x">✕</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H18-10-ウ&mode=year" target="_blank" rel="noopener">H18-10-ウ</a>　本人から委任を受けた後、登記の申請前に本人が死亡した場合でも、申請代理権は消滅しない。 <span class="ans o">◯</span></li></ul></details></div><p class="koe">誤りの肢は、「頼んだ人が申請の前に死亡したときは、代理人は申請できない」とした形で出ています。</p><p class="koe">代理権が消えていないので、代理人は、亡くなった本人から受けた委任のままで申請できます。相続人から改めて委任を受ける必要はありません。委任状の出し直しも要りません。</p><div class="rule" id="dairi-sozokunin-ininjo-fuyo">本人が委任後に死亡しても、代理人はそのまま申請でき委任状の出し直しは不要。<details class="meta"><summary><a href="https://cholabo.jp/jobun/ho17.html" target="_blank" rel="noopener" title="法17条1号">法17条1号</a>・<a href="https://cholabo.jp/jobun/minpo111.html" target="_blank" rel="noopener" title="民法111条1項1号">民法111条1項1号</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H27-6-ウ&mode=year" target="_blank" rel="noopener">H27-6-ウ</a>　委任による代理人が土地の合筆の登記の申請をその土地の所有権の登記名義人から受任した後に当該登記名義人が死亡した場合において、当該代理人が当該合筆の登記の申請をするときは、被相続人から代理人への委任に関する代理人の権限を証する情報、相続があったことを証する情報及び相続人から代理人への委任に関する代理人の権限を証する情報を添付情報として提供しなければならない。 <span class="ans x">✕</span></li></ul></details></div><p class="koe">誤りの肢は、亡くなった本人の委任状に加えて、「相続人から代理人への委任状」なども出さなければならない、とした形で出ています。</p><p class="koe">本人の死亡と並べて、次の事情でも、委任による代理人の権限は消えないとされています。</p><table class="c2"><tr><th>起きたこと</th><th>委任による代理人の権限</th></tr><tr><th>本人の死亡</th><td>消えない（民法では消える）</td></tr><tr><th>本人である法人の合併による消滅</th><td>消えない</td></tr><tr><th>本人である受託者の信託に関する任務の終了</th><td>消えない</td></tr><tr><th>法定代理人の死亡・代理権の消滅や変更</th><td>消えない</td></tr><tr><th>代理人の死亡・破産手続開始の決定・後見開始の審判</th><td>消える（民法のまま）</td></tr></table><p class="koe">受託者は、信託（申請書類と帳簿の保存期間の章）で、財産を託された人です。法人は、代表者を通じて申請を頼みます。そこで、法人の代表者は、ここでいう法定代理人として扱われます。代表取締役が替わっても、会社そのものは同じ会社です。親権者が破産手続開始の決定を受けて法定代理権を失ったときも、同じです。</p><div class="rule" id="dairi-honnin-gawa-jiyu">法人の代表者の交代や、法定代理人の死亡又はその代理権の消滅によっても、登記の申請の委任による代理人の権限は消滅しない。<details class="meta"><summary><a href="https://cholabo.jp/jobun/ho17.html" target="_blank" rel="noopener" title="法17条4号">法17条4号</a>・<a href="https://cholabo.jp/jobun/ho17.html" target="_blank" rel="noopener" title="法17条2号">法17条2号</a>・<a href="https://cholabo.jp/jobun/ho17.html" target="_blank" rel="noopener" title="法17条">法17条</a>　<span class="kq">過去問 3</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=R7-7-イ&mode=year" target="_blank" rel="noopener">R7-7-イ</a>　<span class="ctx">株式会社Aは、令和7年3月20日、委任事項に「甲土地の分合筆の登記申請に関する一切の件」とだけ記載した委任状（以下「本件委任状」という。）を作成し、土地家屋調査士Bに土地の分合筆の登記申請（以下「本件登記申請」という。）を委任した。この事例におけるBの代理権等について判断する。</span> 株式会社Aの代表取締役が令和7年4月1日に替わったときであっても、Bは、同月2日に株式会社Aを代理して本件登記申請をすることができる。 <span class="ans o">◯</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H28-7-エ&mode=year" target="_blank" rel="noopener">H28-7-エ</a>　未成年者が所有する土地の地積の更正の登記の申請の委任を親権者から受けた代理人は、その後に当該親権者について破産手続開始の決定がされたときは、当該登記を申請することができない。 <span class="ans x">✕</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H22-9-イ&mode=year" target="_blank" rel="noopener">H22-9-イ</a>　法人から委任を受けて登記の申請を行う場合には、委任を受けた後に法人の代表者が替わったときであっても、代理人は、当該登記の申請をすることができる。 <span class="ans o">◯</span></li></ul></details></div><p class="koe">誤りの肢は、「親権者から委任を受けた代理人は、その後に親権者が破産手続開始の決定を受けたときは、申請できない」とした形で出ています。</p><p class="koe">民法で、後見開始の審判が代理権の消える事情に挙がっているのは、代理人が受けたときです。本人が受けたときは挙がっていません。だから、本人が後見開始の審判を受けても、代理権は消えません。消えない以上、代理人が申請するのに後見人の承諾を得なければならない、という決まりもありません。</p><div class="rule" id="dairi-honnin-koken-kaishi">本人が後見開始の審判を受けたことは代理権の消滅事由ではなく、代理人が申請をするのに後見人の承諾を得ることも要しない。<details class="meta"><summary><a href="https://cholabo.jp/jobun/minpo111.html" target="_blank" rel="noopener" title="民法111条1項">民法111条1項</a>・<a href="https://cholabo.jp/jobun/minpo111.html" target="_blank" rel="noopener" title="民法111条1項2号">民法111条1項2号</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H18-10-ア&mode=year" target="_blank" rel="noopener">H18-10-ア</a>　本人から委任を受けた後、登記の申請前に本人が後見開始の審判を受けたときは、申請代理権は消滅しないが、登記の申請をするには、後見人の承諾を得なければならない。 <span class="ans x">✕</span></li></ul></details></div><p class="koe">誤りの肢は、「代理権は消えないが、申請をするには後見人の承諾を得なければならない」とした形で出ています。後半の承諾が誤りです。</p><h3>代理人の死亡</h3><p class="koe">表のとおり、直されているのは、本人の側の事情と、法定代理人についての事情です。委任による代理人自身の死亡は入っていません。委任は、だれに頼むかという信頼の上に成り立つので、代理人の地位は相続されません。代理人の相続人などの一般承継人（前の人の権利と義務をまるごと引き継ぐ人。申請情報の章）が、代わりに申請することはできません。</p><div class="rule" id="dairi-dairinin-shibo">委任による代理人が死亡したときは代理権が消滅し、その一般承継人が代理権を行使して申請することはできない。<details class="meta"><summary><a href="https://cholabo.jp/jobun/minpo111.html" target="_blank" rel="noopener" title="民法111条1項2号">民法111条1項2号</a>・<a href="https://cholabo.jp/jobun/minpo111.html" target="_blank" rel="noopener" title="民法111条1項">民法111条1項</a>・<a href="https://cholabo.jp/jobun/minpo111.html" target="_blank" rel="noopener" title="民法111条">民法111条</a>　<span class="kq">過去問 3</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=R7-7-エ&mode=year" target="_blank" rel="noopener">R7-7-エ</a>　<span class="ctx">株式会社Aは、令和7年3月20日、委任事項に「甲土地の分合筆の登記申請に関する一切の件」とだけ記載した委任状（以下「本件委任状」という。）を作成し、土地家屋調査士Bに土地の分合筆の登記申請（以下「本件登記申請」という。）を委任した。この事例におけるBの代理権等について判断する。</span> Bが令和7年4月1日に死亡した場合には、Bの相続人である土地家屋調査士Cは、Bの地位を承継したものとして、株式会社Aを代理して本件登記申請をすることができる。 <span class="ans x">✕</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H28-7-イ&mode=year" target="_blank" rel="noopener">H28-7-イ</a>　Aが所有権の登記名義人である土地の合筆の登記の申請について委任を受けた代理人Bが死亡したときは、Bを単独で相続したCは、AからBへの委任状及び相続を証する情報を添付して当該登記を申請することができる。 <span class="ans x">✕</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H22-9-オ&mode=year" target="_blank" rel="noopener">H22-9-オ</a>　土地の合筆の登記の申請の委任を受けた代理人が死亡した場合には、その一般承継人は、当該代理権を行使して当該登記の申請をすることができる。 <span class="ans x">✕</span></li></ul></details></div><p class="koe">誤りの肢は、代理人の相続人が、本人から代理人への委任状と相続を証する情報を出して申請できる、とした形で出ています。相続人が調査士であっても、同じです。相続人が申請するには、本人から改めて委任を受けるしかありません。</p><h3>代理権が要る時点</h3><p class="koe">委任による代理権は、申請が受理される（登記所が申請を受け入れる）時にあれば足ります。</p><div class="rule" id="dairi-juri-ji">委任による代理権は登記申請の受理の時に存在すれば足り、登記の完了までに委任の効力が消滅しても登記の効力に影響はない。<div class="meta"><span title="大判明36.11.26">大判明36.11.26</span></div></div><div class="q"><b>確かめ</b><div>土地の地目の変更の登記の申請を頼まれた代理人は、申請の前に頼んだ人が死亡したときでも、その登記を申請できる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。登記の申請の委任による代理人の権限は、本人の死亡では消えません。</div></div><div class="q"><b>確かめ</b><div>株式会社から登記の申請を頼まれた代理人は、申請の前に会社の代表取締役が替わったときは、新しい代表取締役から改めて委任を受けなければ申請できない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。法人の代表者が替わっても、委任による代理人の権限は消えません。</div></div><div class="q"><b>確かめ</b><div>登記の申請を頼まれた代理人が死亡したときは、その相続人が、相続を証する情報を出して、代わりに申請できる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。委任による代理人が死亡すると、代理権は消えます。相続人は、その代理権で申請できません。</div></div></section>
+<section class="sheet matome"><h2 data-t="まとめ"><span class="num">✓</span>この章のまとめ</h2><table class="c3"><tr><th>起きたこと</th><th>委任による代理人の権限</th><th>申請のときに出すもの</th></tr><tr><th>本人の死亡</th><td>消えない</td><td>亡くなった本人の委任状のままでよい</td></tr><tr><th>法人の代表者の交代・合併</th><td>消えない</td><td>前の代表者に代表権限があったことが分かる書面</td></tr><tr><th>本人の後見開始</th><td>消えない</td><td>後見人の承諾は要らない</td></tr><tr><th>代理人の死亡</th><td>消える</td><td>相続人は申請できない。本人から改めて委任を受ける</td></tr></table></section>
+<section class="sheet kakomon" id="kakomon"><h2 data-t="過去問"><span class="num">問</span>この章の過去問を解く</h2><p class="koe">この章の決まりから出た過去問は 13 肢です（H18〜R7）。◯か✕かを選ぶと、答えと、元になる決まりが出ます。</p><div class="q"><b>H28-7-ア</b><div>委任状において、A、B及びCの3人が登記の申請について代理人として選任されていることが明らかである場合には、A、B及びCは、特に共同代理の定めがされていないときであっても、共同して登記の申請の手続を代理しなければならない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">代理人が複数でも、共同代理の定めがなければ各自が単独で代理できる。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H28-7-ア&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H18-10-オ</b><div>同一の申請について複数の代理人が選任されている場合、共同代理の定めがない限り、各代理人は単独で申請を代理することができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">代理人が複数でも、共同代理の定めがなければ各自が単独で代理できる。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H18-10-オ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H28-7-オ</b><div>所有権の登記名義人から土地の地目の変更の登記の申請の委任を受けた代理人は、当該登記を申請するまでの間に所有権の登記名義人が死亡したときであっても、当該登記を申請することができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">登記の申請をする者の委任による代理人の権限は、本人の死亡によっては消滅しない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H28-7-オ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H22-9-ア</b><div>土地の分筆の登記の申請の委任をした者がその申請の前に死亡した場合には、代理人は、当該土地の分筆の登記を申請することができない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">登記の申請をする者の委任による代理人の権限は、本人の死亡によっては消滅しない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H22-9-ア&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H18-10-ウ</b><div>本人から委任を受けた後、登記の申請前に本人が死亡した場合でも、申請代理権は消滅しない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">登記の申請をする者の委任による代理人の権限は、本人の死亡によっては消滅しない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H18-10-ウ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H27-6-ウ</b><div>委任による代理人が土地の合筆の登記の申請をその土地の所有権の登記名義人から受任した後に当該登記名義人が死亡した場合において、当該代理人が当該合筆の登記の申請をするときは、被相続人から代理人への委任に関する代理人の権限を証する情報、相続があったことを証する情報及び相続人から代理人への委任に関する代理人の権限を証する情報を添付情報として提供しなければならない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">本人が委任後に死亡しても、代理人はそのまま申請でき委任状の出し直しは不要。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H27-6-ウ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>R7-7-イ</b><div><span class="ctx">株式会社Aは、令和7年3月20日、委任事項に「甲土地の分合筆の登記申請に関する一切の件」とだけ記載した委任状（以下「本件委任状」という。）を作成し、土地家屋調査士Bに土地の分合筆の登記申請（以下「本件登記申請」という。）を委任した。この事例におけるBの代理権等について判断する。</span> 株式会社Aの代表取締役が令和7年4月1日に替わったときであっても、Bは、同月2日に株式会社Aを代理して本件登記申請をすることができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">法人の代表者の交代や、法定代理人の死亡又はその代理権の消滅によっても、登記の申請の委任による代理人の権限は消滅しない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=R7-7-イ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H28-7-エ</b><div>未成年者が所有する土地の地積の更正の登記の申請の委任を親権者から受けた代理人は、その後に当該親権者について破産手続開始の決定がされたときは、当該登記を申請することができない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">法人の代表者の交代や、法定代理人の死亡又はその代理権の消滅によっても、登記の申請の委任による代理人の権限は消滅しない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H28-7-エ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H22-9-イ</b><div>法人から委任を受けて登記の申請を行う場合には、委任を受けた後に法人の代表者が替わったときであっても、代理人は、当該登記の申請をすることができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">法人の代表者の交代や、法定代理人の死亡又はその代理権の消滅によっても、登記の申請の委任による代理人の権限は消滅しない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H22-9-イ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H18-10-ア</b><div>本人から委任を受けた後、登記の申請前に本人が後見開始の審判を受けたときは、申請代理権は消滅しないが、登記の申請をするには、後見人の承諾を得なければならない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">本人が後見開始の審判を受けたことは代理権の消滅事由ではなく、代理人が申請をするのに後見人の承諾を得ることも要しない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H18-10-ア&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>R7-7-エ</b><div><span class="ctx">株式会社Aは、令和7年3月20日、委任事項に「甲土地の分合筆の登記申請に関する一切の件」とだけ記載した委任状（以下「本件委任状」という。）を作成し、土地家屋調査士Bに土地の分合筆の登記申請（以下「本件登記申請」という。）を委任した。この事例におけるBの代理権等について判断する。</span> Bが令和7年4月1日に死亡した場合には、Bの相続人である土地家屋調査士Cは、Bの地位を承継したものとして、株式会社Aを代理して本件登記申請をすることができる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">委任による代理人が死亡したときは代理権が消滅し、その一般承継人が代理権を行使して申請することはできない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=R7-7-エ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H28-7-イ</b><div>Aが所有権の登記名義人である土地の合筆の登記の申請について委任を受けた代理人Bが死亡したときは、Bを単独で相続したCは、AからBへの委任状及び相続を証する情報を添付して当該登記を申請することができる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">委任による代理人が死亡したときは代理権が消滅し、その一般承継人が代理権を行使して申請することはできない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H28-7-イ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H22-9-オ</b><div>土地の合筆の登記の申請の委任を受けた代理人が死亡した場合には、その一般承継人は、当該代理権を行使して当該登記の申請をすることができる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">委任による代理人が死亡したときは代理権が消滅し、その一般承継人が代理権を行使して申請することはできない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H22-9-オ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div></section>
+<div class="foot"><a class="prev" href="c07_2.html"><small>前</small>地図・図面の写しと附属書類の閲覧</a><a class="next" href="c08_2.html"><small>次の章</small>復代理と委任の範囲</a></div>
+
+<section class="sheet koe-box" id="koe">
+<style>
+.koe-box{margin-top:28px}
+.koe-box h2{font-family:var(--serif);font-size:18px;margin:0 0 6px}
+.koe-box p{font-size:14px;color:var(--sub);margin:0 0 10px}
+.koe-box textarea{width:100%;min-height:96px;font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);resize:vertical}
+.koe-box button{margin-top:8px;font:inherit;font-weight:700;font-size:14px;padding:8px 18px;border-radius:999px;border:1px solid var(--green);background:var(--green);color:#fff;cursor:pointer}
+.koe-box button:disabled{opacity:.5}
+.koe-box .st{font-size:13px;color:var(--sub);margin-top:6px;min-height:1.4em}
+a[data-mada]{pointer-events:none;opacity:.55}
+a[data-mada] small:after{content:"（準備中）"}
+</style>
+<h2>分かりにくい所・誤りを教えてください</h2>
+<p>作成中の公開版です。分かりにくい所や誤りに気づいたら、場面や節の番号を添えて送ってください（名前は要りません）。</p>
+<form id="koe-form"><textarea id="koe-t" maxlength="500" placeholder="例）節 2 の「〜」が分かりにくい"></textarea><br><button id="koe-b" type="submit">送る</button><div class="st" id="koe-s" aria-live="polite"></div></form>
+<script>
+(function(){
+  var f=document.getElementById('koe-form'),t=document.getElementById('koe-t'),b=document.getElementById('koe-b'),s=document.getElementById('koe-s');
+  f.addEventListener('submit',function(e){e.preventDefault();var v=t.value.trim();if(!v){s.textContent='書いてから送ってください。';return;}
+    b.disabled=true;s.textContent='送信中…';
+    fetch('https://script.google.com/macros/s/AKfycbykTsPoM-VFHtSWZUmS-TTqZyi7gtJd637B94mw5i_rDgeNtd6_XCRLLTQQ7Z6Fj_x9/exec',{method:'POST',mode:'no-cors',body:new URLSearchParams({questionId:'教科書-c08_1',comment:v.slice(0,500)})})
+      .then(function(){t.value='';s.textContent='送りました。ありがとうございます。';if(window.gtag)gtag('event','kyokasho_koe',{chapter:'c08_1'});})
+      .catch(function(){s.textContent='送れませんでした。通信状態を確かめて、もう一度お試しください。';b.disabled=false;});});
+  document.querySelectorAll('.q button').forEach(function(x){x.addEventListener('click',function(){var q=x.closest('.q');if(q.dataset.sent)return;q.dataset.sent='1';
+    if(window.gtag)gtag('event','kyokasho_kakunin',{chapter:'c08_1',seikai:x.hasAttribute('data-ok')?'1':'0'});});});
+})();
+</script>
+</section>
+</main>
+<script>window.YG={"alias": {"代理人": "dairinin-dairiken", "動産": "fudosan-dosan", "登記名義": "shoyuken-toki-meiginin", "無権代理": "mukendairi", "未成年者": "hotei-dairinin", "法定代理人": "hotei-dairinin", "承継人": "hokatsu-shokei", "親権者": "hotei-dairinin", "後見開始": "seinen-hikokennin", "審判": "shinpan", "後見開始の審判": "seinen-hikokennin", "相続人": "sozoku-sozokunin", "所有権の登記名義人": "shoyuken-toki-meiginin", "承継": "hokatsu-shokei", "意思能力": "ishi-noryoku", "承諾": "shodaku", "登記名義人": "shoyuken-toki-meiginin", "被相続人": "hisouzokunin", "親権": "hotei-dairinin", "委任による代理人": "nini-dairinin", "後見人": "seinen-hikokennin", "一般承継人": "ippan-shokeinin", "合筆": "bunpitsu-gappitsu", "分合筆": "bungohitsu", "添付情報": "tenpu-joho", "代理人の権限を証する情報": "dairi-kengen", "相続があったことを証する情報": "sozoku-shomei", "土地家屋調査士": "shikakusha-dairinin", "委任状": "dairi-kengen", "記名": "shomei-kimei-oin", "申請書": "shinsei-joho", "分筆": "bunpitsu-gappitsu", "所有権の登記": "shoyuken-no-touki", "申請情報": "shinsei-joho", "地目": "chimoku", "保存期間": "hozon-kikan", "更正の登記": "henko-kosei", "地目の変更の登記": "henko-kosei", "地積の更正の登記": "henko-kosei", "地図": "chizu", "変更の登記": "henko-kosei", "地積の更正": "henko-kosei", "地目の変更": "henko-kosei", "地積": "chiseki", "信託": "shintaku-toki", "受託者": "shintaku-toki", "受理": "juri-yuko-yoken", "更正": "henko-kosei", "破産手続開始の決定": "hasan-tetsuzuki-kaishi-no-kettei", "破産": "k:破産", "法人": "k:法人", "みなす": "k:みなす", "代理権": "dairinin-dairiken", "代理": "dairinin-dairiken", "代表者": "k:代表者", "代表取締役": "k:代表取締役", "契約": "k:契約", "本人": "k:本人", "法定代理": "k:法定代理", "選任": "k:選任", "双方代理": "k:双方代理", "自己契約": "k:自己契約", "代理権の濫用": "k:代理権の濫用", "復代理": "k:復代理", "添付": "k:添付", "不動産登記法": "k:不動産登記法"}, "ent": {"seinen-hikokennin": {"t": "成年被後見人・被保佐人・被補助人", "m": "判断能力の程度に応じた三段階。成年被後見人（判断能力を欠く常況、後見人が代理）、被保佐人（著しく不十分、保佐人の同意が要る行為がある）、被補助人（不十分、審判で定めた行為だけ）。保佐人は被保佐人に付けられる人、補助人は被補助人に付けられる人で、家庭裁判所の審判で定めた特定の法律行為については代理権を持つ。", "e": "成年被後見人の法律行為は取り消せるが日用品の購入は取り消せない（民法9条）。被保佐人が保証をするには保佐人の同意が要る（民法13条1項2号）。補助開始の審判には本人の同意が要る（民法15条2項）。", "c": "c55_04.html", "ct": "4 章「成年被後見人」"}, "shoyuken-toki-meiginin": {"t": "所有権の登記名義人", "m": "権利部（甲区）に所有権の登記（保存・移転）がされていて、そこに所有者として記録されている人。", "e": "所有権の登記がある土地の合筆や建物の合併では、登記名義人が申請人で、登記識別情報も要る。表題部所有者と違い、所有権証明情報は要らない（すでに登記で公示されているから）。", "c": "c07_1.html", "ct": "18 章「登記事項証明書と要約書」"}, "hokatsu-shokei": {"t": "包括承継", "m": "相続や合併のように、権利義務を丸ごと引き継ぐこと。引き継ぐ人が包括承継人（一般承継人）。売買のように個別の権利だけを引き継ぐ特定承継と区別する。", "e": "相続人は被相続人の地位をそのまま引き継ぐので、被相続人から土地を買った人に対して相続人は「第三者」ではなく、買主は登記なしで対抗できる。仮装名義人の相続人も第三者に当たらない。不動産登記では、相続人は被相続人名義のまま表示に関する登記を申請できる（法30条）。", "c": "c59_12.html", "ct": "81 章「遺留分と特別の寄与」"}, "ishi-noryoku": {"t": "意思能力", "m": "物事を判断できる力。意思表示をした時にこれが無かったときは、その法律行為は無効になる。行為能力の制限とは別のもの。", "c": "c55_02.html", "ct": "2 章「権利能力・意思能力」"}, "sozoku-shomei": {"t": "相続証明情報", "m": "申請人が登記名義人や表題部所有者の相続人であることを示す書類。相続人が被相続人名義のまま表示に関する登記を申請するときに要る。", "e": "被相続人の出生から死亡までの戸籍謄本と相続人の戸籍謄本の一式。法定相続情報一覧図の写しで代えられる。遺産分割で分筆後の各筆を別の相続人が取るなら遺産分割協議書も。"}, "bungohitsu": {"t": "分合筆", "m": "一筆の土地の一部を分けて、隣の土地に合わせること。分筆と合筆を一の申請情報でまとめて申請する。", "e": "1番1の南側50平方メートルを分けて1番2に合併する。申請書の原因は「1番1から分割して1番2に合併」「③1番1から一部合併」のように書く。合筆の制限はここでも同じで、地役権の範囲なども問題になる。"}, "shintaku-toki": {"t": "信託の登記", "m": "不動産が信託財産であることを示す登記。委託者・受託者・受益者の氏名や住所、信託の目的、信託財産の管理方法、信託の終了の事由などを登記し、登記官はそれを明らかにするため信託目録を作ることができる。受託者は、信託行為の定めに従って信託財産の管理や処分をする義務を負う者。受益者は、受益権を持つ者で、信託から利益を受ける者。", "e": "信託の登記がされている土地では、受託者が所有権の登記名義人として記録されるので、受託者として登記されている者が分筆の登記を申請できる（H17-6-5）。合筆では、信託の登記は登記事項（法97条1項各号）が同じなら合筆後の登記記録に登記できるので、合筆の妨げにならない。建物の合併でも、制限から除かれるのは担保権と信託の登記だけ。"}, "dairi-kengen": {"t": "代理権限証明情報", "m": "代理人が申請するとき、その権限があることを示す書類。", "e": "調査士が代理するなら申請人からの委任状。未成年者の親権者や成年後見人（法定代理人）なら戸籍や後見登記の登記事項証明書。法人の代表者なら会社法人等番号か登記事項証明書。委任状は申請のためだけに作った書面なので原本還付できない。", "c": "c01_4.html", "ct": "6 章「添付情報」"}, "ippan-shokeinin": {"t": "一般承継人", "m": "相続や会社の合併のように、ある人の権利義務をまとめて引き継いだ人。", "e": "表題部所有者や登記名義人が死亡したとき、相続人は相続登記を先にしなくても、相続を証する情報を添えて被相続人名義のまま表示に関する登記（分筆・合併・滅失など）を申請できる。申請情報には相続人である旨を書く。"}, "shinpan": {"t": "審判", "m": "スポーツの審判とは違い、法律では家庭裁判所がする判断をいう。後見開始・保佐開始・補助開始の審判などがある。", "e": "保佐開始の審判は、判断する力が著しく不十分な人について、本人や配偶者などの請求で家庭裁判所がする。後見開始の原因が消えても、家庭裁判所が請求により審判を取り消すまで効力は続く。", "c": "c58_03.html", "ct": "69 章「親権・後見・扶養」"}, "henko-kosei": {"t": "変更の登記・更正の登記", "m": "変更の登記は、登記した後に事実が変わったとき（増築、地目が変わった）に記録を直すもの。更正の登記は、登記した時から記録が間違っていたとき（錯誤）に直すもの。", "e": "畑を宅地にしたら地目変更、最初から地積の測り間違いなら地積更正。更正の原因は「錯誤」と書き、いつからの誤りかは問われない。変更は原因の日付（工事完了日など）を書く。図面だけを直す「訂正の申出」とも違う。誤った地積で表題登記がされたなら、地積は登記事項なので地積の更正の登記で直し（地積測量図を添付する）、更正の登記ができる場合は図面の訂正の申出はできない。", "c": "c04_2.html", "ct": "12 章「申出ができる場合と申出の単位」"}, "juri-yuko-yoken": {"t": "受理要件・有効要件", "m": "登記の申請が却下される理由（却下事由）を二つに分ける呼び方。登記されてしまっても無効で、権利に関する登記なら登記官が職権で抹消の手続をとるもの（管轄違い、登記事項でないもの、二重の登記、政令で定める登記すべきでないもの）が有効要件。それ以外（申請権限、方式、添付情報、登録免許税など）が受理要件で、見過ごされて登記されても職権で抹消する対象には入っていない。", "e": "他の登記所の管轄の土地の登記、すでにある登記と同じ登記は有効要件の欠け。添付情報が足りない、登録免許税を納めていないは受理要件の欠け。補正できる不備なら、登記官が定めた期間内に補正すれば却下されない。法律の条文にある言葉ではなく、講学上の分け方。"}, "hozon-kikan": {"t": "保存期間・閉鎖", "m": "登記記録や図面を登記所がいつまで保存するかの定め。合筆や滅失で使われなくなった登記記録は閉鎖され、閉鎖登記記録として保存される。", "e": "地図・地積測量図・建物図面は永久保存。閉鎖した登記記録は閉鎖の日から永久（土地・建物とも）、申請書類は30年など。閉鎖登記記録の証明書は請求できる。", "c": "c06_1.html", "ct": "16 章「登記記録と図面の保存期間」"}, "shoyuken-no-touki": {"t": "所有権の登記", "m": "不動産の所有権についてされた登記。所有権の登記がない不動産では、表題部に所有者が記録され、その人を表題部所有者という。", "e": "所有権の登記がある土地の合筆などでは、登記識別情報の提供が要る。所有権の登記がある建物の合併では、どれか1個の建物の所有権の登記名義人の登記識別情報を出す。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "hotei-dairinin": {"t": "法定代理人", "m": "本人の意思によらず法律で代理権を持つ人。未成年者の親権者、成年被後見人の成年後見人など。", "e": "未成年者が所有する土地の分筆は親権者が本人に代わって申請でき、家庭裁判所の許可は要らない。申請書には法定代理人が記名押印すれば足り、本人の押印は要らない。代理権限を証する情報は戸籍謄本や後見登記の登記事項証明書。", "c": "c58_03.html", "ct": "69 章「親権・後見・扶養」"}, "shodaku": {"t": "承諾（第三者の承諾）", "m": "その登記で不利益を受ける第三者が同意すること。承諾を証する情報（承諾書＋印鑑証明書）で示す。", "e": "分筆後の一方の土地の抵当権を消滅させるときの抵当権者、持分の更正で持分を更正される他の共有者（増える側も減る側も）、共用部分にする建物に権利を持つ人。合筆の制限は承諾では外せない（承諾書を付けても抵当権のある土地は合筆できない）。", "c": "c55_11.html", "ct": "11 章「法律行為」"}, "hasan-tetsuzuki-kaishi-no-kettei": {"t": "破産手続開始の決定", "m": "破産法に出てくる決定。これを受けて復権を得ない者は、調査士になれない。", "e": "決定を受けても、復権を得れば調査士となる資格を失わない。調査士法人は、破産手続開始の決定を受けた時に、所属するすべての調査士会を退会する。", "c": "c55_20b.html", "ct": "27 章「期限・期間」"}, "shikakusha-dairinin": {"t": "資格者代理人", "m": "土地家屋調査士や司法書士など、法律で登記の代理を業として認められた専門家。", "e": "表示に関する登記の代理は土地家屋調査士の仕事。登記識別情報を出せないときの本人確認情報を作れる。電子申請では、調査士が原本を確認して報告する方法（調査士報告方式）で書面の原本提示を省ける。"}, "chizu": {"t": "地図・地図に準ずる図面", "m": "登記所が備える、土地の位置と形・地番を示す図面。精度の高いものが法14条1項の地図、それが整うまでの間に使う旧来の図面（公図）が地図に準ずる図面。", "e": "分筆すると登記官が地図や公図に分筆線を書き入れる。図面が現地と合わないときは地図訂正の申出をするが、登記記録そのもの（分筆線など）が誤っているときは地図訂正ではなく登記の更正・抹消で直す。地図には、図郭線とその座標値、各土地の区画と地番、基本三角点等の位置、精度区分なども記録する。", "c": "c03_1.html", "ct": "9 章「地図と地図に準ずる図面」"}, "tenpu-joho": {"t": "添付情報", "m": "申請情報と併せて登記所に提供する、申請を裏付ける情報。図面、所有権を証する情報、承諾を証する情報、代理権限を証する情報など。令別表の各項に登記ごとに列挙されている。どの登記にも共通のものは、申請人が法人のときの会社法人等番号など、代理人によるときの代理権限を証する情報。これに加えて、令別表の各項の添付情報欄がその登記で要るものを定めている。申請情報（申請の中身）とは別のもの。", "e": "建物の表題登記なら建物図面・各階平面図・所有権を証する情報・住所を証する情報（令別表12項）。書面で出したものは原則として原本還付を請求できるが、印鑑証明書とその申請のためだけに作った委任状などは還付できない。", "c": "c01_00c.html", "ct": "2 章「手続の入口」"}, "shinsei-joho": {"t": "申請情報", "m": "登記を申請するときに登記所に提供する、申請の中身の情報（申請人、登記の目的、不動産の表示、登記原因など）。書面申請なら申請書に書く事項。どの登記にも共通の事項は、申請人の氏名又は名称及び住所、代理人によるときは代理人の氏名又は名称及び住所、登記の目的、不動産の表示（建物なら所在・家屋番号・種類・構造・床面積など）。令別表の各項の申請情報欄は、これに加えてその登記で特に書く事項を定めたもの。", "e": "分筆の登記なら分筆後の各土地の地積などが申請情報（令別表8項）。共有者が持分の過半数で分筆するときは申請人の持分も書く。登記識別情報を提供できない理由も申請情報の内容になる（令3条12号）。", "c": "c01_2.html", "ct": "4 章「申請人と申請の方法」"}, "hisouzokunin": {"t": "被相続人", "m": "相続で、財産を受け継がれる側の人。被相続人の子や配偶者などが相続人になる。", "e": "被相続人は、遺言で遺産の分割の方法を定めたり、相続開始から5年を超えない期間で分割を禁じたりできる。被相続人の占有で取得時効が完成していても、共同相続人の1人が援用できるのは自分の相続分の限度まで。", "c": "c55_02.html", "ct": "2 章「権利能力・意思能力」"}, "shomei-kimei-oin": {"t": "署名・記名押印", "m": "どれも書面に名前を記す方法で、法令は署名・記名押印・記名を分けて求める。申請書や委任状は記名押印が原則で、署名したときは押印が要らない場合がある。", "e": "委任状に申請人が記名しただけなら、押印は欠かせない。委任による代理人が申請書に署名したときは、申請書への記名押印は要らない。建物図面・各階平面図は、申請人が記名し、作成者が署名か記名押印をする。"}, "sozoku-sozokunin": {"t": "相続・相続人", "m": "相続は、亡くなった人（被相続人）の地位を相続人が受け継ぐこと。「相続人その他の一般承継人」のように、一般承継の一つに当たる。", "e": "表題部所有者や所有権の登記名義人が亡くなると、相続人は相続の登記をせずに、その人が申請できた表示の登記を申請できる。表題部所有者や所有権の登記名義人の相続人も、地図の区画や地番の誤りの訂正を申し出られる。", "c": "c55_00.html", "ct": "0 章「民法の全体像」"}, "bunpitsu-gappitsu": {"t": "分筆・合筆", "m": "分筆は一筆の土地を二筆以上に分けること、合筆は数筆の土地を一筆にすること。どちらも登記記録の上の話で、土地そのものは変わらない。", "e": "土地の一部を売るために分筆する。隣り合う自分の土地二筆を一筆にまとめる。合筆には制限が多く、接続していない、地目や地番区域が違う、所有者や持分が違う、所有権の登記の有無が違う、抵当権などの登記がある土地は合筆できない（承諾書で外すこともできない）。分筆には地積測量図、合筆には登記識別情報が要る。", "c": "c55_22.html", "ct": "30 章「取得時効の要件」"}, "chiseki": {"t": "地積", "m": "一筆の土地の面積。水平投影面積を平方メートルで表し、宅地と鉱泉地は100分の1平方メートル未満を切り捨て、それ以外で10平方メートルを超える土地は1平方メートル未満を切り捨てる。", "e": "畑215.4766平方メートルなら215、宅地なら215.47。地目が宅地に変わると小数第2位まで書く。登記記録の地積と実測が公差を超えて違えば地積更正の登記をしてから（または一緒に）分筆する。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "chimoku": {"t": "地目", "m": "土地の主な用途による分類。宅地・田・畑・山林・雑種地など23種類に限られ、土地全体の現況で一筆ごとに定める。", "e": "建物の敷地とその維持に必要な土地は宅地、駐車場は雑種地、学校の敷地は学校用地。造成が終わり近い将来建物が建つことが確実なら着工前でも宅地。地目が変わったら1月以内に地目変更の登記を申請し、一筆の一部だけ変わったら分筆と一緒に申請する。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "dairinin-dairiken": {"t": "代理人・代理権", "m": "代理人は、本人に代わって行為をする人で、その権限を代理権という。代理人が代理権の範囲内でした行為（代理行為）は、本人について効果を生じる。", "e": "民法では、本人の死亡や、代理人の死亡・後見開始の審判で代理権が消える。本人が後見開始の審判を受けても、代理権は消えない。代理人が自分や第三者の利益のために代理権を使い、相手方がそれを知り又は知り得たときは、無権代理とみなす。", "c": "c55_14b.html", "ct": "16 章「詐欺・強迫」"}, "fudosan-dosan": {"t": "不動産・動産", "m": "不動産は、民法では土地とその定着物、不動産登記法では土地か建物をいう。動産は不動産と区別される物で、民法の加工の規定は動産についてのもの。", "e": "建物に改装を加えても加工の規定は使えず、改装部分は建物の所有者のものになる。動産の物権の譲渡は、引渡しが無いと第三者に対抗できない。", "c": "c55_10.html", "ct": "10 章「物」"}, "nini-dairinin": {"t": "任意代理人", "m": "本人から委任を受けて代理人になった人。条文では「委任による代理人」ともいう。", "e": "任意代理人は、本人の許諾を得たときか、やむを得ない事由があるときでなければ、復代理人を選べない。登記の申請の委任による代理人の権限は、本人が死亡しても消えない。", "c": "c55_15.html", "ct": "18 章「代理」"}, "mukendairi": {"t": "無権代理", "m": "代理権が無いのに代理人として契約をすること。本人が追認しなければ本人に効力は生じない。追認されるまでは宙ぶらりんで、相手方は取り消せる。", "e": "Bが代理権も無いのにAの代理人としてAの土地をCに売った場合、Aが追認すれば有効、拒絶すれば無効。Bが後にAを単独で相続すると追認を拒絶できない。無権代理人は相手方に履行または損害賠償の責任を負う（民法117条）。", "c": "c55_15b.html", "ct": "19 章「自己契約・双方代理と代理権の濫用」"}, "k:破産": {"t": "破産", "m": "借金を払えなくなった人の財産を、裁判所の手続で整理して、債権者に公平に分けること。"}, "k:法人": {"t": "法人", "m": "法律の規定によって成立し、基本となるきまり（定款など）で定めた目的の範囲内で、権利を持ち義務を負う、人以外のもの。会社など。", "c": "c55_02.html", "ct": "2 章「権利能力・意思能力」"}, "k:みなす": {"t": "みなす", "m": "実際がどうであっても、法律の上ではそう扱うことです。反対の証拠を出しても、覆りません。", "c": "c55_02.html", "ct": "2 章「権利能力・意思能力」"}, "k:代表者": {"t": "代表者", "m": "法人のために行為をする人を代表者と呼び、株式会社の代表者を代表取締役と呼びます。", "c": "c55_08.html", "ct": "8 章「法人」"}, "k:代表取締役": {"t": "代表取締役", "m": "株式会社で、会社のために行為をする人（代表者）。", "c": "c55_08.html", "ct": "8 章「法人」"}, "k:契約": {"t": "契約", "m": "契約は、申込みと承諾という、向かい合う二つの意思表示が合うことで成り立つ法律行為です。", "c": "c55_11.html", "ct": "11 章「法律行為」"}, "k:本人": {"t": "本人", "m": "代わりに法律行為をしてもらう人を本人、本人に代わって法律行為をする人を代理人と呼びます。", "c": "c55_14b.html", "ct": "16 章「詐欺・強迫」"}, "k:法定代理": {"t": "法定代理", "m": "本人が頼むのではなく、法律の定めで代理権が生じる代理を、法定代理と呼びます。", "c": "c55_15.html", "ct": "18 章「代理」"}, "k:選任": {"t": "選任", "m": "代理人を選ぶことを、代理人の選任といいます。", "c": "c55_15.html", "ct": "18 章「代理」"}, "k:双方代理": {"t": "双方代理", "m": "一人の人が、同じ契約の両方の当事者の代理人になることを、双方代理と呼びます。", "c": "c55_15b.html", "ct": "19 章「自己契約・双方代理と代理権の濫用」"}, "k:自己契約": {"t": "自己契約", "m": "代理人自身が、本人の契約の相手方になることを、自己契約と呼びます。", "c": "c55_15b.html", "ct": "19 章「自己契約・双方代理と代理権の濫用」"}, "k:代理権の濫用": {"t": "代理権の濫用", "m": "代理人が、代理権の範囲内の行為を、自分や第三者の利益を図る目的ですることを、代理権の濫用と呼びます。", "c": "c55_15b.html", "ct": "19 章「自己契約・双方代理と代理権の濫用」"}, "k:復代理": {"t": "復代理", "m": "代理人が、自分に任された行為をさせるために、さらに代理人を選ぶことを復代理と呼び、選ばれた人を復代理人と呼びます。", "c": "c55_15c.html", "ct": "20 章「復代理・代理権の消滅」"}, "k:添付": {"t": "添付", "m": "付合・混和・加工をまとめて、添付と呼びます。", "c": "c56_16.html", "ct": "47 章「所有権の取得（無主物・付合・加工）」"}, "k:不動産登記法": {"t": "不動産登記法", "m": "不動産の表示と、不動産についての権利を、登記で公示するための仕組みを定める法律。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}}, "skip": ["不動産", "一不動産一登記記録", "非課税"]}</script>
+<script>document.querySelectorAll('.q button').forEach(b=>b.addEventListener('click',()=>{const q=b.closest('.q');q.classList.add('done');q.querySelectorAll('button').forEach(x=>x.classList.toggle('ok',x.hasAttribute('data-ok')));if(!b.hasAttribute('data-ok'))b.classList.add('ng');}));
+const bar=document.querySelector('.bar .prog i'),now=document.querySelector('.bar .now'),hs=[...document.querySelectorAll('.sheet h2')];
+function upd(){const d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?100*d.scrollTop/m:0)+'%';let c='';for(const x of hs){if(x.getBoundingClientRect().top<120)c=x.dataset.t||'';}now.textContent=c;}
+addEventListener('scroll',upd,{passive:true});upd();
+// 用語の小窓。本文に出てくる用語集の語（やさしい版と同じ用語集）に点線を引き、押すと意味を下に出す。
+// 同じ語は、場面ごと（場面の無い章は節ごと）に最初の 1 回。見出し・リンク・ボタン・過去問の一覧・図・表の見出しの中は対象にしない。
+// 太字（その場で教えている語）には点線を引かず、その場面ではもう引かない。教科書の章で教えた語は、小窓に「教えた章」へのリンクが出る。
+(function () {
+  if (!window.YG) return;
+  const A = YG.alias, E = YG.ent;
+  const SK = new Set(YG.skip || []);   // 中に用語を含むが別の語（不動産の中の「動産」など）。先に食わせて、小窓にしない
+  const ks = Object.keys(A).concat([...SK]).sort((a, b) => b.length - a.length);
+  if (!ks.length) return;
+  const re = new RegExp(ks.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g');
+  const NG = 'a,button,summary,.meta,.labs,svg,h1,h2,h3,th,.bamen,.yg,.saki,nav,.stat,.kick,script,style';
+  document.querySelectorAll('.hero,.sheet').forEach(sec => {
+    let seen = new Set();
+    const w = document.createTreeWalker(sec, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+      acceptNode: n => n.nodeType === 1
+        ? (n.classList.contains('bamen') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP)   // 場面の区切りだけ拾う
+        : ((n.parentElement && n.parentElement.closest(NG)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT)
+    });
+    const ns = []; while (w.nextNode()) ns.push(w.currentNode);
+    ns.forEach(n => {
+      if (n.nodeType === 1) { seen = new Set(); return; }   // 場面が変わったら、もう一度引く
+      const s = n.nodeValue; let last = 0, f = null, m; re.lastIndex = 0;
+      const futo = n.parentElement.tagName === 'B';
+      while ((m = re.exec(s))) {
+        if (SK.has(m[0])) continue;
+        const id = A[m[0]]; if (seen.has(id)) continue; seen.add(id);
+        if (futo) continue;
+        f = f || document.createDocumentFragment();
+        f.append(s.slice(last, m.index));
+        const b = document.createElement('span'); b.className = 'yg'; b.tabIndex = 0; b.setAttribute('role', 'button'); b.dataset.y = id; b.textContent = m[0];
+        f.append(b); last = m.index + m[0].length;
+      }
+      if (f) { f.append(s.slice(last)); n.replaceWith(f); }
+    });
+  });
+  const p = document.createElement('div'); p.id = 'ygp'; p.hidden = true; p.setAttribute('role', 'dialog'); document.body.append(p);
+  function show(el) {
+    const e = E[el.dataset.y]; if (!e) return;
+    p.textContent = '';
+    const t = document.createElement('b'); t.textContent = e.t;
+    const m = document.createElement('p'); m.textContent = e.m; p.append(t, m);
+    if (e.e) { const x = document.createElement('p'); x.className = 'e'; x.textContent = e.e; p.append(x); }
+    if (e.c) { const a = document.createElement('a'); a.className = 'c'; a.href = e.c; a.textContent = e.ct + ' で学んだ語 ›'; p.append(a); }
+    const c = document.createElement('button'); c.type = 'button'; c.textContent = '閉じる'; c.addEventListener('click', () => { p.hidden = true; }); p.append(c);
+    p.hidden = false;
+  }
+  document.addEventListener('click', ev => {
+    const y = ev.target.closest('.yg'); if (y) { show(y); return; }
+    if (!ev.target.closest('#ygp')) p.hidden = true;
+  });
+  document.addEventListener('keydown', ev => {
+    if (ev.key === 'Escape') p.hidden = true;
+    if (ev.key === 'Enter' && document.activeElement && document.activeElement.classList.contains('yg')) show(document.activeElement);
+  });
+})();
+</script>
+</html>

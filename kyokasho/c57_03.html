@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>60 章 連帯債務と保証｜民法の教科書｜ちょらぼ</title>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C34PHRSJN4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-C34PHRSJN4");
+  </script>
+<meta name="description" content="土地家屋調査士試験の無料教科書（民法・債権）。60 章「連帯債務と保証」。分割債権・債務／連帯債務／保証債務／連帯保証">
+<meta name="robots" content="index,follow">
+<meta name="bingbot" content="noindex">
+<link rel="canonical" href="https://cholabo.com/kyokasho/c57_03.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ちょらぼ">
+<meta property="og:title" content="60 章 連帯債務と保証｜ちょらぼ教科書">
+<meta property="og:description" content="土地家屋調査士試験の無料教科書（民法・債権）。60 章「連帯債務と保証」。分割債権・債務／連帯債務／保証債務／連帯保証">
+<meta property="og:url" content="https://cholabo.com/kyokasho/c57_03.html">
+<meta property="og:image" content="https://cholabo.com/ogimage.png"><meta property="og:locale" content="ja_JP">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>/* 教科書の段の見た目（build/kyokasho_kyo.py が各章に埋め込む）。2026-11-20
+   方針: 色は 3 つまで（緑＝決まり、金＝見方、藍＝基本の考え）。枠線と色面を減らし、余白と文字の大きさで区別する。 */
+:root{
+  --paper:#f6f4ef; --sheet:#fff; --ink:#22262b; --sub:#6b7078; --faint:#9a9ea5; --line:#e7e3da;
+  --green:#1d6b57; --green-w:#eef5f1; --gold:#9a6d12; --gold-w:#fbf5e4; --indigo:#434c9c; --indigo-w:#f1f2fa;
+  --maru:#c0392b; --batsu:#2b4bb0;
+  --serif:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+  --sans:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic UI","Noto Sans JP",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.95;-webkit-font-smoothing:antialiased;font-feature-settings:"palt"}
+a{color:var(--green)}
+main{max-width:700px;margin:0 auto;padding:0 16px 80px}
+
+/* 上の帯: いまの章と、どこまで読んだか */
+.bar{position:sticky;top:0;z-index:10;background:rgba(246,244,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:700px;margin:0 auto;padding:10px 16px 9px;display:flex;align-items:baseline;gap:10px;font-size:13px;color:var(--sub)}
+.bar b{font-family:var(--serif);font-size:15px;color:var(--ink);letter-spacing:.04em}
+.bar .now{margin-left:auto;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:55%}
+.bar .prog{height:2px;background:transparent}.bar .prog i{display:block;height:2px;width:0;background:var(--green);transition:width .1s linear}
+
+/* 章の頭 */
+.hero{padding:44px 4px 20px}
+.hero .kick{font-size:12.5px;letter-spacing:.18em;color:var(--green);font-weight:700}
+.hero h1{font-family:var(--serif);font-size:38px;font-weight:700;letter-spacing:.08em;line-height:1.3;margin:6px 0 10px}
+.hero .sub{color:var(--sub);font-size:15px;line-height:1.8;margin:0 0 16px}
+.hero .stat{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--sub);padding-top:14px;border-top:1px solid var(--line)}
+.hero .stat b{font-family:var(--serif);font-size:20px;color:var(--ink);margin-right:3px;font-weight:700}
+.hero .iri{display:block;margin-top:14px;font-size:13px;line-height:1.6;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:8px 14px;background:var(--sheet)}
+.hero .iri:before{content:"先に読む";display:block;font-size:11px;letter-spacing:.12em;color:var(--faint)}
+.hero .iri:after{content:" ›";color:var(--green)}
+
+.sheet{background:var(--sheet);border-radius:18px;padding:26px 24px 24px;margin:18px 0;box-shadow:0 1px 2px rgba(40,35,20,.04),0 8px 24px -12px rgba(40,35,20,.10)}
+.sheet.fig0{padding:18px 24px 14px}
+.figcap{font-size:12.5px;color:var(--sub);text-align:center;line-height:1.7;margin:6px 0 0}
+.fig{display:block;margin:16px auto;max-width:100%;height:auto}
+
+.toc{padding:18px 24px}
+.toc .t{font-size:12px;letter-spacing:.14em;color:var(--faint)}
+.toc ol{list-style:none;margin:6px 0 0;padding:0;counter-reset:t}
+.toc li{counter-increment:t;border-top:1px solid var(--line)}.toc li:first-child{border-top:0}
+.toc a{display:flex;gap:12px;align-items:baseline;padding:9px 0;color:var(--ink);text-decoration:none;font-size:15px}
+.toc a:before{content:counter(t);font-family:var(--serif);font-size:15px;color:var(--green);width:1.2em;text-align:center}
+.toc a .n{margin-left:auto;font-size:12px;color:var(--faint)}
+
+/* 節 */
+.sheet h2{font-family:var(--serif);font-size:23px;font-weight:700;letter-spacing:.05em;line-height:1.5;margin:0 0 14px;display:flex;gap:12px;align-items:center}
+.sheet h2 .num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font-family:var(--sans);font-size:14px;font-weight:700;display:grid;place-items:center;letter-spacing:0}
+.sheet.yomi h2 .num{background:var(--faint)}
+.sheet.yomi h2:after{content:"読みもの";font-family:var(--sans);font-size:11px;font-weight:400;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:0 9px;letter-spacing:.08em}
+.sheet h3{font-size:15px;margin:22px 0 4px;color:var(--sub)}
+p{margin:14px 0}
+.koe,.hook{margin:18px 0 10px}
+
+/* 決まりの文 */
+.rule{position:relative;margin:16px 0 8px;padding:14px 16px 9px 20px;background:var(--green-w);border-radius:12px;font-weight:600;font-size:16.5px;line-height:1.85}
+.rule:before{content:"";position:absolute;left:8px;top:16px;bottom:14px;width:3px;border-radius:2px;background:var(--green)}
+.rule .meta{display:block;margin-top:5px;font-size:11.5px;font-weight:400;color:var(--faint);line-height:1.6}
+.rule .meta a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+.rule .meta summary{cursor:pointer;list-style:none}.rule .meta summary::-webkit-details-marker{display:none}
+.rule .meta .kq{color:var(--green);font-weight:600;white-space:nowrap;margin-left:2px}
+.rule .meta .kq:after{content:" ▾"}.rule .meta[open] .kq:after{content:" ▴"}
+.rule .meta ul{list-style:none;margin:8px 0 6px;padding:10px 12px;background:#fff;border-radius:10px;font-size:13px;color:#4a4f57;line-height:1.75}
+.rule .meta li{margin:0 0 10px}.rule .meta li:last-child{margin:0}
+.rule .meta .lab{font-weight:700;color:var(--green);text-decoration:none}
+.rule .meta .ans{font-weight:700;margin-left:4px}.rule .meta .o{color:var(--maru)}.rule .meta .x{color:var(--batsu)}
+.ctx{color:var(--faint)}
+
+/* 理由 */
+.why2{margin:6px 0 12px 20px;font-size:14.5px;color:#4a4f57;line-height:1.85}
+.why2 b,.why2 summary{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--green);margin-right:8px}
+.why2.tatamu{margin-top:0}.why2.tatamu summary{cursor:pointer;list-style:none;display:inline-block;color:var(--faint);font-weight:400;letter-spacing:.06em}
+.why2.tatamu summary::-webkit-details-marker{display:none}
+.why2.tatamu summary:after{content:" ▾"}.why2.tatamu[open] summary:after{content:" ▴"}
+.why2.tatamu[open] summary{display:block;color:var(--green);font-weight:700;letter-spacing:.12em}
+
+/* 出題・あとでつながる */
+.deru,.ato{margin:12px 0;padding:10px 0 0;border-top:1px dashed var(--line);font-size:13.5px;color:#4a4f57;line-height:1.8}
+.deru b,.ato b{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;margin-right:8px;color:var(--green)}
+.ato b{color:var(--sub)}
+.deru .labs{display:block;font-size:11.5px;color:var(--faint);margin-top:2px}.deru .labs a{color:var(--faint);text-underline-offset:3px}
+
+/* 見方・基本の考え */
+.back,.kangae{margin:16px 0;padding:12px 16px;border-radius:12px;font-size:14.5px;line-height:1.85}
+.back{background:var(--gold-w)}.back a{color:var(--gold);font-weight:700;text-decoration:none;font-size:14.5px}
+.kangae{background:var(--indigo-w)}.kangae b{color:var(--indigo)}.kangae a{font-size:12px;color:var(--indigo);margin-left:6px;text-decoration:none;white-space:nowrap}
+
+/* 確かめ */
+.q{margin:20px 0 6px;padding:16px 18px 14px;border:1.5px solid var(--line);border-radius:16px;background:#fdfcfa}
+.q>b{display:inline-block;font-size:11px;letter-spacing:.14em;color:#fff;background:var(--ink);border-radius:999px;padding:1px 11px;margin-bottom:6px;font-weight:700}
+.q br:first-of-type{display:none}
+.q .btns{display:flex;gap:10px;margin-top:10px}
+.q button{flex:1;height:46px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-size:20px;font-family:var(--sans);color:var(--ink);cursor:pointer;transition:background .15s,border-color .15s}
+.q button:hover{border-color:#bbb}
+.q.done button.ok{background:#e4f3ea;border-color:#7dbf9c;font-weight:700}
+.q.done button.ng{background:#fbe3e1;border-color:#e3a39c}
+.chu{display:block;color:#9a6d12;font-size:12.5px;line-height:1.7;margin-top:2px}
+.kakomon .q{margin:14px 0 4px}.kakomon .q>b{background:var(--green)}
+.q .kr{display:block;margin:6px 0 4px;padding-left:10px;border-left:3px solid var(--line);color:var(--ink)}.q a.ap{font-size:12.5px;color:var(--green);text-decoration:none;font-weight:700}
+.q .ans{display:none;margin-top:10px;font-size:14px;line-height:1.8;color:#4a4f57}.q.done .ans{display:block}
+
+/* まとめ・表 */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.7;margin:10px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+thead th,tr:first-child th{font-size:12px;color:var(--sub);font-weight:700;letter-spacing:.06em;border-bottom:1.5px solid var(--ink)}
+tr:not(:first-child) th:first-child{color:var(--sub);font-weight:600;white-space:nowrap}
+table{table-layout:auto;word-break:break-all;overflow-wrap:anywhere}
+.matome h2 .num{background:var(--ink)}
+.shiten{margin:6px 0 18px;padding:14px 16px 8px;border-radius:12px;background:var(--green-w)}
+.shiten h3{margin:0 0 6px;font-size:12px;color:var(--green);letter-spacing:.08em}
+.shiten ol{margin:0;padding-left:1.3em}.shiten li{margin:0 0 10px;font-size:14.5px;line-height:1.85}
+.shiten li b{display:block}
+/* 過去問に出ていない決まり（11/24 夜）: 最初の畳んだ版の見た目で、畳まない。灰色の小さな札に、決まりの文を箇条で */
+.hoka{margin:22px 0 4px;padding:12px 16px 8px;border-radius:12px;background:var(--paper)}
+.hoka .hoka-t{font-size:14px;font-weight:700;color:var(--sub)}
+.hoka p{font-size:13px;color:var(--sub);line-height:1.8;margin:6px 0 8px}
+.hoka ul{margin:0;padding-left:1.2em}.hoka li{font-size:14px;line-height:1.85;margin:0 0 8px}
+.hoka li .src{font-size:11.5px;color:var(--faint);white-space:nowrap}.hoka li .src a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+
+.foot{display:flex;justify-content:space-between;gap:12px;margin:26px 0 10px;font-size:14px}
+.foot a,.foot span{flex:1;padding:14px 16px;border-radius:14px;background:var(--sheet);text-decoration:none;color:var(--ink);box-shadow:0 1px 2px rgba(40,35,20,.04)}
+.foot small{display:block;font-size:11px;color:var(--faint);letter-spacing:.1em}
+.foot .next{text-align:right}.foot span{color:var(--faint)}
+.note{font-size:12px;color:var(--faint);line-height:1.8;margin:18px 4px}
+small{color:var(--sub)}
+
+@media (max-width:480px){
+  body{font-size:15.5px}.hero{padding-top:30px}.hero h1{font-size:31px}
+  .sheet{padding:22px 18px 20px;border-radius:16px}.sheet h2{font-size:20.5px}
+  .rule{font-size:16px}
+}
+.rule.saikei{background:#f6f5f1}.rule.saikei:before{background:var(--faint)}.rule .meta .sk{color:var(--sub)}
+.kj{display:flex;gap:10px;flex-wrap:wrap}.kj a{font-size:13.5px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 14px;color:var(--green);background:#fff}
+.sheet h3{font-size:13px;letter-spacing:.1em;color:var(--sub);margin:26px 0 2px;padding-top:14px;border-top:1px solid var(--line)}
+.saki{font-size:12px;color:var(--sub);margin:-2px 0 10px 20px}.saki:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:6px;vertical-align:1px}
+td.grp{font-size:12.5px;font-weight:700;color:var(--green);letter-spacing:.04em;padding-top:16px;border-bottom:1px solid var(--green)}
+table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:38%}
+/* スマホ幅の表（11/22 管理人「スマホだとやたら縦長になる」）: 行の見出しを折り返し、列の幅を決める。札の余白にはみ出して幅をかせぐ。列の数の class（c2〜c5）は build が付ける */
+@media (max-width:520px){
+  table{table-layout:fixed;font-size:13px;line-height:1.6;width:calc(100% + 20px);margin:10px -10px;word-break:normal;line-break:strict}
+  th,td{padding:8px 5px}
+  thead th,tr:first-child th{font-size:11.5px;letter-spacing:0}
+  tr:not(:first-child) th:first-child,table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:auto}
+  table.c2 tr:first-child>:first-child{width:30%}
+  table.c2.sakai tr:first-child>:first-child{width:38%}
+  table.c3 tr:first-child>:first-child{width:23%}
+  table.c4 tr:first-child>:first-child{width:25%}
+  table.c5 tr:first-child>:first-child{width:22%}
+  table.c3,table.c4,table.c5{font-size:12.5px}
+}
+
+/* 用語の小窓 */
+.yg{border-bottom:1px dotted currentColor;cursor:help}
+.yg:focus-visible{outline:2px solid #6b8e4e;outline-offset:2px;border-radius:3px}
+#ygp{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;width:min(560px,calc(100% - 24px));max-height:60vh;overflow:auto;background:#fffdf6;color:#222;border:1px solid #cfc7b0;border-radius:14px;padding:14px 16px 12px;box-shadow:0 10px 34px rgba(0,0,0,.2);z-index:60;font-size:14px;line-height:1.75}
+#ygp[hidden]{display:none}
+#ygp b{display:block;font-size:15px;margin-bottom:4px}
+#ygp p{margin:0 0 6px}
+#ygp p.e{color:#555;font-size:13px}
+#ygp a.c{display:block;margin:2px 0 0;font-size:13px;color:#1d6b57;text-decoration:none;font-weight:700}
+#ygp button{display:block;margin:6px 0 0 auto;border:1px solid #cfc7b0;background:#fff;border-radius:8px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}
+
+/* ことばの箱（まぎらわしい語を並べて説明する） */
+dl.kotoba{margin:18px 0;padding:12px 16px 6px;background:#f7f5ee;border:1px solid #e3ddc9;border-radius:12px}
+dl.kotoba .kt{font-size:12px;letter-spacing:.12em;color:#7a6f52;margin-bottom:6px}
+dl.kotoba dt{font-weight:700;margin-top:8px}
+dl.kotoba dd{margin:2px 0 8px;line-height:1.8}
+
+/* 話の場面 */
+.bamen{margin:34px 0 12px;padding-top:18px;border-top:1px solid #e6e1d2;font-family:"Shippori Mincho",serif;font-weight:700;font-size:19px;line-height:1.5}
+.bamen > span:first-child{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-size:12px;font-weight:500;letter-spacing:.14em;color:#8a7a4f;margin-bottom:2px}
+h2 + .bamen{border-top:0;padding-top:0;margin-top:14px}
+p.ketsu{margin:14px 0;padding:10px 14px;border-left:4px solid #c9a44a;background:#fbf7ea;border-radius:0 10px 10px 0;font-weight:500}
+.sheet > .bamen:first-child{border-top:0;padding-top:0;margin-top:4px}
+/* 11/26 過去問の無い単元のまとめ: 区切りは場面と同じ、札は欄と同じ見た目（場面の中なので、上の余白だけ詰める） */
+.hoka.fuda{margin:14px 0 4px}
+.bamen.tangen > span:first-child{color:var(--sub)}
+/* 11/27 見本: 2 周目に回す所（過去問に出ていない単元のまとめ・章末の欄）を、題だけ出して折りたたむ */
+details.tatamu{margin:26px 0 10px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper)}
+details.tatamu > summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:10px;padding:12px 14px;font-size:15px;line-height:1.5}
+details.tatamu > summary::-webkit-details-marker{display:none}
+details.tatamu > summary:after{content:"開く";margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu[open] > summary:after{content:"閉じる"}
+details.tatamu > summary .nishu{flex:none;font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff}
+details.tatamu > summary b{font-family:"Shippori Mincho",serif;font-size:16px}
+details.tatamu > summary em{font-style:normal;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu .tatamu-in{padding:0 14px 12px}
+details.tatamu .tatamu-in > p.koe:first-child{margin-top:4px}
+details.tatamu .hoka.fuda{background:#fff}
+.toc a .n{margin-left:auto}
+details.tatamu.ko{margin:14px 0 4px}
+details.tatamu.ko > summary b{font-family:inherit;font-size:14px;font-weight:700;color:var(--sub)}
+.nishu-note{margin:14px 0 0;padding:10px 14px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper);font-size:14px;line-height:1.8;color:var(--sub)}
+.nishu-note .nishu{font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff;margin-right:8px;white-space:nowrap}
+.sheet.matome > details.tatamu{margin:0}
+</style>
+<div class="bar"><div class="in"><a href="/" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">トップ</a><a href="./" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">目次</a><span>民法</span><b>連帯債務と保証</b><span class="now"></span></div><div class="prog"><i></i></div></div>
+<main>
+<header class="hero"><div class="kick">教科書　民法</div><h1>連帯債務と保証</h1>
+<p class="sub">一つの債務を何人かで負うことや、ほかの人の債務を保証することがあります。債権者や債務者が何人もいるときの決まりと、連帯債務・保証・連帯保証を見ます。</p>
+<p class="nishu-note"><span class="nishu">2 周目</span>この章のうち、「連帯債務」は、これまでの過去問に出ていません。1 周目は、そこを読まずに先へ進んでかまいません。</p>
+<div class="stat"><span><b>24</b>決まり</span><span><b>1</b>過去問の肢</span><span><b>1</b>確かめ</span></div>
+</header>
+<nav class="sheet toc"><div class="t">この章の流れ</div><ol><li><a href="#b51">多数当事者の債権・債務</a></li><li><a href="#b52">連帯債務<span class="n">2 周目</span></a></li><li><a href="#b53">保証債務</a></li><li><a href="#b54">連帯保証</a></li><li><a href="#b1">連帯保証人の承認と主たる債務の時効</a></li><li><a href="#kakomon">この章の過去問を解く<span class="n">1 肢</span></a></li></ol></nav>
+<section class="sheet" id="s1">
+<div class="bamen tangen" id="b51"><span>まとめ</span>多数当事者の債権・債務</div><p class="koe">二人で一緒に 10 万円を借りると、別に決めていなければ、一人 5 万円ずつ返す債務を負います。このように、目的が分けられる債権や債務では、別の意思表示が無ければ、それぞれが等しい割合で権利を持ち、義務を負います。これを分割債権・分割債務と呼びます。</p><p class="koe">一台の車は、半分ずつには渡せません。二人で共有する車を売ったときは、売主の二人は、車をまるごと渡す債務を負います。このように、目的が性質上分けられないときは、不可分債権・不可分債務と呼び、全部の履行を求めることができます。</p><p class="koe">分けられる債務でも、何人かが、それぞれ全部を払う形で負うことがあります。これを<b>連帯債務</b>と呼びます。債権者は、だれにでも全部を請求できます。だれかが払えば、払った分だけ、みんなの債務が消えます。払った人は、ほかの人に、それぞれの負担の割合に応じて、返すよう求められます。これを求償と呼びます。</p><details class="tatamu ko"><summary><span class="nishu">2 周目</span><b>この単元の条文</b><em>3 つ</em></summary><div class="tatamu-in"><div class="hoka fuda"><div class="hoka-t">この単元の条文（3）</div><ul><li id="ml-saiken-bunkatsu-saiken-saimu">数人の債権者又は債務者がある場合に、別段の意思表示がないときは、各債権者又は各債務者は、それぞれ等しい割合で権利を有し、又は義務を負う。 <span class="src"><span title="民法427条">民法427条</span></span></li><li id="mt-saiken-fukabun-saiken">数人の債権者がある債権の目的が性質上不可分であるとき（不可分債権）は、各債権者は、全ての債権者のために全部又は一部の履行を請求することができ、債務者は、全ての債権者のために各債権者に対して履行をすることができる。 <span class="src"><span title="民法428条">民法428条</span>・<span title="民法432条">民法432条</span></span></li><li id="mt-saiken-fukabun-saimu">数人の債務者がある債務の目的が性質上不可分であるとき（不可分債務）は、債権者は、債務者の一人に対し、又は同時に若しくは順次に全ての債務者に対し、全部又は一部の履行を請求することができる。 <span class="src"><span title="民法430条">民法430条</span>・<span title="民法436条">民法436条</span></span></li></ul></div></div></details><details class="tatamu" id="b52"><summary><span class="nishu">2 周目</span><b>連帯債務</b><em>決まり 6</em></summary><div class="tatamu-in"><p class="koe">分けられる債務を、何人かが、法令の規定や意思表示によって連帯して負うことを<b>連帯債務</b>と呼び、その一人一人を<b>連帯債務者</b>と呼びます。債権者は、だれにでも全部を請求できます。連帯債務者の間で、それぞれが内部で負う割合を負担部分、払った人がほかの人に、その分を返すよう求める権利を求償権と呼びます。債権者と債務者が同じ人になることを、混同と呼びます。</p><table class="c2"><tr><th></th><th>連帯債務</th></tr><tr><th>請求</th><td>一人にも、同時や順に全員にも、全部か一部を請求できる</td></tr><tr><th>一人に生じた事由</th><td>ほかの人には効力を生じない（更改・その人の相殺の援用・混同を除く。債権者とほかの人が別の意思を示したときは、それに従う）</td></tr><tr><th>一人が払ったとき</th><td>ほかの人に、負担部分に応じた額を求償できる（自分の負担部分を超えなくてもよい）</td></tr></table><div class="hoka fuda"><div class="hoka-t">この単元の条文（6）</div><ul><li id="mt-saiken-rentai-saimu-seikyu">性質上可分な債務を法令の規定又は当事者の意思表示によって数人が連帯して負担するとき（連帯債務）は、債権者は、連帯債務者の一人に対し、又は同時に若しくは順次に全ての連帯債務者に対し、全部又は一部の履行を請求することができる。 <span class="src"><span title="民法436条">民法436条</span></span></li><li id="mt-saiken-rentai-mukou">連帯債務者の一人について法律行為の無効又は取消しの原因があっても、他の連帯債務者の債務は、その効力を妨げられない。 <span class="src"><span title="民法437条">民法437条</span></span></li><li id="mt-saiken-rentai-sotai">連帯債務者の一人について生じた事由は、更改、その連帯債務者による相殺の援用及び混同の場合を除き、他の連帯債務者に対してその効力を生じないが、債権者及び他の連帯債務者の一人が別段の意思を表示したときは、その連帯債務者に対する効力は、その意思に従う。 <span class="src"><span title="民法441条">民法441条</span></span></li><li id="mt-saiken-rentai-sousai">連帯債務者の一人が債権者に対して債権を有する場合に、その連帯債務者が相殺を援用したときは、債権は、全ての連帯債務者の利益のために消滅する。 <span class="src"><span title="民法439条1項">民法439条1項</span></span></li><li id="mt-saiken-rentai-kondo">連帯債務者の一人と債権者との間に混同があったときは、その連帯債務者は、弁済をしたものとみなされる。 <span class="src"><span title="民法440条">民法440条</span></span></li><li id="mt-saiken-rentai-kyusho">連帯債務者の一人が弁済をし、その他自己の財産をもって共同の免責を得たときは、その免責を得た額が自己の負担部分を超えるかどうかにかかわらず、他の連帯債務者に対し、そのために支出した財産の額（その額が共同の免責を得た額を超えるときは、その免責を得た額）のうち各自の負担部分に応じた額の求償権を有する。 <span class="src"><span title="民法442条1項">民法442条1項</span></span></li></ul></div></div></details><div class="bamen tangen" id="b53"><span>まとめ</span>保証債務</div><p class="koe">お金を借りるとき、貸す人から「保証人を立ててください」と言われることがあります。借りた人が返さないとき、保証人が代わりに返すためです。借りた人のように、もとの債務を負う人を<b>主たる債務者</b>、その債務を<b>主たる債務</b>、保証人が負う、代わりに履行する債務を<b>保証債務</b>と呼びます。</p><p class="koe">保証人は、債権者に請求されても、主たる債務者が破産手続開始の決定を受けたときなどを除き、「まず主たる債務者に催告してください」と求められます（催告の抗弁権）。また、主たる債務者に払う資力があり、執行（裁判所の手続で、財産から取り立てること）が容易なことを証明すれば、まず主たる債務者の財産に執行させられます（検索の抗弁権）。相手の請求を拒むために主張する事情を抗弁と呼びます。</p><p class="koe">保証人が代わりに払ったときは、主たる債務者に求償できます。払った分を返すよう求められる、ということです。</p><table class="c2"><tr><th></th><th>保証債務</th></tr><tr><th>成り立ち</th><td>保証契約は、書面（電磁的記録を含む）でしなければ効力を生じない</td></tr><tr><th>範囲</th><td>従たるもの（利息・違約金・損害賠償など）も含む。目的や態様が主たる債務より重い分は、主たる債務の限度に減る</td></tr><tr><th>請求されたとき</th><td>催告の抗弁権・検索の抗弁権（連帯保証人には無い）。主たる債務者の抗弁も使える</td></tr><tr><th>払ったあと</th><td>主たる債務者に求償できる。範囲は、頼まれて保証したかどうかなどで違う</td></tr></table><details class="tatamu ko"><summary><span class="nishu">2 周目</span><b>この単元の条文</b><em>12 つ</em></summary><div class="tatamu-in"><div class="hoka fuda"><div class="hoka-t">成り立ちと範囲（5）</div><ul><li id="ml-saiken-hosho-sekinin">保証人は、主たる債務者がその債務を履行しないときに、その履行をする責任を負う。 <span class="src"><span title="民法446条1項">民法446条1項</span></span></li><li id="mt-saiken-hosho-shomen">保証契約は、書面でしなければ、その効力を生じない（その内容を記録した電磁的記録によってされたときは、書面によってされたものとみなされる）。 <span class="src"><span title="民法446条2項">民法446条2項</span>・<span title="民法446条3項">民法446条3項</span></span></li><li id="mt-saiken-hosho-hani">保証債務は、主たる債務に関する利息、違約金、損害賠償その他その債務に従たるすべてのものを包含する。 <span class="src"><span title="民法447条1項">民法447条1項</span></span></li><li id="mt-saiken-hosho-genshuku">保証人の負担が債務の目的又は態様において主たる債務より重いときは、主たる債務の限度に減縮される。 <span class="src"><span title="民法448条1項">民法448条1項</span></span></li><li id="mt-saiken-hosho-kaju-nashi">主たる債務の目的又は態様が保証契約の締結後に加重されても、保証人の負担は加重されない。 <span class="src"><span title="民法448条2項">民法448条2項</span></span></li></ul></div><div class="hoka fuda"><div class="hoka-t">債権者に請求されたとき（4）</div><ul><li id="ml-saiken-hosho-saikoku">債権者が保証人に債務の履行を請求したときは、保証人は、まず主たる債務者に催告をすべき旨を請求することができるが、主たる債務者が破産手続開始の決定を受けたとき、又はその行方が知れないときは、請求することができない。 <span class="src"><span title="民法452条">民法452条</span></span></li><li id="ml-saiken-hosho-kensaku">債権者が保証人の請求に従い主たる債務者に催告をした後であっても、保証人が主たる債務者に弁済をする資力があり、かつ、執行が容易であることを証明したときは、債権者は、まず主たる債務者の財産について執行をしなければならない。 <span class="src"><span title="民法453条">民法453条</span></span></li><li id="mt-saiken-hosho-kouben">保証人は、主たる債務者が主張することができる抗弁をもって債権者に対抗することができる。 <span class="src"><span title="民法457条2項">民法457条2項</span></span></li><li id="mt-saiken-hosho-rikou-kyozetsu">主たる債務者が債権者に対して相殺権、取消権又は解除権を有するときは、これらの権利の行使によって主たる債務者がその債務を免れるべき限度において、保証人は、債権者に対して債務の履行を拒むことができる。 <span class="src"><span title="民法457条3項">民法457条3項</span></span></li></ul></div><div class="hoka fuda"><div class="hoka-t">払ったあとの求償（3）</div><ul><li id="mt-saiken-hosho-kyusho-itaku">主たる債務者の委託を受けて保証をした者が、主たる債務者に代わって弁済その他自己の財産をもって債務を消滅させる行為をしたときは、主たる債務者に対し、そのために支出した財産の額（その額が消滅した主たる債務の額を超えるときは、その消滅した額）の求償権を有する。 <span class="src"><span title="民法459条1項">民法459条1項</span></span></li><li id="mt-saiken-hosho-kyusho-itaku-nashi">主たる債務者の委託を受けないで保証をした者が債務を消滅させる行為をしたときは、主たる債務者がその当時利益を受けた限度において求償権を有する。 <span class="src"><span title="民法462条1項">民法462条1項</span></span></li><li id="mt-saiken-hosho-kyusho-ishi-hansuru">主たる債務者の意思に反して保証をした者は、主たる債務者が現に利益を受けている限度においてのみ求償権を有する。 <span class="src"><span title="民法462条2項">民法462条2項</span></span></li></ul></div></div></details><div class="bamen tangen" id="b54"><span>まとめ</span>連帯保証</div><p class="koe">保証人が、主たる債務者と連帯して（主たる債務者と並んで、全部を払う形で）債務を負うことを<b>連帯保証</b>、その保証人を<b>連帯保証人</b>と呼びます。連帯保証人は、債権者に請求されたとき、「まず主たる債務者に」とは言えません。催告の抗弁権も検索の抗弁権もありません。</p><p class="koe">連帯保証人について生じたことは、原則として、主たる債務者に効力を生じません。ただし、更改・その連帯保証人がする相殺の援用・混同の 3 つは、主たる債務者にも効力を生じます。更改は、前の債務に代えて新しい債務を作り、前の債務を消す契約です。相殺は、互いに持つ同じ種類の債務を、重なる額だけ消し合うことです。混同は、ここでは、債権者と連帯保証人が同じ人になることです。</p><details class="tatamu ko"><summary><span class="nishu">2 周目</span><b>この単元の条文</b><em>2 つ</em></summary><div class="tatamu-in"><div class="hoka fuda"><div class="hoka-t">この単元の条文（2）</div><ul><li id="ml-saiken-rentai-hosho">保証人は、主たる債務者と連帯して債務を負担したときは、まず主たる債務者に催告をすべき旨を請求する権利も、まず主たる債務者の財産について執行をさせる権利も有しない。 <span class="src"><span title="民法454条">民法454条</span>・<span title="民法452条">民法452条</span>・<span title="民法453条">民法453条</span></span></li><li id="mt-saiken-rentai-hosho-jiyu">主たる債務者と連帯して債務を負担する保証人について生じた事由は、更改、その保証人による相殺の援用及び混同の場合を除き、主たる債務者に対してその効力を生じないが、債権者及び主たる債務者が別段の意思を表示したときは、その意思に従う。 <span class="src"><a href="https://cholabo.jp/jobun/minpo458.html" target="_blank" rel="noopener" title="民法458条">民法458条</a></span></li></ul></div></div></details><div class="bamen" id="b1"><span>場面 1</span>連帯保証人の承認と主たる債務の時効</div><svg class="fig" viewBox="0 0 320 308" width="320" role="img" aria-label="佐藤さんが田中さんに車を売り、鈴木さんが、田中さんと連帯して代金を払うと保証した。鈴木さんは自分の保証の債務を認めたが、田中さんの代金債務の時効が完成した" data-ketsu="鈴木さん→佐藤さん｜○｜援用して断れる" data-obi="鈴木さんは、田中さんの代金債務の時効を援用して、請求を断れる"><line x1="138.0" y1="138.0" x2="85.1" y2="88.8" stroke="#22262b" stroke-width="3"/><path d="M80.0,84.0 L91.8,87.5 L84.3,95.5 z" fill="#22262b"/><circle cx="109.0" cy="111.0" r="10" fill="#1d6b57"/><circle cx="109.0" cy="111.0" r="4.6" fill="none" stroke="#fff" stroke-width="2.2"/><text x="94.0" y="115.0" font-size="11.5" text-anchor="end" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">援用して断れる</text><line x1="73.0" y1="28.0" x2="239.0" y2="28.0" stroke="#22262b" stroke-width="2"/><path d="M246.0,28.0 L236.0,33.0 L236.0,23.0 z" fill="#22262b"/><line x1="182.0" y1="138.0" x2="240.0" y2="84.0" stroke="#6b7078" stroke-width="2"/><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="52.0" cy="15" r="8.5"/><path d="M37.0,42 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="52.0" y="60.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">佐藤さん</text><text x="52.0" y="75.0" font-size="10.5" text-anchor="middle" fill="#6b7078">売主</text><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="268.0" cy="15" r="8.5"/><path d="M253.0,42 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="268.0" y="60.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">田中さん</text><text x="268.0" y="75.0" font-size="10.5" text-anchor="middle" fill="#6b7078">代金を払う</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="160.0" cy="143" r="8.5"/><path d="M145.0,170 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="160.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">鈴木さん</text><text x="160.0" y="203.0" font-size="10.5" text-anchor="middle" fill="#6b7078">連帯保証人</text><text x="159.5" y="15.0" font-size="11" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">① 車を売る</text><text x="222.0" y="115.0" font-size="11.5" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">② 連帯保証</text><text x="160.0" y="231.0" font-size="11" text-anchor="middle" fill="#22262b">③ 鈴木さんが、自分の保証債務を承認</text><text x="160.0" y="246.0" font-size="11" text-anchor="middle" fill="#22262b">④ 田中さんの代金債務の時効が完成</text><rect x="6" y="254" width="308" height="48" rx="8" fill="#f6f4ef"/><text x="16.0" y="273.5" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="274.0" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">鈴木さんは、田中さんの代金債務の</text><text x="179.0" y="292.0" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">時効を援用して、請求を断れる</text></svg><p class="koe">佐藤さんは、自分の車を田中さんに売りました。代金は後で払う約束です。鈴木さんは、田中さんの代金の債務を、連帯保証（保証人が、主たる債務者と連帯して債務を負う保証）しました。田中さんの代金の債務が主たる債務、鈴木さんの債務が保証債務（田中さんが払わないときに、代わりに払う債務）です。</p><p class="koe">田中さんは、代金を払わないまま年月がたちました。その途中で、鈴木さんは、佐藤さんに「保証した分は、必ず払います」と言い、自分の保証の債務を認めました。そのあと、田中さんの代金の債務は、消滅時効の期間が過ぎました。</p><p class="koe">佐藤さんは、鈴木さんに「保証した代金を払って」と求めました。鈴木さんは、田中さんの代金の債務の消滅時効を援用して、佐藤さんの請求を断ることができるでしょうか。</p><p class="ketsu">できます。鈴木さんが自分の保証債務（保証人として負う債務）を承認しても、田中さんの代金の債務の時効は更新されません。鈴木さんは、その時効を援用して、請求を断ることができます。</p><p class="koe">債務者が、相手の権利があると認めることを、権利の承認と呼び、権利の承認があったときは、その時から時効は新たに進み始めるのでした（時効の完成猶予・更新の章）。鈴木さんが認めたのは、自分の保証の債務です。</p><p class="koe">連帯保証人について生じた事由は、更改・その連帯保証人の相殺の援用・混同のほかは、原則として、主たる債務者に効力を生じません。承認は、その中に入っていません。鈴木さんの承認は、田中さんの代金の債務の時効には影響しません。</p><p class="koe">時効の利益を受けると示すことを、援用と呼ぶのでした（時効の援用・放棄の章）。消滅時効では、保証人も、援用できる当事者に入ります。</p><div class="rule" id="minpo-saiken-hosho-shonin">連帯保証人が自らの保証債務を承認しても、その効力は主たる債務者に及ばず、主たる債務の消滅時効の完成は妨げられない。<details class="meta"><summary><a href="https://cholabo.jp/jobun/minpo458.html" target="_blank" rel="noopener" title="民法458条">民法458条</a>・<span title="民法441条（相対的効力の原則）">民法441条（相対的効力の原則）</span>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H23-2-ア&mode=year" target="_blank" rel="noopener">H23-2-ア</a>　AのBに対する売買代金債務を連帯保証したCは、Aの売買代金債務について消滅時効が完成した後にBから連帯保証債務の履行を求められた場合にはAの売買代金債務についての消滅時効が完成する前に自らの連帯保証債務を承認していたときであっても、Aの売買代金債務についての消滅時効を援用してBからの請求を拒むことができる。 <span class="ans o">◯</span></li></ul></details></div><div class="q"><b>確かめ</b><div>高橋さんは、伊藤さんの借金を連帯保証し、途中で自分の保証債務を承認した。その後、伊藤さんの借金の消滅時効が完成した。高橋さんは、その時効を援用して、払うのを断ることができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。高橋さんが認めたのは、自分の保証債務です。その承認は伊藤さんの借金の時効に影響しないので、時効は完成し、高橋さんはそれを援用できます。</div></div></section>
+<section class="sheet matome"><h2 data-t="まとめ"><span class="num">✓</span>この章のまとめ</h2><div class="shiten"><h3>この章を通して</h3><ol><li><b>連帯保証人の承認で、主たる債務の時効は更新されない。</b>連帯保証人が自分の保証債務を承認しても、主たる債務の消滅時効の完成は妨げられません。</li></ol></div><table class="c2"><tr><th>場面</th><th>結論</th></tr><tr><th>連帯保証人の承認と主たる債務の時効</th><td>連帯保証人が保証債務を承認しても、主たる債務の時効の完成は妨げられず、連帯保証人は主たる債務の時効を援用できる</td></tr></table></section>
+<section class="sheet kakomon" id="kakomon"><h2 data-t="過去問"><span class="num">問</span>この章の過去問を解く</h2><p class="koe">この章の決まりから出た過去問は 1 肢です（H23〜H23）。◯か✕かを選ぶと、答えと、元になる決まりが出ます。</p><div class="q"><b>H23-2-ア</b><div>AのBに対する売買代金債務を連帯保証したCは、Aの売買代金債務について消滅時効が完成した後にBから連帯保証債務の履行を求められた場合にはAの売買代金債務についての消滅時効が完成する前に自らの連帯保証債務を承認していたときであっても、Aの売買代金債務についての消滅時効を援用してBからの請求を拒むことができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">連帯保証人が自らの保証債務を承認しても、その効力は主たる債務者に及ばず、主たる債務の消滅時効の完成は妨げられない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H23-2-ア&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div></section>
+<div class="foot"><a class="prev" href="c57_02.html"><small>前</small>債権者代位権と詐害行為取消権</a><a class="next" href="c57_04.html"><small>次の章</small>債権譲渡と債権の消滅</a></div>
+
+<section class="sheet koe-box" id="koe">
+<style>
+.koe-box{margin-top:28px}
+.koe-box h2{font-family:var(--serif);font-size:18px;margin:0 0 6px}
+.koe-box p{font-size:14px;color:var(--sub);margin:0 0 10px}
+.koe-box textarea{width:100%;min-height:96px;font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);resize:vertical}
+.koe-box button{margin-top:8px;font:inherit;font-weight:700;font-size:14px;padding:8px 18px;border-radius:999px;border:1px solid var(--green);background:var(--green);color:#fff;cursor:pointer}
+.koe-box button:disabled{opacity:.5}
+.koe-box .st{font-size:13px;color:var(--sub);margin-top:6px;min-height:1.4em}
+a[data-mada]{pointer-events:none;opacity:.55}
+a[data-mada] small:after{content:"（準備中）"}
+</style>
+<h2>分かりにくい所・誤りを教えてください</h2>
+<p>作成中の公開版です。分かりにくい所や誤りに気づいたら、場面や節の番号を添えて送ってください（名前は要りません）。</p>
+<form id="koe-form"><textarea id="koe-t" maxlength="500" placeholder="例）節 2 の「〜」が分かりにくい"></textarea><br><button id="koe-b" type="submit">送る</button><div class="st" id="koe-s" aria-live="polite"></div></form>
+<script>
+(function(){
+  var f=document.getElementById('koe-form'),t=document.getElementById('koe-t'),b=document.getElementById('koe-b'),s=document.getElementById('koe-s');
+  f.addEventListener('submit',function(e){e.preventDefault();var v=t.value.trim();if(!v){s.textContent='書いてから送ってください。';return;}
+    b.disabled=true;s.textContent='送信中…';
+    fetch('https://script.google.com/macros/s/AKfycbykTsPoM-VFHtSWZUmS-TTqZyi7gtJd637B94mw5i_rDgeNtd6_XCRLLTQQ7Z6Fj_x9/exec',{method:'POST',mode:'no-cors',body:new URLSearchParams({questionId:'教科書-c57_03',comment:v.slice(0,500)})})
+      .then(function(){t.value='';s.textContent='送りました。ありがとうございます。';if(window.gtag)gtag('event','kyokasho_koe',{chapter:'c57_03'});})
+      .catch(function(){s.textContent='送れませんでした。通信状態を確かめて、もう一度お試しください。';b.disabled=false;});});
+  document.querySelectorAll('.q button').forEach(function(x){x.addEventListener('click',function(){var q=x.closest('.q');if(q.dataset.sent)return;q.dataset.sent='1';
+    if(window.gtag)gtag('event','kyokasho_kakunin',{chapter:'c57_03',seikai:x.hasAttribute('data-ok')?'1':'0'});});});
+})();
+</script>
+</section>
+</main>
+<script>window.YG={"alias": {"意思表示": "ishi-hyoji", "無効": "torikeshi-muko", "対抗": "taiko", "取消し": "torikeshi-muko", "履行": "riko", "法律行為": "horitsu-koi", "債務者": "saimusha", "消滅時効": "shometsu-jiko", "援用": "engyo", "催告": "saikoku", "時効": "shutoku-jiko", "完成猶予": "kansei-yuyo-koshin", "取消権": "torikeshi-muko", "弁済": "bensai", "保証契約": "hosho-saimu", "共有": "kyoyu", "債権": "saimusha", "債権者": "saimusha", "連帯保証人": "hosho-saimu", "連帯保証債務": "hosho-saimu", "主たる債務者": "hosho-saimu", "主たる債務": "hosho-saimu", "代位": "daii", "債権者代位権": "saikensha-daii", "可分債権": "kabun-saiken", "電磁的記録": "denjiteki-kiroku", "種類": "shurui-kozo", "破産手続開始の決定": "hasan-tetsuzuki-kaishi-no-kettei", "保証人": "k:保証人", "損害賠償": "k:損害賠償", "現に利益を受けている限度": "k:現に利益を受けている限度", "破産": "k:破産", "可分": "k:可分", "執行": "k:執行", "放棄": "k:放棄", "対抗する": "k:対抗する", "契約": "k:契約", "目的": "k:目的", "債務の履行": "k:債務の履行", "時効の完成": "k:時効の完成", "権利の承認": "k:権利の承認", "混同": "k:混同", "保証債務": "k:保証債務", "求償権": "k:求償権", "債権の目的": "k:債権の目的", "抗弁": "k:抗弁", "違約金": "k:違約金", "詐害行為": "k:詐害行為", "詐害行為取消権": "k:詐害行為取消権", "資力": "k:資力", "連帯債務者": "k:連帯債務者", "連帯保証": "k:連帯保証", "相殺": "k:相殺", "更改": "k:更改", "共同の免責": "k:共同の免責", "解除権": "k:解除権"}, "ent": {"saimusha": {"t": "債務者・債権者", "m": "債務者は、相手に対して物を渡す・お金を払うなどの義務（債務）を負う人。その相手で、それを求めることができる人が債権者。", "e": "贈与の約束なら、物をあげる側が債務者、もらう側が債権者。債務者が約束どおりにしないとき、債権者は損害賠償を請求できる。停止条件付法律行為は、条件が単に債務者の意思のみに係るときは無効になる。", "c": "c55_21.html", "ct": "28 章「時効の援用・放棄」"}, "kyoyu": {"t": "共有", "m": "一つの物を複数の人が持分の割合で所有すること。何をどこまで一人でできるかは、保存行為（一人）・管理（持分の価格の過半数）・変更（全員）で分かれる。", "e": "共有者の一人でも、無権原の占有者に明渡しを請求できる（保存行為）。共有物の賃貸借の解除は過半数で決める（管理）。共有者の一人が単独で占有していても、他の共有者は当然には明渡しを請求できない。不動産登記の分筆・合筆は「管理」、合体による登記等は「保存行為」に当たる。", "c": "c56_17.html", "ct": "48 章「共有（持分・使用・管理）」"}, "kabun-saiken": {"t": "可分債権", "m": "金銭の支払を求める債権のように、分けて行使できる債権。債権者が数人いるときは、別段の意思表示がなければ、各債権者が等しい割合で権利を持つ。", "e": "亡くなった人が他人に貸していたお金の返還請求権は、相続開始の時に法律上当然に分割され、各相続人が相続分に応じて承継する（最判昭29.4.8）。相続分が2分の1ずつの相続人2人なら、100万円の貸金を50万円ずつ、それぞれが自分で請求できる。"}, "horitsu-koi": {"t": "法律行為", "m": "意思表示によって権利や義務を発生・変更・消滅させる行為。売買契約・贈与・遺言・取消しなど。「取り消すことができる法律行為」のように、条文の主語としてよく出る。", "e": "成年被後見人の法律行為は取り消せるが、日用品の購入その他日常生活に関する行為は取り消せない（民法9条）。不法な条件を付した法律行為は無効（民法132条）。", "c": "c55_02.html", "ct": "2 章「権利能力・意思能力」"}, "ishi-hyoji": {"t": "意思表示", "m": "ある法律上の効果を望む意思を外に表すこと。契約の申込みと承諾、取消し、追認、遺言などはすべて意思表示。", "e": "AがBに「この土地を売る」と言うのが意思表示。詐欺・強迫によってされた意思表示は取り消せる（民法96条1項）。相手方が正当な理由なく到達を妨げたときは、通常到達すべきだった時に到達したものとみなす（民法97条2項）。", "c": "c55_02.html", "ct": "2 章「権利能力・意思能力」"}, "kansei-yuyo-koshin": {"t": "時効の完成猶予と更新", "m": "完成猶予は、時効の完成を一定期間先延ばしにすること。更新は、それまで進んだ期間をゼロに戻して新たに進み始めること（旧法の「中断」）。", "e": "裁判上の請求をすると完成が猶予され、確定判決で権利が確定すると更新される（民法147条）。催告は6か月の完成猶予だけで更新にはならず、猶予中の再度の催告は効かない（民法150条）。債務の承認は更新（民法152条）。", "c": "c55_21b.html", "ct": "29 章「時効の完成猶予・更新」"}, "saikoku": {"t": "催告", "m": "相手に「どうするのか」「払え」と求めること。民法では時効の完成猶予や制限行為能力者の相手方の保護に、不動産登記では登記官が申請義務者に申請を促すのに使う。", "e": "制限行為能力者の相手方は法定代理人等に1か月以上の期間を定めて追認するか催告でき、返事が無ければ追認とみなされる（民法20条）。催告で時効の完成は6か月猶予されるが、猶予中の再度の催告は効かない（民法150条）。登記官は申請の無い事項を見つけたら、直ちに職権で登記せず催告書で催告する（準則63条）。", "c": "c55_06.html", "ct": "6 章「制限行為能力者の相手方の保護」"}, "shutoku-jiko": {"t": "取得時効", "m": "他人の物を一定期間、所有の意思をもって平穏・公然に占有し続けると、その所有権を取得する仕組み。占有開始時に善意無過失なら10年、そうでなければ20年。", "e": "Bが隣地の一部を自分の土地だと信じて20年間使っていれば、援用によってその部分の所有権を取得する（民法162条）。時効で所有権を失う旧所有者や時効完成前の第三者には登記なしで対抗できるが、完成後の第三者には登記が要る。", "c": "c55_21.html", "ct": "28 章「時効の援用・放棄」"}, "riko": {"t": "履行", "m": "義務（債務）を実際に果たすこと。", "e": "他人の代理人として契約をした人は、代理権の証明も本人の追認も無いときは、相手方の選択で履行か損害賠償の責任を負う。遺産分割協議で負担した債務を一人が履行しなくても、それを理由に他の相続人は協議を解除できない。", "c": "c55_20b.html", "ct": "27 章「期限・期間」"}, "denjiteki-kiroku": {"t": "電磁的記録", "m": "電子的・磁気的な方式など、人が見ても直接は読み取れない方式で作られる記録。コンピュータで情報を処理するために使うものをいう。", "e": "登記記録は、一筆の土地又は一個の建物ごとに作られる電磁的記録である。地図を電磁的記録に記録したときは、従前の地図を閉鎖する。書面に書かれた添付情報を電磁的記録にしたものを、添付情報にできる場合がある。その電磁的記録には、作った人の電子署名が要る。"}, "taiko": {"t": "対抗", "m": "自分の権利を相手に対して主張して通すこと。「登記がなければ第三者に対抗できない」は、登記を備えていないと、その権利を第三者に向かって主張できないという意味。", "e": "AがBに土地を売り、その後Cにも売って C が先に登記したときは、BはCに所有権を対抗できない（民法177条）。無権原の占有者や前の所有者は「第三者」に当たらないので、登記が無くても対抗できる。", "c": "c55_06.html", "ct": "6 章「制限行為能力者の相手方の保護」"}, "hosho-saimu": {"t": "保証債務", "m": "主たる債務者がその債務を履行しないときに、保証人が代わって履行する責任を負う債務。保証契約は書面（内容を記録した電磁的記録を含む）でしなければ効力を生じない。", "e": "調査士試験では時効と多数当事者の場面で出る。連帯保証人が自分の保証債務を承認しても、主たる債務の時効の完成は妨げられない（連帯保証人について生じた事由は、更改・相殺・混同など準用される規定の場合を除いて主たる債務者に効力を及ぼさない）。そして主たる債務の消滅時効が完成すれば、保証人は正当な利益を有する者としてこれを援用し、請求を拒める、という肢。", "c": "c55_17.html", "ct": "22 章「表見代理」"}, "daii": {"t": "代位（代位申請）", "m": "本来の申請人（被代位者）が申請してくれないとき、その人に対して債権を持つ人（代位者）が、自分の権利を守るために本人に代わって登記を申請すること。", "e": "土地の一部を買った人が、売主に代位して分筆を申請する（分筆しないと自分への移転登記ができないから）。抵当権者が順次代位して分筆を申請する。代位できるのは「その登記をしないと自分の権利の登記ができない」関係があるときで、地役権者は一筆の一部にも登記できるので代位できない。申請情報に代位者・被代位者・代位原因を書き、代位原因を証する情報を添える。", "c": "c56_25.html", "ct": "56 章「法定地上権と、抵当権の侵害・利用権」"}, "shurui-kozo": {"t": "建物の種類・構造", "m": "種類は建物の主な用途（居宅・店舗・事務所・共同住宅・倉庫など）、構造は材料・屋根・階数（木造かわらぶき2階建など）。", "e": "店舗を居宅に改装すれば種類変更、屋根をかわらからスレートにふき替えれば構造変更で、いずれも1月以内に表題部の変更の登記を申請する。区分建物の専有部分の構造には屋根を書かない。"}, "engyo": {"t": "援用", "m": "時効の効果を受ける人が「時効を主張する」と言うこと。時効は期間が過ぎただけでは効果が出ず、援用して初めて確定する。", "e": "20年占有したBが「時効取得した」と主張するのが援用（民法145条）。援用できるのは正当な利益のある者に限られ、時効完成後に債務を承認した者は援用できない（最大判昭41.4.20）。", "c": "c55_21.html", "ct": "28 章「時効の援用・放棄」"}, "hasan-tetsuzuki-kaishi-no-kettei": {"t": "破産手続開始の決定", "m": "破産法に出てくる決定。これを受けて復権を得ない者は、調査士になれない。", "e": "決定を受けても、復権を得れば調査士となる資格を失わない。調査士法人は、破産手続開始の決定を受けた時に、所属するすべての調査士会を退会する。", "c": "c55_20b.html", "ct": "27 章「期限・期間」"}, "torikeshi-muko": {"t": "取消しと無効", "m": "無効は、初めから効力が無いこと（だれでも主張できる）。取消しは、いったん有効だったものを取消権者が取り消すことで初めから無効になること（取り消すまでは有効）。", "e": "通謀虚偽表示は無効（民法94条1項）、詐欺・強迫や制限行為能力者の行為は取り消せる（民法96条1項・5条2項）。取消権は追認できる時から5年、行為の時から20年で消える（民法126条）。", "c": "c55_03.html", "ct": "3 章「未成年者」"}, "shometsu-jiko": {"t": "消滅時効", "m": "権利を一定期間使わないでいると消滅する仕組み。所有権は消滅時効にかからず、所有権に基づく物権的請求権も独立に時効消滅しない。", "e": "債権は権利を行使できることを知った時から5年、行使できる時から10年で消える（民法166条1項）。所有権と、所有権に基づく返還請求権は何年放っておいても消えない（民法166条2項、大判大5.6.23）。", "c": "c55_21.html", "ct": "28 章「時効の援用・放棄」"}, "bensai": {"t": "弁済", "m": "債務を果たすこと。債権者の側からは「弁済を受ける」という。", "e": "抵当権者は、担保の不動産から、他の債権者より先に弁済を受けられる。債務の一部でも弁済すると債務の承認に当たり、時効は残りを含む債務全体について更新する。", "c": "c55_21b.html", "ct": "29 章「時効の完成猶予・更新」"}, "saikensha-daii": {"t": "債権者代位", "m": "債権者が、自分の債権を守るために必要なとき、債務者が持っている権利を債務者に代わって行使すること。不動産登記の「代位申請」の根拠。", "e": "共有物分割の判決を得た共有者は、協力しない他の共有者に代位して分筆の登記を申請できる。土地の一部の買主は所有者に代位して分筆できるが、分筆しなくても登記できる一部の地役権者や、全部を買った人は代位できない（必要がない）。", "c": "c57_02.html", "ct": "59 章「債権者代位権と詐害行為取消権」"}, "k:保証人": {"t": "保証人", "m": "主たる債務者が払わないときに、代わりに払うと約束した人。", "c": "c56_26.html", "ct": "57 章「抵当権の消滅と、根抵当権・譲渡担保」"}, "k:損害賠償": {"t": "損害賠償", "m": "鈴木さんは、不動産業者に、契約どおりにすること（履行）か、損害を償うこと（損害賠償）を求めることができます。", "c": "c55_16.html", "ct": "21 章「無権代理」"}, "k:現に利益を受けている限度": {"t": "現に利益を受けている限度", "m": "宣告で財産を得た人は、その権利を失いますが、返すのは、今も残っている利益の分（現に利益を受けている限度）です。", "c": "c55_07.html", "ct": "7 章「不在者の財産管理・失踪の宣告」"}, "k:破産": {"t": "破産", "m": "借金を払えなくなった人の財産を、裁判所の手続で整理して、債権者に公平に分けること。"}, "k:可分": {"t": "可分", "m": "分けられること。お金の支払のように、分けても性質が変わらないこと。", "c": "c57_02.html", "ct": "59 章「債権者代位権と詐害行為取消権」"}, "k:執行": {"t": "執行", "m": "裁判所の手続で、債務者の財産を差し押さえて売るなどして、債権を実現すること。"}, "k:放棄": {"t": "放棄", "m": "人の力では防げない出来事を不可抗力と呼び、権利を持つ人が、自分からその権利を手放すことを放棄と呼びます。", "c": "c56_20.html", "ct": "51 章「地上権・永小作権」"}, "k:対抗する": {"t": "対抗する", "m": "自分の権利を、相手に主張して認めさせることです。高橋さんは、鈴木さんに「この土地は私のものです」と言えます。", "c": "c55_06.html", "ct": "6 章「制限行為能力者の相手方の保護」"}, "k:契約": {"t": "契約", "m": "契約は、申込みと承諾という、向かい合う二つの意思表示が合うことで成り立つ法律行為です。", "c": "c55_11.html", "ct": "11 章「法律行為」"}, "k:目的": {"t": "目的", "m": "法律で「目的」と言うときは、「ねらい」の意味ではなく、契約や権利の対象を指すことがあります。対象になっている物を、目的物と呼びます。この売買の目的物は、畑です。", "c": "c55_11.html", "ct": "11 章「法律行為」"}, "k:債務の履行": {"t": "債務の履行", "m": "すでに負っている債務を果たすこと。", "c": "c55_15b.html", "ct": "19 章「自己契約・双方代理と代理権の濫用」"}, "k:時効の完成": {"t": "時効の完成", "m": "時効に必要な期間が過ぎることを、時効の完成と呼びます。", "c": "c55_21.html", "ct": "28 章「時効の援用・放棄」"}, "k:権利の承認": {"t": "権利の承認", "m": "債務者が、相手の権利があると認めることを、権利の承認と呼びます。", "c": "c55_21.html", "ct": "28 章「時効の援用・放棄」"}, "k:混同": {"t": "混同", "m": "同じ物の所有権とほかの物権（占有権を除く）が同じ人のものになって、ほかの物権が消えること。", "c": "c56_01.html", "ct": "33 章「物権とは」"}, "k:保証債務": {"t": "保証債務", "m": "主たる債務者が払わないときに、保証人が代わりに払う債務。"}, "k:求償権": {"t": "求償権", "m": "他人の債務を代わりに払った人が、その人に、払った分を返すよう求める権利。くわしくは、連帯債務と保証の章で見ます。", "c": "c56_24.html", "ct": "55 章「抵当権の設定と効力」"}, "k:債権の目的": {"t": "債権の目的", "m": "車を渡すことのように、債務者がすべき行為を給付、給付をして債務の中身を実現することを履行と呼びます。債務者がすべき給付が債権の目的です。", "c": "c57_01.html", "ct": "58 章「債権とは・債務不履行」"}, "k:抗弁": {"t": "抗弁", "m": "保証人は、債権者に請求されても、主たる債務者が破産手続開始の決定を受けたときなどを除き、「まず主たる債務者に催告してください」と求められます（催告の抗弁権）。"}, "k:違約金": {"t": "違約金", "m": "約束を破ったときに払うと決めたお金。"}, "k:詐害行為": {"t": "詐害行為", "m": "借金を返せなくなりそうな人が、ただ一つの財産の土地を、知人に贈る、というようにです。この行為を詐害行為、その行為で利益を受けた人を受益者と呼びます。", "c": "c57_02.html", "ct": "59 章「債権者代位権と詐害行為取消権」"}, "k:詐害行為取消権": {"t": "詐害行為取消権", "m": "債権者は、受益者も行為の時に害することを知っていたときは、詐害行為の取消しを裁判所に請求できます。この権利を詐害行為取消権と呼びます。", "c": "c57_02.html", "ct": "59 章「債権者代位権と詐害行為取消権」"}, "k:資力": {"t": "資力", "m": "債務を払うのに足りる財産。", "c": "c57_02.html", "ct": "59 章「債権者代位権と詐害行為取消権」"}, "k:連帯債務者": {"t": "連帯債務者", "m": "分けられる債務を、何人かが、法令の規定や意思表示によって連帯して負うことを連帯債務と呼び、その一人一人を連帯債務者と呼びます。"}, "k:連帯保証": {"t": "連帯保証", "m": "保証人が、主たる債務者と連帯して（主たる債務者と並んで、全部を払う形で）債務を負うことを連帯保証、その保証人を連帯保証人と呼びます。"}, "k:相殺": {"t": "相殺", "m": "二人が互いに同じ種類の債務を負っていて、どちらも弁済期にあるとき、その重なる額だけ、債務を消し合うこと。"}, "k:更改": {"t": "更改", "m": "それまでの債務に代えて、新しい債務を生じさせる契約をして、それまでの債務を消すこと。"}, "k:共同の免責": {"t": "共同の免責", "m": "連帯債務者の一人が弁済などをして、連帯債務者みんなが、その分の債務を免れること。"}, "k:解除権": {"t": "解除権", "m": "契約を解除できる権利。"}}, "skip": ["不動産", "一不動産一登記記録", "非課税"]}</script>
+<script>document.querySelectorAll('.q button').forEach(b=>b.addEventListener('click',()=>{const q=b.closest('.q');q.classList.add('done');q.querySelectorAll('button').forEach(x=>x.classList.toggle('ok',x.hasAttribute('data-ok')));if(!b.hasAttribute('data-ok'))b.classList.add('ng');}));
+const bar=document.querySelector('.bar .prog i'),now=document.querySelector('.bar .now'),hs=[...document.querySelectorAll('.sheet h2')];
+function upd(){const d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?100*d.scrollTop/m:0)+'%';let c='';for(const x of hs){if(x.getBoundingClientRect().top<120)c=x.dataset.t||'';}now.textContent=c;}
+addEventListener('scroll',upd,{passive:true});upd();
+// 用語の小窓。本文に出てくる用語集の語（やさしい版と同じ用語集）に点線を引き、押すと意味を下に出す。
+// 同じ語は、場面ごと（場面の無い章は節ごと）に最初の 1 回。見出し・リンク・ボタン・過去問の一覧・図・表の見出しの中は対象にしない。
+// 太字（その場で教えている語）には点線を引かず、その場面ではもう引かない。教科書の章で教えた語は、小窓に「教えた章」へのリンクが出る。
+(function () {
+  if (!window.YG) return;
+  const A = YG.alias, E = YG.ent;
+  const SK = new Set(YG.skip || []);   // 中に用語を含むが別の語（不動産の中の「動産」など）。先に食わせて、小窓にしない
+  const ks = Object.keys(A).concat([...SK]).sort((a, b) => b.length - a.length);
+  if (!ks.length) return;
+  const re = new RegExp(ks.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g');
+  const NG = 'a,button,summary,.meta,.labs,svg,h1,h2,h3,th,.bamen,.yg,.saki,nav,.stat,.kick,script,style';
+  document.querySelectorAll('.hero,.sheet').forEach(sec => {
+    let seen = new Set();
+    const w = document.createTreeWalker(sec, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+      acceptNode: n => n.nodeType === 1
+        ? (n.classList.contains('bamen') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP)   // 場面の区切りだけ拾う
+        : ((n.parentElement && n.parentElement.closest(NG)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT)
+    });
+    const ns = []; while (w.nextNode()) ns.push(w.currentNode);
+    ns.forEach(n => {
+      if (n.nodeType === 1) { seen = new Set(); return; }   // 場面が変わったら、もう一度引く
+      const s = n.nodeValue; let last = 0, f = null, m; re.lastIndex = 0;
+      const futo = n.parentElement.tagName === 'B';
+      while ((m = re.exec(s))) {
+        if (SK.has(m[0])) continue;
+        const id = A[m[0]]; if (seen.has(id)) continue; seen.add(id);
+        if (futo) continue;
+        f = f || document.createDocumentFragment();
+        f.append(s.slice(last, m.index));
+        const b = document.createElement('span'); b.className = 'yg'; b.tabIndex = 0; b.setAttribute('role', 'button'); b.dataset.y = id; b.textContent = m[0];
+        f.append(b); last = m.index + m[0].length;
+      }
+      if (f) { f.append(s.slice(last)); n.replaceWith(f); }
+    });
+  });
+  const p = document.createElement('div'); p.id = 'ygp'; p.hidden = true; p.setAttribute('role', 'dialog'); document.body.append(p);
+  function show(el) {
+    const e = E[el.dataset.y]; if (!e) return;
+    p.textContent = '';
+    const t = document.createElement('b'); t.textContent = e.t;
+    const m = document.createElement('p'); m.textContent = e.m; p.append(t, m);
+    if (e.e) { const x = document.createElement('p'); x.className = 'e'; x.textContent = e.e; p.append(x); }
+    if (e.c) { const a = document.createElement('a'); a.className = 'c'; a.href = e.c; a.textContent = e.ct + ' で学んだ語 ›'; p.append(a); }
+    const c = document.createElement('button'); c.type = 'button'; c.textContent = '閉じる'; c.addEventListener('click', () => { p.hidden = true; }); p.append(c);
+    p.hidden = false;
+  }
+  document.addEventListener('click', ev => {
+    const y = ev.target.closest('.yg'); if (y) { show(y); return; }
+    if (!ev.target.closest('#ygp')) p.hidden = true;
+  });
+  document.addEventListener('keydown', ev => {
+    if (ev.key === 'Escape') p.hidden = true;
+    if (ev.key === 'Enter' && document.activeElement && document.activeElement.classList.contains('yg')) show(document.activeElement);
+  });
+})();
+</script>
+</html>

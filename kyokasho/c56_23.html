@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>54 章 質権｜民法の教科書｜ちょらぼ</title>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C34PHRSJN4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-C34PHRSJN4");
+  </script>
+<meta name="description" content="土地家屋調査士試験の無料教科書（民法・物権）。54 章「質権」。質権の設定／転質／動産質／不動産質／権利質">
+<meta name="robots" content="index,follow">
+<meta name="bingbot" content="noindex">
+<link rel="canonical" href="https://cholabo.com/kyokasho/c56_23.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ちょらぼ">
+<meta property="og:title" content="54 章 質権｜ちょらぼ教科書">
+<meta property="og:description" content="土地家屋調査士試験の無料教科書（民法・物権）。54 章「質権」。質権の設定／転質／動産質／不動産質／権利質">
+<meta property="og:url" content="https://cholabo.com/kyokasho/c56_23.html">
+<meta property="og:image" content="https://cholabo.com/ogimage.png"><meta property="og:locale" content="ja_JP">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>/* 教科書の段の見た目（build/kyokasho_kyo.py が各章に埋め込む）。2026-11-20
+   方針: 色は 3 つまで（緑＝決まり、金＝見方、藍＝基本の考え）。枠線と色面を減らし、余白と文字の大きさで区別する。 */
+:root{
+  --paper:#f6f4ef; --sheet:#fff; --ink:#22262b; --sub:#6b7078; --faint:#9a9ea5; --line:#e7e3da;
+  --green:#1d6b57; --green-w:#eef5f1; --gold:#9a6d12; --gold-w:#fbf5e4; --indigo:#434c9c; --indigo-w:#f1f2fa;
+  --maru:#c0392b; --batsu:#2b4bb0;
+  --serif:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+  --sans:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic UI","Noto Sans JP",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.95;-webkit-font-smoothing:antialiased;font-feature-settings:"palt"}
+a{color:var(--green)}
+main{max-width:700px;margin:0 auto;padding:0 16px 80px}
+
+/* 上の帯: いまの章と、どこまで読んだか */
+.bar{position:sticky;top:0;z-index:10;background:rgba(246,244,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:700px;margin:0 auto;padding:10px 16px 9px;display:flex;align-items:baseline;gap:10px;font-size:13px;color:var(--sub)}
+.bar b{font-family:var(--serif);font-size:15px;color:var(--ink);letter-spacing:.04em}
+.bar .now{margin-left:auto;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:55%}
+.bar .prog{height:2px;background:transparent}.bar .prog i{display:block;height:2px;width:0;background:var(--green);transition:width .1s linear}
+
+/* 章の頭 */
+.hero{padding:44px 4px 20px}
+.hero .kick{font-size:12.5px;letter-spacing:.18em;color:var(--green);font-weight:700}
+.hero h1{font-family:var(--serif);font-size:38px;font-weight:700;letter-spacing:.08em;line-height:1.3;margin:6px 0 10px}
+.hero .sub{color:var(--sub);font-size:15px;line-height:1.8;margin:0 0 16px}
+.hero .stat{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--sub);padding-top:14px;border-top:1px solid var(--line)}
+.hero .stat b{font-family:var(--serif);font-size:20px;color:var(--ink);margin-right:3px;font-weight:700}
+.hero .iri{display:block;margin-top:14px;font-size:13px;line-height:1.6;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:8px 14px;background:var(--sheet)}
+.hero .iri:before{content:"先に読む";display:block;font-size:11px;letter-spacing:.12em;color:var(--faint)}
+.hero .iri:after{content:" ›";color:var(--green)}
+
+.sheet{background:var(--sheet);border-radius:18px;padding:26px 24px 24px;margin:18px 0;box-shadow:0 1px 2px rgba(40,35,20,.04),0 8px 24px -12px rgba(40,35,20,.10)}
+.sheet.fig0{padding:18px 24px 14px}
+.figcap{font-size:12.5px;color:var(--sub);text-align:center;line-height:1.7;margin:6px 0 0}
+.fig{display:block;margin:16px auto;max-width:100%;height:auto}
+
+.toc{padding:18px 24px}
+.toc .t{font-size:12px;letter-spacing:.14em;color:var(--faint)}
+.toc ol{list-style:none;margin:6px 0 0;padding:0;counter-reset:t}
+.toc li{counter-increment:t;border-top:1px solid var(--line)}.toc li:first-child{border-top:0}
+.toc a{display:flex;gap:12px;align-items:baseline;padding:9px 0;color:var(--ink);text-decoration:none;font-size:15px}
+.toc a:before{content:counter(t);font-family:var(--serif);font-size:15px;color:var(--green);width:1.2em;text-align:center}
+.toc a .n{margin-left:auto;font-size:12px;color:var(--faint)}
+
+/* 節 */
+.sheet h2{font-family:var(--serif);font-size:23px;font-weight:700;letter-spacing:.05em;line-height:1.5;margin:0 0 14px;display:flex;gap:12px;align-items:center}
+.sheet h2 .num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font-family:var(--sans);font-size:14px;font-weight:700;display:grid;place-items:center;letter-spacing:0}
+.sheet.yomi h2 .num{background:var(--faint)}
+.sheet.yomi h2:after{content:"読みもの";font-family:var(--sans);font-size:11px;font-weight:400;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:0 9px;letter-spacing:.08em}
+.sheet h3{font-size:15px;margin:22px 0 4px;color:var(--sub)}
+p{margin:14px 0}
+.koe,.hook{margin:18px 0 10px}
+
+/* 決まりの文 */
+.rule{position:relative;margin:16px 0 8px;padding:14px 16px 9px 20px;background:var(--green-w);border-radius:12px;font-weight:600;font-size:16.5px;line-height:1.85}
+.rule:before{content:"";position:absolute;left:8px;top:16px;bottom:14px;width:3px;border-radius:2px;background:var(--green)}
+.rule .meta{display:block;margin-top:5px;font-size:11.5px;font-weight:400;color:var(--faint);line-height:1.6}
+.rule .meta a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+.rule .meta summary{cursor:pointer;list-style:none}.rule .meta summary::-webkit-details-marker{display:none}
+.rule .meta .kq{color:var(--green);font-weight:600;white-space:nowrap;margin-left:2px}
+.rule .meta .kq:after{content:" ▾"}.rule .meta[open] .kq:after{content:" ▴"}
+.rule .meta ul{list-style:none;margin:8px 0 6px;padding:10px 12px;background:#fff;border-radius:10px;font-size:13px;color:#4a4f57;line-height:1.75}
+.rule .meta li{margin:0 0 10px}.rule .meta li:last-child{margin:0}
+.rule .meta .lab{font-weight:700;color:var(--green);text-decoration:none}
+.rule .meta .ans{font-weight:700;margin-left:4px}.rule .meta .o{color:var(--maru)}.rule .meta .x{color:var(--batsu)}
+.ctx{color:var(--faint)}
+
+/* 理由 */
+.why2{margin:6px 0 12px 20px;font-size:14.5px;color:#4a4f57;line-height:1.85}
+.why2 b,.why2 summary{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--green);margin-right:8px}
+.why2.tatamu{margin-top:0}.why2.tatamu summary{cursor:pointer;list-style:none;display:inline-block;color:var(--faint);font-weight:400;letter-spacing:.06em}
+.why2.tatamu summary::-webkit-details-marker{display:none}
+.why2.tatamu summary:after{content:" ▾"}.why2.tatamu[open] summary:after{content:" ▴"}
+.why2.tatamu[open] summary{display:block;color:var(--green);font-weight:700;letter-spacing:.12em}
+
+/* 出題・あとでつながる */
+.deru,.ato{margin:12px 0;padding:10px 0 0;border-top:1px dashed var(--line);font-size:13.5px;color:#4a4f57;line-height:1.8}
+.deru b,.ato b{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;margin-right:8px;color:var(--green)}
+.ato b{color:var(--sub)}
+.deru .labs{display:block;font-size:11.5px;color:var(--faint);margin-top:2px}.deru .labs a{color:var(--faint);text-underline-offset:3px}
+
+/* 見方・基本の考え */
+.back,.kangae{margin:16px 0;padding:12px 16px;border-radius:12px;font-size:14.5px;line-height:1.85}
+.back{background:var(--gold-w)}.back a{color:var(--gold);font-weight:700;text-decoration:none;font-size:14.5px}
+.kangae{background:var(--indigo-w)}.kangae b{color:var(--indigo)}.kangae a{font-size:12px;color:var(--indigo);margin-left:6px;text-decoration:none;white-space:nowrap}
+
+/* 確かめ */
+.q{margin:20px 0 6px;padding:16px 18px 14px;border:1.5px solid var(--line);border-radius:16px;background:#fdfcfa}
+.q>b{display:inline-block;font-size:11px;letter-spacing:.14em;color:#fff;background:var(--ink);border-radius:999px;padding:1px 11px;margin-bottom:6px;font-weight:700}
+.q br:first-of-type{display:none}
+.q .btns{display:flex;gap:10px;margin-top:10px}
+.q button{flex:1;height:46px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-size:20px;font-family:var(--sans);color:var(--ink);cursor:pointer;transition:background .15s,border-color .15s}
+.q button:hover{border-color:#bbb}
+.q.done button.ok{background:#e4f3ea;border-color:#7dbf9c;font-weight:700}
+.q.done button.ng{background:#fbe3e1;border-color:#e3a39c}
+.chu{display:block;color:#9a6d12;font-size:12.5px;line-height:1.7;margin-top:2px}
+.kakomon .q{margin:14px 0 4px}.kakomon .q>b{background:var(--green)}
+.q .kr{display:block;margin:6px 0 4px;padding-left:10px;border-left:3px solid var(--line);color:var(--ink)}.q a.ap{font-size:12.5px;color:var(--green);text-decoration:none;font-weight:700}
+.q .ans{display:none;margin-top:10px;font-size:14px;line-height:1.8;color:#4a4f57}.q.done .ans{display:block}
+
+/* まとめ・表 */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.7;margin:10px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+thead th,tr:first-child th{font-size:12px;color:var(--sub);font-weight:700;letter-spacing:.06em;border-bottom:1.5px solid var(--ink)}
+tr:not(:first-child) th:first-child{color:var(--sub);font-weight:600;white-space:nowrap}
+table{table-layout:auto;word-break:break-all;overflow-wrap:anywhere}
+.matome h2 .num{background:var(--ink)}
+.shiten{margin:6px 0 18px;padding:14px 16px 8px;border-radius:12px;background:var(--green-w)}
+.shiten h3{margin:0 0 6px;font-size:12px;color:var(--green);letter-spacing:.08em}
+.shiten ol{margin:0;padding-left:1.3em}.shiten li{margin:0 0 10px;font-size:14.5px;line-height:1.85}
+.shiten li b{display:block}
+/* 過去問に出ていない決まり（11/24 夜）: 最初の畳んだ版の見た目で、畳まない。灰色の小さな札に、決まりの文を箇条で */
+.hoka{margin:22px 0 4px;padding:12px 16px 8px;border-radius:12px;background:var(--paper)}
+.hoka .hoka-t{font-size:14px;font-weight:700;color:var(--sub)}
+.hoka p{font-size:13px;color:var(--sub);line-height:1.8;margin:6px 0 8px}
+.hoka ul{margin:0;padding-left:1.2em}.hoka li{font-size:14px;line-height:1.85;margin:0 0 8px}
+.hoka li .src{font-size:11.5px;color:var(--faint);white-space:nowrap}.hoka li .src a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+
+.foot{display:flex;justify-content:space-between;gap:12px;margin:26px 0 10px;font-size:14px}
+.foot a,.foot span{flex:1;padding:14px 16px;border-radius:14px;background:var(--sheet);text-decoration:none;color:var(--ink);box-shadow:0 1px 2px rgba(40,35,20,.04)}
+.foot small{display:block;font-size:11px;color:var(--faint);letter-spacing:.1em}
+.foot .next{text-align:right}.foot span{color:var(--faint)}
+.note{font-size:12px;color:var(--faint);line-height:1.8;margin:18px 4px}
+small{color:var(--sub)}
+
+@media (max-width:480px){
+  body{font-size:15.5px}.hero{padding-top:30px}.hero h1{font-size:31px}
+  .sheet{padding:22px 18px 20px;border-radius:16px}.sheet h2{font-size:20.5px}
+  .rule{font-size:16px}
+}
+.rule.saikei{background:#f6f5f1}.rule.saikei:before{background:var(--faint)}.rule .meta .sk{color:var(--sub)}
+.kj{display:flex;gap:10px;flex-wrap:wrap}.kj a{font-size:13.5px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 14px;color:var(--green);background:#fff}
+.sheet h3{font-size:13px;letter-spacing:.1em;color:var(--sub);margin:26px 0 2px;padding-top:14px;border-top:1px solid var(--line)}
+.saki{font-size:12px;color:var(--sub);margin:-2px 0 10px 20px}.saki:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:6px;vertical-align:1px}
+td.grp{font-size:12.5px;font-weight:700;color:var(--green);letter-spacing:.04em;padding-top:16px;border-bottom:1px solid var(--green)}
+table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:38%}
+/* スマホ幅の表（11/22 管理人「スマホだとやたら縦長になる」）: 行の見出しを折り返し、列の幅を決める。札の余白にはみ出して幅をかせぐ。列の数の class（c2〜c5）は build が付ける */
+@media (max-width:520px){
+  table{table-layout:fixed;font-size:13px;line-height:1.6;width:calc(100% + 20px);margin:10px -10px;word-break:normal;line-break:strict}
+  th,td{padding:8px 5px}
+  thead th,tr:first-child th{font-size:11.5px;letter-spacing:0}
+  tr:not(:first-child) th:first-child,table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:auto}
+  table.c2 tr:first-child>:first-child{width:30%}
+  table.c2.sakai tr:first-child>:first-child{width:38%}
+  table.c3 tr:first-child>:first-child{width:23%}
+  table.c4 tr:first-child>:first-child{width:25%}
+  table.c5 tr:first-child>:first-child{width:22%}
+  table.c3,table.c4,table.c5{font-size:12.5px}
+}
+
+/* 用語の小窓 */
+.yg{border-bottom:1px dotted currentColor;cursor:help}
+.yg:focus-visible{outline:2px solid #6b8e4e;outline-offset:2px;border-radius:3px}
+#ygp{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;width:min(560px,calc(100% - 24px));max-height:60vh;overflow:auto;background:#fffdf6;color:#222;border:1px solid #cfc7b0;border-radius:14px;padding:14px 16px 12px;box-shadow:0 10px 34px rgba(0,0,0,.2);z-index:60;font-size:14px;line-height:1.75}
+#ygp[hidden]{display:none}
+#ygp b{display:block;font-size:15px;margin-bottom:4px}
+#ygp p{margin:0 0 6px}
+#ygp p.e{color:#555;font-size:13px}
+#ygp a.c{display:block;margin:2px 0 0;font-size:13px;color:#1d6b57;text-decoration:none;font-weight:700}
+#ygp button{display:block;margin:6px 0 0 auto;border:1px solid #cfc7b0;background:#fff;border-radius:8px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}
+
+/* ことばの箱（まぎらわしい語を並べて説明する） */
+dl.kotoba{margin:18px 0;padding:12px 16px 6px;background:#f7f5ee;border:1px solid #e3ddc9;border-radius:12px}
+dl.kotoba .kt{font-size:12px;letter-spacing:.12em;color:#7a6f52;margin-bottom:6px}
+dl.kotoba dt{font-weight:700;margin-top:8px}
+dl.kotoba dd{margin:2px 0 8px;line-height:1.8}
+
+/* 話の場面 */
+.bamen{margin:34px 0 12px;padding-top:18px;border-top:1px solid #e6e1d2;font-family:"Shippori Mincho",serif;font-weight:700;font-size:19px;line-height:1.5}
+.bamen > span:first-child{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-size:12px;font-weight:500;letter-spacing:.14em;color:#8a7a4f;margin-bottom:2px}
+h2 + .bamen{border-top:0;padding-top:0;margin-top:14px}
+p.ketsu{margin:14px 0;padding:10px 14px;border-left:4px solid #c9a44a;background:#fbf7ea;border-radius:0 10px 10px 0;font-weight:500}
+.sheet > .bamen:first-child{border-top:0;padding-top:0;margin-top:4px}
+/* 11/26 過去問の無い単元のまとめ: 区切りは場面と同じ、札は欄と同じ見た目（場面の中なので、上の余白だけ詰める） */
+.hoka.fuda{margin:14px 0 4px}
+.bamen.tangen > span:first-child{color:var(--sub)}
+/* 11/27 見本: 2 周目に回す所（過去問に出ていない単元のまとめ・章末の欄）を、題だけ出して折りたたむ */
+details.tatamu{margin:26px 0 10px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper)}
+details.tatamu > summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:10px;padding:12px 14px;font-size:15px;line-height:1.5}
+details.tatamu > summary::-webkit-details-marker{display:none}
+details.tatamu > summary:after{content:"開く";margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu[open] > summary:after{content:"閉じる"}
+details.tatamu > summary .nishu{flex:none;font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff}
+details.tatamu > summary b{font-family:"Shippori Mincho",serif;font-size:16px}
+details.tatamu > summary em{font-style:normal;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu .tatamu-in{padding:0 14px 12px}
+details.tatamu .tatamu-in > p.koe:first-child{margin-top:4px}
+details.tatamu .hoka.fuda{background:#fff}
+.toc a .n{margin-left:auto}
+details.tatamu.ko{margin:14px 0 4px}
+details.tatamu.ko > summary b{font-family:inherit;font-size:14px;font-weight:700;color:var(--sub)}
+.nishu-note{margin:14px 0 0;padding:10px 14px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper);font-size:14px;line-height:1.8;color:var(--sub)}
+.nishu-note .nishu{font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff;margin-right:8px;white-space:nowrap}
+.sheet.matome > details.tatamu{margin:0}
+</style>
+<div class="bar"><div class="in"><a href="/" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">トップ</a><a href="./" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">目次</a><span>民法</span><b>質権</b><span class="now"></span></div><div class="prog"><i></i></div></div>
+<main>
+<header class="hero"><div class="kick">教科書　民法</div><h1>質権</h1>
+<p class="sub">借りたお金などの担保として、物を相手に渡して付けるのが、質権の基本の形です。何のために付けられ、質権者は質物をどう扱えるのかを見ます。</p>
+<p class="nishu-note"><span class="nishu">2 周目</span>この章のうち、「動産質」・「権利質」は、これまでの過去問に出ていません。1 周目は、そこを読まずに先へ進んでかまいません。</p>
+<div class="stat"><span><b>10</b>決まり</span><span><b>5</b>過去問の肢</span><span><b>5</b>確かめ</span></div>
+</header>
+<nav class="sheet toc"><div class="t">この章の流れ</div><ol><li><a href="#b1">質権の設定</a></li><li><a href="#b2">質権の不可分性</a></li><li><a href="#b3">転質</a></li><li><a href="#b51">動産質<span class="n">2 周目</span></a></li><li><a href="#b4">不動産質の使用・収益</a></li><li><a href="#b5">不動産質の順位</a></li><li><a href="#b52">権利質<span class="n">2 周目</span></a></li><li><a href="#kakomon">この章の過去問を解く<span class="n">5 肢</span></a></li></ol></nav>
+<section class="sheet" id="s1">
+<div class="bamen" id="b1"><span>場面 1</span>質権の設定</div><p class="koe">佐藤さんは、農家の田中さんから、来年の春に米 30 袋を受け取る約束をして、代金を先に払いました。佐藤さんは、米を受け取れなかったときに備えて、田中さんの腕時計を預かり、質権を付けたいと考えています。お金ではなく、米を引き渡してもらう債権のために、質権を付けることができるでしょうか。</p><p class="ketsu">できます。質権で守られる債権（被担保債権）は、お金の債権に限られません。物の引渡しを求める債権のためにも、質権を設定できます。</p><p class="koe">債権の担保として、債務者や第三者から受け取った物を手元に置き（占有し）、その物から、ほかの債権者より先に弁済を受けられる権利を、<b>質権</b>と呼びます。質権を持つ人が質権者、質権を付けた人が質権設定者です。質権の目的になった物を、<b>質物</b>と呼びます。</p><p class="koe">質権は、受け取った物を、質権者が手元に置いておく権利です。そのため、質権の設定は、債権者に目的物を引き渡すことで、効力を生じます。そして、質権者は、質権設定者に、自分に代わって質物を占有させることができません。</p><p class="koe">だから、質権設定者が手元に置いたまま「これからは質権者のために持つ」と言うだけの引渡し（占有改定。動産の物権変動と即時取得の章）では、質権の設定はできません。この場面なら、田中さんが腕時計を手元に置いたままでは、質権を設定できません。</p><p class="koe">質権には、動産を目的とする<b>動産質</b>、不動産を目的とする<b>不動産質</b>、債権などの財産権を目的とする<b>権利質</b>の 3 つがあります。</p><div class="rule" id="minpo-bukken-shichi-hitanpo-saiken">質権は、金銭以外の物の引渡請求権を被担保債権として設定することができる。<details class="meta"><summary><a href="https://cholabo.jp/jobun/minpo342.html" target="_blank" rel="noopener" title="民法342条">民法342条</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H20-1-オ&mode=year" target="_blank" rel="noopener">H20-1-オ</a>　質権は、金銭以外の物の引渡請求権を被担保債権として、設定することができる。 <span class="ans o">◯</span></li></ul></details></div><div class="q"><b>確かめ</b><div>伊藤さんは、農家の鈴木さんに、野菜 20 箱の代金を先に払った。野菜を受け取れないときに備えて、伊藤さんは、鈴木さんのカメラを預かり、質権を設定することができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。質権で守られる債権は、お金の債権に限られません。物の引渡しを求める債権のためにも、質権を設定できます。</div></div><div class="bamen" id="b2"><span>場面 2</span>質権の不可分性</div><p class="koe">佐藤さんは、田中さんから 100 万円を借り、指輪とネックレスを田中さんに渡して、質権を設定しました。佐藤さんは、50 万円を返したので、ネックレスだけでも返してほしいと言っています。佐藤さんは、ネックレスを返してもらえるでしょうか。</p><p class="ketsu">返してもらえません。田中さんは、100 万円の全部が返されるまで、指輪とネックレスの全部に質権を使えます。</p><p class="koe">債権が全部返されるまで、担保の物の全部に権利を使えることを、担保物権の不可分性と呼びます。留置権の決まりが、質権にも当てはめられます（準用されます）。</p><div class="rule" id="minpo-bukken-shichi-fukabunsei">質権者は、被担保債権の全部の弁済を受けるまで、質物の全部について質権を行使することができる。<details class="meta"><summary><a href="https://cholabo.jp/jobun/minpo350.html" target="_blank" rel="noopener" title="民法350条">民法350条</a>・<span title="民法296条（350条が準用）">民法296条（350条が準用）</span>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H20-1-ア&mode=year" target="_blank" rel="noopener">H20-1-ア</a>　質権者は、被担保債権の全部の弁済を受けるまでは、質権の目的である不動産の全部についてその権利を行使することができる。 <span class="ans o">◯</span></li></ul></details></div><div class="q"><b>確かめ</b><div>質権の被担保債権の一部が弁済されたときは、質権者は、弁済された割合に応じて、質物の一部を返還しなければならない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。質権者は、被担保債権の全部の弁済を受けるまで、質物の全部について質権を使えます。</div></div><div class="bamen" id="b3"><span>場面 3</span>転質</div><svg class="fig" viewBox="0 0 320 195" width="320" role="img" aria-label="佐藤さんが田中さんに指輪を渡して質権を設定し、田中さんがその指輪に、鈴木さんのための質権を付けた" data-ketsu="田中さん→鈴木さん｜○｜承諾なしにできる" data-obi="田中さんは、佐藤さんの承諾なしに転質できる"><path d="M160.0,50.6 Q214.0,15.4 262.1,46.7" fill="none" stroke="#22262b" stroke-width="3"/><path d="M268.0,50.6 L255.8,49.2 L261.8,40.0 z" fill="#22262b"/><circle cx="214.0" cy="33.0" r="10" fill="#1d6b57"/><circle cx="214.0" cy="33.0" r="4.6" fill="none" stroke="#fff" stroke-width="2.2"/><text x="214.0" y="16.0" font-size="11.5" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">承諾なしにできる</text><line x1="73.0" y1="75.6" x2="131.0" y2="75.6" stroke="#22262b" stroke-width="2"/><path d="M138.0,75.6 L128.0,80.6 L128.0,70.6 z" fill="#22262b"/><line x1="181.0" y1="75.6" x2="239.0" y2="75.6" stroke="#22262b" stroke-width="2"/><path d="M246.0,75.6 L236.0,80.6 L236.0,70.6 z" fill="#22262b"/><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="52.0" cy="62.56" r="8.5"/><path d="M37.0,89.56 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="52.0" y="107.6" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">佐藤さん</text><text x="52.0" y="122.6" font-size="10.5" text-anchor="middle" fill="#6b7078">質権設定者</text><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="160.0" cy="62.56" r="8.5"/><path d="M145.0,89.56 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="160.0" y="107.6" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">田中さん</text><text x="160.0" y="122.6" font-size="10.5" text-anchor="middle" fill="#6b7078">質権者</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="268.0" cy="62.56" r="8.5"/><path d="M253.0,89.56 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="268.0" y="107.6" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">鈴木さん</text><text x="268.0" y="122.6" font-size="10.5" text-anchor="middle" fill="#6b7078">田中さんに貸した</text><text x="105.5" y="62.6" font-size="11" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">① 指輪に質権</text><text x="213.5" y="62.6" font-size="11" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">② 指輪に質権</text><text x="160.0" y="150.6" font-size="11" text-anchor="middle" font-weight="700" fill="#c0392b">佐藤さんの承諾は、得ていない</text><rect x="6" y="159" width="308" height="30" rx="8" fill="#f6f4ef"/><text x="16.0" y="178.1" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="178.6" font-size="11.5" text-anchor="middle" font-weight="700" fill="#22262b">田中さんは、佐藤さんの承諾なしに転質できる</text></svg><p class="koe">佐藤さんは、田中さんから 100 万円を借り、指輪を田中さんに渡して、質権を設定しました。田中さんは、自分も鈴木さんから 80 万円を借りることになり、預かっている指輪に、鈴木さんのための質権を付けたいと考えています。佐藤さんの承諾は、得ていません。田中さんは、佐藤さんの承諾なしに、指輪に質権を付けられるでしょうか。</p><p class="ketsu">付けられます。質権者は、質権が続く期間の中で、自分の責任で、質物にさらに質権を付けることができます。質権設定者の承諾は要りません。</p><p class="koe">質権者が、質物に、さらに自分の債権者のための質権を付けることを、<b>転質</b>と呼びます。その代わり、田中さんは、転質をしたことで生じた損失について、地震のような避けられない出来事（<b>不可抗力</b>）によるものでも、責任を負います。</p><div class="rule" id="minpo-bukken-shichi-tenshichi">質権者は、その権利の存続期間内において、自己の責任で質物について転質をすることができ、質権設定者の承諾を要しない。<details class="meta"><summary><a href="https://cholabo.jp/jobun/minpo348.html" target="_blank" rel="noopener" title="民法348条">民法348条</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H20-1-イ&mode=year" target="_blank" rel="noopener">H20-1-イ</a>　質権者は、質権設定者の承諾を得なければ、質権の目的である不動産について転質をすることができない。 <span class="ans x">✕</span></li></ul></details></div><div class="q"><b>確かめ</b><div>高橋さんは、伊藤さんにお金を貸し、伊藤さんの時計を預かって質権を持っている。高橋さんが、自分の借金のために、この時計にさらに質権を付けるには、伊藤さんの承諾が要る。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。質権者は、質権の存続期間の中で、自分の責任で転質ができます。質権設定者の承諾は要りません。</div></div><details class="tatamu" id="b51"><summary><span class="nishu">2 周目</span><b>動産質</b><em>決まり 2</em></summary><div class="tatamu-in"><p class="koe">動産を目的とする質権が、動産質です。カメラを受け取って質権を設定する、というような形です。動産質の質権者は、続けて質物を占有していなければ、質権を第三者に対抗できません。質物の占有を奪われたときは、占有回収の訴え（占有を奪われたときに、物の返還などを求める訴え。占有の訴えの章）によってだけ、取り戻せます。</p><div class="hoka fuda"><div class="hoka-t">この単元の条文（2）</div><ul><li id="mt-bukken-dosan-shichi-taiko-keizoku-senyu">動産質権者は、継続して質物を占有しなければ、その質権をもって第三者に対抗することができない。 <span class="src"><span title="民法352条">民法352条</span></span></li><li id="mt-bukken-dosan-shichi-senyu-kaishu-nomi">動産質権者は、質物の占有を奪われたときは、占有回収の訴えによってのみ、その質物を回復することができる。 <span class="src"><span title="民法353条">民法353条</span></span></li></ul></div></div></details><div class="bamen" id="b4"><span>場面 4</span>不動産質の使用・収益</div><p class="koe">佐藤さんは、田中さんから 500 万円を借り、自分の畑を田中さんに引き渡して、質権を設定しました。田中さんは、佐藤さんの承諾を得ないまま、この畑で野菜を作って売りたいと考えています。田中さんは、佐藤さんの承諾なしに、畑を使って収益を上げられるでしょうか。</p><p class="ketsu">上げられます。不動産質の質権者は、その不動産の使い方に従って、使ったり、収益を上げたりできます。佐藤さんの承諾は要りません。</p><p class="koe">物を使って利益を得ることを、収益と言います。畑なら、作物を作って売ることが、使い方に従った収益です。</p><div class="rule" id="minpo-bukken-shichi-shiyo-shueki">不動産質権者は、その用法に従い、質権の目的である不動産の使用及び収益をすることができる。<details class="meta"><summary><a href="https://cholabo.jp/jobun/minpo356.html" target="_blank" rel="noopener" title="民法356条">民法356条</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H20-1-ウ&mode=year" target="_blank" rel="noopener">H20-1-ウ</a>　質権者は、質権設定者の承諾を得なければ、質権の目的である不動産の使用及び収益をすることができない。 <span class="ans x">✕</span></li></ul></details></div><div class="q"><b>確かめ</b><div>鈴木さんは、お金を貸した相手から田んぼを引き渡されて、質権を設定した。鈴木さんは、相手の承諾が無くても、その田んぼで米を作って売ることができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。不動産質の質権者は、その不動産の使い方に従って、使用と収益ができます。質権設定者の承諾は要りません。</div></div><div class="bamen" id="b5"><span>場面 5</span>不動産質の順位</div><svg class="fig" viewBox="0 0 320 327" width="320" role="img" aria-label="佐藤さんが、自分の土地に、鈴木さん、田中さんの順で質権を設定し、登記は田中さんが先にした" data-ketsu="田中さん→鈴木さん｜○｜先に受け取れる" data-obi="登記が先の田中さんが、先の順位"><line x1="83.0" y1="200" x2="237.0" y2="200" stroke="#22262b" stroke-width="3"/><path d="M76.0,200.0 L87.0,194.5 L87.0,205.5 z" fill="#22262b"/><path d="M244.0,200.0 L233.0,205.5 L233.0,194.5 z" fill="#22262b"/><circle cx="160.0" cy="200.0" r="10" fill="#1d6b57"/><circle cx="160.0" cy="200.0" r="4.6" fill="none" stroke="#fff" stroke-width="2.2"/><text x="160.0" y="176.0" font-size="11.5" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">先に受け取れる</text><line x1="132.0" y1="84.0" x2="77.4" y2="181.9" stroke="#22262b" stroke-width="2"/><path d="M74.0,188.0 L74.5,176.8 L83.2,181.7 z" fill="#22262b"/><line x1="188.0" y1="84.0" x2="242.6" y2="181.9" stroke="#22262b" stroke-width="2"/><path d="M246.0,188.0 L236.8,181.7 L245.5,176.8 z" fill="#22262b"/><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="160.0" cy="15" r="8.5"/><path d="M145.0,42 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="160.0" y="60.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">佐藤さん</text><text x="160.0" y="75.0" font-size="10.5" text-anchor="middle" fill="#6b7078">土地の持ち主</text><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="52.0" cy="193" r="8.5"/><path d="M37.0,220 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="52.0" y="238.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">田中さん</text><text x="52.0" y="253.0" font-size="10.5" text-anchor="middle" fill="#6b7078">質権者</text><rect x="24.0" y="260" width="56.0" height="19" rx="9.5" fill="#eef5f1" stroke="#1d6b57" stroke-width="1.2"/><text x="52.0" y="273.5" font-size="10.5" text-anchor="middle" font-weight="700" fill="#1d6b57">登記が先</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="268.0" cy="193" r="8.5"/><path d="M253.0,220 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="268.0" y="238.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">鈴木さん</text><text x="268.0" y="253.0" font-size="10.5" text-anchor="middle" fill="#6b7078">質権者</text><rect x="240.0" y="260" width="56.0" height="19" rx="9.5" fill="#eef5f1" stroke="#1d6b57" stroke-width="1.2"/><text x="268.0" y="273.5" font-size="10.5" text-anchor="middle" font-weight="700" fill="#1d6b57">契約が先</text><line x1="160.0" y1="79" x2="160.0" y2="86" stroke="#9a9ea5" stroke-width="1.2"/><rect x="124.0" y="86" width="72.0" height="24" rx="6" fill="#fff" stroke="#333" stroke-width="1.2"/><text x="160.0" y="102.0" font-size="12" text-anchor="middle" font-weight="700" fill="#22262b">土地</text><text x="92.0" y="140.0" font-size="11.5" text-anchor="end" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">② 質権</text><text x="228.0" y="140.0" font-size="11.5" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">① 質権</text><rect x="6" y="291" width="308" height="30" rx="8" fill="#f6f4ef"/><text x="16.0" y="310.5" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="311.0" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">登記が先の田中さんが、先の順位</text></svg><p class="koe">佐藤さんは、自分の土地に、鈴木さんのための質権と、田中さんのための質権を設定しました。鈴木さんとの契約のほうが先でしたが、登記は、田中さんの質権のほうが先にされました。土地が売られて代金を分けるとき（配当）、先の順位になるのは、どちらでしょうか。</p><p class="ketsu">田中さんです。同じ不動産にいくつも質権が付いたときは、登記の前後で順位が決まります。契約の前後では決まりません。</p><p class="koe">不動産に関する物権は、登記をしなければ第三者に対抗できないのでした（不動産の物権変動と登記の章）。不動産質も、同じです。</p><div class="rule" id="minpo-bukken-shichi-junni">同一の不動産について数個の質権が設定されたときは、その順位は登記の前後による。<details class="meta"><summary><a href="https://cholabo.jp/jobun/minpo177.html" target="_blank" rel="noopener" title="民法177条">民法177条</a>・<span title="民法361条">民法361条</span>・<span title="民法373条">民法373条</span>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H20-1-エ&mode=year" target="_blank" rel="noopener">H20-1-エ</a>　同一の不動産について数個の質権が設定されたときは、その質権の順位は、登記の前後による。 <span class="ans o">◯</span></li></ul></details></div><div class="back"><b>全体としてうまく回るか</b>：契約の前後は外から見えませんが、登記の前後はだれでも確かめられます。見えない契約の前後で順位が決まるとすると、田中さんのように質権を付けてお金を貸す人は、安心して取引できません。</div><div class="q"><b>確かめ</b><div>同じ建物に、高橋さんの質権と伊藤さんの質権が付いた。契約は伊藤さんのほうが先でも、登記が高橋さんのほうが先なら、高橋さんの質権が先の順位になる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。同じ不動産の質権の順位は、登記の前後で決まります。契約の前後では決まりません。</div></div><details class="tatamu" id="b52"><summary><span class="nishu">2 周目</span><b>権利質</b><em>決まり 3</em></summary><div class="tatamu-in"><p class="koe">債権などの財産権を目的とする質権が、権利質です。人に貸しているお金の債権に、自分が借りたお金のための質権を付ける、というような形です。質権の目的になった債権の債務者を、<b>第三債務者</b>と呼びます。質権者は、第三債務者から直接、取り立てることができます（お金の債権なら、自分の債権額の分まで）。質権を第三債務者やほかの第三者に対抗するには、第三債務者への通知か、その承諾が要ります。</p><div class="hoka fuda"><div class="hoka-t">この単元の条文（3）</div><ul><li id="mt-bukken-kenri-shichi">質権は、財産権をその目的とすることができる（権利質）。 <span class="src"><span title="民法362条1項">民法362条1項</span></span></li><li id="mt-bukken-saiken-shichi-chokusetsu-toritate">質権者は、質権の目的である債権を直接に取り立てることができ、その債権の目的物が金銭であるときは、自己の債権額に対応する部分に限り取り立てることができる。 <span class="src"><span title="民法366条1項">民法366条1項</span>・<span title="民法366条2項">民法366条2項</span></span></li><li id="mt-bukken-saiken-shichi-taiko-yoken">債権を目的とする質権の設定（現に発生していない債権を目的とするものを含む。）は、債権の譲渡の対抗要件の規定に従い、第三債務者にその質権の設定を通知し、又は第三債務者がこれを承諾しなければ、第三債務者その他の第三者に対抗することができない。 <span class="src"><span title="民法364条">民法364条</span>・<span title="民法467条">民法467条</span></span></li></ul></div></div></details></section>
+<section class="sheet matome"><h2 data-t="まとめ"><span class="num">✓</span>この章のまとめ</h2><div class="shiten"><h3>この章を通して</h3><ol><li><b>動産や不動産の質権は、物を渡して付ける。</b>動産や不動産の質権の設定は、債権者に目的物を引き渡すことで効力を生じます。質権設定者に、質権者の代わりに持たせることはできません。</li><li><b>一部を返しても、質物の全部に及ぶ。</b>債権の全部が返されるまで、質権者は、質物の全部に質権を使えます。</li><li><b>質権者は、設定者の承諾なしにできることがある。</b>転質も、不動産質の使用と収益も、質権設定者の承諾は要りません。</li><li><b>不動産質の順位は、登記で決まる。</b>同じ不動産に質権がいくつも付いたときは、契約の前後でなく、登記の前後で順位が決まります。</li></ol></div><table class="c2"><tr><th>場面</th><th>結論</th></tr><tr><th>質権の設定</th><td>金銭以外の物の引渡しを求める債権のためにも設定できる</td></tr><tr><th>質権の不可分性</th><td>全部の弁済を受けるまで、質物の全部に質権を使える</td></tr><tr><th>転質</th><td>存続期間の中で、自分の責任で、設定者の承諾なしにできる</td></tr><tr><th>不動産質の使用・収益</th><td>用法に従って使用・収益できる。設定者の承諾は要らない</td></tr><tr><th>不動産質の順位</th><td>登記の前後で決まる</td></tr></table><details class="tatamu"><summary><span class="nishu">2 周目</span><b>出ていない決まり</b><em>決まり 7</em></summary><div class="tatamu-in"><div class="hoka fuda"><p>次の決まりは、これまでの過去問には出ていません。</p><ul><li id="mp-bukken-ryushichi-kinshi">質権設定者は、設定行為又は弁済期前の契約で、質権者に弁済として質物の所有権を取得させることその他法律に定める方法によらないで質物を処分させることを約束することができない。 <span class="src"><span title="民法349条">民法349条</span></span></li><li id="mt-bukken-shichi-jouto-fuka-butsu">質権は、譲り渡すことができない物をその目的とすることができない。 <span class="src"><span title="民法343条">民法343条</span></span></li><li id="mt-bukken-shichi-hitanpo-saiken-hani">質権は、設定行為に別段の定めがない限り、元本、利息、違約金、質権の実行の費用、質物の保存の費用及び債務の不履行又は質物の隠れた瑕疵によって生じた損害の賠償を担保する。 <span class="src"><span title="民法346条">民法346条</span></span></li><li id="mt-bukken-shichi-ryuchi-sakidori-junyo">質権には、留置権の不可分性・果実の収取・留置物の保管・費用の償還請求・留置権の行使と債権の消滅時効の規定と、先取特権の物上代位の規定が準用される。 <span class="src"><a href="https://cholabo.jp/jobun/minpo350.html" target="_blank" rel="noopener" title="民法350条">民法350条</a></span></li><li id="mp-bukken-fudosan-shichi-kikan">不動産質権の存続期間は十年を超えることができず、これより長い期間を定めても十年となる。 <span class="src"><span title="民法360条1項">民法360条1項</span>・<span title="民法360条2項">民法360条2項</span></span></li><li id="mt-bukken-fudosan-shichi-kanri-hiyo">不動産質権者は、設定行為に別段の定めがあるときや担保不動産収益執行が開始したときを除き、管理の費用を支払い、その他不動産に関する負担を負う。 <span class="src"><span title="民法357条">民法357条</span>・<span title="民法359条">民法359条</span></span></li><li id="mt-bukken-fudosan-shichi-risoku-seikyu-fuka">不動産質権者は、設定行為に別段の定めがあるときや担保不動産収益執行が開始したときを除き、その債権の利息を請求することができない。 <span class="src"><span title="民法358条">民法358条</span>・<span title="民法359条">民法359条</span></span></li></ul></div></div></details></section>
+<section class="sheet kakomon" id="kakomon"><h2 data-t="過去問"><span class="num">問</span>この章の過去問を解く</h2><p class="koe">この章の決まりから出た過去問は 5 肢です（H20〜H20）。◯か✕かを選ぶと、答えと、元になる決まりが出ます。</p><div class="q"><b>H20-1-オ</b><div>質権は、金銭以外の物の引渡請求権を被担保債権として、設定することができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">質権は、金銭以外の物の引渡請求権を被担保債権として設定することができる。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H20-1-オ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H20-1-ア</b><div>質権者は、被担保債権の全部の弁済を受けるまでは、質権の目的である不動産の全部についてその権利を行使することができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">質権者は、被担保債権の全部の弁済を受けるまで、質物の全部について質権を行使することができる。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H20-1-ア&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H20-1-イ</b><div>質権者は、質権設定者の承諾を得なければ、質権の目的である不動産について転質をすることができない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">質権者は、その権利の存続期間内において、自己の責任で質物について転質をすることができ、質権設定者の承諾を要しない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H20-1-イ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H20-1-ウ</b><div>質権者は、質権設定者の承諾を得なければ、質権の目的である不動産の使用及び収益をすることができない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">不動産質権者は、その用法に従い、質権の目的である不動産の使用及び収益をすることができる。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H20-1-ウ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H20-1-エ</b><div>同一の不動産について数個の質権が設定されたときは、その質権の順位は、登記の前後による。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">同一の不動産について数個の質権が設定されたときは、その順位は登記の前後による。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H20-1-エ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div></section>
+<div class="foot"><a class="prev" href="c56_21.html"><small>前</small>担保物権の性質・留置権・先取特権</a><a class="next" href="c56_24.html"><small>次の章</small>抵当権の設定と効力</a></div>
+
+<section class="sheet koe-box" id="koe">
+<style>
+.koe-box{margin-top:28px}
+.koe-box h2{font-family:var(--serif);font-size:18px;margin:0 0 6px}
+.koe-box p{font-size:14px;color:var(--sub);margin:0 0 10px}
+.koe-box textarea{width:100%;min-height:96px;font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);resize:vertical}
+.koe-box button{margin-top:8px;font:inherit;font-weight:700;font-size:14px;padding:8px 18px;border-radius:999px;border:1px solid var(--green);background:var(--green);color:#fff;cursor:pointer}
+.koe-box button:disabled{opacity:.5}
+.koe-box .st{font-size:13px;color:var(--sub);margin-top:6px;min-height:1.4em}
+a[data-mada]{pointer-events:none;opacity:.55}
+a[data-mada] small:after{content:"（準備中）"}
+</style>
+<h2>分かりにくい所・誤りを教えてください</h2>
+<p>作成中の公開版です。分かりにくい所や誤りに気づいたら、場面や節の番号を添えて送ってください（名前は要りません）。</p>
+<form id="koe-form"><textarea id="koe-t" maxlength="500" placeholder="例）節 2 の「〜」が分かりにくい"></textarea><br><button id="koe-b" type="submit">送る</button><div class="st" id="koe-s" aria-live="polite"></div></form>
+<script>
+(function(){
+  var f=document.getElementById('koe-form'),t=document.getElementById('koe-t'),b=document.getElementById('koe-b'),s=document.getElementById('koe-s');
+  f.addEventListener('submit',function(e){e.preventDefault();var v=t.value.trim();if(!v){s.textContent='書いてから送ってください。';return;}
+    b.disabled=true;s.textContent='送信中…';
+    fetch('https://script.google.com/macros/s/AKfycbykTsPoM-VFHtSWZUmS-TTqZyi7gtJd637B94mw5i_rDgeNtd6_XCRLLTQQ7Z6Fj_x9/exec',{method:'POST',mode:'no-cors',body:new URLSearchParams({questionId:'教科書-c56_23',comment:v.slice(0,500)})})
+      .then(function(){t.value='';s.textContent='送りました。ありがとうございます。';if(window.gtag)gtag('event','kyokasho_koe',{chapter:'c56_23'});})
+      .catch(function(){s.textContent='送れませんでした。通信状態を確かめて、もう一度お試しください。';b.disabled=false;});});
+  document.querySelectorAll('.q button').forEach(function(x){x.addEventListener('click',function(){var q=x.closest('.q');if(q.dataset.sent)return;q.dataset.sent='1';
+    if(window.gtag)gtag('event','kyokasho_kakunin',{chapter:'c56_23',seikai:x.hasAttribute('data-ok')?'1':'0'});});});
+})();
+</script>
+</section>
+</main>
+<script>window.YG={"alias": {"第三者": "daisansha", "対抗": "taiko", "履行": "riko", "動産": "fudosan-dosan", "債務者": "saimusha", "占有": "senyu", "引渡し": "hikiwatashi", "抵当権": "teitoken", "被担保債権": "hitanpo-saiken", "消滅時効": "shometsu-jiko", "時効": "shutoku-jiko", "弁済": "bensai", "物権": "bukken", "質権者": "shichiken", "承諾": "shodaku", "占有改定": "senyu-kaitei", "担保": "tanpoken", "占有回収の訴え": "senyu-no-uttae", "質物": "shichiken", "質権設定者": "shichiken", "不動産質権者": "shichiken", "順位": "jun-i", "債権": "saimusha", "債権者": "saimusha", "対抗要件": "taiko", "占有の訴え": "senyu-no-uttae", "管理": "hozon-koi", "瑕疵": "kashi", "果実": "kajitsu", "代位": "daii", "準用": "junyo", "先取特権": "sakidori-tokken", "存続期間": "k:存続期間", "可分": "k:可分", "執行": "k:執行", "回復": "k:回復", "使用": "k:使用", "収益": "k:収益", "対抗する": "k:対抗する", "収取": "k:収取", "契約": "k:契約", "目的": "k:目的", "目的物": "k:目的物", "配当": "k:配当", "財産権": "k:財産権", "担保物権": "k:担保物権", "物権変動": "k:物権変動", "留置権": "k:留置権", "即時取得": "k:即時取得", "償還": "k:償還", "設定者": "k:設定者", "不可抗力": "k:不可抗力", "物上代位": "k:物上代位", "留置": "k:留置", "留置物": "k:留置物", "弁済期": "k:弁済期", "不可分性": "k:不可分性", "動産質": "k:動産質", "不動産質": "k:不動産質", "権利質": "k:権利質", "転質": "k:転質", "第三債務者": "k:第三債務者", "債権の目的物": "k:債権の目的物"}, "ent": {"saimusha": {"t": "債務者・債権者", "m": "債務者は、相手に対して物を渡す・お金を払うなどの義務（債務）を負う人。その相手で、それを求めることができる人が債権者。", "e": "贈与の約束なら、物をあげる側が債務者、もらう側が債権者。債務者が約束どおりにしないとき、債権者は損害賠償を請求できる。停止条件付法律行為は、条件が単に債務者の意思のみに係るときは無効になる。", "c": "c55_21.html", "ct": "28 章「時効の援用・放棄」"}, "tanpoken": {"t": "担保権", "m": "債権の担保のために目的物から優先弁済を受けられる権利。不動産登記では先取特権・質権・抵当権がこれにあたり、地上権・永小作権・採石権や賃借権は担保権ではない。", "e": "合筆では、所有権の登記以外の権利に関する登記があると原則として合筆できないが、規則が例外に挙げる担保権の登記（登記の目的・受付の年月日と受付番号・登記原因及びその日付がそろって同一のもの）と信託の登記なら合筆できる。合体では、合体後の建物に存続する登記は所有権の登記以外の所有権に関する登記と先取特権・質権・抵当権の登記に限られる。分筆では、分筆前の土地の担保権の登記を分筆後の各筆に転写し、共同担保目録を作る（仮登記には作らない）。敷地権である旨の登記がある土地には、原則として敷地権を目的とする担保権の登記はできない。抵当権の仮登記も担保権についての登記として扱う。", "c": "c56_01.html", "ct": "33 章「物権とは」"}, "shichiken": {"t": "質権", "m": "債権の担保として物を預かり、返済がなければその物から優先して回収する権利。不動産質では質権者が使用収益できる。", "e": "不動産質権者は用法に従って質物を使用収益できる。その代わり管理の費用などの負担を負い、債権の利息は請求できない（設定行為で別段の定めをしたときは別）。不動産質権の存続期間は10年を超えられない。このほかは抵当権の規定を準用する。質権者は自己の責任で転質できる。数個の質権の順位は登記の前後による。"}, "jun-i": {"t": "順位", "m": "同じ不動産についての権利どうしの順番。例えば数個の質権の順位は、登記の前後で決まる。相続では、相続人になる順番の意味でも使う。", "e": "後順位抵当権者は、時効を援用できる者に含まれない。"}, "hikiwatashi": {"t": "引渡し", "m": "物を相手に渡すこと。動産の対抗要件の引渡しには、手元に置いたまま以後は相手のために保管する形（占有改定）も含まれる。", "e": "動産の物権の譲渡は、引渡しが無いと第三者に対抗できない。先に占有改定で引渡しを受けた譲受人が、所有権を対抗できる。所有者は、権限なく物を占有する人に、所有権に基づいて引渡しを求められる。"}, "kashi": {"t": "瑕疵", "m": "「かし」と読む。きず・欠点（日常）。民法では、錯誤・詐欺・強迫による意思表示や、前の占有者の悪意などについて使う。", "e": "錯誤・詐欺・強迫で取り消せる行為は、瑕疵ある意思表示をした者とその代理人・承継人に限って取り消せる。前の占有者の占有を併せて主張すると、その瑕疵も引き継ぎ、前の占有者が悪意なら悪意も引き継ぐ。", "c": "c56_11.html", "ct": "42 章「占有の承継と、占有者の権利・義務」"}, "fudosan-dosan": {"t": "不動産・動産", "m": "不動産は、民法では土地とその定着物、不動産登記法では土地か建物をいう。動産は不動産と区別される物で、民法の加工の規定は動産についてのもの。", "e": "建物に改装を加えても加工の規定は使えず、改装部分は建物の所有者のものになる。動産の物権の譲渡は、引渡しが無いと第三者に対抗できない。", "c": "c55_10.html", "ct": "10 章「物」"}, "shutoku-jiko": {"t": "取得時効", "m": "他人の物を一定期間、所有の意思をもって平穏・公然に占有し続けると、その所有権を取得する仕組み。占有開始時に善意無過失なら10年、そうでなければ20年。", "e": "Bが隣地の一部を自分の土地だと信じて20年間使っていれば、援用によってその部分の所有権を取得する（民法162条）。時効で所有権を失う旧所有者や時効完成前の第三者には登記なしで対抗できるが、完成後の第三者には登記が要る。", "c": "c55_21.html", "ct": "28 章「時効の援用・放棄」"}, "senyu-kaitei": {"t": "占有改定", "m": "引渡しの方法の一つ。今まで物を持っていた者が、これからは相手方のために占有すると意思表示することで、物を動かさないまま相手方が占有権を取得する。", "e": "動産の物権変動の肢で出る。買主が、売主に以後自分のために保管させる形で占有改定による引渡しを受ければ、動産の対抗要件は備わる。これに対し、同じ動産について後から占有改定を受けたにすぎない者は現実の引渡しを受けていないので、判例上は即時取得が成立せず、先に対抗要件を備えた買主が所有権を主張できる。", "c": "c56_08.html", "ct": "40 章「動産の物権変動と即時取得」"}, "sakidori-tokken": {"t": "先取特権", "m": "法律の定める債権を持つ者が、債務者の財産から、他の債権者に先立って弁済を受けることができる権利。契約で設定するのではなく、法律の規定で生じる。", "e": "不動産の保存・工事・売買によって生じた債権を持つ者は、その不動産について先取特権を持つ。建物を新築する場合の不動産工事の先取特権の保存の登記をすると、建物ができる前にその建物の登記記録が作られ、建築が完了したときの表題登記はその登記記録の表題部にする（新しい登記記録は作らない）。合体による登記等では、先取特権・質権・抵当権に関する登記が存続登記になりうる。", "c": "c56_21.html", "ct": "53 章「担保物権の性質・留置権・先取特権」"}, "kajitsu": {"t": "果実", "m": "物から生じる収益。天然果実（作物・家畜の子）と法定果実（賃料・利息）。建物を自分で使って得た利益も果実と同じに扱われる。", "e": "善意の占有者は占有物から生じる果実を取得できる（民法189条1項）。悪意の占有者は返さなければならない。果実を取った善意占有者は通常の必要費を自分で負担する（民法196条1項ただし書）。", "c": "c55_10.html", "ct": "10 章「物」"}, "teitoken": {"t": "抵当権", "m": "借金の担保として不動産に設定する権利。占有は移さず、返済がなければ競売してその代金から優先して回収する。設定しても所有者はそのまま使える。", "e": "共有者は自分の持分だけに抵当権を設定できる（他の共有者の同意は要らない）。抵当権の登記がある建物を共用部分とするには抵当権者の承諾が要る。抵当建物が取り壊されて動産になれば抵当権は消える。借地上の建物の抵当権は借地権にも及ぶ。", "c": "c55_14b.html", "ct": "16 章「詐欺・強迫」"}, "riko": {"t": "履行", "m": "義務（債務）を実際に果たすこと。", "e": "他人の代理人として契約をした人は、代理権の証明も本人の追認も無いときは、相手方の選択で履行か損害賠償の責任を負う。遺産分割協議で負担した債務を一人が履行しなくても、それを理由に他の相続人は協議を解除できない。", "c": "c55_20b.html", "ct": "27 章「期限・期間」"}, "taiko": {"t": "対抗", "m": "自分の権利を相手に対して主張して通すこと。「登記がなければ第三者に対抗できない」は、登記を備えていないと、その権利を第三者に向かって主張できないという意味。", "e": "AがBに土地を売り、その後Cにも売って C が先に登記したときは、BはCに所有権を対抗できない（民法177条）。無権原の占有者や前の所有者は「第三者」に当たらないので、登記が無くても対抗できる。", "c": "c56_02.html", "ct": "34 章「不動産の物権変動と登記」"}, "hitanpo-saiken": {"t": "被担保債権", "m": "抵当権や質権などの担保権によって担保されている債権。", "e": "質権者は、被担保債権の全部の弁済を受けるまで、質物の全部に質権を行使できる。質権の被担保債権は金銭債権に限られず、物の引渡請求権でもよい。", "c": "c55_21.html", "ct": "28 章「時効の援用・放棄」"}, "daii": {"t": "代位（代位申請）", "m": "本来の申請人（被代位者）が申請してくれないとき、その人に対して債権を持つ人（代位者）が、自分の権利を守るために本人に代わって登記を申請すること。", "e": "土地の一部を買った人が、売主に代位して分筆を申請する（分筆しないと自分への移転登記ができないから）。抵当権者が順次代位して分筆を申請する。代位できるのは「その登記をしないと自分の権利の登記ができない」関係があるときで、地役権者は一筆の一部にも登記できるので代位できない。申請情報に代位者・被代位者・代位原因を書き、代位原因を証する情報を添える。"}, "senyu": {"t": "占有", "m": "物を自分のために事実上支配していること。所有権があるかどうかとは別。占有そのものが法律で守られ、占有の訴えや取得時効の土台になる。", "e": "借りて住んでいる人も占有者。占有者は所有の意思・善意・平穏・公然が推定される（民法186条）。前の占有者の占有を自分の占有に足して主張できるが、その瑕疵（悪意など）も引き継ぐ（民法187条）。", "c": "c55_21.html", "ct": "28 章「時効の援用・放棄」"}, "senyu-no-uttae": {"t": "占有の訴え", "m": "占有を奪われたり妨げられたりした占有者が、所有権の有無にかかわらず占有の回復や妨害の排除を求める訴え。占有回収（奪われた）・占有保持（妨害された）・占有保全（妨害のおそれ）の三つ。", "e": "借りて住んでいる人が追い出されたら、所有者でなくても占有回収の訴えができる（民法197条・200条）。奪われた時から1年以内。占有の訴えに対して本権を理由に裁判することはできないが、本権の訴えを別に起こすことはできる（民法202条）。", "c": "c56_12.html", "ct": "43 章「占有の訴え」"}, "shodaku": {"t": "承諾（第三者の承諾）", "m": "その登記で不利益を受ける第三者が同意すること。承諾を証する情報（承諾書＋印鑑証明書）で示す。", "e": "分筆後の一方の土地の抵当権を消滅させるときの抵当権者、持分の更正で持分を更正される他の共有者（増える側も減る側も）、共用部分にする建物に権利を持つ人。合筆の制限は承諾では外せない（承諾書を付けても抵当権のある土地は合筆できない）。", "c": "c55_11.html", "ct": "11 章「法律行為」"}, "shometsu-jiko": {"t": "消滅時効", "m": "権利を一定期間使わないでいると消滅する仕組み。所有権は消滅時効にかからず、所有権に基づく物権的請求権も独立に時効消滅しない。", "e": "債権は権利を行使できることを知った時から5年、行使できる時から10年で消える（民法166条1項）。所有権と、所有権に基づく返還請求権は何年放っておいても消えない（民法166条2項、大判大5.6.23）。", "c": "c55_21.html", "ct": "28 章「時効の援用・放棄」"}, "hozon-koi": {"t": "保存行為・管理行為・変更行為", "m": "共有物について、現状を守る行為が保存行為（各共有者が一人でできる）、使い方を決めるのが管理（持分の価格の過半数）、形や性質を変えるのが変更（全員の同意。ただし軽微な変更は過半数）。", "e": "不実の登記の抹消請求、無権原の占有者への明渡請求、地積の更正の登記、合体による登記等は保存行為。賃貸借の解除、分筆・合筆の登記は管理（軽微変更）。建物の取壊しや売却は変更・処分で全員。"}, "daisansha": {"t": "第三者", "m": "当事者以外の人。ただし条文ごとに範囲が違う。民法177条の「第三者」は、登記が無いことを主張する正当な利益のある人に限られ、無権原の占有者や前の所有者は含まない。", "e": "AからBへの売買の後にAから同じ土地を買ったCは177条の第三者（Bは登記がないと負ける）。土地を不法に占有しているDは第三者でない（Bは登記がなくても明渡しを請求できる）。", "c": "c55_06.html", "ct": "6 章「制限行為能力者の相手方の保護」"}, "bensai": {"t": "弁済", "m": "債務を果たすこと。債権者の側からは「弁済を受ける」という。", "e": "抵当権者は、担保の不動産から、他の債権者より先に弁済を受けられる。債務の一部でも弁済すると債務の承認に当たり、時効は残りを含む債務全体について更新する。", "c": "c55_21b.html", "ct": "29 章「時効の完成猶予・更新」"}, "junyo": {"t": "準用", "m": "ある場面のために書かれた条文を、似た別の場面にも当てはめて使うこと。条文に「〜の規定は〜について準用する」と書いてある。", "e": "子の代襲相続を定めた民法887条2項は、889条2項によって兄弟姉妹の場合に準用される（だから甥・姪は代襲できる）。直系尊属には準用されていないので祖父母は代襲しない。令16条2項の印鑑証明書の定めは、地図訂正の申出には準用されていない。", "c": "c56_14.html", "ct": "45 章「隣地の使用と囲繞地通行権」"}, "bukken": {"t": "物権", "m": "権利の種類の一つ。地上権や不動産質権も物権に当たる。", "e": "物権の設定と移転は、当事者の意思表示だけで効力を生じる。不動産の物権の得喪と変更は登記、動産の物権の譲渡は引渡しがないと、第三者に対抗できない。", "c": "c56_01.html", "ct": "33 章「物権とは」"}, "k:存続期間": {"t": "存続期間", "m": "権利が続く期間。"}, "k:可分": {"t": "可分", "m": "分けることができること。分けられないことを、不可分という。"}, "k:執行": {"t": "執行", "m": "裁判所などの手続で、権利の内容を強制的に実現すること。"}, "k:回復": {"t": "回復", "m": "盗まれた物や失くした物を、持っている人から取り戻すこと。", "c": "c56_08.html", "ct": "40 章「動産の物権変動と即時取得」"}, "k:使用": {"t": "使用", "m": "使用は、自分で使うことです。収益は、人に貸して賃料を得るように、物から利益を得ることです。処分は、「捨てる」の意味ではなく、売る、人にあげる、取り壊すなど、物や権利を手放したり無くしたりすることです。", "c": "c55_01.html", "ct": "1 章「民法の基本原則」"}, "k:収益": {"t": "収益", "m": "使用は、自分で使うことです。収益は、人に貸して賃料を得るように、物から利益を得ることです。処分は、「捨てる」の意味ではなく、売る、人にあげる、取り壊すなど、物や権利を手放したり無くしたりすることです。", "c": "c55_01.html", "ct": "1 章「民法の基本原則」"}, "k:対抗する": {"t": "対抗する", "m": "自分の権利を、相手に主張して認めさせることです。高橋さんは、鈴木さんに「この土地は私のものです」と言えます。", "c": "c55_06.html", "ct": "6 章「制限行為能力者の相手方の保護」"}, "k:収取": {"t": "収取", "m": "果実を取り入れて自分のものにすることを、収取と呼びます。", "c": "c55_10.html", "ct": "10 章「物」"}, "k:契約": {"t": "契約", "m": "契約は、申込みと承諾という、向かい合う二つの意思表示が合うことで成り立つ法律行為です。", "c": "c55_11.html", "ct": "11 章「法律行為」"}, "k:目的": {"t": "目的", "m": "法律で「目的」と言うときは、「ねらい」の意味ではなく、契約や権利の対象を指すことがあります。対象になっている物を、目的物と呼びます。この売買の目的物は、畑です。", "c": "c55_11.html", "ct": "11 章「法律行為」"}, "k:目的物": {"t": "目的物", "m": "法律で「目的」と言うときは、「ねらい」の意味ではなく、契約や権利の対象を指すことがあります。対象になっている物を、目的物と呼びます。この売買の目的物は、畑です。", "c": "c55_11.html", "ct": "11 章「法律行為」"}, "k:配当": {"t": "配当", "m": "売られた代金を分けること。"}, "k:財産権": {"t": "財産権", "m": "お金に換えられる価値を持つ権利を財産権と呼びます。", "c": "c55_22b.html", "ct": "31 章「取得時効の対象・効果」"}, "k:担保物権": {"t": "担保物権", "m": "土地の利用に関する物権を用益物権、債権の担保（返してもらえないときの備え）のための物権を担保物権と呼びます。", "c": "c56_01.html", "ct": "33 章「物権とは」"}, "k:物権変動": {"t": "物権変動", "m": "物権が生じたり、移ったり、変わったり、消えたりすることを、物権変動と呼びます。", "c": "c56_01.html", "ct": "33 章「物権とは」"}, "k:留置権": {"t": "留置権", "m": "他人の物を持っている人が、その物に関して生じた債権の弁済を受けるまで、その物を手元にとどめておける権利が留置権です。", "c": "c56_21.html", "ct": "53 章「担保物権の性質・留置権・先取特権」"}, "k:即時取得": {"t": "即時取得", "m": "動産を、取引で、平穏に、かつ公然と占有し始めた人が、善意で過失が無ければ、すぐにその動産の権利を取得すること。", "c": "c56_08.html", "ct": "40 章「動産の物権変動と即時取得」"}, "k:償還": {"t": "償還", "m": "人が払った費用などを、その人に返すこと。", "c": "c56_11.html", "ct": "42 章「占有の承継と、占有者の権利・義務」"}, "k:設定者": {"t": "設定者", "m": "地上権を持つ人を地上権者、地上権を設定した土地の所有者を設定者と呼びます。", "c": "c56_20.html", "ct": "51 章「地上権・永小作権」"}, "k:不可抗力": {"t": "不可抗力", "m": "人の力では防げない出来事を不可抗力と呼び、権利を持つ人が、自分からその権利を手放すことを放棄と呼びます。", "c": "c56_20.html", "ct": "51 章「地上権・永小作権」"}, "k:物上代位": {"t": "物上代位", "m": "目的物に代わる金銭などに権利を使うことを物上代位と呼び、そのお金の払渡しや引渡しの前に差し押さえなければなりません。", "c": "c56_21.html", "ct": "53 章「担保物権の性質・留置権・先取特権」"}, "k:留置": {"t": "留置", "m": "手元にとどめておくことを留置、留置権を持つ人を留置権者、留置している物を留置物と呼びます。", "c": "c56_21.html", "ct": "53 章「担保物権の性質・留置権・先取特権」"}, "k:留置物": {"t": "留置物", "m": "手元にとどめておくことを留置、留置権を持つ人を留置権者、留置している物を留置物と呼びます。", "c": "c56_21.html", "ct": "53 章「担保物権の性質・留置権・先取特権」"}, "k:弁済期": {"t": "弁済期", "m": "債務者が弁済をしなければならない時期を弁済期と呼び、弁済期にない債権のためには留置できません。", "c": "c56_21.html", "ct": "53 章「担保物権の性質・留置権・先取特権」"}, "k:不可分性": {"t": "不可分性", "m": "債権の全部の弁済を受けるまで、目的物の全部について担保物権を使える性質。", "c": "c56_21.html", "ct": "53 章「担保物権の性質・留置権・先取特権」"}, "k:動産質": {"t": "動産質", "m": "動産を目的とする質権。"}, "k:不動産質": {"t": "不動産質", "m": "不動産を目的とする質権。"}, "k:権利質": {"t": "権利質", "m": "債権などの財産権を目的とする質権。"}, "k:転質": {"t": "転質", "m": "質権者が、質物に、さらに自分の債権者のための質権を付けることを、転質と呼びます。"}, "k:第三債務者": {"t": "第三債務者", "m": "質権の目的になった債権の債務者を、第三債務者と呼びます。"}, "k:債権の目的物": {"t": "債権の目的物", "m": "債権で、債務者が渡さなければならない物やお金。"}}, "skip": ["不動産", "一不動産一登記記録", "非課税"]}</script>
+<script>document.querySelectorAll('.q button').forEach(b=>b.addEventListener('click',()=>{const q=b.closest('.q');q.classList.add('done');q.querySelectorAll('button').forEach(x=>x.classList.toggle('ok',x.hasAttribute('data-ok')));if(!b.hasAttribute('data-ok'))b.classList.add('ng');}));
+const bar=document.querySelector('.bar .prog i'),now=document.querySelector('.bar .now'),hs=[...document.querySelectorAll('.sheet h2')];
+function upd(){const d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?100*d.scrollTop/m:0)+'%';let c='';for(const x of hs){if(x.getBoundingClientRect().top<120)c=x.dataset.t||'';}now.textContent=c;}
+addEventListener('scroll',upd,{passive:true});upd();
+// 用語の小窓。本文に出てくる用語集の語（やさしい版と同じ用語集）に点線を引き、押すと意味を下に出す。
+// 同じ語は、場面ごと（場面の無い章は節ごと）に最初の 1 回。見出し・リンク・ボタン・過去問の一覧・図・表の見出しの中は対象にしない。
+// 太字（その場で教えている語）には点線を引かず、その場面ではもう引かない。教科書の章で教えた語は、小窓に「教えた章」へのリンクが出る。
+(function () {
+  if (!window.YG) return;
+  const A = YG.alias, E = YG.ent;
+  const SK = new Set(YG.skip || []);   // 中に用語を含むが別の語（不動産の中の「動産」など）。先に食わせて、小窓にしない
+  const ks = Object.keys(A).concat([...SK]).sort((a, b) => b.length - a.length);
+  if (!ks.length) return;
+  const re = new RegExp(ks.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g');
+  const NG = 'a,button,summary,.meta,.labs,svg,h1,h2,h3,th,.bamen,.yg,.saki,nav,.stat,.kick,script,style';
+  document.querySelectorAll('.hero,.sheet').forEach(sec => {
+    let seen = new Set();
+    const w = document.createTreeWalker(sec, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+      acceptNode: n => n.nodeType === 1
+        ? (n.classList.contains('bamen') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP)   // 場面の区切りだけ拾う
+        : ((n.parentElement && n.parentElement.closest(NG)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT)
+    });
+    const ns = []; while (w.nextNode()) ns.push(w.currentNode);
+    ns.forEach(n => {
+      if (n.nodeType === 1) { seen = new Set(); return; }   // 場面が変わったら、もう一度引く
+      const s = n.nodeValue; let last = 0, f = null, m; re.lastIndex = 0;
+      const futo = n.parentElement.tagName === 'B';
+      while ((m = re.exec(s))) {
+        if (SK.has(m[0])) continue;
+        const id = A[m[0]]; if (seen.has(id)) continue; seen.add(id);
+        if (futo) continue;
+        f = f || document.createDocumentFragment();
+        f.append(s.slice(last, m.index));
+        const b = document.createElement('span'); b.className = 'yg'; b.tabIndex = 0; b.setAttribute('role', 'button'); b.dataset.y = id; b.textContent = m[0];
+        f.append(b); last = m.index + m[0].length;
+      }
+      if (f) { f.append(s.slice(last)); n.replaceWith(f); }
+    });
+  });
+  const p = document.createElement('div'); p.id = 'ygp'; p.hidden = true; p.setAttribute('role', 'dialog'); document.body.append(p);
+  function show(el) {
+    const e = E[el.dataset.y]; if (!e) return;
+    p.textContent = '';
+    const t = document.createElement('b'); t.textContent = e.t;
+    const m = document.createElement('p'); m.textContent = e.m; p.append(t, m);
+    if (e.e) { const x = document.createElement('p'); x.className = 'e'; x.textContent = e.e; p.append(x); }
+    if (e.c) { const a = document.createElement('a'); a.className = 'c'; a.href = e.c; a.textContent = e.ct + ' で学んだ語 ›'; p.append(a); }
+    const c = document.createElement('button'); c.type = 'button'; c.textContent = '閉じる'; c.addEventListener('click', () => { p.hidden = true; }); p.append(c);
+    p.hidden = false;
+  }
+  document.addEventListener('click', ev => {
+    const y = ev.target.closest('.yg'); if (y) { show(y); return; }
+    if (!ev.target.closest('#ygp')) p.hidden = true;
+  });
+  document.addEventListener('keydown', ev => {
+    if (ev.key === 'Escape') p.hidden = true;
+    if (ev.key === 'Enter' && document.activeElement && document.activeElement.classList.contains('yg')) show(document.activeElement);
+  });
+})();
+</script>
+</html>

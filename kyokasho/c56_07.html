@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>39 章 物権的請求権｜民法の教科書｜ちょらぼ</title>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C34PHRSJN4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-C34PHRSJN4");
+  </script>
+<meta name="description" content="土地家屋調査士試験の無料教科書（民法・物権）。39 章「物権的請求権」。返還・妨害排除・妨害予防／故意・過失は要らない／請求の相手方">
+<meta name="robots" content="index,follow">
+<meta name="bingbot" content="noindex">
+<link rel="canonical" href="https://cholabo.com/kyokasho/c56_07.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ちょらぼ">
+<meta property="og:title" content="39 章 物権的請求権｜ちょらぼ教科書">
+<meta property="og:description" content="土地家屋調査士試験の無料教科書（民法・物権）。39 章「物権的請求権」。返還・妨害排除・妨害予防／故意・過失は要らない／請求の相手方">
+<meta property="og:url" content="https://cholabo.com/kyokasho/c56_07.html">
+<meta property="og:image" content="https://cholabo.com/ogimage.png"><meta property="og:locale" content="ja_JP">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>/* 教科書の段の見た目（build/kyokasho_kyo.py が各章に埋め込む）。2026-11-20
+   方針: 色は 3 つまで（緑＝決まり、金＝見方、藍＝基本の考え）。枠線と色面を減らし、余白と文字の大きさで区別する。 */
+:root{
+  --paper:#f6f4ef; --sheet:#fff; --ink:#22262b; --sub:#6b7078; --faint:#9a9ea5; --line:#e7e3da;
+  --green:#1d6b57; --green-w:#eef5f1; --gold:#9a6d12; --gold-w:#fbf5e4; --indigo:#434c9c; --indigo-w:#f1f2fa;
+  --maru:#c0392b; --batsu:#2b4bb0;
+  --serif:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+  --sans:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic UI","Noto Sans JP",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.95;-webkit-font-smoothing:antialiased;font-feature-settings:"palt"}
+a{color:var(--green)}
+main{max-width:700px;margin:0 auto;padding:0 16px 80px}
+
+/* 上の帯: いまの章と、どこまで読んだか */
+.bar{position:sticky;top:0;z-index:10;background:rgba(246,244,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:700px;margin:0 auto;padding:10px 16px 9px;display:flex;align-items:baseline;gap:10px;font-size:13px;color:var(--sub)}
+.bar b{font-family:var(--serif);font-size:15px;color:var(--ink);letter-spacing:.04em}
+.bar .now{margin-left:auto;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:55%}
+.bar .prog{height:2px;background:transparent}.bar .prog i{display:block;height:2px;width:0;background:var(--green);transition:width .1s linear}
+
+/* 章の頭 */
+.hero{padding:44px 4px 20px}
+.hero .kick{font-size:12.5px;letter-spacing:.18em;color:var(--green);font-weight:700}
+.hero h1{font-family:var(--serif);font-size:38px;font-weight:700;letter-spacing:.08em;line-height:1.3;margin:6px 0 10px}
+.hero .sub{color:var(--sub);font-size:15px;line-height:1.8;margin:0 0 16px}
+.hero .stat{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--sub);padding-top:14px;border-top:1px solid var(--line)}
+.hero .stat b{font-family:var(--serif);font-size:20px;color:var(--ink);margin-right:3px;font-weight:700}
+.hero .iri{display:block;margin-top:14px;font-size:13px;line-height:1.6;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:8px 14px;background:var(--sheet)}
+.hero .iri:before{content:"先に読む";display:block;font-size:11px;letter-spacing:.12em;color:var(--faint)}
+.hero .iri:after{content:" ›";color:var(--green)}
+
+.sheet{background:var(--sheet);border-radius:18px;padding:26px 24px 24px;margin:18px 0;box-shadow:0 1px 2px rgba(40,35,20,.04),0 8px 24px -12px rgba(40,35,20,.10)}
+.sheet.fig0{padding:18px 24px 14px}
+.figcap{font-size:12.5px;color:var(--sub);text-align:center;line-height:1.7;margin:6px 0 0}
+.fig{display:block;margin:16px auto;max-width:100%;height:auto}
+
+.toc{padding:18px 24px}
+.toc .t{font-size:12px;letter-spacing:.14em;color:var(--faint)}
+.toc ol{list-style:none;margin:6px 0 0;padding:0;counter-reset:t}
+.toc li{counter-increment:t;border-top:1px solid var(--line)}.toc li:first-child{border-top:0}
+.toc a{display:flex;gap:12px;align-items:baseline;padding:9px 0;color:var(--ink);text-decoration:none;font-size:15px}
+.toc a:before{content:counter(t);font-family:var(--serif);font-size:15px;color:var(--green);width:1.2em;text-align:center}
+.toc a .n{margin-left:auto;font-size:12px;color:var(--faint)}
+
+/* 節 */
+.sheet h2{font-family:var(--serif);font-size:23px;font-weight:700;letter-spacing:.05em;line-height:1.5;margin:0 0 14px;display:flex;gap:12px;align-items:center}
+.sheet h2 .num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font-family:var(--sans);font-size:14px;font-weight:700;display:grid;place-items:center;letter-spacing:0}
+.sheet.yomi h2 .num{background:var(--faint)}
+.sheet.yomi h2:after{content:"読みもの";font-family:var(--sans);font-size:11px;font-weight:400;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:0 9px;letter-spacing:.08em}
+.sheet h3{font-size:15px;margin:22px 0 4px;color:var(--sub)}
+p{margin:14px 0}
+.koe,.hook{margin:18px 0 10px}
+
+/* 決まりの文 */
+.rule{position:relative;margin:16px 0 8px;padding:14px 16px 9px 20px;background:var(--green-w);border-radius:12px;font-weight:600;font-size:16.5px;line-height:1.85}
+.rule:before{content:"";position:absolute;left:8px;top:16px;bottom:14px;width:3px;border-radius:2px;background:var(--green)}
+.rule .meta{display:block;margin-top:5px;font-size:11.5px;font-weight:400;color:var(--faint);line-height:1.6}
+.rule .meta a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+.rule .meta summary{cursor:pointer;list-style:none}.rule .meta summary::-webkit-details-marker{display:none}
+.rule .meta .kq{color:var(--green);font-weight:600;white-space:nowrap;margin-left:2px}
+.rule .meta .kq:after{content:" ▾"}.rule .meta[open] .kq:after{content:" ▴"}
+.rule .meta ul{list-style:none;margin:8px 0 6px;padding:10px 12px;background:#fff;border-radius:10px;font-size:13px;color:#4a4f57;line-height:1.75}
+.rule .meta li{margin:0 0 10px}.rule .meta li:last-child{margin:0}
+.rule .meta .lab{font-weight:700;color:var(--green);text-decoration:none}
+.rule .meta .ans{font-weight:700;margin-left:4px}.rule .meta .o{color:var(--maru)}.rule .meta .x{color:var(--batsu)}
+.ctx{color:var(--faint)}
+
+/* 理由 */
+.why2{margin:6px 0 12px 20px;font-size:14.5px;color:#4a4f57;line-height:1.85}
+.why2 b,.why2 summary{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--green);margin-right:8px}
+.why2.tatamu{margin-top:0}.why2.tatamu summary{cursor:pointer;list-style:none;display:inline-block;color:var(--faint);font-weight:400;letter-spacing:.06em}
+.why2.tatamu summary::-webkit-details-marker{display:none}
+.why2.tatamu summary:after{content:" ▾"}.why2.tatamu[open] summary:after{content:" ▴"}
+.why2.tatamu[open] summary{display:block;color:var(--green);font-weight:700;letter-spacing:.12em}
+
+/* 出題・あとでつながる */
+.deru,.ato{margin:12px 0;padding:10px 0 0;border-top:1px dashed var(--line);font-size:13.5px;color:#4a4f57;line-height:1.8}
+.deru b,.ato b{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;margin-right:8px;color:var(--green)}
+.ato b{color:var(--sub)}
+.deru .labs{display:block;font-size:11.5px;color:var(--faint);margin-top:2px}.deru .labs a{color:var(--faint);text-underline-offset:3px}
+
+/* 見方・基本の考え */
+.back,.kangae{margin:16px 0;padding:12px 16px;border-radius:12px;font-size:14.5px;line-height:1.85}
+.back{background:var(--gold-w)}.back a{color:var(--gold);font-weight:700;text-decoration:none;font-size:14.5px}
+.kangae{background:var(--indigo-w)}.kangae b{color:var(--indigo)}.kangae a{font-size:12px;color:var(--indigo);margin-left:6px;text-decoration:none;white-space:nowrap}
+
+/* 確かめ */
+.q{margin:20px 0 6px;padding:16px 18px 14px;border:1.5px solid var(--line);border-radius:16px;background:#fdfcfa}
+.q>b{display:inline-block;font-size:11px;letter-spacing:.14em;color:#fff;background:var(--ink);border-radius:999px;padding:1px 11px;margin-bottom:6px;font-weight:700}
+.q br:first-of-type{display:none}
+.q .btns{display:flex;gap:10px;margin-top:10px}
+.q button{flex:1;height:46px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-size:20px;font-family:var(--sans);color:var(--ink);cursor:pointer;transition:background .15s,border-color .15s}
+.q button:hover{border-color:#bbb}
+.q.done button.ok{background:#e4f3ea;border-color:#7dbf9c;font-weight:700}
+.q.done button.ng{background:#fbe3e1;border-color:#e3a39c}
+.chu{display:block;color:#9a6d12;font-size:12.5px;line-height:1.7;margin-top:2px}
+.kakomon .q{margin:14px 0 4px}.kakomon .q>b{background:var(--green)}
+.q .kr{display:block;margin:6px 0 4px;padding-left:10px;border-left:3px solid var(--line);color:var(--ink)}.q a.ap{font-size:12.5px;color:var(--green);text-decoration:none;font-weight:700}
+.q .ans{display:none;margin-top:10px;font-size:14px;line-height:1.8;color:#4a4f57}.q.done .ans{display:block}
+
+/* まとめ・表 */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.7;margin:10px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+thead th,tr:first-child th{font-size:12px;color:var(--sub);font-weight:700;letter-spacing:.06em;border-bottom:1.5px solid var(--ink)}
+tr:not(:first-child) th:first-child{color:var(--sub);font-weight:600;white-space:nowrap}
+table{table-layout:auto;word-break:break-all;overflow-wrap:anywhere}
+.matome h2 .num{background:var(--ink)}
+.shiten{margin:6px 0 18px;padding:14px 16px 8px;border-radius:12px;background:var(--green-w)}
+.shiten h3{margin:0 0 6px;font-size:12px;color:var(--green);letter-spacing:.08em}
+.shiten ol{margin:0;padding-left:1.3em}.shiten li{margin:0 0 10px;font-size:14.5px;line-height:1.85}
+.shiten li b{display:block}
+/* 過去問に出ていない決まり（11/24 夜）: 最初の畳んだ版の見た目で、畳まない。灰色の小さな札に、決まりの文を箇条で */
+.hoka{margin:22px 0 4px;padding:12px 16px 8px;border-radius:12px;background:var(--paper)}
+.hoka .hoka-t{font-size:14px;font-weight:700;color:var(--sub)}
+.hoka p{font-size:13px;color:var(--sub);line-height:1.8;margin:6px 0 8px}
+.hoka ul{margin:0;padding-left:1.2em}.hoka li{font-size:14px;line-height:1.85;margin:0 0 8px}
+.hoka li .src{font-size:11.5px;color:var(--faint);white-space:nowrap}.hoka li .src a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+
+.foot{display:flex;justify-content:space-between;gap:12px;margin:26px 0 10px;font-size:14px}
+.foot a,.foot span{flex:1;padding:14px 16px;border-radius:14px;background:var(--sheet);text-decoration:none;color:var(--ink);box-shadow:0 1px 2px rgba(40,35,20,.04)}
+.foot small{display:block;font-size:11px;color:var(--faint);letter-spacing:.1em}
+.foot .next{text-align:right}.foot span{color:var(--faint)}
+.note{font-size:12px;color:var(--faint);line-height:1.8;margin:18px 4px}
+small{color:var(--sub)}
+
+@media (max-width:480px){
+  body{font-size:15.5px}.hero{padding-top:30px}.hero h1{font-size:31px}
+  .sheet{padding:22px 18px 20px;border-radius:16px}.sheet h2{font-size:20.5px}
+  .rule{font-size:16px}
+}
+.rule.saikei{background:#f6f5f1}.rule.saikei:before{background:var(--faint)}.rule .meta .sk{color:var(--sub)}
+.kj{display:flex;gap:10px;flex-wrap:wrap}.kj a{font-size:13.5px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 14px;color:var(--green);background:#fff}
+.sheet h3{font-size:13px;letter-spacing:.1em;color:var(--sub);margin:26px 0 2px;padding-top:14px;border-top:1px solid var(--line)}
+.saki{font-size:12px;color:var(--sub);margin:-2px 0 10px 20px}.saki:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:6px;vertical-align:1px}
+td.grp{font-size:12.5px;font-weight:700;color:var(--green);letter-spacing:.04em;padding-top:16px;border-bottom:1px solid var(--green)}
+table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:38%}
+/* スマホ幅の表（11/22 管理人「スマホだとやたら縦長になる」）: 行の見出しを折り返し、列の幅を決める。札の余白にはみ出して幅をかせぐ。列の数の class（c2〜c5）は build が付ける */
+@media (max-width:520px){
+  table{table-layout:fixed;font-size:13px;line-height:1.6;width:calc(100% + 20px);margin:10px -10px;word-break:normal;line-break:strict}
+  th,td{padding:8px 5px}
+  thead th,tr:first-child th{font-size:11.5px;letter-spacing:0}
+  tr:not(:first-child) th:first-child,table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:auto}
+  table.c2 tr:first-child>:first-child{width:30%}
+  table.c2.sakai tr:first-child>:first-child{width:38%}
+  table.c3 tr:first-child>:first-child{width:23%}
+  table.c4 tr:first-child>:first-child{width:25%}
+  table.c5 tr:first-child>:first-child{width:22%}
+  table.c3,table.c4,table.c5{font-size:12.5px}
+}
+
+/* 用語の小窓 */
+.yg{border-bottom:1px dotted currentColor;cursor:help}
+.yg:focus-visible{outline:2px solid #6b8e4e;outline-offset:2px;border-radius:3px}
+#ygp{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;width:min(560px,calc(100% - 24px));max-height:60vh;overflow:auto;background:#fffdf6;color:#222;border:1px solid #cfc7b0;border-radius:14px;padding:14px 16px 12px;box-shadow:0 10px 34px rgba(0,0,0,.2);z-index:60;font-size:14px;line-height:1.75}
+#ygp[hidden]{display:none}
+#ygp b{display:block;font-size:15px;margin-bottom:4px}
+#ygp p{margin:0 0 6px}
+#ygp p.e{color:#555;font-size:13px}
+#ygp a.c{display:block;margin:2px 0 0;font-size:13px;color:#1d6b57;text-decoration:none;font-weight:700}
+#ygp button{display:block;margin:6px 0 0 auto;border:1px solid #cfc7b0;background:#fff;border-radius:8px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}
+
+/* ことばの箱（まぎらわしい語を並べて説明する） */
+dl.kotoba{margin:18px 0;padding:12px 16px 6px;background:#f7f5ee;border:1px solid #e3ddc9;border-radius:12px}
+dl.kotoba .kt{font-size:12px;letter-spacing:.12em;color:#7a6f52;margin-bottom:6px}
+dl.kotoba dt{font-weight:700;margin-top:8px}
+dl.kotoba dd{margin:2px 0 8px;line-height:1.8}
+
+/* 話の場面 */
+.bamen{margin:34px 0 12px;padding-top:18px;border-top:1px solid #e6e1d2;font-family:"Shippori Mincho",serif;font-weight:700;font-size:19px;line-height:1.5}
+.bamen > span:first-child{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-size:12px;font-weight:500;letter-spacing:.14em;color:#8a7a4f;margin-bottom:2px}
+h2 + .bamen{border-top:0;padding-top:0;margin-top:14px}
+p.ketsu{margin:14px 0;padding:10px 14px;border-left:4px solid #c9a44a;background:#fbf7ea;border-radius:0 10px 10px 0;font-weight:500}
+.sheet > .bamen:first-child{border-top:0;padding-top:0;margin-top:4px}
+/* 11/26 過去問の無い単元のまとめ: 区切りは場面と同じ、札は欄と同じ見た目（場面の中なので、上の余白だけ詰める） */
+.hoka.fuda{margin:14px 0 4px}
+.bamen.tangen > span:first-child{color:var(--sub)}
+/* 11/27 見本: 2 周目に回す所（過去問に出ていない単元のまとめ・章末の欄）を、題だけ出して折りたたむ */
+details.tatamu{margin:26px 0 10px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper)}
+details.tatamu > summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:10px;padding:12px 14px;font-size:15px;line-height:1.5}
+details.tatamu > summary::-webkit-details-marker{display:none}
+details.tatamu > summary:after{content:"開く";margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu[open] > summary:after{content:"閉じる"}
+details.tatamu > summary .nishu{flex:none;font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff}
+details.tatamu > summary b{font-family:"Shippori Mincho",serif;font-size:16px}
+details.tatamu > summary em{font-style:normal;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu .tatamu-in{padding:0 14px 12px}
+details.tatamu .tatamu-in > p.koe:first-child{margin-top:4px}
+details.tatamu .hoka.fuda{background:#fff}
+.toc a .n{margin-left:auto}
+details.tatamu.ko{margin:14px 0 4px}
+details.tatamu.ko > summary b{font-family:inherit;font-size:14px;font-weight:700;color:var(--sub)}
+.nishu-note{margin:14px 0 0;padding:10px 14px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper);font-size:14px;line-height:1.8;color:var(--sub)}
+.nishu-note .nishu{font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff;margin-right:8px;white-space:nowrap}
+.sheet.matome > details.tatamu{margin:0}
+</style>
+<div class="bar"><div class="in"><a href="/" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">トップ</a><a href="./" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">目次</a><span>民法</span><b>物権的請求権</b><span class="now"></span></div><div class="prog"><i></i></div></div>
+<main>
+<header class="hero"><div class="kick">教科書　民法</div><h1>物権的請求権</h1>
+<p class="sub">所有権を邪魔された人は、だれに、何を求めることができるでしょうか。物を返せ・邪魔をやめよと求める権利を見ます。</p>
+<div class="stat"><span><b>5</b>決まり</span><span><b>5</b>過去問の肢</span><span><b>5</b>確かめ</span></div>
+</header>
+<nav class="sheet toc"><div class="t">この章の流れ</div><ol><li><a href="#b1">物権的請求権の 3 つの形</a></li><li><a href="#b2">放置された物の撤去</a></li><li><a href="#b3">登記の名義を残した前の所有者</a></li><li><a href="#b4">権原なく貸した人への返還請求</a></li><li><a href="#b5">占有補助者</a></li><li><a href="#kakomon">この章の過去問を解く<span class="n">5 肢</span></a></li></ol></nav>
+<section class="sheet" id="s1">
+<div class="bamen" id="b1"><span>場面 1</span>物権的請求権の 3 つの形</div><p class="koe">佐藤さんの家の隣に、鈴木さんの家があります。鈴木さんは、庭の大きな木を、毎年きちんと手入れしていました。ところが、外から見ても気づけない根の腐れで、その木が根元から倒れ、佐藤さんの庭に倒れ込みました。鈴木さんには、故意も過失もありません。佐藤さんは、鈴木さんに、木を取り除くよう求めることができるでしょうか。</p><p class="ketsu">できます。佐藤さんは、所有権に基づいて、鈴木さんに木を取り除くよう求めることができます。鈴木さんに故意も過失も無くても、同じです。</p><p class="koe">所有権のように物を直接支配する権利を物権と呼び、物権を持つ人が、物を返せ、邪魔をやめよと求める権利を、物権的請求権と呼ぶのでした（取得時効の対象・効果の章）。物権的請求権は、邪魔のされ方によって、次の 3 つに分かれます。</p><dl class="kotoba narabe"><dt>返還請求権</dt><dd>物を他人に占有されているときに、その物を返すよう求める権利。</dd><dt>妨害排除請求権</dt><dd>物を占有されるのではない形で、物権が邪魔されているときに、その邪魔を取り除くよう求める権利。</dd><dt>妨害予防請求権</dt><dd>物権が邪魔されるおそれがあるときに、そうならないよう手当てをするよう求める権利。</dd></dl><p class="koe">倒れた木は、佐藤さんの庭を占有しているのではなく、庭を使うのを邪魔しています。佐藤さんが求めるのは、妨害排除請求権です。</p><p class="koe">故意か過失によって他人に損害を与えた人は、その損害を賠償する責任を負い、故意も過失もなければ、賠償の責任を負わないのが原則でした（民法の基本原則の章の、過失責任の原則）。これは、損害を賠償する責任の話です。物権的請求権は、損害を埋め合わせるよう求めるものではなく、所有権の中身を元に戻すよう求めるものです。だから、邪魔されている状態があれば足り、相手の落ち度は問いません。</p><div class="rule" id="minpo-bukken-bukkenteki-kashitsu-fuyo">所有権に基づく妨害排除請求権の行使には、妨害状態の発生について相手方の故意又は過失を要しない。<details class="meta"><summary><a href="https://cholabo.jp/jobun/minpo206.html" target="_blank" rel="noopener" title="民法206条">民法206条</a>・<span title="大判昭12.11.19（民集16巻1881頁）">大判昭12.11.19（民集16巻1881頁）</span>　<span class="kq">過去問 2</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=R1-1-ウ&mode=year" target="_blank" rel="noopener">R1-1-ウ</a>　<span class="ctx">Aが所有し、所有権の登記名義人である甲土地についての物権的請求権に関する。</span> Cは、乙動産を所有するBに無断で乙動産を持ち出し、A及びBに無断で甲土地上に乙動産を放置した。この場合において、Aが甲土地の所有権に基づき乙動産を所有するBに対して乙動産の撤去を請求したときは、Bは、乙動産を放置したのがCであることを理由に、その請求を拒絶することができない。 <span class="ans o">◯</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H26-2-ウ&mode=year" target="_blank" rel="noopener">H26-2-ウ</a>　所有権に基づく妨害排除請求権を行使するには、妨害状態が発生したことについて相手方に故意又は過失がなければならない。 <span class="ans x">✕</span></li></ul></details></div><div class="q"><b>確かめ</b><div>隣の家の石垣が、外からは分からない傷みのために崩れ、高橋さんの庭に石が入り込んだ。隣の家の所有者に故意も過失も無くても、高橋さんは、所有権に基づいて、石を取り除くよう求めることができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。妨害排除請求権は、邪魔されている状態があれば行使できます。相手の故意や過失は要りません。</div></div><div class="bamen" id="b2"><span>場面 2</span>放置された物の撤去</div><svg class="fig" viewBox="0 0 320 190" width="320" role="img" aria-label="田中さんが鈴木さんのバイクを勝手に持ち出し、佐藤さんの空き地に置いて立ち去った" data-ketsu="佐藤さん→鈴木さん｜○｜② 撤去を求められる" data-obi="置いたのが田中さんでも、鈴木さんは断れない"><line x1="83.0" y1="40" x2="129.0" y2="40" stroke="#22262b" stroke-width="3"/><path d="M76.0,40.0 L87.0,34.5 L87.0,45.5 z" fill="#22262b"/><path d="M136.0,40.0 L125.0,45.5 L125.0,34.5 z" fill="#22262b"/><circle cx="106.0" cy="40.0" r="10" fill="#1d6b57"/><circle cx="106.0" cy="40.0" r="4.6" fill="none" stroke="#fff" stroke-width="2.2"/><text x="106.0" y="16.0" font-size="11.5" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">② 撤去を求められる</text><path d="M268.0,85.0 V123.0 H111.0" fill="none" stroke="#22262b" stroke-width="2"/><path d="M104.0,123.0 L114.0,118.0 L114.0,128.0 z" fill="#22262b"/><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="52.0" cy="33" r="8.5"/><path d="M37.0,60 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="52.0" y="78.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">佐藤さん</text><text x="52.0" y="93.0" font-size="10.5" text-anchor="middle" fill="#6b7078">土地の所有者</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="160.0" cy="33" r="8.5"/><path d="M145.0,60 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="160.0" y="78.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">鈴木さん</text><text x="160.0" y="93.0" font-size="10.5" text-anchor="middle" fill="#6b7078">バイクの所有者</text><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="268.0" cy="33" r="8.5"/><path d="M253.0,60 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="268.0" y="78.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">田中さん</text><line x1="52.0" y1="97" x2="52.0" y2="104" stroke="#9a9ea5" stroke-width="1.2"/><rect x="2.0" y="104" width="100.0" height="38" rx="6" fill="#fff" stroke="#333" stroke-width="1.2"/><text x="52.0" y="120.0" font-size="12" text-anchor="middle" font-weight="700" fill="#22262b">空き地</text><text x="52.0" y="135.0" font-size="10.5" text-anchor="middle" fill="#6b7078">鈴木さんのバイク</text><text x="269.3" y="140.0" font-size="11.5" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">① 持ち出して置く</text><rect x="6" y="154" width="308" height="30" rx="8" fill="#f6f4ef"/><text x="16.0" y="173.5" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="174.0" font-size="11.5" text-anchor="middle" font-weight="700" fill="#22262b">置いたのが田中さんでも、鈴木さんは断れない</text></svg><p class="koe">佐藤さんは、空き地を持っています。田中さんは、鈴木さんのバイクを、鈴木さんに断らずに持ち出し、佐藤さんの空き地に置いたまま、立ち去りました。佐藤さんは、バイクの持ち主である鈴木さんに、バイクを撤去するよう求めました。鈴木さんは、「置いたのは田中さんで、私ではない」と言って、断ることができるでしょうか。</p><p class="ketsu">断れません。佐藤さんは、バイクの所有者である鈴木さんに、撤去を求めることができます。置いたのが田中さんでも、鈴木さんは拒めません。</p><p class="koe">バイクは、佐藤さんの空き地を使うのを邪魔しています。佐藤さんが求めるのは、妨害排除請求権です。この請求は、いま邪魔になっている物を支配している人に向けます。バイクを処分したり、運び出したりできるのは、所有者の鈴木さんです。鈴木さんは、邪魔な状態を取り除くことのできる立場にいます。</p><p class="koe">相手の落ち度は問わないのでした（場面 1）。鈴木さんが自分で置いたのではなくても、変わりません。</p><div class="rule" id="minpo-bukken-bukkenteki-butsu-shoyusha-tekkyo">土地に放置された物の撤去はその所有者に請求でき、放置したのが他人でも拒めない。<details class="meta"><summary><span title="大判昭12.11.19（民集16巻1881頁）">大判昭12.11.19（民集16巻1881頁）</span>・<a href="https://cholabo.jp/jobun/minpo206.html" target="_blank" rel="noopener" title="民法206条">民法206条</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=R1-1-ウ&mode=year" target="_blank" rel="noopener">R1-1-ウ</a>　<span class="ctx">Aが所有し、所有権の登記名義人である甲土地についての物権的請求権に関する。</span> Cは、乙動産を所有するBに無断で乙動産を持ち出し、A及びBに無断で甲土地上に乙動産を放置した。この場合において、Aが甲土地の所有権に基づき乙動産を所有するBに対して乙動産の撤去を請求したときは、Bは、乙動産を放置したのがCであることを理由に、その請求を拒絶することができない。 <span class="ans o">◯</span></li></ul></details></div><div class="q"><b>確かめ</b><div>他人が無断で持ち出した動産が、その他人によって土地の上に放置された場合、土地の所有者がその動産の所有者に撤去を求めたときは、動産の所有者は、放置したのが他人であることを理由に、その請求を拒むことができる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。土地の所有者は、放置された物の所有者に撤去を求めることができます。放置したのが他人であっても、物の所有者は拒めません。</div></div><div class="bamen" id="b3"><span>場面 3</span>登記の名義を残した前の所有者</div><svg class="fig" viewBox="0 0 320 208" width="320" role="img" aria-label="鈴木さんが佐藤さんの土地に無断で建物を建てて登記し、田中さんに売ったが、登記は鈴木さん名義のまま" data-ketsu="佐藤さん→鈴木さん｜○｜② 収去を求められる" data-obi="登記の名義を残した鈴木さんにも、田中さんにも、収去を求められる"><line x1="83.0" y1="40" x2="129.0" y2="40" stroke="#22262b" stroke-width="3"/><path d="M76.0,40.0 L87.0,34.5 L87.0,45.5 z" fill="#22262b"/><path d="M136.0,40.0 L125.0,45.5 L125.0,34.5 z" fill="#22262b"/><circle cx="106.0" cy="40.0" r="10" fill="#1d6b57"/><circle cx="106.0" cy="40.0" r="4.6" fill="none" stroke="#fff" stroke-width="2.2"/><text x="106.0" y="16.0" font-size="11.5" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">② 収去を求められる</text><line x1="181.0" y1="46.0" x2="239.0" y2="46.0" stroke="#22262b" stroke-width="2"/><path d="M246.0,46.0 L236.0,51.0 L236.0,41.0 z" fill="#22262b"/><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="52.0" cy="33" r="8.5"/><path d="M37.0,60 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="52.0" y="78.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">佐藤さん</text><text x="52.0" y="93.0" font-size="10.5" text-anchor="middle" fill="#6b7078">土地の所有者</text><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="160.0" cy="33" r="8.5"/><path d="M145.0,60 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="160.0" y="78.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">鈴木さん</text><text x="160.0" y="93.0" font-size="10.5" text-anchor="middle" fill="#6b7078">無断で建てた</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="268.0" cy="33" r="8.5"/><path d="M253.0,60 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="268.0" y="78.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">田中さん</text><text x="268.0" y="93.0" font-size="10.5" text-anchor="middle" fill="#6b7078">建物を買った</text><line x1="160.0" y1="97" x2="160.0" y2="104" stroke="#9a9ea5" stroke-width="1.2"/><rect x="104.8" y="104" width="110.5" height="38" rx="6" fill="#fff" stroke="#333" stroke-width="1.2"/><text x="160.0" y="120.0" font-size="12" text-anchor="middle" font-weight="700" fill="#22262b">建物</text><text x="160.0" y="135.0" font-size="10.5" text-anchor="middle" fill="#6b7078">登記は鈴木さん名義</text><text x="213.5" y="33.0" font-size="11" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">① 建物を売る</text><rect x="6" y="154" width="308" height="48" rx="8" fill="#f6f4ef"/><text x="16.0" y="173.5" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="174.0" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">登記の名義を残した鈴木さんにも、</text><text x="179.0" y="192.0" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">田中さんにも、収去を求められる</text></svg><p class="koe">佐藤さんは、土地を持ち、登記も佐藤さんの名義です。鈴木さんは、佐藤さんに断らずに、その土地の上に建物を建て、建物を自分の名義で登記しました。そのあと、鈴木さんは、建物を田中さんに売りました。田中さんは建物の所有者になりましたが、建物の登記は、鈴木さんが自分の名義のまま残していました。建物の所有者は田中さん、建物の登記の名義人は鈴木さんです。</p><p class="koe">佐藤さんは、建物を取り壊して土地を明け渡すよう求めたいと考えています。建物などを取り壊して土地から取り除くことを<b>収去</b>、土地や建物から出て、相手が使える状態にして返すことを<b>明渡し</b>と呼びます。鈴木さんは、「建物はもう田中さんに売った。私は関係ない」と言っています。佐藤さんは、鈴木さんに、建物の収去を求めることができるでしょうか。</p><p class="ketsu">できます。鈴木さんは、建物を売ったあとも、自分の名義の登記を残している限り、建物を収去する義務を免れません。佐藤さんは、建物を買って所有者になった田中さんにも、収去を求めることができます。</p><p class="koe">建物は、佐藤さんの土地を占有しています。佐藤さんが求めるのは、所有権に基づいて、建物を収去し、土地を明け渡すことです。</p><p class="koe">鈴木さんは、自分の意思で、建物の登記の名義を残しています。判例は、そういう前の所有者に対しても、土地の所有者は、建物の収去と土地の明渡しを求めることができるとしています。建物を買った田中さんに求めることは、それとは別に、できます。</p><div class="rule" id="minpo-bukken-bukkenteki-toki-meigi-zanzon">他人の土地上の建物を譲渡した者は、なお建物の所有権の登記名義を有する限り、土地所有者に対して建物収去の義務を免れない。<details class="meta"><summary><span title="最判平6.2.8">最判平6.2.8</span>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=R1-1-ア&mode=year" target="_blank" rel="noopener">R1-1-ア</a>　<span class="ctx">Aが所有し、所有権の登記名義人である甲土地についての物権的請求権に関する。</span> Bは、Aに無断で、甲土地上に乙建物を建て、乙建物につきBを所有権の登記名義人とする所有権の保存の登記をした。その後、Bは、Cに対し、乙建物を売却し、Cが乙建物の所有権を取得したが、乙建物の所有権の登記名義人は、Bのままであった。この場合において、Aは、甲土地の所有権に基づき、Bに対しては乙建物の収去を求めることができるが、Cに対しては乙建物の収去を求めることはできない。 <span class="ans x">✕</span></li></ul></details></div><div class="back"><b>どちらの責任が大きいか</b>：佐藤さんの土地に断らずに建物を建て、その登記の名義も自分の意思で残しているのは、鈴木さんです。何の落ち度も無い佐藤さんより、鈴木さんの責任のほうが大きいといえます。</div><div class="q"><b>確かめ</b><div>他人の土地の上に無断で建物を建て、自分の名義で登記をした者が、その建物を売った場合でも、その者が建物の登記の名義を自分のまま残しているときは、土地の所有者は、その者に対して建物の収去を求めることができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。建物を売っても、自分の名義の登記を残している限り、建物を収去する義務を免れません。</div></div><div class="bamen" id="b4"><span>場面 4</span>権原なく貸した人への返還請求</div><svg class="fig" viewBox="0 0 320 144" width="320" role="img" aria-label="権原の無い鈴木さんが、佐藤さんの空き家を田中さんに貸し、田中さんが住んでいる" data-ketsu="佐藤さん→鈴木さん｜○｜② 返せと言える" data-obi="貸した鈴木さんにも、返還を求められる"><line x1="83.0" y1="40" x2="129.0" y2="40" stroke="#22262b" stroke-width="3"/><path d="M76.0,40.0 L87.0,34.5 L87.0,45.5 z" fill="#22262b"/><path d="M136.0,40.0 L125.0,45.5 L125.0,34.5 z" fill="#22262b"/><circle cx="106.0" cy="40.0" r="10" fill="#1d6b57"/><circle cx="106.0" cy="40.0" r="4.6" fill="none" stroke="#fff" stroke-width="2.2"/><text x="106.0" y="16.0" font-size="11.5" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">② 返せと言える</text><line x1="181.0" y1="46.0" x2="239.0" y2="46.0" stroke="#22262b" stroke-width="2"/><path d="M246.0,46.0 L236.0,51.0 L236.0,41.0 z" fill="#22262b"/><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="52.0" cy="33" r="8.5"/><path d="M37.0,60 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="52.0" y="78.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">佐藤さん</text><text x="52.0" y="93.0" font-size="10.5" text-anchor="middle" fill="#6b7078">空き家の所有者</text><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="160.0" cy="33" r="8.5"/><path d="M145.0,60 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="160.0" y="78.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">鈴木さん</text><text x="160.0" y="93.0" font-size="10.5" text-anchor="middle" fill="#6b7078">権原が無い</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="268.0" cy="33" r="8.5"/><path d="M253.0,60 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="268.0" y="78.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">田中さん</text><text x="268.0" y="93.0" font-size="10.5" text-anchor="middle" fill="#6b7078">借りて住む</text><text x="213.5" y="19.0" font-size="11" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">① 空き家を貸す</text><rect x="6" y="108" width="308" height="30" rx="8" fill="#f6f4ef"/><text x="16.0" y="127.5" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="128.0" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">貸した鈴木さんにも、返還を求められる</text></svg><p class="koe">佐藤さんは、空き家を持っています。鈴木さんは、その空き家を使ったり人に貸したりできる法律上の根拠が何も無いのに、自分の物のようにして、空き家を田中さんに貸しました。田中さんは、鈴木さんに家賃を払って、空き家に住んでいます。物を使ったり、人に貸したりすることができる法律上の根拠を、権原と呼ぶのでした（背信的悪意者と、第三者に当たらない者の章）。鈴木さんには、権原がありません。</p><p class="koe">佐藤さんは、空き家を返すよう求めたいと考えています。実際に住んでいるのは田中さんです。佐藤さんは、貸した鈴木さんにも、空き家を返すよう求めることができるでしょうか。</p><p class="ketsu">できます。佐藤さんは、住んでいる田中さんだけでなく、貸した鈴木さんにも、所有権に基づいて、空き家を返すよう求めることができます。</p><p class="koe">空き家は、佐藤さんの物なのに、他人に占有されています。佐藤さんが求めるのは、返還請求権です。</p><p class="koe">鈴木さんは、自分では住んでいませんが、田中さんに貸して、田中さんを通して空き家を支配しています。人に貸して、借りた人を通して物を支配することを、間接占有と呼びます。判例は、権原が無いのに物を貸した人も、間接占有をしている人として、物を返す義務を負うとしています。田中さんが実際に住んでいることは、鈴木さんに返還を求めることの妨げになりません。</p><div class="rule" id="minpo-bukken-bukkenteki-chintaishanin">所有者は、無権原の者から借りて占有する者だけでなく、賃貸した者にも返還を請求できる。<details class="meta"><summary><span title="大判昭13.1.28">大判昭13.1.28</span>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H26-2-オ&mode=year" target="_blank" rel="noopener">H26-2-オ</a>　所有者は、その所有物について権原を有しない者から賃借して占有する者だけでなく、当該所有物を賃貸した者に対しても、所有権に基づく返還請求権を行使することができる。 <span class="ans o">◯</span></li></ul></details></div><div class="q"><b>確かめ</b><div>権原が無いのに、伊藤さんの倉庫を自分の物のようにして人に貸した者がいる。伊藤さんは、倉庫を借りて使っている人だけでなく、貸した者にも、倉庫を返すよう求めることができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。権原が無いのに貸した者も、借りた人を通して倉庫を支配しています。伊藤さんは、貸した者にも返還を求めることができます。</div></div><div class="bamen" id="b5"><span>場面 5</span>占有補助者</div><svg class="fig" viewBox="0 0 320 144" width="320" role="img" aria-label="鈴木さんが佐藤さんの土地に無断で建物を建て、長男と一緒に住んでいる" data-ketsu="佐藤さん→鈴木さん｜○｜明渡しを求めれば足りる" data-obi="同居の長男に、退去を求める必要はない"><line x1="83.0" y1="40" x2="129.0" y2="40" stroke="#22262b" stroke-width="3"/><path d="M76.0,40.0 L87.0,34.5 L87.0,45.5 z" fill="#22262b"/><path d="M136.0,40.0 L125.0,45.5 L125.0,34.5 z" fill="#22262b"/><circle cx="106.0" cy="40.0" r="10" fill="#1d6b57"/><circle cx="106.0" cy="40.0" r="4.6" fill="none" stroke="#fff" stroke-width="2.2"/><text x="106.0" y="16.0" font-size="11.5" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">明渡しを求めれば足りる</text><line x1="181.0" y1="46.0" x2="246.0" y2="46.0" stroke="#6b7078" stroke-width="2"/><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="52.0" cy="33" r="8.5"/><path d="M37.0,60 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="52.0" y="78.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">佐藤さん</text><text x="52.0" y="93.0" font-size="10.5" text-anchor="middle" fill="#6b7078">土地の所有者</text><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="160.0" cy="33" r="8.5"/><path d="M145.0,60 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="160.0" y="78.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">鈴木さん</text><text x="160.0" y="93.0" font-size="10.5" text-anchor="middle" fill="#6b7078">無断で建てた</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="268.0" cy="33" r="8.5"/><path d="M253.0,60 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="268.0" y="78.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">鈴木さんの長男</text><text x="268.0" y="93.0" font-size="10.5" text-anchor="middle" fill="#6b7078">同居している</text><text x="213.5" y="33.0" font-size="11" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">一緒に住む</text><rect x="6" y="108" width="308" height="30" rx="8" fill="#f6f4ef"/><text x="16.0" y="127.5" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="128.0" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">同居の長男に、退去を求める必要はない</text></svg><p class="koe">佐藤さんは、土地を持ち、登記も佐藤さんの名義です。鈴木さんは、その土地について何の権利も持たないのに、土地の上に建物を建て、長男と一緒に住んでいます。長男は、鈴木さんの家族として同居しているだけです。佐藤さんは、長男を建物から出て行かせたいと考えています。そのためには、長男に対しても、建物から退去して土地を明け渡すよう、求めなければならないでしょうか。</p><p class="ketsu">求める必要はありません。建物を占有している鈴木さんに、建物を収去して土地を明け渡すよう求めれば足ります。</p><p class="koe">同居の家族や従業員は、物を手元に置いて使っていても（所持していても）、それは、ほかの人（鈴木さん）の占有の範囲内のことです。このように、ほかの人の占有のために物を所持しているだけで、自分の独立した占有を持たない人を、占有補助者と呼びます。長男は、占有補助者です。</p><p class="koe">判例は、占有補助者は、物権的請求権の相手にならないとしています。佐藤さんは、建物を占有している鈴木さんに求めれば足ります。人に雇われて働く人を、被用者と呼びます。従業員は、被用者です。</p><div class="rule" id="minpo-bukken-bukkenteki-senyu-hojosha">占有補助者は独立の占有を有しないから、退去を請求する必要はない。<details class="meta"><summary><span title="最判昭35.4.7">最判昭35.4.7</span>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=R5-2-ウ&mode=year" target="_blank" rel="noopener">R5-2-ウ</a>　Aが甲土地を所有し、その旨の登記がされている場合において、無権利者Bが甲土地上に乙建物を建て、占有補助者であるCと共に居住しているときは、Cを建物から退去させるためには、Aは、Cに対し、乙建物から退去して甲土地を明け渡すことを請求しなければならない。 <span class="ans x">✕</span></li></ul></details></div><div class="q"><b>確かめ</b><div>無権利者が他人の土地の上に建物を建て、占有補助者と共に住んでいる場合、土地の所有者が占有補助者を建物から退去させるためには、占有補助者に対しても、建物から退去して土地を明け渡すことを請求しなければならない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。占有補助者は、独立の占有を持たないので、物権的請求権の相手になりません。建物を占有している無権利者に請求すれば足ります。</div></div></section>
+<section class="sheet matome"><h2 data-t="まとめ"><span class="num">✓</span>この章のまとめ</h2><div class="shiten"><h3>この章を通して</h3><ol><li><b>妨害排除請求権は、相手の落ち度を問わない。</b>所有権が邪魔されている状態があれば、それを取り除くよう求めることができます。相手に故意も過失も無くても、かまいません。</li><li><b>請求の相手は、邪魔している物や状態を支配している人。</b>土地に置かれた物なら、その物の所有者に撤去を求められます。置いたのが別の人でも、物の所有者は断れません。</li><li><b>建物を売っても、自分の名義の登記を残している人は、収去の義務を免れない。</b>土地の所有者は、自分の意思で登記の名義を残している前の所有者にも、建物を買った人にも、建物の収去を求めることができます。</li><li><b>相手になるかは、その人が物を支配しているかで決まる。</b>権原なく物を貸した人は、借りた人を通して物を支配しているので、返還を求める相手になります。同居の家族のように、自分の独立した占有を持たない人には、退去を求める必要がありません。</li></ol></div><table class="c2"><tr><th>場面</th><th>結論</th></tr><tr><th>故意・過失</th><td>妨害排除請求権は、相手の故意・過失が無くても行使できる</td></tr><tr><th>放置された物</th><td>物の所有者に撤去を求められる。放置したのが他人でも拒めない</td></tr><tr><th>登記の名義を残した人</th><td>建物を売っても、自分の名義の登記を残している限り、収去の義務を免れない</td></tr><tr><th>権原なく貸した人</th><td>借りて住む人だけでなく、貸した人にも返還を求められる</td></tr><tr><th>占有補助者</th><td>独立の占有が無いので、退去を求める必要はない</td></tr></table></section>
+<section class="sheet kakomon" id="kakomon"><h2 data-t="過去問"><span class="num">問</span>この章の過去問を解く</h2><p class="koe">この章の決まりから出た過去問は 5 肢です（H26〜R5）。◯か✕かを選ぶと、答えと、元になる決まりが出ます。</p><div class="q"><b>R1-1-ウ</b><div><span class="ctx">Aが所有し、所有権の登記名義人である甲土地についての物権的請求権に関する。</span> Cは、乙動産を所有するBに無断で乙動産を持ち出し、A及びBに無断で甲土地上に乙動産を放置した。この場合において、Aが甲土地の所有権に基づき乙動産を所有するBに対して乙動産の撤去を請求したときは、Bは、乙動産を放置したのがCであることを理由に、その請求を拒絶することができない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">所有権に基づく妨害排除請求権の行使には、妨害状態の発生について相手方の故意又は過失を要しない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=R1-1-ウ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H26-2-ウ</b><div>所有権に基づく妨害排除請求権を行使するには、妨害状態が発生したことについて相手方に故意又は過失がなければならない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">所有権に基づく妨害排除請求権の行使には、妨害状態の発生について相手方の故意又は過失を要しない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H26-2-ウ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>R1-1-ア</b><div><span class="ctx">Aが所有し、所有権の登記名義人である甲土地についての物権的請求権に関する。</span> Bは、Aに無断で、甲土地上に乙建物を建て、乙建物につきBを所有権の登記名義人とする所有権の保存の登記をした。その後、Bは、Cに対し、乙建物を売却し、Cが乙建物の所有権を取得したが、乙建物の所有権の登記名義人は、Bのままであった。この場合において、Aは、甲土地の所有権に基づき、Bに対しては乙建物の収去を求めることができるが、Cに対しては乙建物の収去を求めることはできない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">他人の土地上の建物を譲渡した者は、なお建物の所有権の登記名義を有する限り、土地所有者に対して建物収去の義務を免れない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=R1-1-ア&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H26-2-オ</b><div>所有者は、その所有物について権原を有しない者から賃借して占有する者だけでなく、当該所有物を賃貸した者に対しても、所有権に基づく返還請求権を行使することができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">所有者は、無権原の者から借りて占有する者だけでなく、賃貸した者にも返還を請求できる。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H26-2-オ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>R5-2-ウ</b><div>Aが甲土地を所有し、その旨の登記がされている場合において、無権利者Bが甲土地上に乙建物を建て、占有補助者であるCと共に居住しているときは、Cを建物から退去させるためには、Aは、Cに対し、乙建物から退去して甲土地を明け渡すことを請求しなければならない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">占有補助者は独立の占有を有しないから、退去を請求する必要はない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=R5-2-ウ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div></section>
+<div class="foot"><a class="prev" href="c56_06.html"><small>前</small>取得時効と登記</a><a class="next" href="c56_08.html"><small>次の章</small>動産の物権変動と即時取得</a></div>
+
+<section class="sheet koe-box" id="koe">
+<style>
+.koe-box{margin-top:28px}
+.koe-box h2{font-family:var(--serif);font-size:18px;margin:0 0 6px}
+.koe-box p{font-size:14px;color:var(--sub);margin:0 0 10px}
+.koe-box textarea{width:100%;min-height:96px;font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);resize:vertical}
+.koe-box button{margin-top:8px;font:inherit;font-weight:700;font-size:14px;padding:8px 18px;border-radius:999px;border:1px solid var(--green);background:var(--green);color:#fff;cursor:pointer}
+.koe-box button:disabled{opacity:.5}
+.koe-box .st{font-size:13px;color:var(--sub);margin-top:6px;min-height:1.4em}
+a[data-mada]{pointer-events:none;opacity:.55}
+a[data-mada] small:after{content:"（準備中）"}
+</style>
+<h2>分かりにくい所・誤りを教えてください</h2>
+<p>作成中の公開版です。分かりにくい所や誤りに気づいたら、場面や節の番号を添えて送ってください（名前は要りません）。</p>
+<form id="koe-form"><textarea id="koe-t" maxlength="500" placeholder="例）節 2 の「〜」が分かりにくい"></textarea><br><button id="koe-b" type="submit">送る</button><div class="st" id="koe-s" aria-live="polite"></div></form>
+<script>
+(function(){
+  var f=document.getElementById('koe-form'),t=document.getElementById('koe-t'),b=document.getElementById('koe-b'),s=document.getElementById('koe-s');
+  f.addEventListener('submit',function(e){e.preventDefault();var v=t.value.trim();if(!v){s.textContent='書いてから送ってください。';return;}
+    b.disabled=true;s.textContent='送信中…';
+    fetch('https://script.google.com/macros/s/AKfycbykTsPoM-VFHtSWZUmS-TTqZyi7gtJd637B94mw5i_rDgeNtd6_XCRLLTQQ7Z6Fj_x9/exec',{method:'POST',mode:'no-cors',body:new URLSearchParams({questionId:'教科書-c56_07',comment:v.slice(0,500)})})
+      .then(function(){t.value='';s.textContent='送りました。ありがとうございます。';if(window.gtag)gtag('event','kyokasho_koe',{chapter:'c56_07'});})
+      .catch(function(){s.textContent='送れませんでした。通信状態を確かめて、もう一度お試しください。';b.disabled=false;});});
+  document.querySelectorAll('.q button').forEach(function(x){x.addEventListener('click',function(){var q=x.closest('.q');if(q.dataset.sent)return;q.dataset.sent='1';
+    if(window.gtag)gtag('event','kyokasho_kakunin',{chapter:'c56_07',seikai:x.hasAttribute('data-ok')?'1':'0'});});});
+})();
+</script>
+</section>
+</main>
+<script>window.YG={"alias": {"第三者": "daisansha", "過失": "kashitsu", "動産": "fudosan-dosan", "登記名義": "shoyuken-toki-meiginin", "占有": "senyu", "取得時効": "shutoku-jiko", "時効": "shutoku-jiko", "悪意": "zeni-akui", "所有権の登記名義人": "shoyuken-toki-meiginin", "返還請求権": "bukkenteki-seikyuken", "背信的悪意者": "haishinteki-akuisha", "妨害排除請求権": "bukkenteki-seikyuken", "権原": "senyu-kengen", "賃貸": "chinshakuken", "所有権の保存の登記": "hozon-vs-iten", "登記名義人": "shoyuken-toki-meiginin", "収去": "shuukyo", "所持": "senyu", "占有補助者": "senyuu-hojosha", "記名": "shomei-kimei-oin", "所有権の登記": "shoyuken-no-touki", "補助者": "hojosha", "物権": "bukken", "故意": "k:故意", "過失責任の原則": "k:過失責任の原則", "妨害排除請求": "k:妨害排除請求", "判例": "k:判例", "明渡し": "k:明渡し", "無権利者": "k:無権利者", "物権的請求権": "bukkenteki-seikyuken", "物権変動": "k:物権変動", "妨害予防請求権": "k:妨害予防請求権"}, "ent": {"shuukyo": {"t": "収去", "m": "建物や、後から附属させた物を取り去ること。", "e": "使用貸借が終わると、借主は、借用物を受け取った後に附属させた物を収去する義務を負う。他人の土地上の建物を譲渡しても、自分の意思で登記名義を残している限り、建物収去の義務を免れない。"}, "kashitsu": {"t": "過失", "m": "落ち度のこと。条文には「知り、又は過失によって知らなかった」のように、知らなかったことの落ち度を問う形で出てくる。", "e": "詐欺による取消しは、善意でかつ過失がない第三者に対抗できない。重大な過失による錯誤は原則取り消せないが、相手方が錯誤を知り、又は重大な過失で知らなかったときは取り消せる。代理人がした意思表示で過失が問題になるときは、代理人について決める。", "c": "c55_01.html", "ct": "1 章「民法の基本原則」"}, "shoyuken-toki-meiginin": {"t": "所有権の登記名義人", "m": "権利部（甲区）に所有権の登記（保存・移転）がされていて、そこに所有者として記録されている人。", "e": "所有権の登記がある土地の合筆や建物の合併では、登記名義人が申請人で、登記識別情報も要る。表題部所有者と違い、所有権証明情報は要らない（すでに登記で公示されているから）。", "c": "c56_02.html", "ct": "34 章「不動産の物権変動と登記」"}, "shoyuken-no-touki": {"t": "所有権の登記", "m": "不動産の所有権についてされた登記。所有権の登記がない不動産では、表題部に所有者が記録され、その人を表題部所有者という。", "e": "所有権の登記がある土地の合筆などでは、登記識別情報の提供が要る。所有権の登記がある建物の合併では、どれか1個の建物の所有権の登記名義人の登記識別情報を出す。"}, "hojosha": {"t": "補助者", "m": "調査士が業務を手伝わせるために雇う人。置いたときは所属する調査士会に届け出る。補助者は調査士の指示で補助的な仕事をするだけで、調査士の業務そのものはできない。", "e": "補助者を置いたときや辞めさせたときは調査士会に届け出て、調査士会は法務局・地方法務局の長に通知する（調査士規則23条）。"}, "daisansha": {"t": "第三者", "m": "当事者以外の人。ただし条文ごとに範囲が違う。民法177条の「第三者」は、登記が無いことを主張する正当な利益のある人に限られ、無権原の占有者や前の所有者は含まない。", "e": "AからBへの売買の後にAから同じ土地を買ったCは177条の第三者（Bは登記がないと負ける）。土地を不法に占有しているDは第三者でない（Bは登記がなくても明渡しを請求できる）。", "c": "c55_06.html", "ct": "6 章「制限行為能力者の相手方の保護」"}, "senyu": {"t": "占有", "m": "物を自分のために事実上支配していること。所有権があるかどうかとは別。占有そのものが法律で守られ、占有の訴えや取得時効の土台になる。", "e": "借りて住んでいる人も占有者。占有者は所有の意思・善意・平穏・公然が推定される（民法186条）。前の占有者の占有を自分の占有に足して主張できるが、その瑕疵（悪意など）も引き継ぐ（民法187条）。", "c": "c55_21.html", "ct": "28 章「時効の援用・放棄」"}, "bukkenteki-seikyuken": {"t": "物権的請求権", "m": "所有権などの物権に基づいて、物の支配を邪魔している相手に「返せ」「どけろ」「やめろ」と求める権利。返還請求・妨害排除請求・妨害予防請求の三つ。条文に直接の定めはなく、所有権の内容（民法206条）から当然に認められる。", "e": "自分の土地に他人の物が放置されていれば、その所有者に撤去を請求できる（放置したのが別人でも）。相手の故意・過失は要らない。所有権と一緒に存在するので消滅時効にかからない。建物を譲渡しても登記名義を残している人は、土地所有者からの建物収去請求を免れない（最判平6.2.8）。", "c": "c55_22b.html", "ct": "31 章「取得時効の対象・効果」"}, "hozon-vs-iten": {"t": "所有権の保存の登記と移転の登記", "m": "所有権の保存の登記は、まだ所有権の登記がない不動産に初めて所有権の登記をするもので、表題部所有者やその相続人その他の一般承継人、所有権を有することが確定判決で確認された者、収用で所有権を取得した者しか申請できない（区分建物では表題部所有者から所有権を取得した者も申請でき、敷地権付き区分建物なら敷地権の登記名義人の承諾が要る）。所有権の移転の登記は、すでに所有権の登記がある不動産について、売買や相続などで移った所有権を登記名義人から次の者へ移すもの。", "e": "表題部所有者が変わった（所有権が他人に移った）場合は、表題部の登記として直すことはできず、まず所有権の保存の登記をしたうえで移転の登記の手続による。順次の売買や、共有者の一方が死亡して他方が相続した場合の持分の変更も同じ。相続人は、建物の合併などの表示に関する登記なら、相続による所有権の移転の登記を経ずに被相続人名義のまま申請できる。表題部所有者名義でされた所有権の保存の登記が錯誤で抹消されたときは、表題部の記録も信を置けないので登記記録は全部閉鎖され、あらためて表題登記をする。民法では、所有権の移転の登記をしていない者は第三者に所有権の取得を対抗できない、という形で出る。"}, "shomei-kimei-oin": {"t": "署名・記名押印", "m": "どれも書面に名前を記す方法で、法令は署名・記名押印・記名を分けて求める。申請書や委任状は記名押印が原則で、署名したときは押印が要らない場合がある。", "e": "委任状に申請人が記名しただけなら、押印は欠かせない。委任による代理人が申請書に署名したときは、申請書への記名押印は要らない。建物図面・各階平面図は、申請人が記名し、作成者が署名か記名押印をする。"}, "senyu-kengen": {"t": "占有権原", "m": "他人の不動産に物を附属させたり物を占有したりすることを正当づける法律上の原因。賃借権・地上権・共有持分などがこれにあたる。", "e": "付合の肢で出る。不動産に従として付合した物の所有権は不動産の所有者が取得するが、権原によって附属させた他人の権利は妨げられない（動産の付合や加工には権原による例外が置かれていない点と対比される）。共有では、各共有者が自分の持分に基づいて共有物の全部を使用する権原をもつので、持分の多い共有者でも当然には他の共有者の使用を排除できない、という形で出る。登記では、建物の表題登記で確かめるのは建物の所有権なので、敷地を利用する権原や借地権を有することを証する情報は要らない。", "c": "c56_04.html", "ct": "36 章「背信的悪意者と、第三者に当たらない者」"}, "haishinteki-akuisha": {"t": "背信的悪意者", "m": "先に買った人がいることを知っているだけでなく、その人を害する目的など信義に反する事情がある第二の買主。判例上、民法177条の「第三者」に当たらないので、先の買主は登記が無くても対抗できる。", "e": "AがBに売った後、専らBを害する目的でAから買って登記したCは背信的悪意者で、Bは登記なしでCに勝つ。ただしCから買った善意のDには、Dが背信的悪意者でない限りBは対抗できない（最判平8.10.29）。", "c": "c56_04.html", "ct": "36 章「背信的悪意者と、第三者に当たらない者」"}, "zeni-akui": {"t": "善意・悪意", "m": "善意は「その事実を知らないこと」、悪意は「知っていること」。良い悪いの意味ではない。善意無過失は、知らなかったことに落ち度もないこと。", "e": "詐欺による取消しは、取消し前に現れた善意でかつ過失がない第三者には対抗できない（民法96条3項）。強迫の取消しは善意の第三者にも対抗できる。代理人が契約したときの善意・悪意は代理人について判断する（民法101条1項）。", "c": "c55_06.html", "ct": "6 章「制限行為能力者の相手方の保護」"}, "fudosan-dosan": {"t": "不動産・動産", "m": "不動産は、民法では土地とその定着物、不動産登記法では土地か建物をいう。動産は不動産と区別される物で、民法の加工の規定は動産についてのもの。", "e": "建物に改装を加えても加工の規定は使えず、改装部分は建物の所有者のものになる。動産の物権の譲渡は、引渡しが無いと第三者に対抗できない。", "c": "c55_10.html", "ct": "10 章「物」"}, "chinshakuken": {"t": "賃借権", "m": "賃料を払って他人の物を使用・収益できる債権。登記をすれば、その不動産について物権を取得した者その他の第三者に対抗できる。", "e": "民法の肢では、抵当権に対抗できない賃借権は競売の買受人にも対抗できない、共有物を目的とする賃貸借契約の解除は保存行為ではなく管理行為にあたる（判例）といった形で出る。登記では、賃借権の登記がある土地は合筆できない（存続期間が過ぎていても登記が残っていれば同じ。登記のない賃借権や使用貸借は制限にならない）、合体では同じ賃借権が合体前の両方の建物にあっても存続登記に当たらず申請情報の内容にもしない、区分建物では一棟の建物の敷地について登記された賃借権も敷地利用権になりうる、といった場面で出る。"}, "senyuu-hojosha": {"t": "占有補助者", "m": "独立の占有を持たない人。", "e": "土地を占有する者に明け渡しを求めるとき、占有補助者は独立の占有を持たないので、別に退去を請求する必要はない。"}, "shutoku-jiko": {"t": "取得時効", "m": "他人の物を一定期間、所有の意思をもって平穏・公然に占有し続けると、その所有権を取得する仕組み。占有開始時に善意無過失なら10年、そうでなければ20年。", "e": "Bが隣地の一部を自分の土地だと信じて20年間使っていれば、援用によってその部分の所有権を取得する（民法162条）。時効で所有権を失う旧所有者や時効完成前の第三者には登記なしで対抗できるが、完成後の第三者には登記が要る。", "c": "c55_21.html", "ct": "28 章「時効の援用・放棄」"}, "bukken": {"t": "物権", "m": "権利の種類の一つ。地上権や不動産質権も物権に当たる。", "e": "物権の設定と移転は、当事者の意思表示だけで効力を生じる。不動産の物権の得喪と変更は登記、動産の物権の譲渡は引渡しがないと、第三者に対抗できない。", "c": "c56_01.html", "ct": "33 章「物権とは」"}, "k:故意": {"t": "故意", "m": "わざとすることを故意、不注意を過失と呼びます。過失は、注意すれば気づけたのに気づかなかった、という落ち度のことです。田中さんの「うっかり」は、過失です。", "c": "c55_01.html", "ct": "1 章「民法の基本原則」"}, "k:過失責任の原則": {"t": "過失責任の原則", "m": "故意も過失も無ければ、損害が生じても、賠償の責任を負わないという原則。", "c": "c55_01.html", "ct": "1 章「民法の基本原則」"}, "k:妨害排除請求": {"t": "妨害排除請求", "m": "自分の権利を妨げている物や状態を取り除くよう、相手に求めること。", "c": "c55_01.html", "ct": "1 章「民法の基本原則」"}, "k:判例": {"t": "判例", "m": "裁判所（とくに最高裁判所）が実際の事件で示した判断を判例と呼び、判例が、四つの要件（当てはまるための条件）を示しています。", "c": "c55_09.html", "ct": "9 章「権利能力なき社団」"}, "k:明渡し": {"t": "明渡し", "m": "出て行って返すこと。", "c": "c55_21.html", "ct": "28 章「時効の援用・放棄」"}, "k:無権利者": {"t": "無権利者", "m": "権利を持たない人。", "c": "c55_22b.html", "ct": "31 章「取得時効の対象・効果」"}, "k:物権変動": {"t": "物権変動", "m": "物権が生じたり、移ったり、変わったり、消えたりすることを、物権変動と呼びます。", "c": "c56_01.html", "ct": "33 章「物権とは」"}, "k:妨害予防請求権": {"t": "妨害予防請求権", "m": "物権が邪魔されるおそれがあるときに、そうならないよう手当てをするよう求める権利。"}}, "skip": ["不動産", "一不動産一登記記録", "非課税"]}</script>
+<script>document.querySelectorAll('.q button').forEach(b=>b.addEventListener('click',()=>{const q=b.closest('.q');q.classList.add('done');q.querySelectorAll('button').forEach(x=>x.classList.toggle('ok',x.hasAttribute('data-ok')));if(!b.hasAttribute('data-ok'))b.classList.add('ng');}));
+const bar=document.querySelector('.bar .prog i'),now=document.querySelector('.bar .now'),hs=[...document.querySelectorAll('.sheet h2')];
+function upd(){const d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?100*d.scrollTop/m:0)+'%';let c='';for(const x of hs){if(x.getBoundingClientRect().top<120)c=x.dataset.t||'';}now.textContent=c;}
+addEventListener('scroll',upd,{passive:true});upd();
+// 用語の小窓。本文に出てくる用語集の語（やさしい版と同じ用語集）に点線を引き、押すと意味を下に出す。
+// 同じ語は、場面ごと（場面の無い章は節ごと）に最初の 1 回。見出し・リンク・ボタン・過去問の一覧・図・表の見出しの中は対象にしない。
+// 太字（その場で教えている語）には点線を引かず、その場面ではもう引かない。教科書の章で教えた語は、小窓に「教えた章」へのリンクが出る。
+(function () {
+  if (!window.YG) return;
+  const A = YG.alias, E = YG.ent;
+  const SK = new Set(YG.skip || []);   // 中に用語を含むが別の語（不動産の中の「動産」など）。先に食わせて、小窓にしない
+  const ks = Object.keys(A).concat([...SK]).sort((a, b) => b.length - a.length);
+  if (!ks.length) return;
+  const re = new RegExp(ks.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g');
+  const NG = 'a,button,summary,.meta,.labs,svg,h1,h2,h3,th,.bamen,.yg,.saki,nav,.stat,.kick,script,style';
+  document.querySelectorAll('.hero,.sheet').forEach(sec => {
+    let seen = new Set();
+    const w = document.createTreeWalker(sec, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+      acceptNode: n => n.nodeType === 1
+        ? (n.classList.contains('bamen') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP)   // 場面の区切りだけ拾う
+        : ((n.parentElement && n.parentElement.closest(NG)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT)
+    });
+    const ns = []; while (w.nextNode()) ns.push(w.currentNode);
+    ns.forEach(n => {
+      if (n.nodeType === 1) { seen = new Set(); return; }   // 場面が変わったら、もう一度引く
+      const s = n.nodeValue; let last = 0, f = null, m; re.lastIndex = 0;
+      const futo = n.parentElement.tagName === 'B';
+      while ((m = re.exec(s))) {
+        if (SK.has(m[0])) continue;
+        const id = A[m[0]]; if (seen.has(id)) continue; seen.add(id);
+        if (futo) continue;
+        f = f || document.createDocumentFragment();
+        f.append(s.slice(last, m.index));
+        const b = document.createElement('span'); b.className = 'yg'; b.tabIndex = 0; b.setAttribute('role', 'button'); b.dataset.y = id; b.textContent = m[0];
+        f.append(b); last = m.index + m[0].length;
+      }
+      if (f) { f.append(s.slice(last)); n.replaceWith(f); }
+    });
+  });
+  const p = document.createElement('div'); p.id = 'ygp'; p.hidden = true; p.setAttribute('role', 'dialog'); document.body.append(p);
+  function show(el) {
+    const e = E[el.dataset.y]; if (!e) return;
+    p.textContent = '';
+    const t = document.createElement('b'); t.textContent = e.t;
+    const m = document.createElement('p'); m.textContent = e.m; p.append(t, m);
+    if (e.e) { const x = document.createElement('p'); x.className = 'e'; x.textContent = e.e; p.append(x); }
+    if (e.c) { const a = document.createElement('a'); a.className = 'c'; a.href = e.c; a.textContent = e.ct + ' で学んだ語 ›'; p.append(a); }
+    const c = document.createElement('button'); c.type = 'button'; c.textContent = '閉じる'; c.addEventListener('click', () => { p.hidden = true; }); p.append(c);
+    p.hidden = false;
+  }
+  document.addEventListener('click', ev => {
+    const y = ev.target.closest('.yg'); if (y) { show(y); return; }
+    if (!ev.target.closest('#ygp')) p.hidden = true;
+  });
+  document.addEventListener('keydown', ev => {
+    if (ev.key === 'Escape') p.hidden = true;
+    if (ev.key === 'Enter' && document.activeElement && document.activeElement.classList.contains('yg')) show(document.activeElement);
+  });
+})();
+</script>
+</html>

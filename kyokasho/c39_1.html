@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>98 章 建物図面と各階平面図を出す場面｜不動産登記法の教科書｜ちょらぼ</title>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C34PHRSJN4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-C34PHRSJN4");
+  </script>
+<meta name="description" content="土地家屋調査士試験の無料教科書（不動産登記法・建物）。98 章「建物図面と各階平面図を出す場面」。図面の単位と場面／縮尺">
+<meta name="robots" content="index,follow">
+<meta name="bingbot" content="noindex">
+<link rel="canonical" href="https://cholabo.com/kyokasho/c39_1.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ちょらぼ">
+<meta property="og:title" content="98 章 建物図面と各階平面図を出す場面｜ちょらぼ教科書">
+<meta property="og:description" content="土地家屋調査士試験の無料教科書（不動産登記法・建物）。98 章「建物図面と各階平面図を出す場面」。図面の単位と場面／縮尺">
+<meta property="og:url" content="https://cholabo.com/kyokasho/c39_1.html">
+<meta property="og:image" content="https://cholabo.com/ogimage.png"><meta property="og:locale" content="ja_JP">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>/* 教科書の段の見た目（build/kyokasho_kyo.py が各章に埋め込む）。2026-11-20
+   方針: 色は 3 つまで（緑＝決まり、金＝見方、藍＝基本の考え）。枠線と色面を減らし、余白と文字の大きさで区別する。 */
+:root{
+  --paper:#f6f4ef; --sheet:#fff; --ink:#22262b; --sub:#6b7078; --faint:#9a9ea5; --line:#e7e3da;
+  --green:#1d6b57; --green-w:#eef5f1; --gold:#9a6d12; --gold-w:#fbf5e4; --indigo:#434c9c; --indigo-w:#f1f2fa;
+  --maru:#c0392b; --batsu:#2b4bb0;
+  --serif:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+  --sans:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic UI","Noto Sans JP",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.95;-webkit-font-smoothing:antialiased;font-feature-settings:"palt"}
+a{color:var(--green)}
+main{max-width:700px;margin:0 auto;padding:0 16px 80px}
+
+/* 上の帯: いまの章と、どこまで読んだか */
+.bar{position:sticky;top:0;z-index:10;background:rgba(246,244,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:700px;margin:0 auto;padding:10px 16px 9px;display:flex;align-items:baseline;gap:10px;font-size:13px;color:var(--sub)}
+.bar b{font-family:var(--serif);font-size:15px;color:var(--ink);letter-spacing:.04em}
+.bar .now{margin-left:auto;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:55%}
+.bar .prog{height:2px;background:transparent}.bar .prog i{display:block;height:2px;width:0;background:var(--green);transition:width .1s linear}
+
+/* 章の頭 */
+.hero{padding:44px 4px 20px}
+.hero .kick{font-size:12.5px;letter-spacing:.18em;color:var(--green);font-weight:700}
+.hero h1{font-family:var(--serif);font-size:38px;font-weight:700;letter-spacing:.08em;line-height:1.3;margin:6px 0 10px}
+.hero .sub{color:var(--sub);font-size:15px;line-height:1.8;margin:0 0 16px}
+.hero .stat{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--sub);padding-top:14px;border-top:1px solid var(--line)}
+.hero .stat b{font-family:var(--serif);font-size:20px;color:var(--ink);margin-right:3px;font-weight:700}
+.hero .iri{display:block;margin-top:14px;font-size:13px;line-height:1.6;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:8px 14px;background:var(--sheet)}
+.hero .iri:before{content:"先に読む";display:block;font-size:11px;letter-spacing:.12em;color:var(--faint)}
+.hero .iri:after{content:" ›";color:var(--green)}
+
+.sheet{background:var(--sheet);border-radius:18px;padding:26px 24px 24px;margin:18px 0;box-shadow:0 1px 2px rgba(40,35,20,.04),0 8px 24px -12px rgba(40,35,20,.10)}
+.sheet.fig0{padding:18px 24px 14px}
+.figcap{font-size:12.5px;color:var(--sub);text-align:center;line-height:1.7;margin:6px 0 0}
+.fig{display:block;margin:16px auto;max-width:100%;height:auto}
+
+.toc{padding:18px 24px}
+.toc .t{font-size:12px;letter-spacing:.14em;color:var(--faint)}
+.toc ol{list-style:none;margin:6px 0 0;padding:0;counter-reset:t}
+.toc li{counter-increment:t;border-top:1px solid var(--line)}.toc li:first-child{border-top:0}
+.toc a{display:flex;gap:12px;align-items:baseline;padding:9px 0;color:var(--ink);text-decoration:none;font-size:15px}
+.toc a:before{content:counter(t);font-family:var(--serif);font-size:15px;color:var(--green);width:1.2em;text-align:center}
+.toc a .n{margin-left:auto;font-size:12px;color:var(--faint)}
+
+/* 節 */
+.sheet h2{font-family:var(--serif);font-size:23px;font-weight:700;letter-spacing:.05em;line-height:1.5;margin:0 0 14px;display:flex;gap:12px;align-items:center}
+.sheet h2 .num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font-family:var(--sans);font-size:14px;font-weight:700;display:grid;place-items:center;letter-spacing:0}
+.sheet.yomi h2 .num{background:var(--faint)}
+.sheet.yomi h2:after{content:"読みもの";font-family:var(--sans);font-size:11px;font-weight:400;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:0 9px;letter-spacing:.08em}
+.sheet h3{font-size:15px;margin:22px 0 4px;color:var(--sub)}
+p{margin:14px 0}
+.koe,.hook{margin:18px 0 10px}
+
+/* 決まりの文 */
+.rule{position:relative;margin:16px 0 8px;padding:14px 16px 9px 20px;background:var(--green-w);border-radius:12px;font-weight:600;font-size:16.5px;line-height:1.85}
+.rule:before{content:"";position:absolute;left:8px;top:16px;bottom:14px;width:3px;border-radius:2px;background:var(--green)}
+.rule .meta{display:block;margin-top:5px;font-size:11.5px;font-weight:400;color:var(--faint);line-height:1.6}
+.rule .meta a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+.rule .meta summary{cursor:pointer;list-style:none}.rule .meta summary::-webkit-details-marker{display:none}
+.rule .meta .kq{color:var(--green);font-weight:600;white-space:nowrap;margin-left:2px}
+.rule .meta .kq:after{content:" ▾"}.rule .meta[open] .kq:after{content:" ▴"}
+.rule .meta ul{list-style:none;margin:8px 0 6px;padding:10px 12px;background:#fff;border-radius:10px;font-size:13px;color:#4a4f57;line-height:1.75}
+.rule .meta li{margin:0 0 10px}.rule .meta li:last-child{margin:0}
+.rule .meta .lab{font-weight:700;color:var(--green);text-decoration:none}
+.rule .meta .ans{font-weight:700;margin-left:4px}.rule .meta .o{color:var(--maru)}.rule .meta .x{color:var(--batsu)}
+.ctx{color:var(--faint)}
+
+/* 理由 */
+.why2{margin:6px 0 12px 20px;font-size:14.5px;color:#4a4f57;line-height:1.85}
+.why2 b,.why2 summary{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--green);margin-right:8px}
+.why2.tatamu{margin-top:0}.why2.tatamu summary{cursor:pointer;list-style:none;display:inline-block;color:var(--faint);font-weight:400;letter-spacing:.06em}
+.why2.tatamu summary::-webkit-details-marker{display:none}
+.why2.tatamu summary:after{content:" ▾"}.why2.tatamu[open] summary:after{content:" ▴"}
+.why2.tatamu[open] summary{display:block;color:var(--green);font-weight:700;letter-spacing:.12em}
+
+/* 出題・あとでつながる */
+.deru,.ato{margin:12px 0;padding:10px 0 0;border-top:1px dashed var(--line);font-size:13.5px;color:#4a4f57;line-height:1.8}
+.deru b,.ato b{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;margin-right:8px;color:var(--green)}
+.ato b{color:var(--sub)}
+.deru .labs{display:block;font-size:11.5px;color:var(--faint);margin-top:2px}.deru .labs a{color:var(--faint);text-underline-offset:3px}
+
+/* 見方・基本の考え */
+.back,.kangae{margin:16px 0;padding:12px 16px;border-radius:12px;font-size:14.5px;line-height:1.85}
+.back{background:var(--gold-w)}.back a{color:var(--gold);font-weight:700;text-decoration:none;font-size:14.5px}
+.kangae{background:var(--indigo-w)}.kangae b{color:var(--indigo)}.kangae a{font-size:12px;color:var(--indigo);margin-left:6px;text-decoration:none;white-space:nowrap}
+
+/* 確かめ */
+.q{margin:20px 0 6px;padding:16px 18px 14px;border:1.5px solid var(--line);border-radius:16px;background:#fdfcfa}
+.q>b{display:inline-block;font-size:11px;letter-spacing:.14em;color:#fff;background:var(--ink);border-radius:999px;padding:1px 11px;margin-bottom:6px;font-weight:700}
+.q br:first-of-type{display:none}
+.q .btns{display:flex;gap:10px;margin-top:10px}
+.q button{flex:1;height:46px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-size:20px;font-family:var(--sans);color:var(--ink);cursor:pointer;transition:background .15s,border-color .15s}
+.q button:hover{border-color:#bbb}
+.q.done button.ok{background:#e4f3ea;border-color:#7dbf9c;font-weight:700}
+.q.done button.ng{background:#fbe3e1;border-color:#e3a39c}
+.chu{display:block;color:#9a6d12;font-size:12.5px;line-height:1.7;margin-top:2px}
+.kakomon .q{margin:14px 0 4px}.kakomon .q>b{background:var(--green)}
+.q .kr{display:block;margin:6px 0 4px;padding-left:10px;border-left:3px solid var(--line);color:var(--ink)}.q a.ap{font-size:12.5px;color:var(--green);text-decoration:none;font-weight:700}
+.q .ans{display:none;margin-top:10px;font-size:14px;line-height:1.8;color:#4a4f57}.q.done .ans{display:block}
+
+/* まとめ・表 */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.7;margin:10px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+thead th,tr:first-child th{font-size:12px;color:var(--sub);font-weight:700;letter-spacing:.06em;border-bottom:1.5px solid var(--ink)}
+tr:not(:first-child) th:first-child{color:var(--sub);font-weight:600;white-space:nowrap}
+table{table-layout:auto;word-break:break-all;overflow-wrap:anywhere}
+.matome h2 .num{background:var(--ink)}
+.shiten{margin:6px 0 18px;padding:14px 16px 8px;border-radius:12px;background:var(--green-w)}
+.shiten h3{margin:0 0 6px;font-size:12px;color:var(--green);letter-spacing:.08em}
+.shiten ol{margin:0;padding-left:1.3em}.shiten li{margin:0 0 10px;font-size:14.5px;line-height:1.85}
+.shiten li b{display:block}
+/* 過去問に出ていない決まり（11/24 夜）: 最初の畳んだ版の見た目で、畳まない。灰色の小さな札に、決まりの文を箇条で */
+.hoka{margin:22px 0 4px;padding:12px 16px 8px;border-radius:12px;background:var(--paper)}
+.hoka .hoka-t{font-size:14px;font-weight:700;color:var(--sub)}
+.hoka p{font-size:13px;color:var(--sub);line-height:1.8;margin:6px 0 8px}
+.hoka ul{margin:0;padding-left:1.2em}.hoka li{font-size:14px;line-height:1.85;margin:0 0 8px}
+.hoka li .src{font-size:11.5px;color:var(--faint);white-space:nowrap}.hoka li .src a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+
+.foot{display:flex;justify-content:space-between;gap:12px;margin:26px 0 10px;font-size:14px}
+.foot a,.foot span{flex:1;padding:14px 16px;border-radius:14px;background:var(--sheet);text-decoration:none;color:var(--ink);box-shadow:0 1px 2px rgba(40,35,20,.04)}
+.foot small{display:block;font-size:11px;color:var(--faint);letter-spacing:.1em}
+.foot .next{text-align:right}.foot span{color:var(--faint)}
+.note{font-size:12px;color:var(--faint);line-height:1.8;margin:18px 4px}
+small{color:var(--sub)}
+
+@media (max-width:480px){
+  body{font-size:15.5px}.hero{padding-top:30px}.hero h1{font-size:31px}
+  .sheet{padding:22px 18px 20px;border-radius:16px}.sheet h2{font-size:20.5px}
+  .rule{font-size:16px}
+}
+.rule.saikei{background:#f6f5f1}.rule.saikei:before{background:var(--faint)}.rule .meta .sk{color:var(--sub)}
+.kj{display:flex;gap:10px;flex-wrap:wrap}.kj a{font-size:13.5px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 14px;color:var(--green);background:#fff}
+.sheet h3{font-size:13px;letter-spacing:.1em;color:var(--sub);margin:26px 0 2px;padding-top:14px;border-top:1px solid var(--line)}
+.saki{font-size:12px;color:var(--sub);margin:-2px 0 10px 20px}.saki:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:6px;vertical-align:1px}
+td.grp{font-size:12.5px;font-weight:700;color:var(--green);letter-spacing:.04em;padding-top:16px;border-bottom:1px solid var(--green)}
+table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:38%}
+/* スマホ幅の表（11/22 管理人「スマホだとやたら縦長になる」）: 行の見出しを折り返し、列の幅を決める。札の余白にはみ出して幅をかせぐ。列の数の class（c2〜c5）は build が付ける */
+@media (max-width:520px){
+  table{table-layout:fixed;font-size:13px;line-height:1.6;width:calc(100% + 20px);margin:10px -10px;word-break:normal;line-break:strict}
+  th,td{padding:8px 5px}
+  thead th,tr:first-child th{font-size:11.5px;letter-spacing:0}
+  tr:not(:first-child) th:first-child,table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:auto}
+  table.c2 tr:first-child>:first-child{width:30%}
+  table.c2.sakai tr:first-child>:first-child{width:38%}
+  table.c3 tr:first-child>:first-child{width:23%}
+  table.c4 tr:first-child>:first-child{width:25%}
+  table.c5 tr:first-child>:first-child{width:22%}
+  table.c3,table.c4,table.c5{font-size:12.5px}
+}
+
+/* 用語の小窓 */
+.yg{border-bottom:1px dotted currentColor;cursor:help}
+.yg:focus-visible{outline:2px solid #6b8e4e;outline-offset:2px;border-radius:3px}
+#ygp{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;width:min(560px,calc(100% - 24px));max-height:60vh;overflow:auto;background:#fffdf6;color:#222;border:1px solid #cfc7b0;border-radius:14px;padding:14px 16px 12px;box-shadow:0 10px 34px rgba(0,0,0,.2);z-index:60;font-size:14px;line-height:1.75}
+#ygp[hidden]{display:none}
+#ygp b{display:block;font-size:15px;margin-bottom:4px}
+#ygp p{margin:0 0 6px}
+#ygp p.e{color:#555;font-size:13px}
+#ygp a.c{display:block;margin:2px 0 0;font-size:13px;color:#1d6b57;text-decoration:none;font-weight:700}
+#ygp button{display:block;margin:6px 0 0 auto;border:1px solid #cfc7b0;background:#fff;border-radius:8px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}
+
+/* ことばの箱（まぎらわしい語を並べて説明する） */
+dl.kotoba{margin:18px 0;padding:12px 16px 6px;background:#f7f5ee;border:1px solid #e3ddc9;border-radius:12px}
+dl.kotoba .kt{font-size:12px;letter-spacing:.12em;color:#7a6f52;margin-bottom:6px}
+dl.kotoba dt{font-weight:700;margin-top:8px}
+dl.kotoba dd{margin:2px 0 8px;line-height:1.8}
+
+/* 話の場面 */
+.bamen{margin:34px 0 12px;padding-top:18px;border-top:1px solid #e6e1d2;font-family:"Shippori Mincho",serif;font-weight:700;font-size:19px;line-height:1.5}
+.bamen > span:first-child{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-size:12px;font-weight:500;letter-spacing:.14em;color:#8a7a4f;margin-bottom:2px}
+h2 + .bamen{border-top:0;padding-top:0;margin-top:14px}
+p.ketsu{margin:14px 0;padding:10px 14px;border-left:4px solid #c9a44a;background:#fbf7ea;border-radius:0 10px 10px 0;font-weight:500}
+.sheet > .bamen:first-child{border-top:0;padding-top:0;margin-top:4px}
+/* 11/26 過去問の無い単元のまとめ: 区切りは場面と同じ、札は欄と同じ見た目（場面の中なので、上の余白だけ詰める） */
+.hoka.fuda{margin:14px 0 4px}
+.bamen.tangen > span:first-child{color:var(--sub)}
+/* 11/27 見本: 2 周目に回す所（過去問に出ていない単元のまとめ・章末の欄）を、題だけ出して折りたたむ */
+details.tatamu{margin:26px 0 10px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper)}
+details.tatamu > summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:10px;padding:12px 14px;font-size:15px;line-height:1.5}
+details.tatamu > summary::-webkit-details-marker{display:none}
+details.tatamu > summary:after{content:"開く";margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu[open] > summary:after{content:"閉じる"}
+details.tatamu > summary .nishu{flex:none;font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff}
+details.tatamu > summary b{font-family:"Shippori Mincho",serif;font-size:16px}
+details.tatamu > summary em{font-style:normal;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu .tatamu-in{padding:0 14px 12px}
+details.tatamu .tatamu-in > p.koe:first-child{margin-top:4px}
+details.tatamu .hoka.fuda{background:#fff}
+.toc a .n{margin-left:auto}
+details.tatamu.ko{margin:14px 0 4px}
+details.tatamu.ko > summary b{font-family:inherit;font-size:14px;font-weight:700;color:var(--sub)}
+.nishu-note{margin:14px 0 0;padding:10px 14px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper);font-size:14px;line-height:1.8;color:var(--sub)}
+.nishu-note .nishu{font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff;margin-right:8px;white-space:nowrap}
+.sheet.matome > details.tatamu{margin:0}
+</style>
+<div class="bar"><div class="in"><a href="/" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">トップ</a><a href="./" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">目次</a><span>不動産登記法</span><b>建物図面と各階平面図を出す場面</b><span class="now"></span></div><div class="prog"><i></i></div></div>
+<main>
+<header class="hero"><div class="kick">教科書　不動産登記法</div><h1>建物図面と各階平面図を出す場面</h1>
+<p class="sub">建物図面と各階平面図を、何ごとに作り、どの登記で出すかの決まりです。二つの図面の縮尺も見ます。</p>
+<div class="stat"><span><b>8</b>決まり</span><span><b>13</b>過去問の肢</span><span><b>5</b>確かめ</span></div>
+</header>
+<nav class="sheet toc"><div class="t">この章の流れ</div><ol><li><a href="#s1">図面の単位と場面<span class="n">決まり 5</span></a></li><li><a href="#s2">縮尺<span class="n">決まり 3</span></a></li><li><a href="#kakomon">この章の過去問を解く<span class="n">13 肢</span></a></li></ol></nav>
+<section class="sheet" id="s1"><h2 data-t="1　図面の単位と場面"><span class="num">1</span>図面の単位と場面</h2>
+<p class="koe">建物の表題登記では、建物の位置を示す建物図面と、各階の形を示す各階平面図を出すのでした（手続の入口の章）。正確には、建物図面は一個の建物の位置を明らかにする図面、各階平面図は一個の建物の各階ごとの平面の形を明らかにする図面です。床面積は、各階平面図で示します。</p><p class="koe">この節では、二つの図面を何ごとに作るかと、どの登記でどちらを出すかを決めます。</p><h3>一個の建物ごとに作る</h3><p class="koe">地積測量図は、一筆の土地ごとに作るのでした（地積と地積測量図の章）。建物の図面は、一個の建物ごとに作ります。附属建物は、主である建物と一緒に一個の建物として登記するので、図面も、主である建物と附属建物を合わせて 1 組です。</p><div class="rule" id="tatemono-zumen-ikko">建物図面及び各階平面図は1個の建物ごとに作り、主と附属建物を合わせて1個とする。<details class="meta"><summary><a href="https://cholabo.jp/jobun/kisoku81.html" target="_blank" rel="noopener" title="規則81条">規則81条</a>　<span class="kq">過去問 2</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H24-17-ア&mode=year" target="_blank" rel="noopener">H24-17-ア</a>　建物図面及び各階平面図は、1個の建物(附属建物があるときは、主である建物と附属建物とを合わせて1個の建物とする。)ごとに作成しなければならない。 <span class="ans o">◯</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H18-4-ア&mode=year" target="_blank" rel="noopener">H18-4-ア</a>　2個の附属建物がある建物の表題登記を申請するときに添付情報として提供すべき建物図面及び各階平面図は、附属建物1個と主である建物の組合せごとに作成しなければならない。 <span class="ans x">✕</span></li></ul></details></div><p class="koe">誤りの肢は、「附属建物が 2 個ある建物では、附属建物 1 個と主である建物の組合せごとに図面を作る」とした形です。附属建物がいくつあっても、全部を合わせた一個の建物について作ります。</p><h3>どの登記で出すか</h3><p class="koe">二つの図面は、建物の位置や形を新しく記録したり、改めたりする登記で出します。過去問に出ている登記を、表にします。変更の登記ごとの細かい要否は、建物の変更の登記の図面の章で見ます。</p><table class="c3 sakai"><tr><th>登記</th><th>建物図面</th><th>各階平面図</th></tr><tr><th>建物の表題登記</th><td>出す</td><td>出す</td></tr><tr><th>附属建物の新築による表題部の変更の登記</th><td>出す。変わっていない主である建物・ほかの附属建物も描く</td><td>出す。主である建物の各階平面図がもう出ていれば、新築した附属建物の分だけでよい</td></tr><tr><th>床面積の変更の登記</th><td>（建物の変更の登記の図面の章で見ます）</td><td>出す。床面積の変わらない階も含め、全部の階を描く</td></tr><tr><th>建物の分割の登記</th><td colspan="2">出す。分割後の各建物を描き、符号を付ける</td></tr><tr><th>区分建物の無い土地を、規約敷地（規約で建物の敷地とした土地）にする規約を設定したことによる登記</th><td>要らない</td><td>要らない</td></tr><tr><th>表題登記の無い建物の所有権の保存の登記（確定判決・収用で所有権を得た人がする）</th><td>出す</td><td>出す</td></tr><tr><th>表題登記の無い建物の所有権の処分の制限の登記（嘱託）</th><td>出す</td><td>出す</td></tr></table><p class="koe">附属建物を新築したときは、二つの図面で、描く範囲が違います。建物図面は、一個の建物の全体が敷地のどこにあるかを示す図面です。だから、新築した附属建物だけでなく、変わっていない主である建物と、ほかの附属建物も描きます。</p><div class="rule" id="tatemono-zumen-fuzoku-shinchiku">附属建物の新築による変更の登記の建物図面には、変更のない主や他の附属建物も表示する。<details class="meta"><summary><span title="登記研究396号104頁（質疑応答）">登記研究396号104頁（質疑応答）</span>　<span class="kq">過去問 3</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H24-17-オ&mode=year" target="_blank" rel="noopener">H24-17-オ</a>　附属建物の新築による建物の表題部の変更の登記を申請する際に提供すべき建物図面は、新築された附属建物のみでなく、主である建物も含めて記録しなければならない。 <span class="ans o">◯</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H19-7-ア&mode=year" target="_blank" rel="noopener">H19-7-ア</a>　附属建物の新築による建物の表題部の登記事項に関する変更の登記を申請する場合において、主たる建物に変更がないときは、当該申請書に添付すべき建物図面には、主たる建物を表示することを要しない。 <span class="ans x">✕</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H18-6-イ&mode=year" target="_blank" rel="noopener">H18-6-イ</a>　附属建物の新築を原因とする建物の表題部の変更の登記を申請する場合に添付情報として提供すべき建物図面には、当該附属建物だけでなく、既登記の主である建物及び他の附属建物も表示しなければならない。 <span class="ans o">◯</span></li></ul></details></div><p class="koe">誤りの肢は、「主である建物に変更が無いときは、建物図面に主である建物を表示しなくてよい」とした形です。変更が無くても、表示します。</p><p class="koe">各階平面図は、階ごとの形と床面積を示す図面です。主である建物の各階平面図が、もう登記所に出ているときは、作り直す必要は無く、新築した附属建物の分だけで足ります。</p><div class="rule" id="tatemono-zumen-kakukai-fuzoku">附属建物の新築による建物の表題部の変更の登記に提供する各階平面図は、新築された附属建物のみのものでよい。<details class="meta"><summary><span title="昭和37.10.1民事甲2802号通達">昭和37.10.1民事甲2802号通達</span>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H23-17-イ&mode=year" target="_blank" rel="noopener">H23-17-イ</a>　表題登記があり、既に各階平面図が登記所に提出されている建物について、附属建物を新築した場合には、その附属建物の新築に伴う表題部の変更の登記の申請に添付する各階平面図は、新築された附属建物のみのものでよい。 <span class="ans o">◯</span></li></ul></details></div><p class="koe">出ている肢は、正しい肢です。建物図面は全体、各階平面図は新築した分だけ、と区別して覚えます。ただし、増築などで床面積が変わったときの各階平面図は、床面積の変わらない階も含めて、全部の階を描きます。</p><p class="koe">建物の分割の登記は、附属建物を分けて別の一個の建物にする登記でした（附属建物の新築・取壊しと記録の章）。分割の図面には、分割後の各建物を描き、どれがどの建物になるかを符号で示します。図面と分割後の記録を結びつけるためです。</p><div class="rule" id="tatemono-zumen-bunkatsu-fugo">建物の分割の登記に提供する建物図面及び各階平面図には、分割後の各建物を表示し、これに符号を付さなければならない。<details class="meta"><summary><a href="https://cholabo.jp/jobun/kisoku84.html" target="_blank" rel="noopener" title="規則84条1項">規則84条1項</a>・<a href="https://cholabo.jp/jobun/kisoku34.html" target="_blank" rel="noopener" title="規則34条1項3号">規則34条1項3号</a>　<span class="kq">過去問 2</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=R5-15-ウ&mode=year" target="_blank" rel="noopener">R5-15-ウ</a>　建物の分割の登記を申請する場合において提供する建物図面及び各階平面図には、分割後の各建物を表示し、これに符号を付さなければならない。 <span class="ans o">◯</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H26-13-ア&mode=year" target="_blank" rel="noopener">H26-13-ア</a>　建物の分割の登記を申請する場合において提供する建物図面及び各階平面図には、分割後の各建物を表示し、これに符号を付さなければならない。 <span class="ans o">◯</span></li></ul></details></div><p class="koe">出ている肢は、正しい肢です。符号は、①②③、（イ）（ロ）（ハ）、ABC など、適宜のものを使ってかまいません。</p><p class="koe">反対に、規約敷地を加えたことによる登記では、建物図面は要りません。規約敷地は、区分建物が建っていない土地でも、区分所有者が規約（区分所有者どうしで決めた決まり）で建物の敷地としたものです（くわしくは、敷地権の章で見ます）。規約敷地を加えても、建物は前の土地の上に建ったままなので、描く建物の位置は変わりません。</p><div class="rule" id="tatemono-zumen-kiyaku-shikichi">区分建物の存しない土地を規約敷地とする規約を設定したことによる登記には、建物図面を提供することを要しない。<details class="meta"><summary><a href="https://cholabo.jp/jobun/kisoku82.html" target="_blank" rel="noopener" title="規則82条1項">規則82条1項</a>・<a href="https://cholabo.jp/jobun/rei2.html" target="_blank" rel="noopener" title="令2条5号">令2条5号</a>・<span title="令別表15項（添付情報イ）">令別表15項（添付情報イ）</span>　<span class="kq">過去問 2</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=R7-10-イ&mode=year" target="_blank" rel="noopener">R7-10-イ</a>　甲土地上にのみ存する区分建物について、当該区分建物の存しない乙土地を当該区分建物の規約敷地とする新たな規約を設定したことによる表題部の変更の登記を申請する場合には、建物図面を提供しなければならない。 <span class="ans x">✕</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H23-15-イ&mode=year" target="_blank" rel="noopener">H23-15-イ</a>　甲土地上にのみ存する区分建物について、新たに規約を定め、乙土地を当該区分建物の規約敷地とする登記を申請する場合には、建物図面の添付を要しない。 <span class="ans o">◯</span></li></ul></details></div><p class="koe">誤りの肢は、「区分建物の無い土地を規約敷地とする規約を設定したことによる表題部の変更の登記には、建物図面を出さなければならない」とした形です。出す必要はありません。</p><p class="koe">表の下の 2 行は、表題登記の無い建物に、権利の登記をする場合です。確定判決（もう争えなくなった判決）で所有権を確認された人や、収用（公共の事業のために、法律に基づいて土地や建物を取り上げること）で所有権を取得した人は、表題登記の無い建物でも、所有権の保存の登記（初めてする所有権の登記）を申請できます。このとき、登記官が建物の表示も登記するので、二つの図面を出します。差押えのような処分の制限の登記を、裁判所などが嘱託するときも同じです。</p><div class="q"><b>確かめ</b><div>附属建物が 2 個ある建物の表題登記では、建物図面を、主である建物と附属建物 1 個の組合せごとに 2 枚作る。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。主である建物と附属建物を合わせて一個の建物とし、その一個の建物ごとに作ります。</div></div><div class="q"><b>確かめ</b><div>附属建物を新築したことによる表題部の変更の登記では、建物図面に、変わっていない主である建物も描く。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。建物図面は、一個の建物の全体の位置を示す図面です。</div></div><div class="q"><b>確かめ</b><div>主である建物の各階平面図がもう登記所に出ている建物について、附属建物を新築したことによる表題部の変更の登記をするときは、各階平面図にも、主である建物の各階を描き直さなければならない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。各階平面図は、新築した附属建物の分だけで足ります。</div></div></section>
+<section class="sheet" id="s2"><h2 data-t="2　縮尺"><span class="num">2</span>縮尺</h2>
+<p class="koe">この節では、二つの図面をどの縮尺（図が実際の何分の 1 か）で作るかを決めます。</p><p class="koe">縮尺は、図面ごとに原則が決まっています。建物の状況などで原則の縮尺が適当でないときは、原則によらなくてかまいません。</p><table class="c3 sakai"><tr><th>図面</th><th>縮尺の原則</th><th>原則が適当でないとき</th></tr><tr><th>建物図面</th><td>500 分の 1</td><td rowspan="2">建物の状況などに応じた縮尺でよい（決まった縮尺は無い）</td></tr><tr><th>各階平面図</th><td>250 分の 1</td></tr></table><div class="rule" id="tatemono-zumen-shukushaku-tatemono">建物図面は500分の1だが適当でないときはこの限りでない。地図と同一の縮尺にする定めはない。<details class="meta"><summary><a href="https://cholabo.jp/jobun/kisoku82.html" target="_blank" rel="noopener" title="規則82条3項">規則82条3項</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=R1-10-エ&mode=year" target="_blank" rel="noopener">R1-10-エ</a>　資格者代理人が電子署名を行って提供する建物図面は、その建物の敷地についての不動産登記法第14条第1項の地図が備え付けられているときは、当該地図と同一の縮尺により作成しなければならない。 <span class="ans x">✕</span></li></ul></details></div><p class="koe">土地所在図は、近くの似た土地の地図と同じ縮尺で作るのでした（地積測量図の作り方と土地所在図の章）。建物図面には、そのような決まりはありません。原則によらないかどうかは、建物の状況などで決め、地図があるかどうかは関わりません。</p><div class="rule" id="no-scale-alignment-with-chizu">建物図面の縮尺を、その敷地について備え付けられている地図の縮尺と同一にしなければならないとする規定はない。<details class="meta"><summary><a href="https://cholabo.jp/jobun/kisoku82.html" target="_blank" rel="noopener" title="不動産登記規則第82条">不動産登記規則第82条</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=R1-10-エ&mode=year" target="_blank" rel="noopener">R1-10-エ</a>　資格者代理人が電子署名を行って提供する建物図面は、その建物の敷地についての不動産登記法第14条第1項の地図が備え付けられているときは、当該地図と同一の縮尺により作成しなければならない。 <span class="ans x">✕</span></li></ul></details></div><p class="koe">二つの決まりの肢は、同じものです。誤りの肢は、「敷地に地図が備え付けられているときは、建物図面は、その地図と同じ縮尺で作らなければならない」とした形です。建物図面は、500 分の 1 が原則です。</p><p class="koe">各階平面図も、原則が適当でないときは、原則によらなくてかまいません。そのときに使う縮尺は、決まっていません。</p><div class="rule" id="tatemono-zumen-shukushaku-kakukai">各階平面図は250分の1だが適当でないときはこの限りでなく、次の縮尺は定めがない。<details class="meta"><summary><a href="https://cholabo.jp/jobun/kisoku83.html" target="_blank" rel="noopener" title="規則83条2項">規則83条2項</a>　<span class="kq">過去問 2</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H24-17-エ&mode=year" target="_blank" rel="noopener">H24-17-エ</a>　各階平面図は、250分の1の縮尺により作成しなければならないが、建物の状況その他の事情により当該縮尺によることが適当でないときは、500分の1の縮尺により作成しなければならない。 <span class="ans x">✕</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H19-7-エ&mode=year" target="_blank" rel="noopener">H19-7-エ</a>　各階平面図は、250分の1の縮尺により作成しなければならないが、建物の状況その他の事情によりその縮尺によることが適当でないときは、これによらないことができる。 <span class="ans o">◯</span></li></ul></details></div><p class="koe">誤りの肢は、「250 分の 1 が適当でないときは、500 分の 1 で作らなければならない」とした形です。500 分の 1 は建物図面の原則で、各階平面図の次の縮尺ではありません。建物の状況に応じた縮尺を使います。</p><div class="q"><b>確かめ</b><div>建物図面の縮尺は、敷地に地図が備え付けられているときは、その地図と同じにしなければならない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。建物図面は 500 分の 1 が原則で、地図の縮尺に合わせる決まりはありません。</div></div><div class="q"><b>確かめ</b><div>各階平面図は、250 分の 1 の縮尺が適当でないときは、建物の状況に応じた縮尺で作ることができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。原則が適当でないときの縮尺は、決まっていません。</div></div></section>
+<section class="sheet kakomon" id="kakomon"><h2 data-t="過去問"><span class="num">問</span>この章の過去問を解く</h2><p class="koe">この章の決まりから出た過去問は 13 肢です（H18〜R7）。◯か✕かを選ぶと、答えと、元になる決まりが出ます。</p><div class="q"><b>H24-17-ア</b><div>建物図面及び各階平面図は、1個の建物(附属建物があるときは、主である建物と附属建物とを合わせて1個の建物とする。)ごとに作成しなければならない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">建物図面及び各階平面図は1個の建物ごとに作り、主と附属建物を合わせて1個とする。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H24-17-ア&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H18-4-ア</b><div>2個の附属建物がある建物の表題登記を申請するときに添付情報として提供すべき建物図面及び各階平面図は、附属建物1個と主である建物の組合せごとに作成しなければならない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">建物図面及び各階平面図は1個の建物ごとに作り、主と附属建物を合わせて1個とする。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H18-4-ア&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H24-17-オ</b><div>附属建物の新築による建物の表題部の変更の登記を申請する際に提供すべき建物図面は、新築された附属建物のみでなく、主である建物も含めて記録しなければならない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">附属建物の新築による変更の登記の建物図面には、変更のない主や他の附属建物も表示する。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H24-17-オ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H19-7-ア</b><div>附属建物の新築による建物の表題部の登記事項に関する変更の登記を申請する場合において、主たる建物に変更がないときは、当該申請書に添付すべき建物図面には、主たる建物を表示することを要しない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">附属建物の新築による変更の登記の建物図面には、変更のない主や他の附属建物も表示する。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H19-7-ア&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H18-6-イ</b><div>附属建物の新築を原因とする建物の表題部の変更の登記を申請する場合に添付情報として提供すべき建物図面には、当該附属建物だけでなく、既登記の主である建物及び他の附属建物も表示しなければならない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">附属建物の新築による変更の登記の建物図面には、変更のない主や他の附属建物も表示する。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H18-6-イ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H23-17-イ</b><div>表題登記があり、既に各階平面図が登記所に提出されている建物について、附属建物を新築した場合には、その附属建物の新築に伴う表題部の変更の登記の申請に添付する各階平面図は、新築された附属建物のみのものでよい。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">附属建物の新築による建物の表題部の変更の登記に提供する各階平面図は、新築された附属建物のみのものでよい。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H23-17-イ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>R5-15-ウ</b><div>建物の分割の登記を申請する場合において提供する建物図面及び各階平面図には、分割後の各建物を表示し、これに符号を付さなければならない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">建物の分割の登記に提供する建物図面及び各階平面図には、分割後の各建物を表示し、これに符号を付さなければならない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=R5-15-ウ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H26-13-ア</b><div>建物の分割の登記を申請する場合において提供する建物図面及び各階平面図には、分割後の各建物を表示し、これに符号を付さなければならない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">建物の分割の登記に提供する建物図面及び各階平面図には、分割後の各建物を表示し、これに符号を付さなければならない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H26-13-ア&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>R7-10-イ</b><div>甲土地上にのみ存する区分建物について、当該区分建物の存しない乙土地を当該区分建物の規約敷地とする新たな規約を設定したことによる表題部の変更の登記を申請する場合には、建物図面を提供しなければならない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">区分建物の存しない土地を規約敷地とする規約を設定したことによる登記には、建物図面を提供することを要しない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=R7-10-イ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H23-15-イ</b><div>甲土地上にのみ存する区分建物について、新たに規約を定め、乙土地を当該区分建物の規約敷地とする登記を申請する場合には、建物図面の添付を要しない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">区分建物の存しない土地を規約敷地とする規約を設定したことによる登記には、建物図面を提供することを要しない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H23-15-イ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>R1-10-エ</b><div>資格者代理人が電子署名を行って提供する建物図面は、その建物の敷地についての不動産登記法第14条第1項の地図が備え付けられているときは、当該地図と同一の縮尺により作成しなければならない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">建物図面は500分の1だが適当でないときはこの限りでない。地図と同一の縮尺にする定めはない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=R1-10-エ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H24-17-エ</b><div>各階平面図は、250分の1の縮尺により作成しなければならないが、建物の状況その他の事情により当該縮尺によることが適当でないときは、500分の1の縮尺により作成しなければならない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">各階平面図は250分の1だが適当でないときはこの限りでなく、次の縮尺は定めがない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H24-17-エ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H19-7-エ</b><div>各階平面図は、250分の1の縮尺により作成しなければならないが、建物の状況その他の事情によりその縮尺によることが適当でないときは、これによらないことができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">各階平面図は250分の1だが適当でないときはこの限りでなく、次の縮尺は定めがない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H19-7-エ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div></section>
+<div class="foot"><a class="prev" href="c38.html"><small>前</small>建物の登記事項</a><a class="next" href="c39_2.html"><small>次の章</small>建物図面の書き方</a></div>
+
+<section class="sheet koe-box" id="koe">
+<style>
+.koe-box{margin-top:28px}
+.koe-box h2{font-family:var(--serif);font-size:18px;margin:0 0 6px}
+.koe-box p{font-size:14px;color:var(--sub);margin:0 0 10px}
+.koe-box textarea{width:100%;min-height:96px;font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);resize:vertical}
+.koe-box button{margin-top:8px;font:inherit;font-weight:700;font-size:14px;padding:8px 18px;border-radius:999px;border:1px solid var(--green);background:var(--green);color:#fff;cursor:pointer}
+.koe-box button:disabled{opacity:.5}
+.koe-box .st{font-size:13px;color:var(--sub);margin-top:6px;min-height:1.4em}
+a[data-mada]{pointer-events:none;opacity:.55}
+a[data-mada] small:after{content:"（準備中）"}
+</style>
+<h2>分かりにくい所・誤りを教えてください</h2>
+<p>作成中の公開版です。分かりにくい所や誤りに気づいたら、場面や節の番号を添えて送ってください（名前は要りません）。</p>
+<form id="koe-form"><textarea id="koe-t" maxlength="500" placeholder="例）節 2 の「〜」が分かりにくい"></textarea><br><button id="koe-b" type="submit">送る</button><div class="st" id="koe-s" aria-live="polite"></div></form>
+<script>
+(function(){
+  var f=document.getElementById('koe-form'),t=document.getElementById('koe-t'),b=document.getElementById('koe-b'),s=document.getElementById('koe-s');
+  f.addEventListener('submit',function(e){e.preventDefault();var v=t.value.trim();if(!v){s.textContent='書いてから送ってください。';return;}
+    b.disabled=true;s.textContent='送信中…';
+    fetch('https://script.google.com/macros/s/AKfycbykTsPoM-VFHtSWZUmS-TTqZyi7gtJd637B94mw5i_rDgeNtd6_XCRLLTQQ7Z6Fj_x9/exec',{method:'POST',mode:'no-cors',body:new URLSearchParams({questionId:'教科書-c39_1',comment:v.slice(0,500)})})
+      .then(function(){t.value='';s.textContent='送りました。ありがとうございます。';if(window.gtag)gtag('event','kyokasho_koe',{chapter:'c39_1'});})
+      .catch(function(){s.textContent='送れませんでした。通信状態を確かめて、もう一度お試しください。';b.disabled=false;});});
+  document.querySelectorAll('.q button').forEach(function(x){x.addEventListener('click',function(){var q=x.closest('.q');if(q.dataset.sent)return;q.dataset.sent='1';
+    if(window.gtag)gtag('event','kyokasho_kakunin',{chapter:'c39_1',seikai:x.hasAttribute('data-ok')?'1':'0'});});});
+})();
+</script>
+</section>
+</main>
+<script>window.YG={"alias": {"代理人": "dairinin-dairiken", "動産": "fudosan-dosan", "確定判決": "kakutei-hanketsu", "区分建物": "kubun-tatemono", "増築": "zochiku", "所有権の保存の登記": "hozon-vs-iten", "規約": "kiyaku", "代理": "dairinin-dairiken", "添付情報": "tenpu-joho", "表題登記": "hyoudai-touki", "署名": "shomei-kimei-oin", "申請書": "shinsei-joho", "電子署名": "denshi-shomei", "所有権の登記": "shoyuken-no-touki", "嘱託": "shokutaku", "表題部": "hyoji-kenri-toki", "資格者代理人": "shikakusha-dairinin", "土地所在図": "tochi-shozaizu", "地積測量図": "chiseki-sokuryozu", "地図": "chizu", "敷地権": "shikichiken", "変更の登記": "henko-kosei", "附属建物": "shu-fuzoku", "建物の分割": "tatemono-bunkatsu-kubun", "地積": "chiseki", "一筆": "ippitsu", "規約敷地": "kiyaku-houtei-shikichi", "主である建物": "shu-fuzoku", "符号": "fugo-kigo", "床面積": "yukamenseki", "区分所有者": "kubun-shoyusha", "表題部の変更の登記": "henko-kosei", "建物の分割の登記": "tatemono-bunkatsu-kubun", "主たる建物": "shu-fuzoku", "処分の制限の登記": "shobun-seigen-touki", "一筆の土地": "ippitsu", "差押え": "k:差押え", "添付": "k:添付", "不動産登記法": "k:不動産登記法", "登記事項": "k:登記事項", "所在": "k:所在", "建物図面": "tatemono-zumen", "各階平面図": "kakukai-heimenzu"}, "ent": {"fugo-kigo": {"t": "附属建物の符号", "m": "一つの登記記録の中で附属建物を区別するための番号（符号1・符号2…）。分割や合併のときにどの附属建物かを示す目印になり、申請情報の内容にもなる。", "e": "附属建物を分割して別の建物にするときは、分割する附属建物の符号を申請情報に書く（規則34条1項3号）。取り壊した附属建物の符号は再使用しない。建物の分割・区分の図面には分割後の各建物に符号を付す（規則84条）。", "c": "c26_5.html", "ct": "67 章「分筆の登記の申請情報」"}, "henko-kosei": {"t": "変更の登記・更正の登記", "m": "変更の登記は、登記した後に事実が変わったとき（増築、地目が変わった）に記録を直すもの。更正の登記は、登記した時から記録が間違っていたとき（錯誤）に直すもの。", "e": "畑を宅地にしたら地目変更、最初から地積の測り間違いなら地積更正。更正の原因は「錯誤」と書き、いつからの誤りかは問われない。変更は原因の日付（工事完了日など）を書く。図面だけを直す「訂正の申出」とも違う。誤った地積で表題登記がされたなら、地積は登記事項なので地積の更正の登記で直し（地積測量図を添付する）、更正の登記ができる場合は図面の訂正の申出はできない。", "c": "c36_3.html", "ct": "93 章「建物の構造（構成材料と屋根）」"}, "dairinin-dairiken": {"t": "代理人・代理権", "m": "代理人は、本人に代わって行為をする人で、その権限を代理権という。代理人が代理権の範囲内でした行為（代理行為）は、本人について効果を生じる。", "e": "民法では、本人の死亡や、代理人の死亡・後見開始の審判で代理権が消える。本人が後見開始の審判を受けても、代理権は消えない。代理人が自分や第三者の利益のために代理権を使い、相手方がそれを知り又は知り得たときは、無権代理とみなす。", "c": "c55_14b.html", "ct": "16 章「詐欺・強迫」"}, "kiyaku": {"t": "規約", "m": "区分所有者が建物や敷地の管理などについて定める自治のルール。集会の特別決議で設定し、最初の分譲前なら公正証書で定められるものもある。", "e": "規約敷地を定める規約（区分所有法5条1項）が設定されて敷地権が生じたときは、その規約を設定したことを証する情報を付ける（令別表15項）。共用部分である旨の登記にも規約の証明が要る。一部の専有部分についてだけ規約を設定することもできる。"}, "shomei-kimei-oin": {"t": "署名・記名押印", "m": "どれも書面に名前を記す方法で、法令は署名・記名押印・記名を分けて求める。申請書や委任状は記名押印が原則で、署名したときは押印が要らない場合がある。", "e": "委任状に申請人が記名しただけなら、押印は欠かせない。委任による代理人が申請書に署名したときは、申請書への記名押印は要らない。建物図面・各階平面図は、申請人が記名し、作成者が署名か記名押印をする。", "c": "c10_1.html", "ct": "24 章「記名押印と印鑑証明書」"}, "shobun-seigen-touki": {"t": "処分の制限の登記", "m": "所有者などが不動産を自由に処分すること（売る・担保に入れるなど）を制限する登記。差押え・仮差押え・処分禁止の仮処分の登記がこれに当たり、裁判所などの嘱託でされる。不動産登記法は、権利の保存・設定・移転・変更・消滅と並べて、処分の制限も登記の対象にしている。", "e": "所有権の登記がない不動産について所有権の処分の制限の登記が嘱託されると、登記官が職権で所有権の保存の登記をする。表題登記もなければ、不動産の表示も登記する。表題登記がない区分建物の処分の制限の登記の嘱託は、同じ一棟の他の区分建物の表題登記と併せてする必要がない。", "c": "c26_4.html", "ct": "66 章「分筆できるか」"}, "zochiku": {"t": "増築", "m": "既存の建物に部分を建て足して床面積が増えること。表題部の変更の登記（原因は「増築」）で、変更後の建物図面・各階平面図と、増えた部分の所有権を証する情報が要る。", "e": "増築部分は建物に付合するので、費用を出した人ではなく建物の所有者が申請人。増築で隣の登記所の管轄区域にまたがっても管轄は元のまま（準則5条）。二つの建物が増築で接続して区分建物の要件を備えたときは、合体ではなく区分建物となった変更の登記。"}, "shu-fuzoku": {"t": "主である建物・附属建物", "m": "母屋と物置のように、効用上一体として使われる複数の建物を一個の建物として登記するとき、中心になるのが主である建物、それに従うのが附属建物。附属建物には符号1、2…を付ける。", "e": "居宅（主）と車庫（附属建物符号1）。附属建物を切り離して独立の建物にするのが分割、独立の建物を附属建物にするのが合併（附属合併）。附属建物が別の土地の上にあっても、主である建物と一体なら一個の建物として登記でき、管轄も主である建物の登記所のまま。効用上一体でなければ、近くにあっても附属建物にできない。", "c": "c33_2.html", "ct": "86 章「附属建物にできるもの」"}, "chiseki": {"t": "地積", "m": "一筆の土地の面積。水平投影面積を平方メートルで表し、宅地と鉱泉地は100分の1平方メートル未満を切り捨て、それ以外で10平方メートルを超える土地は1平方メートル未満を切り捨てる。", "e": "畑215.4766平方メートルなら215、宅地なら215.47。地目が宅地に変わると小数第2位まで書く。登記記録の地積と実測が公差を超えて違えば地積更正の登記をしてから（または一緒に）分筆する。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "chiseki-sokuryozu": {"t": "地積測量図", "m": "一筆の土地の地積（面積）を、境界点の座標と辺長で示した図面。調査士が測量して作る。", "e": "分筆、地積更正、土地の表題登記で添える。分筆では分筆後の各筆について作り、地積の求め方（座標法）や基準点との関係も書く。登記所に永久保存され、あとの分筆でも参照される。", "c": "c24_1.html", "ct": "58 章「地積と地積測量図」"}, "kiyaku-houtei-shikichi": {"t": "規約敷地・法定敷地", "m": "区分所有法の「建物の敷地」は二つ。法定敷地は、建物が実際に所在する土地で、何もしなくても当然に建物の敷地になる。規約敷地は、建物が所在しない土地のうち、区分所有者が建物と一体として管理・使用する庭・通路などを、規約で建物の敷地と定めた土地。", "e": "マンションが建っている土地は法定敷地。道路を挟んだ向かいの駐車場の土地は、規約で定めれば規約敷地になる。規約敷地について敷地権の登記をするときは、規約を設定したことを証する情報を添付する。法定敷地の一部が分筆などで建物が所在しない土地になったときは、規約敷地とみなされる（みなし規約敷地）。"}, "hozon-vs-iten": {"t": "所有権の保存の登記と移転の登記", "m": "所有権の保存の登記は、まだ所有権の登記がない不動産に初めて所有権の登記をするもので、表題部所有者やその相続人その他の一般承継人、所有権を有することが確定判決で確認された者、収用で所有権を取得した者しか申請できない（区分建物では表題部所有者から所有権を取得した者も申請でき、敷地権付き区分建物なら敷地権の登記名義人の承諾が要る）。所有権の移転の登記は、すでに所有権の登記がある不動産について、売買や相続などで移った所有権を登記名義人から次の者へ移すもの。", "e": "表題部所有者が変わった（所有権が他人に移った）場合は、表題部の登記として直すことはできず、まず所有権の保存の登記をしたうえで移転の登記の手続による。順次の売買や、共有者の一方が死亡して他方が相続した場合の持分の変更も同じ。相続人は、建物の合併などの表示に関する登記なら、相続による所有権の移転の登記を経ずに被相続人名義のまま申請できる。表題部所有者名義でされた所有権の保存の登記が錯誤で抹消されたときは、表題部の記録も信を置けないので登記記録は全部閉鎖され、あらためて表題登記をする。民法では、所有権の移転の登記をしていない者は第三者に所有権の取得を対抗できない、という形で出る。"}, "kubun-tatemono": {"t": "区分建物・専有部分", "m": "一棟の建物のうち、構造上区分され、独立して住居や店舗などに使える部分（専有部分）で、それ自体が所有権の対象になる建物。", "e": "マンションの各住戸、二世帯住宅の各世帯部分、ビルの各テナント区画。区分建物の登記記録には一棟の建物の表示と、その専有部分の表示（家屋番号は「町名＋地番の枝番」の形）が載る。床面積は壁の内側の線（内法）で測る。", "c": "c55_22b.html", "ct": "31 章「取得時効の対象・効果」"}, "shikakusha-dairinin": {"t": "資格者代理人", "m": "土地家屋調査士や司法書士など、法律で登記の代理を業として認められた専門家。", "e": "表示に関する登記の代理は土地家屋調査士の仕事。登記識別情報を出せないときの本人確認情報を作れる。電子申請では、調査士が原本を確認して報告する方法（調査士報告方式）で書面の原本提示を省ける。", "c": "c14_1.html", "ct": "34 章「事前通知」"}, "shokutaku": {"t": "嘱託", "m": "官庁や公署（国・地方公共団体・裁判所など）が登記所に登記を頼むこと。私人がするのは「申請」、官公署がするのは「嘱託」。", "e": "市町村が自分の土地の表題登記をするのは嘱託で、その場合は所有権を証する情報を省略できる（準則71条2項）。裁判所が処分制限の登記をするのも嘱託。嘱託でも私人の土地について代位でするときは所有権を証する情報が要る。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "tochi-shozaizu": {"t": "土地所在図", "m": "一筆の土地がどこにあるかを、周りの土地との位置関係で示した図面。", "e": "土地の表題登記（新しく土地を登記するとき）に地積測量図と一緒に添える。埋立地や無番地の国有地の払下げなど。", "c": "c24_1.html", "ct": "58 章「地積と地積測量図」"}, "hyoudai-touki": {"t": "表題登記", "m": "表示に関する登記のうち、その不動産について表題部に最初にされる登記。", "e": "新築した建物の所有権を取得した人は、取得の日から1か月以内に表題登記を申請しなければならない。表題登記がない区分建物を売買で取得した人は、表題登記の申請義務を負わない。建物の表題登記の登記原因及びその日付は「年月日新築」と記録する。", "c": "c55_09.html", "ct": "9 章「権利能力なき社団」"}, "tatemono-bunkatsu-kubun": {"t": "建物の分割・区分", "m": "分割は附属建物を切り離して独立の建物にすること、区分は一個の建物の一部を独立した区分建物にすること。どちらも登記記録の上で建物の個数を増やす。", "e": "居宅の附属建物だった車庫を独立の建物にして売る（分割）。二階建ての建物を一階と二階で別々の区分建物にする（区分。区分建物としての要件＝構造上・利用上の独立性が要る）。分割・区分には登記識別情報は要らない。", "c": "c33_1.html", "ct": "85 章「建物の個数」"}, "shinsei-joho": {"t": "申請情報", "m": "登記を申請するときに登記所に提供する、申請の中身の情報（申請人、登記の目的、不動産の表示、登記原因など）。書面申請なら申請書に書く事項。どの登記にも共通の事項は、申請人の氏名又は名称及び住所、代理人によるときは代理人の氏名又は名称及び住所、登記の目的、不動産の表示（建物なら所在・家屋番号・種類・構造・床面積など）。令別表の各項の申請情報欄は、これに加えてその登記で特に書く事項を定めたもの。", "e": "分筆の登記なら分筆後の各土地の地積などが申請情報（令別表8項）。共有者が持分の過半数で分筆するときは申請人の持分も書く。登記識別情報を提供できない理由も申請情報の内容になる（令3条12号）。", "c": "c14_1.html", "ct": "34 章「事前通知」"}, "shoyuken-no-touki": {"t": "所有権の登記", "m": "不動産の所有権についてされた登記。所有権の登記がない不動産では、表題部に所有者が記録され、その人を表題部所有者という。", "e": "所有権の登記がある土地の合筆などでは、登記識別情報の提供が要る。所有権の登記がある建物の合併では、どれか1個の建物の所有権の登記名義人の登記識別情報を出す。", "c": "c17_1.html", "ct": "42 章「登録免許税が課される登記」"}, "fudosan-dosan": {"t": "不動産・動産", "m": "不動産は、民法では土地とその定着物、不動産登記法では土地か建物をいう。動産は不動産と区別される物で、民法の加工の規定は動産についてのもの。", "e": "建物に改装を加えても加工の規定は使えず、改装部分は建物の所有者のものになる。動産の物権の譲渡は、引渡しが無いと第三者に対抗できない。", "c": "c55_10.html", "ct": "10 章「物」"}, "yukamenseki": {"t": "床面積", "m": "建物の各階の広さ。壁や柱の中心線で囲まれた部分の水平投影面積を階ごとに求め、平方メートルの100分の1未満を切り捨てる。", "e": "普通の建物は壁の中心線（壁芯）、区分建物の専有部分は壁の内側線（内法）で測る。天井の高さ1.5m未満の部分や、屋根と壁のない吹き抜けの車寄せは算入しない。床面積が変わる増築や一部取壊しは表題部の変更の登記になる。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "kubun-shoyusha": {"t": "区分所有者", "m": "分譲マンションのように、一棟の建物の中の独立した部分（専有部分）を所有する人。", "e": "各区分所有者は自分の専有部分の表題登記の申請人。共用部分である旨の登記や規約の設定は区分所有者の集会で決める。一棟の建物の表題部を変更する登記は、区分所有者の一人から申請できる。", "c": "c26_2.html", "ct": "64 章「共有の土地・区分所有の敷地の分筆」"}, "denshi-shomei": {"t": "電子署名", "m": "電子申請で、申請情報や添付情報を作った人がその人であることを示す電子的な署名。書面の記名押印に当たる。", "e": "電子申請では申請人または代理人が申請情報に電子署名をし、電子証明書を併せて送る（令12条・14条）。電子署名があれば印鑑証明書は要らない。電磁的記録で作った添付情報は作成者の電子署名が要る。", "c": "c09_1.html", "ct": "22 章「電子申請と電子署名」"}, "ippitsu": {"t": "一筆", "m": "土地を数える単位で、「一筆の土地」のように使う。登記記録は一筆の土地ごとに作られ、地番も一筆の土地ごとに付ける。", "e": "筆界の定義では、「一筆の土地」は表題登記がある一筆の土地をいう。分筆の登記は、一筆の土地を分ける登記である。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "tenpu-joho": {"t": "添付情報", "m": "申請情報と併せて登記所に提供する、申請を裏付ける情報。図面、所有権を証する情報、承諾を証する情報、代理権限を証する情報など。令別表の各項に登記ごとに列挙されている。どの登記にも共通のものは、申請人が法人のときの会社法人等番号など、代理人によるときの代理権限を証する情報。これに加えて、令別表の各項の添付情報欄がその登記で要るものを定めている。申請情報（申請の中身）とは別のもの。", "e": "建物の表題登記なら建物図面・各階平面図・所有権を証する情報・住所を証する情報（令別表12項）。書面で出したものは原則として原本還付を請求できるが、印鑑証明書とその申請のためだけに作った委任状などは還付できない。", "c": "c01_00c.html", "ct": "2 章「手続の入口」"}, "chizu": {"t": "地図・地図に準ずる図面", "m": "登記所が備える、土地の位置と形・地番を示す図面。精度の高いものが法14条1項の地図、それが整うまでの間に使う旧来の図面（公図）が地図に準ずる図面。", "e": "分筆すると登記官が地図や公図に分筆線を書き入れる。図面が現地と合わないときは地図訂正の申出をするが、登記記録そのもの（分筆線など）が誤っているときは地図訂正ではなく登記の更正・抹消で直す。地図には、図郭線とその座標値、各土地の区画と地番、基本三角点等の位置、精度区分なども記録する。", "c": "c03_1.html", "ct": "9 章「地図と地図に準ずる図面」"}, "hyoji-kenri-toki": {"t": "表示に関する登記・権利に関する登記", "m": "表示に関する登記は、不動産がどこにどんな形であるか（所在・地番・地目・地積、種類・構造・床面積）を表題部に記録するもの。権利に関する登記は、所有権（甲区）や抵当権など（乙区）を権利部に記録するもの。", "e": "土地家屋調査士が代理するのは表示に関する登記、司法書士が代理するのは権利に関する登記。表示に関する登記は申請義務があり、登記官が職権でもできる。登録免許税は原則かからない（分筆・合筆など一部を除く）。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "shikichiken": {"t": "敷地権・敷地利用権", "m": "区分建物の所有者が敷地を使うための権利（所有権の共有持分や地上権・賃借権）が敷地利用権。そのうち、専有部分と切り離して処分できないもの（分離処分禁止）として登記されたものが敷地権。", "e": "マンションの各住戸に「所有権 1万分の50」のように敷地の持分がついていて、部屋と一緒にしか売れない。区分建物の登記記録に敷地権の種類と割合が載り、以後は土地の登記記録に権利の登記をしない。敷地が各区分所有者の単独所有で共有でないときは敷地権にならない。", "c": "c27_3.html", "ct": "75 章「合筆できない権利の登記」"}, "kakutei-hanketsu": {"t": "確定判決", "m": "控訴や上告などで争える期間が過ぎるなどして確定した判決。その期間が満了する前は確定しない。", "e": "所有権を有することが確定判決によって確認された者は、所有権の保存の登記を申請できる。この者が表題登記がない土地について申請するときは、土地所在図と地積測量図も提供する。", "c": "c55_21b.html", "ct": "29 章「時効の完成猶予・更新」"}, "k:差押え": {"t": "差押え", "m": "お金を返してもらえない債権者が、裁判所の手続で、債務者の財産を勝手に処分できないようにし、そこから返済を受ける準備をすること。", "c": "c55_13.html", "ct": "13 章「虚偽表示と第三者」"}, "k:添付": {"t": "添付", "m": "付合・混和・加工をまとめて、添付と呼びます。", "c": "c56_16.html", "ct": "47 章「所有権の取得（無主物・付合・加工）」"}, "k:不動産登記法": {"t": "不動産登記法", "m": "不動産の表示と、不動産についての権利を、登記で公示するための仕組みを定める法律。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "k:登記事項": {"t": "登記事項", "m": "登記は、登記官が、登記簿に登記事項（登記記録として登記すべき事柄）を記録することでします。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "k:所在": {"t": "所在", "m": "土地の所在は、土地のある市・区・郡・町・村と字（あざ。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "tatemono-zumen": {"t": "建物図面", "m": "建物がどの土地のどこに建っているかを、敷地の地番と建物の位置で示した図面。", "e": "建物の表題登記、増築などの変更登記、合体、合併、分割、区分で各階平面図と一緒に添える。滅失の登記には要らない。", "c": "c01_00c.html", "ct": "2 章「手続の入口」"}, "kakukai-heimenzu": {"t": "各階平面図", "m": "建物の各階の形と寸法、床面積を階ごとに示した図面。", "e": "建物図面とセットで添える。床面積が変わる増築や一部取壊しの変更登記でも要る。区分建物では専有部分の形と一棟の建物の各階の形を示す。", "c": "c06_1.html", "ct": "16 章「登記記録と図面の保存期間」"}}, "skip": ["不動産", "一不動産一登記記録", "非課税"]}</script>
+<script>document.querySelectorAll('.q button').forEach(b=>b.addEventListener('click',()=>{const q=b.closest('.q');q.classList.add('done');q.querySelectorAll('button').forEach(x=>x.classList.toggle('ok',x.hasAttribute('data-ok')));if(!b.hasAttribute('data-ok'))b.classList.add('ng');}));
+const bar=document.querySelector('.bar .prog i'),now=document.querySelector('.bar .now'),hs=[...document.querySelectorAll('.sheet h2')];
+function upd(){const d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?100*d.scrollTop/m:0)+'%';let c='';for(const x of hs){if(x.getBoundingClientRect().top<120)c=x.dataset.t||'';}now.textContent=c;}
+addEventListener('scroll',upd,{passive:true});upd();
+// 用語の小窓。本文に出てくる用語集の語（やさしい版と同じ用語集）に点線を引き、押すと意味を下に出す。
+// 同じ語は、場面ごと（場面の無い章は節ごと）に最初の 1 回。見出し・リンク・ボタン・過去問の一覧・図・表の見出しの中は対象にしない。
+// 太字（その場で教えている語）には点線を引かず、その場面ではもう引かない。教科書の章で教えた語は、小窓に「教えた章」へのリンクが出る。
+(function () {
+  if (!window.YG) return;
+  const A = YG.alias, E = YG.ent;
+  const SK = new Set(YG.skip || []);   // 中に用語を含むが別の語（不動産の中の「動産」など）。先に食わせて、小窓にしない
+  const ks = Object.keys(A).concat([...SK]).sort((a, b) => b.length - a.length);
+  if (!ks.length) return;
+  const re = new RegExp(ks.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g');
+  const NG = 'a,button,summary,.meta,.labs,svg,h1,h2,h3,th,.bamen,.yg,.saki,nav,.stat,.kick,script,style';
+  document.querySelectorAll('.hero,.sheet').forEach(sec => {
+    let seen = new Set();
+    const w = document.createTreeWalker(sec, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+      acceptNode: n => n.nodeType === 1
+        ? (n.classList.contains('bamen') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP)   // 場面の区切りだけ拾う
+        : ((n.parentElement && n.parentElement.closest(NG)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT)
+    });
+    const ns = []; while (w.nextNode()) ns.push(w.currentNode);
+    ns.forEach(n => {
+      if (n.nodeType === 1) { seen = new Set(); return; }   // 場面が変わったら、もう一度引く
+      const s = n.nodeValue; let last = 0, f = null, m; re.lastIndex = 0;
+      const futo = n.parentElement.tagName === 'B';
+      while ((m = re.exec(s))) {
+        if (SK.has(m[0])) continue;
+        const id = A[m[0]]; if (seen.has(id)) continue; seen.add(id);
+        if (futo) continue;
+        f = f || document.createDocumentFragment();
+        f.append(s.slice(last, m.index));
+        const b = document.createElement('span'); b.className = 'yg'; b.tabIndex = 0; b.setAttribute('role', 'button'); b.dataset.y = id; b.textContent = m[0];
+        f.append(b); last = m.index + m[0].length;
+      }
+      if (f) { f.append(s.slice(last)); n.replaceWith(f); }
+    });
+  });
+  const p = document.createElement('div'); p.id = 'ygp'; p.hidden = true; p.setAttribute('role', 'dialog'); document.body.append(p);
+  function show(el) {
+    const e = E[el.dataset.y]; if (!e) return;
+    p.textContent = '';
+    const t = document.createElement('b'); t.textContent = e.t;
+    const m = document.createElement('p'); m.textContent = e.m; p.append(t, m);
+    if (e.e) { const x = document.createElement('p'); x.className = 'e'; x.textContent = e.e; p.append(x); }
+    if (e.c) { const a = document.createElement('a'); a.className = 'c'; a.href = e.c; a.textContent = e.ct + ' で学んだ語 ›'; p.append(a); }
+    const c = document.createElement('button'); c.type = 'button'; c.textContent = '閉じる'; c.addEventListener('click', () => { p.hidden = true; }); p.append(c);
+    p.hidden = false;
+  }
+  document.addEventListener('click', ev => {
+    const y = ev.target.closest('.yg'); if (y) { show(y); return; }
+    if (!ev.target.closest('#ygp')) p.hidden = true;
+  });
+  document.addEventListener('keydown', ev => {
+    if (ev.key === 'Escape') p.hidden = true;
+    if (ev.key === 'Enter' && document.activeElement && document.activeElement.classList.contains('yg')) show(document.activeElement);
+  });
+})();
+</script>
+</html>

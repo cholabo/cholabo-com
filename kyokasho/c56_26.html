@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>57 章 抵当権の消滅と、根抵当権・譲渡担保｜民法の教科書｜ちょらぼ</title>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C34PHRSJN4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-C34PHRSJN4");
+  </script>
+<meta name="description" content="土地家屋調査士試験の無料教科書（民法・物権）。57 章「抵当権の消滅と、根抵当権・譲渡担保」。抵当権の消滅／第三取得者の保護／抵当権の処分／根抵当権／譲渡担保・所有権留保">
+<meta name="robots" content="index,follow">
+<meta name="bingbot" content="noindex">
+<link rel="canonical" href="https://cholabo.com/kyokasho/c56_26.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ちょらぼ">
+<meta property="og:title" content="57 章 抵当権の消滅と、根抵当権・譲渡担保｜ちょらぼ教科書">
+<meta property="og:description" content="土地家屋調査士試験の無料教科書（民法・物権）。57 章「抵当権の消滅と、根抵当権・譲渡担保」。抵当権の消滅／第三取得者の保護／抵当権の処分／根抵当権／譲渡担保・所有権留保">
+<meta property="og:url" content="https://cholabo.com/kyokasho/c56_26.html">
+<meta property="og:image" content="https://cholabo.com/ogimage.png"><meta property="og:locale" content="ja_JP">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>/* 教科書の段の見た目（build/kyokasho_kyo.py が各章に埋め込む）。2026-11-20
+   方針: 色は 3 つまで（緑＝決まり、金＝見方、藍＝基本の考え）。枠線と色面を減らし、余白と文字の大きさで区別する。 */
+:root{
+  --paper:#f6f4ef; --sheet:#fff; --ink:#22262b; --sub:#6b7078; --faint:#9a9ea5; --line:#e7e3da;
+  --green:#1d6b57; --green-w:#eef5f1; --gold:#9a6d12; --gold-w:#fbf5e4; --indigo:#434c9c; --indigo-w:#f1f2fa;
+  --maru:#c0392b; --batsu:#2b4bb0;
+  --serif:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+  --sans:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic UI","Noto Sans JP",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.95;-webkit-font-smoothing:antialiased;font-feature-settings:"palt"}
+a{color:var(--green)}
+main{max-width:700px;margin:0 auto;padding:0 16px 80px}
+
+/* 上の帯: いまの章と、どこまで読んだか */
+.bar{position:sticky;top:0;z-index:10;background:rgba(246,244,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:700px;margin:0 auto;padding:10px 16px 9px;display:flex;align-items:baseline;gap:10px;font-size:13px;color:var(--sub)}
+.bar b{font-family:var(--serif);font-size:15px;color:var(--ink);letter-spacing:.04em}
+.bar .now{margin-left:auto;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:55%}
+.bar .prog{height:2px;background:transparent}.bar .prog i{display:block;height:2px;width:0;background:var(--green);transition:width .1s linear}
+
+/* 章の頭 */
+.hero{padding:44px 4px 20px}
+.hero .kick{font-size:12.5px;letter-spacing:.18em;color:var(--green);font-weight:700}
+.hero h1{font-family:var(--serif);font-size:38px;font-weight:700;letter-spacing:.08em;line-height:1.3;margin:6px 0 10px}
+.hero .sub{color:var(--sub);font-size:15px;line-height:1.8;margin:0 0 16px}
+.hero .stat{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--sub);padding-top:14px;border-top:1px solid var(--line)}
+.hero .stat b{font-family:var(--serif);font-size:20px;color:var(--ink);margin-right:3px;font-weight:700}
+.hero .iri{display:block;margin-top:14px;font-size:13px;line-height:1.6;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:8px 14px;background:var(--sheet)}
+.hero .iri:before{content:"先に読む";display:block;font-size:11px;letter-spacing:.12em;color:var(--faint)}
+.hero .iri:after{content:" ›";color:var(--green)}
+
+.sheet{background:var(--sheet);border-radius:18px;padding:26px 24px 24px;margin:18px 0;box-shadow:0 1px 2px rgba(40,35,20,.04),0 8px 24px -12px rgba(40,35,20,.10)}
+.sheet.fig0{padding:18px 24px 14px}
+.figcap{font-size:12.5px;color:var(--sub);text-align:center;line-height:1.7;margin:6px 0 0}
+.fig{display:block;margin:16px auto;max-width:100%;height:auto}
+
+.toc{padding:18px 24px}
+.toc .t{font-size:12px;letter-spacing:.14em;color:var(--faint)}
+.toc ol{list-style:none;margin:6px 0 0;padding:0;counter-reset:t}
+.toc li{counter-increment:t;border-top:1px solid var(--line)}.toc li:first-child{border-top:0}
+.toc a{display:flex;gap:12px;align-items:baseline;padding:9px 0;color:var(--ink);text-decoration:none;font-size:15px}
+.toc a:before{content:counter(t);font-family:var(--serif);font-size:15px;color:var(--green);width:1.2em;text-align:center}
+.toc a .n{margin-left:auto;font-size:12px;color:var(--faint)}
+
+/* 節 */
+.sheet h2{font-family:var(--serif);font-size:23px;font-weight:700;letter-spacing:.05em;line-height:1.5;margin:0 0 14px;display:flex;gap:12px;align-items:center}
+.sheet h2 .num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font-family:var(--sans);font-size:14px;font-weight:700;display:grid;place-items:center;letter-spacing:0}
+.sheet.yomi h2 .num{background:var(--faint)}
+.sheet.yomi h2:after{content:"読みもの";font-family:var(--sans);font-size:11px;font-weight:400;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:0 9px;letter-spacing:.08em}
+.sheet h3{font-size:15px;margin:22px 0 4px;color:var(--sub)}
+p{margin:14px 0}
+.koe,.hook{margin:18px 0 10px}
+
+/* 決まりの文 */
+.rule{position:relative;margin:16px 0 8px;padding:14px 16px 9px 20px;background:var(--green-w);border-radius:12px;font-weight:600;font-size:16.5px;line-height:1.85}
+.rule:before{content:"";position:absolute;left:8px;top:16px;bottom:14px;width:3px;border-radius:2px;background:var(--green)}
+.rule .meta{display:block;margin-top:5px;font-size:11.5px;font-weight:400;color:var(--faint);line-height:1.6}
+.rule .meta a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+.rule .meta summary{cursor:pointer;list-style:none}.rule .meta summary::-webkit-details-marker{display:none}
+.rule .meta .kq{color:var(--green);font-weight:600;white-space:nowrap;margin-left:2px}
+.rule .meta .kq:after{content:" ▾"}.rule .meta[open] .kq:after{content:" ▴"}
+.rule .meta ul{list-style:none;margin:8px 0 6px;padding:10px 12px;background:#fff;border-radius:10px;font-size:13px;color:#4a4f57;line-height:1.75}
+.rule .meta li{margin:0 0 10px}.rule .meta li:last-child{margin:0}
+.rule .meta .lab{font-weight:700;color:var(--green);text-decoration:none}
+.rule .meta .ans{font-weight:700;margin-left:4px}.rule .meta .o{color:var(--maru)}.rule .meta .x{color:var(--batsu)}
+.ctx{color:var(--faint)}
+
+/* 理由 */
+.why2{margin:6px 0 12px 20px;font-size:14.5px;color:#4a4f57;line-height:1.85}
+.why2 b,.why2 summary{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--green);margin-right:8px}
+.why2.tatamu{margin-top:0}.why2.tatamu summary{cursor:pointer;list-style:none;display:inline-block;color:var(--faint);font-weight:400;letter-spacing:.06em}
+.why2.tatamu summary::-webkit-details-marker{display:none}
+.why2.tatamu summary:after{content:" ▾"}.why2.tatamu[open] summary:after{content:" ▴"}
+.why2.tatamu[open] summary{display:block;color:var(--green);font-weight:700;letter-spacing:.12em}
+
+/* 出題・あとでつながる */
+.deru,.ato{margin:12px 0;padding:10px 0 0;border-top:1px dashed var(--line);font-size:13.5px;color:#4a4f57;line-height:1.8}
+.deru b,.ato b{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;margin-right:8px;color:var(--green)}
+.ato b{color:var(--sub)}
+.deru .labs{display:block;font-size:11.5px;color:var(--faint);margin-top:2px}.deru .labs a{color:var(--faint);text-underline-offset:3px}
+
+/* 見方・基本の考え */
+.back,.kangae{margin:16px 0;padding:12px 16px;border-radius:12px;font-size:14.5px;line-height:1.85}
+.back{background:var(--gold-w)}.back a{color:var(--gold);font-weight:700;text-decoration:none;font-size:14.5px}
+.kangae{background:var(--indigo-w)}.kangae b{color:var(--indigo)}.kangae a{font-size:12px;color:var(--indigo);margin-left:6px;text-decoration:none;white-space:nowrap}
+
+/* 確かめ */
+.q{margin:20px 0 6px;padding:16px 18px 14px;border:1.5px solid var(--line);border-radius:16px;background:#fdfcfa}
+.q>b{display:inline-block;font-size:11px;letter-spacing:.14em;color:#fff;background:var(--ink);border-radius:999px;padding:1px 11px;margin-bottom:6px;font-weight:700}
+.q br:first-of-type{display:none}
+.q .btns{display:flex;gap:10px;margin-top:10px}
+.q button{flex:1;height:46px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-size:20px;font-family:var(--sans);color:var(--ink);cursor:pointer;transition:background .15s,border-color .15s}
+.q button:hover{border-color:#bbb}
+.q.done button.ok{background:#e4f3ea;border-color:#7dbf9c;font-weight:700}
+.q.done button.ng{background:#fbe3e1;border-color:#e3a39c}
+.chu{display:block;color:#9a6d12;font-size:12.5px;line-height:1.7;margin-top:2px}
+.kakomon .q{margin:14px 0 4px}.kakomon .q>b{background:var(--green)}
+.q .kr{display:block;margin:6px 0 4px;padding-left:10px;border-left:3px solid var(--line);color:var(--ink)}.q a.ap{font-size:12.5px;color:var(--green);text-decoration:none;font-weight:700}
+.q .ans{display:none;margin-top:10px;font-size:14px;line-height:1.8;color:#4a4f57}.q.done .ans{display:block}
+
+/* まとめ・表 */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.7;margin:10px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+thead th,tr:first-child th{font-size:12px;color:var(--sub);font-weight:700;letter-spacing:.06em;border-bottom:1.5px solid var(--ink)}
+tr:not(:first-child) th:first-child{color:var(--sub);font-weight:600;white-space:nowrap}
+table{table-layout:auto;word-break:break-all;overflow-wrap:anywhere}
+.matome h2 .num{background:var(--ink)}
+.shiten{margin:6px 0 18px;padding:14px 16px 8px;border-radius:12px;background:var(--green-w)}
+.shiten h3{margin:0 0 6px;font-size:12px;color:var(--green);letter-spacing:.08em}
+.shiten ol{margin:0;padding-left:1.3em}.shiten li{margin:0 0 10px;font-size:14.5px;line-height:1.85}
+.shiten li b{display:block}
+/* 過去問に出ていない決まり（11/24 夜）: 最初の畳んだ版の見た目で、畳まない。灰色の小さな札に、決まりの文を箇条で */
+.hoka{margin:22px 0 4px;padding:12px 16px 8px;border-radius:12px;background:var(--paper)}
+.hoka .hoka-t{font-size:14px;font-weight:700;color:var(--sub)}
+.hoka p{font-size:13px;color:var(--sub);line-height:1.8;margin:6px 0 8px}
+.hoka ul{margin:0;padding-left:1.2em}.hoka li{font-size:14px;line-height:1.85;margin:0 0 8px}
+.hoka li .src{font-size:11.5px;color:var(--faint);white-space:nowrap}.hoka li .src a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+
+.foot{display:flex;justify-content:space-between;gap:12px;margin:26px 0 10px;font-size:14px}
+.foot a,.foot span{flex:1;padding:14px 16px;border-radius:14px;background:var(--sheet);text-decoration:none;color:var(--ink);box-shadow:0 1px 2px rgba(40,35,20,.04)}
+.foot small{display:block;font-size:11px;color:var(--faint);letter-spacing:.1em}
+.foot .next{text-align:right}.foot span{color:var(--faint)}
+.note{font-size:12px;color:var(--faint);line-height:1.8;margin:18px 4px}
+small{color:var(--sub)}
+
+@media (max-width:480px){
+  body{font-size:15.5px}.hero{padding-top:30px}.hero h1{font-size:31px}
+  .sheet{padding:22px 18px 20px;border-radius:16px}.sheet h2{font-size:20.5px}
+  .rule{font-size:16px}
+}
+.rule.saikei{background:#f6f5f1}.rule.saikei:before{background:var(--faint)}.rule .meta .sk{color:var(--sub)}
+.kj{display:flex;gap:10px;flex-wrap:wrap}.kj a{font-size:13.5px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 14px;color:var(--green);background:#fff}
+.sheet h3{font-size:13px;letter-spacing:.1em;color:var(--sub);margin:26px 0 2px;padding-top:14px;border-top:1px solid var(--line)}
+.saki{font-size:12px;color:var(--sub);margin:-2px 0 10px 20px}.saki:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:6px;vertical-align:1px}
+td.grp{font-size:12.5px;font-weight:700;color:var(--green);letter-spacing:.04em;padding-top:16px;border-bottom:1px solid var(--green)}
+table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:38%}
+/* スマホ幅の表（11/22 管理人「スマホだとやたら縦長になる」）: 行の見出しを折り返し、列の幅を決める。札の余白にはみ出して幅をかせぐ。列の数の class（c2〜c5）は build が付ける */
+@media (max-width:520px){
+  table{table-layout:fixed;font-size:13px;line-height:1.6;width:calc(100% + 20px);margin:10px -10px;word-break:normal;line-break:strict}
+  th,td{padding:8px 5px}
+  thead th,tr:first-child th{font-size:11.5px;letter-spacing:0}
+  tr:not(:first-child) th:first-child,table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:auto}
+  table.c2 tr:first-child>:first-child{width:30%}
+  table.c2.sakai tr:first-child>:first-child{width:38%}
+  table.c3 tr:first-child>:first-child{width:23%}
+  table.c4 tr:first-child>:first-child{width:25%}
+  table.c5 tr:first-child>:first-child{width:22%}
+  table.c3,table.c4,table.c5{font-size:12.5px}
+}
+
+/* 用語の小窓 */
+.yg{border-bottom:1px dotted currentColor;cursor:help}
+.yg:focus-visible{outline:2px solid #6b8e4e;outline-offset:2px;border-radius:3px}
+#ygp{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;width:min(560px,calc(100% - 24px));max-height:60vh;overflow:auto;background:#fffdf6;color:#222;border:1px solid #cfc7b0;border-radius:14px;padding:14px 16px 12px;box-shadow:0 10px 34px rgba(0,0,0,.2);z-index:60;font-size:14px;line-height:1.75}
+#ygp[hidden]{display:none}
+#ygp b{display:block;font-size:15px;margin-bottom:4px}
+#ygp p{margin:0 0 6px}
+#ygp p.e{color:#555;font-size:13px}
+#ygp a.c{display:block;margin:2px 0 0;font-size:13px;color:#1d6b57;text-decoration:none;font-weight:700}
+#ygp button{display:block;margin:6px 0 0 auto;border:1px solid #cfc7b0;background:#fff;border-radius:8px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}
+
+/* ことばの箱（まぎらわしい語を並べて説明する） */
+dl.kotoba{margin:18px 0;padding:12px 16px 6px;background:#f7f5ee;border:1px solid #e3ddc9;border-radius:12px}
+dl.kotoba .kt{font-size:12px;letter-spacing:.12em;color:#7a6f52;margin-bottom:6px}
+dl.kotoba dt{font-weight:700;margin-top:8px}
+dl.kotoba dd{margin:2px 0 8px;line-height:1.8}
+
+/* 話の場面 */
+.bamen{margin:34px 0 12px;padding-top:18px;border-top:1px solid #e6e1d2;font-family:"Shippori Mincho",serif;font-weight:700;font-size:19px;line-height:1.5}
+.bamen > span:first-child{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-size:12px;font-weight:500;letter-spacing:.14em;color:#8a7a4f;margin-bottom:2px}
+h2 + .bamen{border-top:0;padding-top:0;margin-top:14px}
+p.ketsu{margin:14px 0;padding:10px 14px;border-left:4px solid #c9a44a;background:#fbf7ea;border-radius:0 10px 10px 0;font-weight:500}
+.sheet > .bamen:first-child{border-top:0;padding-top:0;margin-top:4px}
+/* 11/26 過去問の無い単元のまとめ: 区切りは場面と同じ、札は欄と同じ見た目（場面の中なので、上の余白だけ詰める） */
+.hoka.fuda{margin:14px 0 4px}
+.bamen.tangen > span:first-child{color:var(--sub)}
+/* 11/27 見本: 2 周目に回す所（過去問に出ていない単元のまとめ・章末の欄）を、題だけ出して折りたたむ */
+details.tatamu{margin:26px 0 10px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper)}
+details.tatamu > summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:10px;padding:12px 14px;font-size:15px;line-height:1.5}
+details.tatamu > summary::-webkit-details-marker{display:none}
+details.tatamu > summary:after{content:"開く";margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu[open] > summary:after{content:"閉じる"}
+details.tatamu > summary .nishu{flex:none;font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff}
+details.tatamu > summary b{font-family:"Shippori Mincho",serif;font-size:16px}
+details.tatamu > summary em{font-style:normal;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu .tatamu-in{padding:0 14px 12px}
+details.tatamu .tatamu-in > p.koe:first-child{margin-top:4px}
+details.tatamu .hoka.fuda{background:#fff}
+.toc a .n{margin-left:auto}
+details.tatamu.ko{margin:14px 0 4px}
+details.tatamu.ko > summary b{font-family:inherit;font-size:14px;font-weight:700;color:var(--sub)}
+.nishu-note{margin:14px 0 0;padding:10px 14px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper);font-size:14px;line-height:1.8;color:var(--sub)}
+.nishu-note .nishu{font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff;margin-right:8px;white-space:nowrap}
+.sheet.matome > details.tatamu{margin:0}
+</style>
+<div class="bar"><div class="in"><a href="/" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">トップ</a><a href="./" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">目次</a><span>民法</span><b>抵当権の消滅と、根抵当権・譲渡担保</b><span class="now"></span></div><div class="prog"><i></i></div></div>
+<main>
+<header class="hero"><div class="kick">教科書　民法</div><h1>抵当権の消滅と、根抵当権・譲渡担保</h1>
+<p class="sub">抵当権を付けた建物を、持ち主が取り壊したら、抵当権はどうなるでしょうか。抵当権が消える場合を見ます。</p>
+<p class="nishu-note"><span class="nishu">2 周目</span>この章のうち、「第三取得者の保護」・「抵当権の処分」・「根抵当権」・「譲渡担保・所有権留保」は、これまでの過去問に出ていません。1 周目は、そこを読まずに先へ進んでかまいません。</p>
+<div class="stat"><span><b>27</b>決まり</span><span><b>1</b>過去問の肢</span><span><b>1</b>確かめ</span></div>
+</header>
+<nav class="sheet toc"><div class="t">この章の流れ</div><ol><li><a href="#b1">建物の解体と抵当権</a></li><li><a href="#b51">第三取得者の保護<span class="n">2 周目</span></a></li><li><a href="#b52">抵当権の処分<span class="n">2 周目</span></a></li><li><a href="#b53">根抵当権<span class="n">2 周目</span></a></li><li><a href="#b54">譲渡担保・所有権留保<span class="n">2 周目</span></a></li><li><a href="#kakomon">この章の過去問を解く<span class="n">1 肢</span></a></li></ol></nav>
+<section class="sheet" id="s1">
+<div class="bamen" id="b1"><span>場面 1</span>建物の解体と抵当権</div><p class="koe">佐藤さんは、銀行からお金を借り、自分の建物に銀行の抵当権を設定して、登記をしました。そのあとで、佐藤さんは、この建物を別の土地に移して建て直す（移築する）ために、建物を解体しました。建物に付いていた銀行の抵当権は、どうなるでしょうか。</p><p class="ketsu">消えます。建物が解体されて不動産でなくなったので、その建物に付いていた抵当権も消えます。移築のための解体でも、同じです。</p><p class="koe">抵当権は、不動産に付ける権利でした（抵当権の設定と効力の章）。建物は、屋根と周りの壁を備え、土地に定着した一つの建物といえるようになった時から、土地とは別の不動産になるのでした（物の章）。解体された建物は、もう不動産ではありません。抵当権の目的である不動産がなくなれば、抵当権も消えます。</p><div class="rule" id="minpo-bukken-teito-tatemono-kaitai">抵当権の目的である建物が解体されて不動産でなくなったときは、その建物に設定されていた抵当権は消滅する。<details class="meta"><summary><a href="https://cholabo.jp/jobun/minpo369.html" target="_blank" rel="noopener" title="民法369条1項">民法369条1項</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H18-2-オ&mode=year" target="_blank" rel="noopener">H18-2-オ</a>　<span class="ctx">建物に関する教授と学生との対話である。 建物の所有者が移築を目的として当該建物を解体した場合には、その建物に設定されていた抵当権はどうなりますか。</span> 解体された建物は不動産ではなくなりますから、当該建物に設定されていた抵当権は消滅することになります。 <span class="ans o">◯</span></li></ul></details></div><div class="q"><b>確かめ</b><div>建物の所有者が、移築を目的としてその建物を解体した場合には、その建物に設定されていた抵当権は、移築された建物の上に存続する。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。解体された建物は、不動産ではなくなります。移築のための解体でも、その建物に付いていた抵当権は消えます。</div></div><details class="tatamu" id="b51"><summary><span class="nishu">2 周目</span><b>第三取得者の保護</b><em>決まり 6</em></summary><div class="tatamu-in"><p class="koe">抵当権は、登記をしてあれば、その不動産を買った人にも対抗できるので、不動産が売られても付いたまま残ります。抵当不動産を取得した第三取得者が、抵当権を消す手続は 2 つあります。抵当権者の求めに応じて、買った値段（代価）を抵当権者に払い、抵当権を消すのが代価弁済です。第三取得者のほうから、代価か自分で決めた額を払うと書面で申し出て、抵当権を消すよう求めるのが抵当権消滅請求です。</p><table class="c3"><tr><th></th><th>代価弁済</th><th>抵当権消滅請求</th></tr><tr><th>始める人</th><td>抵当権者が、所有権か地上権を買い受けた人に求める</td><td>第三取得者が、登記をした債権者に書面を送る</td></tr><tr><th>払う額</th><td>代価</td><td>代価か、自分で決めた額</td></tr><tr><th>承諾</th><td>―</td><td>書面を受け取ってから 2 か月以内に競売の申立てが無ければ、承諾とみなす</td></tr><tr><th>抵当権が消えるとき</th><td>求めに応じて代価を払った時（その人のために消える）</td><td>登記をした債権者の全員が承諾し、払うか供託した時</td></tr></table><div class="hoka fuda"><div class="hoka-t">この単元の条文（6）</div><ul><li id="mt-bukken-daika-bensai">抵当不動産について所有権又は地上権を買い受けた第三者が、抵当権者の請求に応じてその抵当権者に代価を弁済したときは、抵当権は、その第三者のために消滅する。 <span class="src"><span title="民法378条">民法378条</span></span></li><li id="mt-bukken-teito-shometsu-seikyu">抵当不動産の第三取得者は、抵当権消滅請求をすることができる。 <span class="src"><span title="民法379条">民法379条</span></span></li><li id="mt-bukken-teito-shometsu-seikyu-tetsuzuki">抵当権消滅請求は、第三取得者が、登記をした各債権者に、取得の代価又は特に指定した金額を債権の順位に従って弁済し又は供託する旨などを記載した書面を送付してするもので、債権者が送付を受けた後二か月以内に抵当権を実行して競売の申立てをしないときは、その代価又は金額を承諾したものとみなされる。 <span class="src"><span title="民法383条">民法383条</span>・<span title="民法384条1号">民法384条1号</span></span></li><li id="mt-bukken-teito-shometsu-seikyu-koka">登記をしたすべての債権者が第三取得者の提供した代価又は金額を承諾し、かつ、第三取得者がその代価又は金額を払い渡し又は供託したときは、抵当権は消滅する。 <span class="src"><span title="民法386条">民法386条</span></span></li><li id="mt-bukken-teito-shometsu-seikyu-fuka-sha">主たる債務者、保証人及びこれらの者の承継人は、抵当権消滅請求をすることができない。 <span class="src"><span title="民法380条">民法380条</span></span></li><li id="mt-bukken-baishu-daikin-kyozetsu">買い受けた不動産に契約の内容に適合しない抵当権の登記があるときは、買主は、抵当権消滅請求の手続が終わるまで、その代金の支払を拒むことができる。 <span class="src"><span title="民法577条1項">民法577条1項</span></span></li></ul></div></div></details><details class="tatamu" id="b52"><summary><span class="nishu">2 周目</span><b>抵当権の処分</b><em>決まり 2</em></summary><div class="tatamu-in"><p class="koe">抵当権者は、持っている抵当権を、ほかの債権の担保にしたり、同じ債務者に対するほかの債権者のために、抵当権やその順位を譲ったり、放棄したりできます。抵当権を、ほかの債権の担保にすることを転抵当と呼びます。抵当権の順位は、抵当権者どうしの合意で変えられます。利害関係を持つ人がいればその承諾が要り、登記をしなければ効力を生じません。</p><div class="hoka fuda"><div class="hoka-t">この単元の条文（2）</div><ul><li id="mp-bukken-teito-junni-henko">抵当権の順位は、各抵当権者の合意（利害関係を有する者があるときはその承諾も要る）によって変更することができ、その変更は登記をしなければ効力を生じない。 <span class="src"><span title="民法374条1項">民法374条1項</span>・<span title="民法374条2項">民法374条2項</span></span></li><li id="mt-bukken-teito-shobun-shurui">抵当権者は、その抵当権を他の債権の担保とし（転抵当）、又は同一の債務者に対する他の債権者の利益のために、その抵当権若しくはその順位を譲渡し、若しくは放棄することができる。 <span class="src"><span title="民法376条1項">民法376条1項</span></span></li></ul></div></div></details><details class="tatamu" id="b53"><summary><span class="nishu">2 周目</span><b>根抵当権</b><em>決まり 15</em></summary><div class="tatamu-in"><p class="koe">一定の範囲に属する、まだ特定していない債権を、決めた上限の額まで担保する抵当権を、<b>根抵当権</b>と呼びます。その上限の額を極度額と呼びます。商店が、銀行から借りては返すことをくり返すとき、その取引で生じる債権をまとめて担保する、というように使います。</p><p class="koe">根抵当権で担保される元本が、ある時点で、その時にある分に決まることを、元本の確定と呼びます。</p><table class="c2"><tr><th></th><th>根抵当権</th></tr><tr><th>設定で決めること</th><td>担保する債権の範囲・債務者・極度額</td></tr><tr><th>担保される額</th><td>確定した元本と、利息・損害の賠償の全部を、極度額まで</td></tr><tr><th>確定前に個々の債権が返されたとき</th><td>根抵当権は消えない</td></tr></table><div class="hoka fuda"><div class="hoka-t">設定と担保する範囲（5）</div><ul><li id="mp-bukken-ne-teito-teigi">抵当権は、設定行為で定めるところにより、一定の範囲に属する不特定の債権を極度額の限度において担保するためにも設定することができる（根抵当権）。 <span class="src"><span title="民法398条の2第1項">民法398条の2第1項</span></span></li><li id="mt-bukken-ne-teito-hitsuyo-teme">根抵当権を設定するには、設定行為で、担保すべき不特定の債権の範囲、債務者及び極度額を定めなければならない。 <span class="src"><span title="民法398条の2第1項">民法398条の2第1項</span>・<span title="民法398条の2第2項">民法398条の2第2項</span></span></li><li id="mp-bukken-ne-teito-hani">根抵当権の担保すべき不特定の債権の範囲は、債務者との特定の継続的取引契約によって生ずるものその他債務者との一定の種類の取引によって生ずるものに限定して定めなければならない（特定の原因に基づき継続して生ずる債権、手形・小切手上の請求権、電子記録債権は別に定めることができる）。 <span class="src"><span title="民法398条の2第2項">民法398条の2第2項</span>・<span title="民法398条の2第3項">民法398条の2第3項</span></span></li><li id="mt-bukken-ne-teito-yusen-hani">根抵当権者は、確定した元本並びに利息その他の定期金及び債務の不履行によって生じた損害の賠償の全部について、極度額を限度として、根抵当権を行使することができる。 <span class="src"><span title="民法398条の3第1項">民法398条の3第1項</span></span></li><li id="mt-bukken-ne-teito-kobetsu-bensai">元本の確定前の根抵当権は、担保すべき範囲に属する個々の債権が弁済によって消滅しても、それによって消滅しない。 <span class="src"><span title="民法398条の2第1項">民法398条の2第1項</span></span></li></ul></div><div class="hoka fuda"><div class="hoka-t">確定前の変更と譲渡（5）</div><ul><li id="mp-bukken-ne-teito-zuihan-nashi">元本の確定前に根抵当権者から債権を取得した者は、その債権について根抵当権を行使することができない。 <span class="src"><span title="民法398条の7第1項">民法398条の7第1項</span></span></li><li id="mt-bukken-ne-teito-hani-saimusha-henko">元本の確定前には、根抵当権の担保すべき債権の範囲や債務者を変更することができ、その変更には後順位の抵当権者その他の第三者の承諾を要しない。 <span class="src"><span title="民法398条の4第1項">民法398条の4第1項</span>・<span title="民法398条の4第2項">民法398条の4第2項</span>・<span title="民法398条の4第3項">民法398条の4第3項</span></span></li><li id="mt-bukken-ne-teito-henko-toki-minashi">元本の確定前に根抵当権の担保すべき債権の範囲や債務者の変更の登記をしなかったときは、その変更をしなかったものとみなされる。 <span class="src"><span title="民法398条の4第1項">民法398条の4第1項</span>・<span title="民法398条の4第2項">民法398条の4第2項</span>・<span title="民法398条の4第3項">民法398条の4第3項</span></span></li><li id="mt-bukken-ne-teito-kyokudo-henko">根抵当権の極度額の変更は、利害関係を有する者の承諾を得なければすることができない。 <span class="src"><span title="民法398条の5">民法398条の5</span></span></li><li id="mt-bukken-ne-teito-joto-shodaku">元本の確定前においては、根抵当権者は、根抵当権設定者の承諾を得て、その根抵当権を譲り渡すことができる。 <span class="src"><span title="民法398条の12第1項">民法398条の12第1項</span></span></li></ul></div><div class="hoka fuda"><div class="hoka-t">元本の確定（5）</div><ul><li id="mt-bukken-ne-teito-kakutei-kijitsu">根抵当権の担保すべき元本の確定期日は、定めることも変更することもでき、定め又は変更するときは、その日から五年以内の日でなければならない。 <span class="src"><span title="民法398条の6第1項">民法398条の6第1項</span>・<span title="民法398条の6第3項">民法398条の6第3項</span></span></li><li id="mt-bukken-ne-teito-kakutei-seikyu-setteisha">根抵当権設定者は、元本の確定期日の定めがないときは、根抵当権の設定の時から三年を経過すれば担保すべき元本の確定を請求することができ、元本はその請求の時から二週間を経過することによって確定する。 <span class="src"><span title="民法398条の19第1項">民法398条の19第1項</span>・<span title="民法398条の19第3項">民法398条の19第3項</span></span></li><li id="mt-bukken-ne-teito-kakutei-seikyu-kenrisha">根抵当権者は、元本の確定期日の定めがないときは、いつでも担保すべき元本の確定を請求することができ、元本はその請求の時に確定する。 <span class="src"><span title="民法398条の19第2項">民法398条の19第2項</span>・<span title="民法398条の19第3項">民法398条の19第3項</span></span></li><li id="mt-bukken-ne-teito-kakutei-jiyu">根抵当権の担保すべき元本は、①根抵当権者が抵当不動産について競売若しくは担保不動産収益執行又は物上代位による差押えを申し立てたとき（手続の開始又は差押えがあったときに限る）、②根抵当権者が抵当不動産に対して滞納処分による差押えをしたとき、③根抵当権者が抵当不動産に対する競売手続の開始又は滞納処分による差押えがあったことを知った時から二週間を経過したとき、④債務者又は根抵当権設定者が破産手続開始の決定を受けたときに確定する。 <span class="src"><span title="民法398条の20第1項">民法398条の20第1項</span></span></li><li id="mt-bukken-ne-teito-shometsu-seikyu">元本の確定後に現に存する債務の額が極度額を超えるときは、他人の債務を担保するため根抵当権を設定した者や、抵当不動産について所有権・地上権・永小作権又は第三者に対抗できる賃借権を取得した第三者は、極度額に相当する金額を払い渡し又は供託して、根抵当権の消滅請求をすることができ、その払渡し又は供託は弁済の効力を持つ。 <span class="src"><span title="民法398条の22第1項">民法398条の22第1項</span></span></li></ul></div></div></details><details class="tatamu" id="b54"><summary><span class="nishu">2 周目</span><b>譲渡担保・所有権留保</b><em>決まり 3</em></summary><div class="tatamu-in"><p class="koe">動産を担保にとるとき、質権なら、物を債権者に渡さなければなりません。物を手元に置いたまま担保にするために、その物の所有権を債権者に移しておき、返せば戻すという形をとることがあります。これを<b>譲渡担保</b>と呼びます。代金を払い終わるまで、売った物の所有権を売主に残しておくことを、所有権留保と呼びます。</p><div class="hoka fuda"><div class="hoka-t">この単元の条文（3）</div><ul><li id="mt-bukken-joto-tanpo-yuko">動産の譲渡担保は、質権の脱法行為には当たらず、有効である。 <span class="src"><span title="民法91条">民法91条</span>・<span title="大判大5.9.20">大判大5.9.20</span>・<span title="大判大8.7.9">大判大8.7.9</span>・<span title="民法345条">民法345条</span>・<span title="民法349条">民法349条</span></span></li><li id="mt-bukken-joto-tanpo-shugobutsu-sakidori">動産売買の先取特権の付いた動産が集合物譲渡担保の目的である集合物の構成部分となったときは、譲渡担保権者はその動産についても引渡しを受けたものとして譲渡担保権を主張でき、先取特権者がその動産の競売を申し立てたときは、特段の事情のない限り、先取特権を行使できない第三取得者として第三者異議の訴えによりその競売の不許を求めることができる。 <span class="src"><span title="民法333条">民法333条</span>・<span title="最判昭62.11.10">最判昭62.11.10</span></span></li><li id="mt-bukken-shoyuken-ryuho-daisansha-igi">動産の割賦払の売買で、代金の完済まで目的物の所有権を売主に留保し、代金の完済を停止条件として買主に所有権を移す合意があるときは、完済前に買主の債権者が目的物に強制執行をしても、売主や売主から目的物を買い受けた第三者は、所有権に基づき第三者異議の訴えを提起してその執行の排除を求めることができる。 <span class="src"><a href="https://cholabo.jp/jobun/minpo176.html" target="_blank" rel="noopener" title="民法176条">民法176条</a>・<span title="最判昭49.7.18">最判昭49.7.18</span></span></li></ul></div></div></details></section>
+<section class="sheet matome"><h2 data-t="まとめ"><span class="num">✓</span>この章のまとめ</h2><div class="shiten"><h3>この章を通して</h3><ol><li><b>目的の不動産がなくなれば、抵当権も消える。</b>建物が解体されて不動産でなくなれば、移築のためでも、その建物の抵当権は消えます。</li></ol></div><table class="c2"><tr><th>場面</th><th>結論</th></tr><tr><th>建物の解体</th><td>不動産でなくなれば抵当権は消える。移築のためでも同じ</td></tr></table><details class="tatamu"><summary><span class="nishu">2 周目</span><b>出ていない決まり</b><em>決まり 4</em></summary><div class="tatamu-in"><div class="hoka fuda"><p>次の決まりは、これまでの過去問には出ていません。</p><ul><li id="mp-bukken-teito-shometsu-jikou">抵当権は、債務者及び抵当権設定者に対しては、その担保する債権と同時でなければ、時効によって消滅しない。 <span class="src"><span title="民法396条">民法396条</span></span></li><li id="mh-bukken-teito-jikou-20nen">抵当権は、債務者及び抵当権設定者以外の後順位抵当権者や第三取得者との関係では、被担保債権と離れて、二十年の消滅時効により単独で消滅する。 <span class="src"><span title="民法396条">民法396条</span>・<span title="大判昭15.11.26">大判昭15.11.26</span>・<a href="https://cholabo.jp/jobun/minpo166.html" target="_blank" rel="noopener" title="民法166条2項">民法166条2項</a></span></li><li id="mp-bukken-teito-jikou-shutoku-shometsu">債務者又は抵当権設定者でない者が抵当不動産について取得時効に必要な要件を備える占有をしたときは、抵当権はこれによって消滅する。 <span class="src"><span title="民法397条">民法397条</span></span></li><li id="mh-bukken-jiko-teito-saido-jikou">不動産の取得時効の完成後、所有権移転登記がされないうちに第三者が原所有者から抵当権の設定を受けて登記を了した場合、時効取得者がその後引き続き時効取得に必要な期間占有を継続したときは、抵当権の存在を容認していたなどの特段の事情がない限り、時効取得者は不動産を時効取得し、その抵当権は消滅する。 <span class="src"><a href="https://cholabo.jp/jobun/minpo177.html" target="_blank" rel="noopener" title="民法177条">民法177条</a>・<span title="最判平24.3.16">最判平24.3.16</span>・<span title="民法397条">民法397条</span></span></li></ul></div></div></details></section>
+<section class="sheet kakomon" id="kakomon"><h2 data-t="過去問"><span class="num">問</span>この章の過去問を解く</h2><p class="koe">この章の決まりから出た過去問は 1 肢です（H18〜H18）。◯か✕かを選ぶと、答えと、元になる決まりが出ます。</p><div class="q"><b>H18-2-オ</b><div><span class="ctx">建物に関する教授と学生との対話である。 建物の所有者が移築を目的として当該建物を解体した場合には、その建物に設定されていた抵当権はどうなりますか。</span> 解体された建物は不動産ではなくなりますから、当該建物に設定されていた抵当権は消滅することになります。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">抵当権の目的である建物が解体されて不動産でなくなったときは、その建物に設定されていた抵当権は消滅する。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H18-2-オ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div></section>
+<div class="foot"><a class="prev" href="c56_25.html"><small>前</small>法定地上権と、抵当権の侵害・利用権</a><a class="next" href="c57_01.html"><small>次の章</small>債権とは・債務不履行</a></div>
+
+<section class="sheet koe-box" id="koe">
+<style>
+.koe-box{margin-top:28px}
+.koe-box h2{font-family:var(--serif);font-size:18px;margin:0 0 6px}
+.koe-box p{font-size:14px;color:var(--sub);margin:0 0 10px}
+.koe-box textarea{width:100%;min-height:96px;font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);resize:vertical}
+.koe-box button{margin-top:8px;font:inherit;font-weight:700;font-size:14px;padding:8px 18px;border-radius:999px;border:1px solid var(--green);background:var(--green);color:#fff;cursor:pointer}
+.koe-box button:disabled{opacity:.5}
+.koe-box .st{font-size:13px;color:var(--sub);margin-top:6px;min-height:1.4em}
+a[data-mada]{pointer-events:none;opacity:.55}
+a[data-mada] small:after{content:"（準備中）"}
+</style>
+<h2>分かりにくい所・誤りを教えてください</h2>
+<p>作成中の公開版です。分かりにくい所や誤りに気づいたら、場面や節の番号を添えて送ってください（名前は要りません）。</p>
+<form id="koe-form"><textarea id="koe-t" maxlength="500" placeholder="例）節 2 の「〜」が分かりにくい"></textarea><br><button id="koe-b" type="submit">送る</button><div class="st" id="koe-s" aria-live="polite"></div></form>
+<script>
+(function(){
+  var f=document.getElementById('koe-form'),t=document.getElementById('koe-t'),b=document.getElementById('koe-b'),s=document.getElementById('koe-s');
+  f.addEventListener('submit',function(e){e.preventDefault();var v=t.value.trim();if(!v){s.textContent='書いてから送ってください。';return;}
+    b.disabled=true;s.textContent='送信中…';
+    fetch('https://script.google.com/macros/s/AKfycbykTsPoM-VFHtSWZUmS-TTqZyi7gtJd637B94mw5i_rDgeNtd6_XCRLLTQQ7Z6Fj_x9/exec',{method:'POST',mode:'no-cors',body:new URLSearchParams({questionId:'教科書-c56_26',comment:v.slice(0,500)})})
+      .then(function(){t.value='';s.textContent='送りました。ありがとうございます。';if(window.gtag)gtag('event','kyokasho_koe',{chapter:'c56_26'});})
+      .catch(function(){s.textContent='送れませんでした。通信状態を確かめて、もう一度お試しください。';b.disabled=false;});});
+  document.querySelectorAll('.q button').forEach(function(x){x.addEventListener('click',function(){var q=x.closest('.q');if(q.dataset.sent)return;q.dataset.sent='1';
+    if(window.gtag)gtag('event','kyokasho_kakunin',{chapter:'c56_26',seikai:x.hasAttribute('data-ok')?'1':'0'});});});
+})();
+</script>
+</section>
+</main>
+<script>window.YG={"alias": {"第三者": "daisansha", "対抗": "taiko", "履行": "riko", "動産": "fudosan-dosan", "停止条件": "teishi-kaijo-joken", "債務者": "saimusha", "占有": "senyu", "時効取得": "shutoku-jiko", "引渡し": "hikiwatashi", "承継人": "hokatsu-shokei", "抵当権者": "teitoken", "被担保債権": "hitanpo-saiken", "消滅時効": "shometsu-jiko", "取得時効": "shutoku-jiko", "時効": "shutoku-jiko", "承継": "hokatsu-shokei", "弁済": "bensai", "保証": "hosho-saimu", "賃借権": "chinshakuken", "地上権": "chijoken", "質権": "shichiken", "承諾": "shodaku", "債務不履行": "saimu-furikou", "移築": "saichiku", "順位": "jun-i", "債権": "saimusha", "債権者": "saimusha", "競売": "keibai", "提起": "teiki", "主たる債務者": "hosho-saimu", "主たる債務": "hosho-saimu", "代位": "daii", "変更の登記": "henko-kosei", "永小作権": "eikosakuken", "担保権": "tanpoken", "種類": "shurui-kozo", "先取特権": "sakidori-tokken", "破産手続開始の決定": "hasan-tetsuzuki-kaishi-no-kettei", "保証人": "k:保証人", "所有権移転登記": "k:所有権移転登記", "破産": "k:破産", "執行": "k:執行", "収益": "k:収益", "みなす": "k:みなす", "放棄": "k:放棄", "契約": "k:契約", "目的": "k:目的", "目的物": "k:目的物", "差押え": "k:差押え", "担保": "tanpoken", "抵当権": "teitoken", "時効の完成": "k:時効の完成", "強制執行": "k:強制執行", "代価": "k:代価", "設定者": "k:設定者", "物上代位": "k:物上代位", "第三取得者": "k:第三取得者", "抵当権設定者": "k:抵当権設定者", "後順位": "k:後順位", "法定地上権": "k:法定地上権", "供託": "k:供託", "確定期日": "k:確定期日", "根抵当権設定者": "k:根抵当権設定者", "滞納処分": "k:滞納処分", "担保不動産収益執行": "k:担保不動産収益執行", "集合物": "k:集合物", "第三者異議の訴え": "k:第三者異議の訴え", "脱法行為": "k:脱法行為"}, "ent": {"saimusha": {"t": "債務者・債権者", "m": "債務者は、相手に対して物を渡す・お金を払うなどの義務（債務）を負う人。その相手で、それを求めることができる人が債権者。", "e": "贈与の約束なら、物をあげる側が債務者、もらう側が債権者。債務者が約束どおりにしないとき、債権者は損害賠償を請求できる。停止条件付法律行為は、条件が単に債務者の意思のみに係るときは無効になる。", "c": "c55_21.html", "ct": "28 章「時効の援用・放棄」"}, "tanpoken": {"t": "担保権", "m": "債権の担保のために目的物から優先弁済を受けられる権利。不動産登記では先取特権・質権・抵当権がこれにあたり、地上権・永小作権・採石権や賃借権は担保権ではない。", "e": "合筆では、所有権の登記以外の権利に関する登記があると原則として合筆できないが、規則が例外に挙げる担保権の登記（登記の目的・受付の年月日と受付番号・登記原因及びその日付がそろって同一のもの）と信託の登記なら合筆できる。合体では、合体後の建物に存続する登記は所有権の登記以外の所有権に関する登記と先取特権・質権・抵当権の登記に限られる。分筆では、分筆前の土地の担保権の登記を分筆後の各筆に転写し、共同担保目録を作る（仮登記には作らない）。敷地権である旨の登記がある土地には、原則として敷地権を目的とする担保権の登記はできない。抵当権の仮登記も担保権についての登記として扱う。", "c": "c56_01.html", "ct": "33 章「物権とは」"}, "shichiken": {"t": "質権", "m": "債権の担保として物を預かり、返済がなければその物から優先して回収する権利。不動産質では質権者が使用収益できる。", "e": "不動産質権者は用法に従って質物を使用収益できる。その代わり管理の費用などの負担を負い、債権の利息は請求できない（設定行為で別段の定めをしたときは別）。不動産質権の存続期間は10年を超えられない。このほかは抵当権の規定を準用する。質権者は自己の責任で転質できる。数個の質権の順位は登記の前後による。", "c": "c56_23.html", "ct": "54 章「質権」"}, "chijoken": {"t": "地上権", "m": "他人の土地に建物や工作物・竹木を持つために、その土地を使う権利（物権）。地代は要素ではなく、定めが無ければ払わなくてよい。", "e": "地上権者は土地所有者の承諾なく地上権を譲渡したり抵当権を設定したりできる。工作物が滅失しても地上権は消えない。地上権者も袋地なら囲繞地通行権を持つ（民法267条）。地代を2年以上滞納すると消滅請求される。", "c": "c55_22b.html", "ct": "31 章「取得時効の対象・効果」"}, "jun-i": {"t": "順位", "m": "同じ不動産についての権利どうしの順番。例えば数個の質権の順位は、登記の前後で決まる。相続では、相続人になる順番の意味でも使う。", "e": "後順位抵当権者は、時効を援用できる者に含まれない。"}, "hikiwatashi": {"t": "引渡し", "m": "物を相手に渡すこと。動産の対抗要件の引渡しには、手元に置いたまま以後は相手のために保管する形（占有改定）も含まれる。", "e": "動産の物権の譲渡は、引渡しが無いと第三者に対抗できない。先に占有改定で引渡しを受けた譲受人が、所有権を対抗できる。所有者は、権限なく物を占有する人に、所有権に基づいて引渡しを求められる。", "c": "c56_23.html", "ct": "54 章「質権」"}, "teiki": {"t": "提起", "m": "訴えを裁判所に起こすこと。「訴えの提起の時」は、訴えを起こした時のこと。", "e": "善意の占有者が、所有権など本来の権利（本権）をめぐる訴えで負けたときは、その訴えの提起の時から悪意の占有者とみなされる。占有を始めた時からではない。"}, "fudosan-dosan": {"t": "不動産・動産", "m": "不動産は、民法では土地とその定着物、不動産登記法では土地か建物をいう。動産は不動産と区別される物で、民法の加工の規定は動産についてのもの。", "e": "建物に改装を加えても加工の規定は使えず、改装部分は建物の所有者のものになる。動産の物権の譲渡は、引渡しが無いと第三者に対抗できない。", "c": "c55_10.html", "ct": "10 章「物」"}, "shutoku-jiko": {"t": "取得時効", "m": "他人の物を一定期間、所有の意思をもって平穏・公然に占有し続けると、その所有権を取得する仕組み。占有開始時に善意無過失なら10年、そうでなければ20年。", "e": "Bが隣地の一部を自分の土地だと信じて20年間使っていれば、援用によってその部分の所有権を取得する（民法162条）。時効で所有権を失う旧所有者や時効完成前の第三者には登記なしで対抗できるが、完成後の第三者には登記が要る。", "c": "c56_06.html", "ct": "38 章「取得時効と登記」"}, "sakidori-tokken": {"t": "先取特権", "m": "法律の定める債権を持つ者が、債務者の財産から、他の債権者に先立って弁済を受けることができる権利。契約で設定するのではなく、法律の規定で生じる。", "e": "不動産の保存・工事・売買によって生じた債権を持つ者は、その不動産について先取特権を持つ。建物を新築する場合の不動産工事の先取特権の保存の登記をすると、建物ができる前にその建物の登記記録が作られ、建築が完了したときの表題登記はその登記記録の表題部にする（新しい登記記録は作らない）。合体による登記等では、先取特権・質権・抵当権に関する登記が存続登記になりうる。", "c": "c56_21.html", "ct": "53 章「担保物権の性質・留置権・先取特権」"}, "saimu-furikou": {"t": "債務不履行", "m": "負担した債務が履行されないこと。", "e": "抵当権者は、被担保債権の債務不履行の後は、抵当不動産の賃料債権に物上代位できる。遺産分割協議で負担した債務が履行されなくても、債務不履行を理由に協議を解除することはできない（判例）。代理人が復代理人を選んだ後の責任も、委任契約の債務不履行の一般的な枠組みで判断される。", "c": "c56_24.html", "ct": "55 章「抵当権の設定と効力」"}, "teitoken": {"t": "抵当権", "m": "借金の担保として不動産に設定する権利。占有は移さず、返済がなければ競売してその代金から優先して回収する。設定しても所有者はそのまま使える。", "e": "共有者は自分の持分だけに抵当権を設定できる（他の共有者の同意は要らない）。抵当権の登記がある建物を共用部分とするには抵当権者の承諾が要る。抵当建物が取り壊されて動産になれば抵当権は消える。借地上の建物の抵当権は借地権にも及ぶ。", "c": "c56_24.html", "ct": "55 章「抵当権の設定と効力」"}, "riko": {"t": "履行", "m": "義務（債務）を実際に果たすこと。", "e": "他人の代理人として契約をした人は、代理権の証明も本人の追認も無いときは、相手方の選択で履行か損害賠償の責任を負う。遺産分割協議で負担した債務を一人が履行しなくても、それを理由に他の相続人は協議を解除できない。", "c": "c55_20b.html", "ct": "27 章「期限・期間」"}, "eikosakuken": {"t": "永小作権", "m": "土地について永小作人が持つ権利で、登記できる権利の一つ。永小作人は小作料を支払う。担保権ではない。", "e": "永小作人が引き続き2年以上小作料の支払を怠ると、土地の所有者は永小作権の消滅を請求できる。永小作権も、抵当権の目的にできる。永小作権の登記がある土地は、その登記を抹消しなければ合筆できない。", "c": "c56_20.html", "ct": "51 章「地上権・永小作権」"}, "taiko": {"t": "対抗", "m": "自分の権利を相手に対して主張して通すこと。「登記がなければ第三者に対抗できない」は、登記を備えていないと、その権利を第三者に向かって主張できないという意味。", "e": "AがBに土地を売り、その後Cにも売って C が先に登記したときは、BはCに所有権を対抗できない（民法177条）。無権原の占有者や前の所有者は「第三者」に当たらないので、登記が無くても対抗できる。", "c": "c55_06.html", "ct": "6 章「制限行為能力者の相手方の保護」"}, "hosho-saimu": {"t": "保証債務", "m": "主たる債務者がその債務を履行しないときに、保証人が代わって履行する責任を負う債務。保証契約は書面（内容を記録した電磁的記録を含む）でしなければ効力を生じない。", "e": "調査士試験では時効と多数当事者の場面で出る。連帯保証人が自分の保証債務を承認しても、主たる債務の時効の完成は妨げられない（連帯保証人について生じた事由は、更改・相殺・混同など準用される規定の場合を除いて主たる債務者に効力を及ぼさない）。そして主たる債務の消滅時効が完成すれば、保証人は正当な利益を有する者としてこれを援用し、請求を拒める、という肢。"}, "hitanpo-saiken": {"t": "被担保債権", "m": "抵当権や質権などの担保権によって担保されている債権。", "e": "質権者は、被担保債権の全部の弁済を受けるまで、質物の全部に質権を行使できる。質権の被担保債権は金銭債権に限られず、物の引渡請求権でもよい。", "c": "c55_21.html", "ct": "28 章「時効の援用・放棄」"}, "daii": {"t": "代位（代位申請）", "m": "本来の申請人（被代位者）が申請してくれないとき、その人に対して債権を持つ人（代位者）が、自分の権利を守るために本人に代わって登記を申請すること。", "e": "土地の一部を買った人が、売主に代位して分筆を申請する（分筆しないと自分への移転登記ができないから）。抵当権者が順次代位して分筆を申請する。代位できるのは「その登記をしないと自分の権利の登記ができない」関係があるときで、地役権者は一筆の一部にも登記できるので代位できない。申請情報に代位者・被代位者・代位原因を書き、代位原因を証する情報を添える。", "c": "c56_25.html", "ct": "56 章「法定地上権と、抵当権の侵害・利用権」"}, "shurui-kozo": {"t": "建物の種類・構造", "m": "種類は建物の主な用途（居宅・店舗・事務所・共同住宅・倉庫など）、構造は材料・屋根・階数（木造かわらぶき2階建など）。", "e": "店舗を居宅に改装すれば種類変更、屋根をかわらからスレートにふき替えれば構造変更で、いずれも1月以内に表題部の変更の登記を申請する。区分建物の専有部分の構造には屋根を書かない。"}, "senyu": {"t": "占有", "m": "物を自分のために事実上支配していること。所有権があるかどうかとは別。占有そのものが法律で守られ、占有の訴えや取得時効の土台になる。", "e": "借りて住んでいる人も占有者。占有者は所有の意思・善意・平穏・公然が推定される（民法186条）。前の占有者の占有を自分の占有に足して主張できるが、その瑕疵（悪意など）も引き継ぐ（民法187条）。", "c": "c55_21.html", "ct": "28 章「時効の援用・放棄」"}, "saichiku": {"t": "再築・解体移転・えい行移転", "m": "再築は建物を全部取り壊してその材料で建て直すこと、解体移転は解体して別の場所で組み立て直すこと。どちらも滅失＋新築として扱う。えい行移転は取り壊さずに建物ごと動かすことで、所在の変更として扱う。", "e": "同じ材料で同じ床面積・構造に再築しても、滅失の登記と新しい建物の表題登記をする（準則83条）。同じ敷地内の解体移転も同じ（準則85条1項）。えい行移転で別の登記所の管轄に移ったときは移った先の登記所が扱う（準則4条）。"}, "shodaku": {"t": "承諾（第三者の承諾）", "m": "その登記で不利益を受ける第三者が同意すること。承諾を証する情報（承諾書＋印鑑証明書）で示す。", "e": "分筆後の一方の土地の抵当権を消滅させるときの抵当権者、持分の更正で持分を更正される他の共有者（増える側も減る側も）、共用部分にする建物に権利を持つ人。合筆の制限は承諾では外せない（承諾書を付けても抵当権のある土地は合筆できない）。", "c": "c55_11.html", "ct": "11 章「法律行為」"}, "teishi-kaijo-joken": {"t": "停止条件・解除条件", "m": "停止条件は、成就した時から法律行為の効力が生じる条件。解除条件は、成就した時から法律行為の効力が失われる条件。", "e": "「試験に合格したら時計をあげる」は停止条件、「試験に落ちたら仕送りをやめる」は解除条件。契約の時に条件がもう成就していたときは、停止条件なら条件の無い契約になり、解除条件なら契約は無効。逆に、成就しないことが契約の時にもう確定していたときは、停止条件なら無効、解除条件なら条件の無い契約になる。", "c": "c55_20.html", "ct": "26 章「条件」"}, "henko-kosei": {"t": "変更の登記・更正の登記", "m": "変更の登記は、登記した後に事実が変わったとき（増築、地目が変わった）に記録を直すもの。更正の登記は、登記した時から記録が間違っていたとき（錯誤）に直すもの。", "e": "畑を宅地にしたら地目変更、最初から地積の測り間違いなら地積更正。更正の原因は「錯誤」と書き、いつからの誤りかは問われない。変更は原因の日付（工事完了日など）を書く。図面だけを直す「訂正の申出」とも違う。誤った地積で表題登記がされたなら、地積は登記事項なので地積の更正の登記で直し（地積測量図を添付する）、更正の登記ができる場合は図面の訂正の申出はできない。"}, "hasan-tetsuzuki-kaishi-no-kettei": {"t": "破産手続開始の決定", "m": "破産法に出てくる決定。これを受けて復権を得ない者は、調査士になれない。", "e": "決定を受けても、復権を得れば調査士となる資格を失わない。調査士法人は、破産手続開始の決定を受けた時に、所属するすべての調査士会を退会する。", "c": "c55_20b.html", "ct": "27 章「期限・期間」"}, "chinshakuken": {"t": "賃借権", "m": "賃料を払って他人の物を使用・収益できる債権。登記をすれば、その不動産について物権を取得した者その他の第三者に対抗できる。", "e": "民法の肢では、抵当権に対抗できない賃借権は競売の買受人にも対抗できない、共有物を目的とする賃貸借契約の解除は保存行為ではなく管理行為にあたる（判例）といった形で出る。登記では、賃借権の登記がある土地は合筆できない（存続期間が過ぎていても登記が残っていれば同じ。登記のない賃借権や使用貸借は制限にならない）、合体では同じ賃借権が合体前の両方の建物にあっても存続登記に当たらず申請情報の内容にもしない、区分建物では一棟の建物の敷地について登記された賃借権も敷地利用権になりうる、といった場面で出る。", "c": "c55_22b.html", "ct": "31 章「取得時効の対象・効果」"}, "hokatsu-shokei": {"t": "包括承継", "m": "相続や合併のように、権利義務を丸ごと引き継ぐこと。引き継ぐ人が包括承継人（一般承継人）。売買のように個別の権利だけを引き継ぐ特定承継と区別する。", "e": "相続人は被相続人の地位をそのまま引き継ぐので、被相続人から土地を買った人に対して相続人は「第三者」ではなく、買主は登記なしで対抗できる。仮装名義人の相続人も第三者に当たらない。不動産登記では、相続人は被相続人名義のまま表示に関する登記を申請できる（法30条）。"}, "shometsu-jiko": {"t": "消滅時効", "m": "権利を一定期間使わないでいると消滅する仕組み。所有権は消滅時効にかからず、所有権に基づく物権的請求権も独立に時効消滅しない。", "e": "債権は権利を行使できることを知った時から5年、行使できる時から10年で消える（民法166条1項）。所有権と、所有権に基づく返還請求権は何年放っておいても消えない（民法166条2項、大判大5.6.23）。", "c": "c55_21.html", "ct": "28 章「時効の援用・放棄」"}, "daisansha": {"t": "第三者", "m": "当事者以外の人。ただし条文ごとに範囲が違う。民法177条の「第三者」は、登記が無いことを主張する正当な利益のある人に限られ、無権原の占有者や前の所有者は含まない。", "e": "AからBへの売買の後にAから同じ土地を買ったCは177条の第三者（Bは登記がないと負ける）。土地を不法に占有しているDは第三者でない（Bは登記がなくても明渡しを請求できる）。", "c": "c55_06.html", "ct": "6 章「制限行為能力者の相手方の保護」"}, "bensai": {"t": "弁済", "m": "債務を果たすこと。債権者の側からは「弁済を受ける」という。", "e": "抵当権者は、担保の不動産から、他の債権者より先に弁済を受けられる。債務の一部でも弁済すると債務の承認に当たり、時効は残りを含む債務全体について更新する。", "c": "c55_21b.html", "ct": "29 章「時効の完成猶予・更新」"}, "keibai": {"t": "競売", "m": "強制競売や、担保権の実行としての担保不動産競売などの手続。競売で不動産が人の手に渡ることも譲渡に当たる。", "e": "共有物を現物分割や賠償分割で分けられないときは、裁判所は競売を命じることができる。分けると価格が著しく下がるおそれがあるときも同じ。", "c": "c56_03.html", "ct": "35 章「登記がないと対抗できない第三者」"}, "k:保証人": {"t": "保証人", "m": "主たる債務者が払わないときに、代わりに払うと約束した人。"}, "k:所有権移転登記": {"t": "所有権移転登記", "m": "所有権の移転の登記。", "c": "c56_02.html", "ct": "34 章「不動産の物権変動と登記」"}, "k:破産": {"t": "破産", "m": "借金を払えなくなった人の財産を、裁判所の手続で整理して、債権者に公平に分けること。"}, "k:執行": {"t": "執行", "m": "裁判所などの手続で、権利の内容を強制的に実現すること。"}, "k:収益": {"t": "収益", "m": "使用は、自分で使うことです。収益は、人に貸して賃料を得るように、物から利益を得ることです。処分は、「捨てる」の意味ではなく、売る、人にあげる、取り壊すなど、物や権利を手放したり無くしたりすることです。", "c": "c55_01.html", "ct": "1 章「民法の基本原則」"}, "k:みなす": {"t": "みなす", "m": "実際がどうであっても、法律の上ではそう扱うことです。反対の証拠を出しても、覆りません。", "c": "c55_02.html", "ct": "2 章「権利能力・意思能力」"}, "k:放棄": {"t": "放棄", "m": "人の力では防げない出来事を不可抗力と呼び、権利を持つ人が、自分からその権利を手放すことを放棄と呼びます。", "c": "c56_20.html", "ct": "51 章「地上権・永小作権」"}, "k:契約": {"t": "契約", "m": "契約は、申込みと承諾という、向かい合う二つの意思表示が合うことで成り立つ法律行為です。", "c": "c55_11.html", "ct": "11 章「法律行為」"}, "k:目的": {"t": "目的", "m": "法律で「目的」と言うときは、「ねらい」の意味ではなく、契約や権利の対象を指すことがあります。対象になっている物を、目的物と呼びます。この売買の目的物は、畑です。", "c": "c55_11.html", "ct": "11 章「法律行為」"}, "k:目的物": {"t": "目的物", "m": "法律で「目的」と言うときは、「ねらい」の意味ではなく、契約や権利の対象を指すことがあります。対象になっている物を、目的物と呼びます。この売買の目的物は、畑です。", "c": "c55_11.html", "ct": "11 章「法律行為」"}, "k:差押え": {"t": "差押え", "m": "お金を返してもらえない債権者が、裁判所の手続で、債務者の財産を勝手に処分できないようにし、そこから返済を受ける準備をすること。", "c": "c55_13.html", "ct": "13 章「虚偽表示と第三者」"}, "k:時効の完成": {"t": "時効の完成", "m": "時効に必要な期間が過ぎることを、時効の完成と呼びます。", "c": "c55_21.html", "ct": "28 章「時効の援用・放棄」"}, "k:強制執行": {"t": "強制執行", "m": "判決などに基づいて、裁判所の手続で、債務者の財産から強制的に取り立てること。", "c": "c55_21b.html", "ct": "29 章「時効の完成猶予・更新」"}, "k:代価": {"t": "代価", "m": "物を買うのに払った代金。", "c": "c56_08.html", "ct": "40 章「動産の物権変動と即時取得」"}, "k:設定者": {"t": "設定者", "m": "地上権を持つ人を地上権者、地上権を設定した土地の所有者を設定者と呼びます。", "c": "c56_20.html", "ct": "51 章「地上権・永小作権」"}, "k:物上代位": {"t": "物上代位", "m": "目的物に代わる金銭などに権利を使うことを物上代位と呼び、そのお金の払渡しや引渡しの前に差し押さえなければなりません。", "c": "c56_21.html", "ct": "53 章「担保物権の性質・留置権・先取特権」"}, "k:第三取得者": {"t": "第三取得者", "m": "債務者から目的物を取得した人を第三取得者と呼び、動産が第三取得者に引き渡された後は、その動産には先取特権を使えません。", "c": "c56_21.html", "ct": "53 章「担保物権の性質・留置権・先取特権」"}, "k:抵当権設定者": {"t": "抵当権設定者", "m": "抵当権を持つ人（銀行）が抵当権者、抵当権を付けた人（佐藤さん）が抵当権設定者です。", "c": "c56_24.html", "ct": "55 章「抵当権の設定と効力」"}, "k:後順位": {"t": "後順位", "m": "同じ不動産の抵当権のうち、先に登記されたものが先順位、あとのものが後順位です。", "c": "c56_24.html", "ct": "55 章「抵当権の設定と効力」"}, "k:法定地上権": {"t": "法定地上権", "m": "土地とその上の建物が同じ所有者のもので、一方に付けた抵当権の実行で所有者が別々になったとき、建物のために地上権が設定されたものとみなされます。この地上権を法定地上権と呼びます。", "c": "c56_25.html", "ct": "56 章「法定地上権と、抵当権の侵害・利用権」"}, "k:供託": {"t": "供託", "m": "払うべきお金を、法務局などに預けて、払ったのと同じ効果を得ること。"}, "k:確定期日": {"t": "確定期日", "m": "根抵当権で担保される元本が確定する日として決めた日。"}, "k:根抵当権設定者": {"t": "根抵当権設定者", "m": "根抵当権を設定した人。"}, "k:滞納処分": {"t": "滞納処分", "m": "税金が納められないときに、国などが財産を差し押さえる手続。"}, "k:担保不動産収益執行": {"t": "担保不動産収益執行", "m": "抵当不動産の賃料などから返済を受ける、裁判所の手続。"}, "k:集合物": {"t": "集合物", "m": "倉庫の在庫の商品のように、中身が入れ替わる物のまとまり。"}, "k:第三者異議の訴え": {"t": "第三者異議の訴え", "m": "強制執行される物が自分の物だと主張して、執行をやめさせるために起こす訴え。"}, "k:脱法行為": {"t": "脱法行為", "m": "法律の決まりを、別の形をとって逃れようとすること。"}}, "skip": ["不動産", "一不動産一登記記録", "非課税"]}</script>
+<script>document.querySelectorAll('.q button').forEach(b=>b.addEventListener('click',()=>{const q=b.closest('.q');q.classList.add('done');q.querySelectorAll('button').forEach(x=>x.classList.toggle('ok',x.hasAttribute('data-ok')));if(!b.hasAttribute('data-ok'))b.classList.add('ng');}));
+const bar=document.querySelector('.bar .prog i'),now=document.querySelector('.bar .now'),hs=[...document.querySelectorAll('.sheet h2')];
+function upd(){const d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?100*d.scrollTop/m:0)+'%';let c='';for(const x of hs){if(x.getBoundingClientRect().top<120)c=x.dataset.t||'';}now.textContent=c;}
+addEventListener('scroll',upd,{passive:true});upd();
+// 用語の小窓。本文に出てくる用語集の語（やさしい版と同じ用語集）に点線を引き、押すと意味を下に出す。
+// 同じ語は、場面ごと（場面の無い章は節ごと）に最初の 1 回。見出し・リンク・ボタン・過去問の一覧・図・表の見出しの中は対象にしない。
+// 太字（その場で教えている語）には点線を引かず、その場面ではもう引かない。教科書の章で教えた語は、小窓に「教えた章」へのリンクが出る。
+(function () {
+  if (!window.YG) return;
+  const A = YG.alias, E = YG.ent;
+  const SK = new Set(YG.skip || []);   // 中に用語を含むが別の語（不動産の中の「動産」など）。先に食わせて、小窓にしない
+  const ks = Object.keys(A).concat([...SK]).sort((a, b) => b.length - a.length);
+  if (!ks.length) return;
+  const re = new RegExp(ks.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g');
+  const NG = 'a,button,summary,.meta,.labs,svg,h1,h2,h3,th,.bamen,.yg,.saki,nav,.stat,.kick,script,style';
+  document.querySelectorAll('.hero,.sheet').forEach(sec => {
+    let seen = new Set();
+    const w = document.createTreeWalker(sec, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+      acceptNode: n => n.nodeType === 1
+        ? (n.classList.contains('bamen') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP)   // 場面の区切りだけ拾う
+        : ((n.parentElement && n.parentElement.closest(NG)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT)
+    });
+    const ns = []; while (w.nextNode()) ns.push(w.currentNode);
+    ns.forEach(n => {
+      if (n.nodeType === 1) { seen = new Set(); return; }   // 場面が変わったら、もう一度引く
+      const s = n.nodeValue; let last = 0, f = null, m; re.lastIndex = 0;
+      const futo = n.parentElement.tagName === 'B';
+      while ((m = re.exec(s))) {
+        if (SK.has(m[0])) continue;
+        const id = A[m[0]]; if (seen.has(id)) continue; seen.add(id);
+        if (futo) continue;
+        f = f || document.createDocumentFragment();
+        f.append(s.slice(last, m.index));
+        const b = document.createElement('span'); b.className = 'yg'; b.tabIndex = 0; b.setAttribute('role', 'button'); b.dataset.y = id; b.textContent = m[0];
+        f.append(b); last = m.index + m[0].length;
+      }
+      if (f) { f.append(s.slice(last)); n.replaceWith(f); }
+    });
+  });
+  const p = document.createElement('div'); p.id = 'ygp'; p.hidden = true; p.setAttribute('role', 'dialog'); document.body.append(p);
+  function show(el) {
+    const e = E[el.dataset.y]; if (!e) return;
+    p.textContent = '';
+    const t = document.createElement('b'); t.textContent = e.t;
+    const m = document.createElement('p'); m.textContent = e.m; p.append(t, m);
+    if (e.e) { const x = document.createElement('p'); x.className = 'e'; x.textContent = e.e; p.append(x); }
+    if (e.c) { const a = document.createElement('a'); a.className = 'c'; a.href = e.c; a.textContent = e.ct + ' で学んだ語 ›'; p.append(a); }
+    const c = document.createElement('button'); c.type = 'button'; c.textContent = '閉じる'; c.addEventListener('click', () => { p.hidden = true; }); p.append(c);
+    p.hidden = false;
+  }
+  document.addEventListener('click', ev => {
+    const y = ev.target.closest('.yg'); if (y) { show(y); return; }
+    if (!ev.target.closest('#ygp')) p.hidden = true;
+  });
+  document.addEventListener('keydown', ev => {
+    if (ev.key === 'Escape') p.hidden = true;
+    if (ev.key === 'Enter' && document.activeElement && document.activeElement.classList.contains('yg')) show(document.activeElement);
+  });
+})();
+</script>
+</html>

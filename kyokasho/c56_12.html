@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>43 章 占有の訴え｜民法の教科書｜ちょらぼ</title>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C34PHRSJN4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-C34PHRSJN4");
+  </script>
+<meta name="description" content="土地家屋調査士試験の無料教科書（民法・物権）。43 章「占有の訴え」。占有の訴えを起こせる人／占有保持の訴え／占有保全の訴え">
+<meta name="robots" content="index,follow">
+<meta name="bingbot" content="noindex">
+<link rel="canonical" href="https://cholabo.com/kyokasho/c56_12.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ちょらぼ">
+<meta property="og:title" content="43 章 占有の訴え｜ちょらぼ教科書">
+<meta property="og:description" content="土地家屋調査士試験の無料教科書（民法・物権）。43 章「占有の訴え」。占有の訴えを起こせる人／占有保持の訴え／占有保全の訴え">
+<meta property="og:url" content="https://cholabo.com/kyokasho/c56_12.html">
+<meta property="og:image" content="https://cholabo.com/ogimage.png"><meta property="og:locale" content="ja_JP">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>/* 教科書の段の見た目（build/kyokasho_kyo.py が各章に埋め込む）。2026-11-20
+   方針: 色は 3 つまで（緑＝決まり、金＝見方、藍＝基本の考え）。枠線と色面を減らし、余白と文字の大きさで区別する。 */
+:root{
+  --paper:#f6f4ef; --sheet:#fff; --ink:#22262b; --sub:#6b7078; --faint:#9a9ea5; --line:#e7e3da;
+  --green:#1d6b57; --green-w:#eef5f1; --gold:#9a6d12; --gold-w:#fbf5e4; --indigo:#434c9c; --indigo-w:#f1f2fa;
+  --maru:#c0392b; --batsu:#2b4bb0;
+  --serif:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+  --sans:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic UI","Noto Sans JP",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.95;-webkit-font-smoothing:antialiased;font-feature-settings:"palt"}
+a{color:var(--green)}
+main{max-width:700px;margin:0 auto;padding:0 16px 80px}
+
+/* 上の帯: いまの章と、どこまで読んだか */
+.bar{position:sticky;top:0;z-index:10;background:rgba(246,244,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:700px;margin:0 auto;padding:10px 16px 9px;display:flex;align-items:baseline;gap:10px;font-size:13px;color:var(--sub)}
+.bar b{font-family:var(--serif);font-size:15px;color:var(--ink);letter-spacing:.04em}
+.bar .now{margin-left:auto;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:55%}
+.bar .prog{height:2px;background:transparent}.bar .prog i{display:block;height:2px;width:0;background:var(--green);transition:width .1s linear}
+
+/* 章の頭 */
+.hero{padding:44px 4px 20px}
+.hero .kick{font-size:12.5px;letter-spacing:.18em;color:var(--green);font-weight:700}
+.hero h1{font-family:var(--serif);font-size:38px;font-weight:700;letter-spacing:.08em;line-height:1.3;margin:6px 0 10px}
+.hero .sub{color:var(--sub);font-size:15px;line-height:1.8;margin:0 0 16px}
+.hero .stat{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--sub);padding-top:14px;border-top:1px solid var(--line)}
+.hero .stat b{font-family:var(--serif);font-size:20px;color:var(--ink);margin-right:3px;font-weight:700}
+.hero .iri{display:block;margin-top:14px;font-size:13px;line-height:1.6;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:8px 14px;background:var(--sheet)}
+.hero .iri:before{content:"先に読む";display:block;font-size:11px;letter-spacing:.12em;color:var(--faint)}
+.hero .iri:after{content:" ›";color:var(--green)}
+
+.sheet{background:var(--sheet);border-radius:18px;padding:26px 24px 24px;margin:18px 0;box-shadow:0 1px 2px rgba(40,35,20,.04),0 8px 24px -12px rgba(40,35,20,.10)}
+.sheet.fig0{padding:18px 24px 14px}
+.figcap{font-size:12.5px;color:var(--sub);text-align:center;line-height:1.7;margin:6px 0 0}
+.fig{display:block;margin:16px auto;max-width:100%;height:auto}
+
+.toc{padding:18px 24px}
+.toc .t{font-size:12px;letter-spacing:.14em;color:var(--faint)}
+.toc ol{list-style:none;margin:6px 0 0;padding:0;counter-reset:t}
+.toc li{counter-increment:t;border-top:1px solid var(--line)}.toc li:first-child{border-top:0}
+.toc a{display:flex;gap:12px;align-items:baseline;padding:9px 0;color:var(--ink);text-decoration:none;font-size:15px}
+.toc a:before{content:counter(t);font-family:var(--serif);font-size:15px;color:var(--green);width:1.2em;text-align:center}
+.toc a .n{margin-left:auto;font-size:12px;color:var(--faint)}
+
+/* 節 */
+.sheet h2{font-family:var(--serif);font-size:23px;font-weight:700;letter-spacing:.05em;line-height:1.5;margin:0 0 14px;display:flex;gap:12px;align-items:center}
+.sheet h2 .num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font-family:var(--sans);font-size:14px;font-weight:700;display:grid;place-items:center;letter-spacing:0}
+.sheet.yomi h2 .num{background:var(--faint)}
+.sheet.yomi h2:after{content:"読みもの";font-family:var(--sans);font-size:11px;font-weight:400;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:0 9px;letter-spacing:.08em}
+.sheet h3{font-size:15px;margin:22px 0 4px;color:var(--sub)}
+p{margin:14px 0}
+.koe,.hook{margin:18px 0 10px}
+
+/* 決まりの文 */
+.rule{position:relative;margin:16px 0 8px;padding:14px 16px 9px 20px;background:var(--green-w);border-radius:12px;font-weight:600;font-size:16.5px;line-height:1.85}
+.rule:before{content:"";position:absolute;left:8px;top:16px;bottom:14px;width:3px;border-radius:2px;background:var(--green)}
+.rule .meta{display:block;margin-top:5px;font-size:11.5px;font-weight:400;color:var(--faint);line-height:1.6}
+.rule .meta a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+.rule .meta summary{cursor:pointer;list-style:none}.rule .meta summary::-webkit-details-marker{display:none}
+.rule .meta .kq{color:var(--green);font-weight:600;white-space:nowrap;margin-left:2px}
+.rule .meta .kq:after{content:" ▾"}.rule .meta[open] .kq:after{content:" ▴"}
+.rule .meta ul{list-style:none;margin:8px 0 6px;padding:10px 12px;background:#fff;border-radius:10px;font-size:13px;color:#4a4f57;line-height:1.75}
+.rule .meta li{margin:0 0 10px}.rule .meta li:last-child{margin:0}
+.rule .meta .lab{font-weight:700;color:var(--green);text-decoration:none}
+.rule .meta .ans{font-weight:700;margin-left:4px}.rule .meta .o{color:var(--maru)}.rule .meta .x{color:var(--batsu)}
+.ctx{color:var(--faint)}
+
+/* 理由 */
+.why2{margin:6px 0 12px 20px;font-size:14.5px;color:#4a4f57;line-height:1.85}
+.why2 b,.why2 summary{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--green);margin-right:8px}
+.why2.tatamu{margin-top:0}.why2.tatamu summary{cursor:pointer;list-style:none;display:inline-block;color:var(--faint);font-weight:400;letter-spacing:.06em}
+.why2.tatamu summary::-webkit-details-marker{display:none}
+.why2.tatamu summary:after{content:" ▾"}.why2.tatamu[open] summary:after{content:" ▴"}
+.why2.tatamu[open] summary{display:block;color:var(--green);font-weight:700;letter-spacing:.12em}
+
+/* 出題・あとでつながる */
+.deru,.ato{margin:12px 0;padding:10px 0 0;border-top:1px dashed var(--line);font-size:13.5px;color:#4a4f57;line-height:1.8}
+.deru b,.ato b{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;margin-right:8px;color:var(--green)}
+.ato b{color:var(--sub)}
+.deru .labs{display:block;font-size:11.5px;color:var(--faint);margin-top:2px}.deru .labs a{color:var(--faint);text-underline-offset:3px}
+
+/* 見方・基本の考え */
+.back,.kangae{margin:16px 0;padding:12px 16px;border-radius:12px;font-size:14.5px;line-height:1.85}
+.back{background:var(--gold-w)}.back a{color:var(--gold);font-weight:700;text-decoration:none;font-size:14.5px}
+.kangae{background:var(--indigo-w)}.kangae b{color:var(--indigo)}.kangae a{font-size:12px;color:var(--indigo);margin-left:6px;text-decoration:none;white-space:nowrap}
+
+/* 確かめ */
+.q{margin:20px 0 6px;padding:16px 18px 14px;border:1.5px solid var(--line);border-radius:16px;background:#fdfcfa}
+.q>b{display:inline-block;font-size:11px;letter-spacing:.14em;color:#fff;background:var(--ink);border-radius:999px;padding:1px 11px;margin-bottom:6px;font-weight:700}
+.q br:first-of-type{display:none}
+.q .btns{display:flex;gap:10px;margin-top:10px}
+.q button{flex:1;height:46px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-size:20px;font-family:var(--sans);color:var(--ink);cursor:pointer;transition:background .15s,border-color .15s}
+.q button:hover{border-color:#bbb}
+.q.done button.ok{background:#e4f3ea;border-color:#7dbf9c;font-weight:700}
+.q.done button.ng{background:#fbe3e1;border-color:#e3a39c}
+.chu{display:block;color:#9a6d12;font-size:12.5px;line-height:1.7;margin-top:2px}
+.kakomon .q{margin:14px 0 4px}.kakomon .q>b{background:var(--green)}
+.q .kr{display:block;margin:6px 0 4px;padding-left:10px;border-left:3px solid var(--line);color:var(--ink)}.q a.ap{font-size:12.5px;color:var(--green);text-decoration:none;font-weight:700}
+.q .ans{display:none;margin-top:10px;font-size:14px;line-height:1.8;color:#4a4f57}.q.done .ans{display:block}
+
+/* まとめ・表 */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.7;margin:10px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+thead th,tr:first-child th{font-size:12px;color:var(--sub);font-weight:700;letter-spacing:.06em;border-bottom:1.5px solid var(--ink)}
+tr:not(:first-child) th:first-child{color:var(--sub);font-weight:600;white-space:nowrap}
+table{table-layout:auto;word-break:break-all;overflow-wrap:anywhere}
+.matome h2 .num{background:var(--ink)}
+.shiten{margin:6px 0 18px;padding:14px 16px 8px;border-radius:12px;background:var(--green-w)}
+.shiten h3{margin:0 0 6px;font-size:12px;color:var(--green);letter-spacing:.08em}
+.shiten ol{margin:0;padding-left:1.3em}.shiten li{margin:0 0 10px;font-size:14.5px;line-height:1.85}
+.shiten li b{display:block}
+/* 過去問に出ていない決まり（11/24 夜）: 最初の畳んだ版の見た目で、畳まない。灰色の小さな札に、決まりの文を箇条で */
+.hoka{margin:22px 0 4px;padding:12px 16px 8px;border-radius:12px;background:var(--paper)}
+.hoka .hoka-t{font-size:14px;font-weight:700;color:var(--sub)}
+.hoka p{font-size:13px;color:var(--sub);line-height:1.8;margin:6px 0 8px}
+.hoka ul{margin:0;padding-left:1.2em}.hoka li{font-size:14px;line-height:1.85;margin:0 0 8px}
+.hoka li .src{font-size:11.5px;color:var(--faint);white-space:nowrap}.hoka li .src a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+
+.foot{display:flex;justify-content:space-between;gap:12px;margin:26px 0 10px;font-size:14px}
+.foot a,.foot span{flex:1;padding:14px 16px;border-radius:14px;background:var(--sheet);text-decoration:none;color:var(--ink);box-shadow:0 1px 2px rgba(40,35,20,.04)}
+.foot small{display:block;font-size:11px;color:var(--faint);letter-spacing:.1em}
+.foot .next{text-align:right}.foot span{color:var(--faint)}
+.note{font-size:12px;color:var(--faint);line-height:1.8;margin:18px 4px}
+small{color:var(--sub)}
+
+@media (max-width:480px){
+  body{font-size:15.5px}.hero{padding-top:30px}.hero h1{font-size:31px}
+  .sheet{padding:22px 18px 20px;border-radius:16px}.sheet h2{font-size:20.5px}
+  .rule{font-size:16px}
+}
+.rule.saikei{background:#f6f5f1}.rule.saikei:before{background:var(--faint)}.rule .meta .sk{color:var(--sub)}
+.kj{display:flex;gap:10px;flex-wrap:wrap}.kj a{font-size:13.5px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 14px;color:var(--green);background:#fff}
+.sheet h3{font-size:13px;letter-spacing:.1em;color:var(--sub);margin:26px 0 2px;padding-top:14px;border-top:1px solid var(--line)}
+.saki{font-size:12px;color:var(--sub);margin:-2px 0 10px 20px}.saki:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:6px;vertical-align:1px}
+td.grp{font-size:12.5px;font-weight:700;color:var(--green);letter-spacing:.04em;padding-top:16px;border-bottom:1px solid var(--green)}
+table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:38%}
+/* スマホ幅の表（11/22 管理人「スマホだとやたら縦長になる」）: 行の見出しを折り返し、列の幅を決める。札の余白にはみ出して幅をかせぐ。列の数の class（c2〜c5）は build が付ける */
+@media (max-width:520px){
+  table{table-layout:fixed;font-size:13px;line-height:1.6;width:calc(100% + 20px);margin:10px -10px;word-break:normal;line-break:strict}
+  th,td{padding:8px 5px}
+  thead th,tr:first-child th{font-size:11.5px;letter-spacing:0}
+  tr:not(:first-child) th:first-child,table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:auto}
+  table.c2 tr:first-child>:first-child{width:30%}
+  table.c2.sakai tr:first-child>:first-child{width:38%}
+  table.c3 tr:first-child>:first-child{width:23%}
+  table.c4 tr:first-child>:first-child{width:25%}
+  table.c5 tr:first-child>:first-child{width:22%}
+  table.c3,table.c4,table.c5{font-size:12.5px}
+}
+
+/* 用語の小窓 */
+.yg{border-bottom:1px dotted currentColor;cursor:help}
+.yg:focus-visible{outline:2px solid #6b8e4e;outline-offset:2px;border-radius:3px}
+#ygp{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;width:min(560px,calc(100% - 24px));max-height:60vh;overflow:auto;background:#fffdf6;color:#222;border:1px solid #cfc7b0;border-radius:14px;padding:14px 16px 12px;box-shadow:0 10px 34px rgba(0,0,0,.2);z-index:60;font-size:14px;line-height:1.75}
+#ygp[hidden]{display:none}
+#ygp b{display:block;font-size:15px;margin-bottom:4px}
+#ygp p{margin:0 0 6px}
+#ygp p.e{color:#555;font-size:13px}
+#ygp a.c{display:block;margin:2px 0 0;font-size:13px;color:#1d6b57;text-decoration:none;font-weight:700}
+#ygp button{display:block;margin:6px 0 0 auto;border:1px solid #cfc7b0;background:#fff;border-radius:8px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}
+
+/* ことばの箱（まぎらわしい語を並べて説明する） */
+dl.kotoba{margin:18px 0;padding:12px 16px 6px;background:#f7f5ee;border:1px solid #e3ddc9;border-radius:12px}
+dl.kotoba .kt{font-size:12px;letter-spacing:.12em;color:#7a6f52;margin-bottom:6px}
+dl.kotoba dt{font-weight:700;margin-top:8px}
+dl.kotoba dd{margin:2px 0 8px;line-height:1.8}
+
+/* 話の場面 */
+.bamen{margin:34px 0 12px;padding-top:18px;border-top:1px solid #e6e1d2;font-family:"Shippori Mincho",serif;font-weight:700;font-size:19px;line-height:1.5}
+.bamen > span:first-child{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-size:12px;font-weight:500;letter-spacing:.14em;color:#8a7a4f;margin-bottom:2px}
+h2 + .bamen{border-top:0;padding-top:0;margin-top:14px}
+p.ketsu{margin:14px 0;padding:10px 14px;border-left:4px solid #c9a44a;background:#fbf7ea;border-radius:0 10px 10px 0;font-weight:500}
+.sheet > .bamen:first-child{border-top:0;padding-top:0;margin-top:4px}
+/* 11/26 過去問の無い単元のまとめ: 区切りは場面と同じ、札は欄と同じ見た目（場面の中なので、上の余白だけ詰める） */
+.hoka.fuda{margin:14px 0 4px}
+.bamen.tangen > span:first-child{color:var(--sub)}
+/* 11/27 見本: 2 周目に回す所（過去問に出ていない単元のまとめ・章末の欄）を、題だけ出して折りたたむ */
+details.tatamu{margin:26px 0 10px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper)}
+details.tatamu > summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:10px;padding:12px 14px;font-size:15px;line-height:1.5}
+details.tatamu > summary::-webkit-details-marker{display:none}
+details.tatamu > summary:after{content:"開く";margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu[open] > summary:after{content:"閉じる"}
+details.tatamu > summary .nishu{flex:none;font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff}
+details.tatamu > summary b{font-family:"Shippori Mincho",serif;font-size:16px}
+details.tatamu > summary em{font-style:normal;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu .tatamu-in{padding:0 14px 12px}
+details.tatamu .tatamu-in > p.koe:first-child{margin-top:4px}
+details.tatamu .hoka.fuda{background:#fff}
+.toc a .n{margin-left:auto}
+details.tatamu.ko{margin:14px 0 4px}
+details.tatamu.ko > summary b{font-family:inherit;font-size:14px;font-weight:700;color:var(--sub)}
+.nishu-note{margin:14px 0 0;padding:10px 14px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper);font-size:14px;line-height:1.8;color:var(--sub)}
+.nishu-note .nishu{font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff;margin-right:8px;white-space:nowrap}
+.sheet.matome > details.tatamu{margin:0}
+</style>
+<div class="bar"><div class="in"><a href="/" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">トップ</a><a href="./" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">目次</a><span>民法</span><b>占有の訴え</b><span class="now"></span></div><div class="prog"><i></i></div></div>
+<main>
+<header class="hero"><div class="kick">教科書　民法</div><h1>占有の訴え</h1>
+<p class="sub">占有を邪魔された占有者は、所有者でなくても、相手に何かを求められるでしょうか。占有の訴えの種類と、だれが起こせるかを見ます。</p>
+<div class="stat"><span><b>4</b>決まり</span><span><b>6</b>過去問の肢</span><span><b>4</b>確かめ</span></div>
+</header>
+<nav class="sheet toc"><div class="t">この章の流れ</div><ol><li><a href="#b1">占有保持の訴え</a></li><li><a href="#b2">占有保全の訴え</a></li><li><a href="#b3">占有の訴えを起こせる人</a></li><li><a href="#b4">法人の代表者の占有</a></li><li><a href="#kakomon">この章の過去問を解く<span class="n">6 肢</span></a></li></ol></nav>
+<section class="sheet" id="s1">
+<div class="bamen" id="b1"><span>場面 1</span>占有保持の訴え</div><svg class="fig" viewBox="0 0 320 174" width="320" role="img" aria-label="佐藤さんから畑を借りている田中さんの畑の端に、高橋さんが資材を積み上げた" data-ketsu="田中さん→高橋さん｜○｜資材をどけよと言える" data-obi="田中さんは、占有保持の訴えを起こせる"><path d="M160.0,50.6 Q214.0,15.4 262.1,46.7" fill="none" stroke="#22262b" stroke-width="3"/><path d="M268.0,50.6 L255.8,49.2 L261.8,40.0 z" fill="#22262b"/><circle cx="214.0" cy="33.0" r="10" fill="#1d6b57"/><circle cx="214.0" cy="33.0" r="4.6" fill="none" stroke="#fff" stroke-width="2.2"/><text x="214.0" y="16.0" font-size="11.5" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">資材をどけよと言える</text><line x1="73.0" y1="75.6" x2="131.0" y2="75.6" stroke="#22262b" stroke-width="2"/><path d="M138.0,75.6 L128.0,80.6 L128.0,70.6 z" fill="#22262b"/><line x1="247.0" y1="75.6" x2="189.0" y2="75.6" stroke="#22262b" stroke-width="2"/><path d="M182.0,75.6 L192.0,70.6 L192.0,80.6 z" fill="#22262b"/><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="52.0" cy="62.56" r="8.5"/><path d="M37.0,89.56 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="52.0" y="107.6" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">佐藤さん</text><text x="52.0" y="122.6" font-size="10.5" text-anchor="middle" fill="#6b7078">畑の所有者</text><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="160.0" cy="62.56" r="8.5"/><path d="M145.0,89.56 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="160.0" y="107.6" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">田中さん</text><text x="160.0" y="122.6" font-size="10.5" text-anchor="middle" fill="#6b7078">借りて耕す</text><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="268.0" cy="62.56" r="8.5"/><path d="M253.0,89.56 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="268.0" y="107.6" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">高橋さん</text><text x="268.0" y="122.6" font-size="10.5" text-anchor="middle" fill="#6b7078">隣の人</text><text x="105.5" y="62.6" font-size="11" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">① 畑を貸す</text><text x="214.5" y="62.6" font-size="11" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">② 資材を積む</text><rect x="6" y="138" width="308" height="30" rx="8" fill="#f6f4ef"/><text x="16.0" y="157.1" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="157.6" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">田中さんは、占有保持の訴えを起こせる</text></svg><p class="koe">田中さんは、佐藤さんから畑を借りて、野菜を作っています。隣の高橋さんが、田中さんに断らずに、畑の端に資材を積み上げたので、田中さんは、その部分を使えなくなりました。田中さんは、畑の所有者ではありません。田中さんは、高橋さんに、資材をどけるよう求めることができるでしょうか。</p><p class="ketsu">できます。田中さんは、畑の占有者として、占有保持の訴えにより、妨害をやめること（資材をどけること）と、損害の賠償を求めることができます。</p><p class="koe">物権を持つ人が、物を返せ、邪魔をやめよと求める権利が、物権的請求権でした（物権的請求権の章）。田中さんは、畑の所有者ではありません。それでも、占有者は、占有を邪魔されたときに、占有を守るための訴えを起こせます。この訴えを、<b>占有の訴え</b>と呼びます。占有の訴えは、邪魔のされ方によって、次の 3 つに分かれます。</p><dl class="kotoba narabe"><dt>占有保持の訴え</dt><dd>占有を妨害されたときに、妨害の停止と損害の賠償を求める訴え。</dd><dt>占有保全の訴え</dt><dd>占有を妨害されるおそれがあるときに、妨害の予防か、損害賠償の担保を求める訴え。</dd><dt>占有回収の訴え</dt><dd>占有を奪われたときに、物の返還と損害の賠償を求める訴え。</dd></dl><p class="koe">所有権や借りる権利のように、物を占有することを正当なものとする権利を、<b>本権</b>と呼ぶのでした（占有の承継と、占有者の権利・義務の章）。田中さんは、借りる権利（本権）を持っていますが、占有の訴えは、本権があるかどうかを問わず、占有者が起こせます。田中さんは、畑を奪われたのではなく、一部を使うのを妨害されているので、占有保持の訴えです。</p><div class="rule" id="mp-bukken-senyu-hoji-uttae">占有者がその占有を妨害されたときは、占有保持の訴えにより、その妨害の停止及び損害の賠償を請求することができる。<div class="meta"><span title="民法198条">民法198条</span></div></div><div class="q"><b>確かめ</b><div>他人から借りて土地を占有している者は、その占有を妨害されたときは、占有保持の訴えにより、妨害の停止と損害の賠償を請求することができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。占有者は、占有を妨害されたときは、占有保持の訴えにより、妨害の停止と損害の賠償を請求できます。</div></div><div class="bamen" id="b2"><span>場面 2</span>占有保全の訴え</div><p class="koe">田中さんが借りて耕している畑の隣に、高橋さんの土地があり、大きな木が、畑の側に傾いています。根元が腐っていて、今にも畑に倒れてきそうです。田中さんは、高橋さんに、木が倒れないよう手当てをすることと、倒れたときの損害の賠償に備えて担保を出すことを、両方とも求めることができるでしょうか。</p><p class="ketsu">両方はできません。占有保全の訴えでは、妨害の予防か、損害賠償の担保か、どちらか一方を求めます。</p><p class="koe">田中さんの占有は、まだ妨害されていませんが、妨害されるおそれがあります。だから、占有保全の訴えです。木が倒れないよう手当てをさせるのが、妨害の予防です。木が倒れて損害が出たときの賠償に備えて、前もってお金などを差し出させておくのが、損害賠償の担保です。</p><div class="rule" id="minpo-bukken-senyu-hozen-uttae">占有保全の訴えでは、占有者は妨害の予防又は損害賠償の担保のいずれか一方を請求することができる。<details class="meta"><summary><a href="https://cholabo.jp/jobun/minpo199.html" target="_blank" rel="noopener" title="民法199条">民法199条</a>　<span class="kq">過去問 2</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H19-3-ア&mode=year" target="_blank" rel="noopener">H19-3-ア</a>　Aが占有する土地に隣接地の樹木が倒れてくるおそれがある場合には、Aは、隣接地の所有者であるBに対し、占有保全の訴えにより、樹木が倒れないようにするための予防措置を講ずるとともに損害賠償の担保を供与することを請求することができる。 <span class="ans x">✕</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H19-3-イ&mode=year" target="_blank" rel="noopener">H19-3-イ</a>　AがBに無断でBの所有する土地上に建物を建築して占有している場合において、Bが当該建物を解体するために重機を当該土地に持ち込もうとしているときは、Aは、Bに対し、占有保全の訴えにより、建物の解体の予防を請求することができる。 <span class="ans o">◯</span></li></ul></details></div><div class="q"><b>確かめ</b><div>占有する土地に、隣の土地の木が倒れてくるおそれがあるときは、占有者は、隣の土地の所有者に対し、占有保全の訴えにより、木が倒れないようにする予防の手当てをすることと、損害賠償の担保を出すことを、あわせて請求することができる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。占有保全の訴えで求められるのは、妨害の予防か、損害賠償の担保の、どちらか一方です。</div></div><div class="bamen" id="b3"><span>場面 3</span>占有の訴えを起こせる人</div><p class="koe">鈴木さんは、高橋さんの土地に、高橋さんに断らずに建物を建てて、住んでいます。鈴木さんは、その土地を使う権利を何も持っていません。高橋さんは、建物を壊すために、重機を土地に運び込もうとしています。鈴木さんは、高橋さんに、建物を壊さないよう求める訴えを起こせるでしょうか。</p><p class="ketsu">起こせます。鈴木さんは、建物の占有者です。占有保全の訴えにより、建物を壊すことの予防を求めることができます。</p><p class="koe">占有の訴えは、占有者が起こせます。本権があるかどうか、善意か悪意かは、問いません。だから、権原なく建物を建てて住んでいる鈴木さんも、起こせます。他人のために占有をする人（占有代理人）も、占有の訴えを起こせます。人に貸して、借りた人を通して占有している人（代理占有をする本人）も、占有者なので、起こせます。</p><div class="rule" id="minpo-bukken-senyu-uttae-teikisha">占有の訴えは占有者が提起することができ、他人のために占有をする者も提起することができる。<details class="meta"><summary><a href="https://cholabo.jp/jobun/minpo197.html" target="_blank" rel="noopener" title="民法197条">民法197条</a>・<a href="https://cholabo.jp/jobun/minpo200.html" target="_blank" rel="noopener" title="民法200条1項">民法200条1項</a>・<a href="https://cholabo.jp/jobun/minpo181.html" target="_blank" rel="noopener" title="民法181条">民法181条</a>　<span class="kq">過去問 4</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=R7-2-オ&mode=year" target="_blank" rel="noopener">R7-2-オ</a>　甲建物の賃借人であるAから甲建物を転借して占有しているBが、Cによりその占有を奪われたときは、Aは、Cに対し、占有回収の訴えを提起することができる。 <span class="ans o">◯</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=R3-2-ア&mode=year" target="_blank" rel="noopener">R3-2-ア</a>　他人のために占有をする者であっても、その占有を奪われたときは、占有回収の訴えを提起することができる。 <span class="ans o">◯</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H25-3-イ&mode=year" target="_blank" rel="noopener">H25-3-イ</a>　悪意の占有者であっても、その占有を奪われたときは、占有回収の訴えを提起することができる。 <span class="ans o">◯</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H19-3-イ&mode=year" target="_blank" rel="noopener">H19-3-イ</a>　AがBに無断でBの所有する土地上に建物を建築して占有している場合において、Bが当該建物を解体するために重機を当該土地に持ち込もうとしているときは、Aは、Bに対し、占有保全の訴えにより、建物の解体の予防を請求することができる。 <span class="ans o">◯</span></li></ul></details></div><div class="q"><b>確かめ</b><div>悪意の占有者であっても、その占有を奪われたときは、占有回収の訴えを提起することができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。占有の訴えは、本権があるかどうか、善意か悪意かを問わず、占有者が起こせます。</div></div><div class="bamen" id="b4"><span>場面 4</span>法人の代表者の占有</div><svg class="fig" viewBox="0 0 320 190" width="320" role="img" aria-label="会社の代表者で、建物に自分も住んでいた佐藤さんから、高橋さんが建物の占有を奪った" data-ketsu="佐藤さん→高橋さん｜○｜個人として訴えられる" data-obi="佐藤さんは、個人として占有回収の訴えを起こせる"><path d="M160.0,96.0 Q214.0,131.1 262.1,99.8" fill="none" stroke="#22262b" stroke-width="3"/><path d="M268.0,96.0 L261.8,106.6 L255.8,97.4 z" fill="#22262b"/><circle cx="214.0" cy="113.6" r="10" fill="#1d6b57"/><circle cx="214.0" cy="113.6" r="4.6" fill="none" stroke="#fff" stroke-width="2.2"/><text x="214.0" y="136.6" font-size="11.5" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">個人として訴えられる</text><line x1="73.0" y1="42.0" x2="138.0" y2="42.0" stroke="#6b7078" stroke-width="2"/><line x1="247.0" y1="42.0" x2="189.0" y2="42.0" stroke="#22262b" stroke-width="2"/><path d="M182.0,42.0 L192.0,37.0 L192.0,47.0 z" fill="#22262b"/><g fill="#e6efd8" stroke="#333" stroke-width="1.3" stroke-linejoin="round"><path d="M35.0,35 L52.0,21 L69.0,35 z"/><rect x="38.0" y="35" width="28" height="17"/><path d="M45.0,35 v17 M52.0,35 v17 M59.0,35 v17" fill="none"/><rect x="35.0" y="52" width="34" height="4"/></g><text x="52.0" y="74.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">会社</text><text x="52.0" y="89.0" font-size="10.5" text-anchor="middle" fill="#6b7078">建物の持ち主</text><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="160.0" cy="29" r="8.5"/><path d="M145.0,56 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="160.0" y="74.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">佐藤さん</text><text x="160.0" y="89.0" font-size="10.5" text-anchor="middle" fill="#6b7078">代表者・自分も住む</text><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="268.0" cy="29" r="8.5"/><path d="M253.0,56 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="268.0" y="74.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">高橋さん</text><text x="268.0" y="89.0" font-size="10.5" text-anchor="middle" fill="#6b7078">入り込んだ</text><text x="105.5" y="15.0" font-size="11" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">代表者</text><text x="214.5" y="15.0" font-size="11" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">① 鍵を替えて奪う</text><rect x="6" y="154" width="308" height="30" rx="8" fill="#f6f4ef"/><text x="16.0" y="173.1" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="173.6" font-size="11.5" text-anchor="middle" font-weight="700" fill="#22262b">佐藤さんは、個人として占有回収の訴えを起こせる</text></svg><p class="koe">佐藤さんは、ある会社の代表者で、会社の建物を、会社の代表者として管理しています。佐藤さんは、同時に、その建物を、自分個人の住まいとしても使っていました。あるとき、高橋さんが、建物に入り込んで鍵を替え、佐藤さんは建物を使えなくなりました。佐藤さんは、会社とは別に、自分個人として、高橋さんに占有回収の訴えを起こせるでしょうか。</p><p class="ketsu">起こせます。佐藤さんは、会社の代表者として占有しながら、自分個人のためにも占有していました。個人としての占有を奪われたので、個人として占有回収の訴えを起こせます。</p><p class="koe">会社の代表者が、会社の代表者として物を所持しているとき、占有しているのは会社です。代表者は、個人のためにも所持していると認められる特別の事情がない限り、自分で物を所持して占有する人（直接占有者）ではありません。直接占有者は、占有の成立と種類の章で見た直接占有をする人のことです。</p><div class="rule saikei">株式会社の代表取締役が会社の代表者として土地を所持している場合、土地の直接占有者は会社であり、代表取締役は、個人のためにも所持していると認めるべき特別の事情がない限り、直接占有者ではない。<div class="meta"><span title="民法180条">民法180条</span>・<span title="最判昭32.2.15">最判昭32.2.15</span>　<span class="sk">くわしくは 占有の成立と種類の章</span></div></div><p class="koe">佐藤さんは、建物を自分の住まいとしても使っていたので、個人のための占有もあります。会社の代表者としての占有と、個人としての占有は、並んで成り立ちます。</p><div class="rule" id="minpo-bukken-senyu-hojin-daihyosha">自己個人のためにも占有していた代表者は、個人として占有回収の訴えを提起できる。<details class="meta"><summary><a href="https://cholabo.jp/jobun/minpo200.html" target="_blank" rel="noopener" title="民法200条1項">民法200条1項</a>・<span title="最判昭32.2.15">最判昭32.2.15</span>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H25-3-ア&mode=year" target="_blank" rel="noopener">H25-3-ア</a>　法人の代表者が建物を当該法人の機関として占有しつつ、当該代表者個人のためにも占有していた場合には、当該代表者は、その占有を奪われたときであっても、当該代表者個人としての占有回収の訴えを提起することができない。 <span class="ans x">✕</span></li></ul></details></div><div class="q"><b>確かめ</b><div>法人の代表者が、建物を法人の代表者として占有しつつ、自分個人のためにも占有していた場合、その占有を奪われても、代表者は、個人として占有回収の訴えを提起することはできない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。個人のためにも占有していた代表者は、個人として占有回収の訴えを起こせます。</div></div></section>
+<section class="sheet matome"><h2 data-t="まとめ"><span class="num">✓</span>この章のまとめ</h2><div class="shiten"><h3>この章を通して</h3><ol><li><b>占有の訴えは、占有そのものを守る。</b>本権があるかどうか、善意か悪意かに関係なく、占有者が起こせます。他人のために占有をする人も起こせます。</li><li><b>邪魔のされ方で、訴えが分かれる。</b>妨害されたら占有保持の訴え、妨害されるおそれがあれば占有保全の訴え、奪われたら占有回収の訴えです。</li><li><b>占有保全の訴えは、予防か担保のどちらか。</b>妨害の予防と、損害賠償の担保を、両方とも求めることはできません。</li><li><b>代表者でも、個人の占有があれば、個人として訴えられる。</b>会社の代表者として占有しながら、自分個人のためにも占有していた人は、個人として占有回収の訴えを起こせます。</li></ol></div><table class="c2"><tr><th>場面</th><th>結論</th></tr><tr><th>占有保持の訴え</th><td>占有を妨害された占有者は、妨害の停止と損害の賠償を求められる</td></tr><tr><th>占有保全の訴え</th><td>妨害の予防か損害賠償の担保の、どちらか一方を求める</td></tr><tr><th>占有の訴えを起こせる人</th><td>占有者。本権の有無・善意悪意を問わない。他人のために占有をする人も、借りた人を通して占有する人も起こせる</td></tr><tr><th>法人の代表者の占有</th><td>個人のためにも占有していた代表者は、個人として占有回収の訴えを起こせる</td></tr></table><p>3 つの占有の訴えを、並べておきます。</p><table class="c3"><tr><th>訴え</th><th>どんなとき</th><th>求められること</th></tr><tr><th>占有保持の訴え</th><td>占有を妨害された</td><td>妨害の停止と損害の賠償</td></tr><tr><th>占有保全の訴え</th><td>妨害されるおそれがある</td><td>妨害の予防か、損害賠償の担保</td></tr><tr><th>占有回収の訴え</th><td>占有を奪われた</td><td>物の返還と損害の賠償</td></tr></table><details class="tatamu"><summary><span class="nishu">2 周目</span><b>出ていない決まり</b><em>決まり 3</em></summary><div class="tatamu-in"><div class="hoka fuda"><p>次の決まりは、これまでの過去問には出ていません。</p><ul><li id="mt-bukken-akui-senyusha-kaishu">占有回収の訴えを提起できる占有者は善意か悪意かを問わないから、悪意の占有者も、占有を侵奪した者に対し、占有回収の訴えにより、目的物を使用できなかったことによる損害の賠償を請求することができる。 <span class="src"><a href="https://cholabo.jp/jobun/minpo200.html" target="_blank" rel="noopener" title="民法200条1項">民法200条1項</a>・<span title="大判大13.5.22">大判大13.5.22</span></span></li><li id="mt-bukken-kaishu-tokutei-shokeinin">占有回収の訴えは、占有を侵奪した者の特定承継人に対しては提起することができないが、その承継人が侵奪の事実を知っていたときは提起することができる。 <span class="src"><a href="https://cholabo.jp/jobun/minpo200.html" target="_blank" rel="noopener" title="民法200条2項">民法200条2項</a></span></li><li id="mt-bukken-senyu-honken-sogai">占有の訴えは本権の訴えを妨げず、本権の訴えも占有の訴えを妨げない。 <span class="src"><a href="https://cholabo.jp/jobun/minpo202.html" target="_blank" rel="noopener" title="民法202条1項">民法202条1項</a></span></li></ul></div></div></details></section>
+<section class="sheet kakomon" id="kakomon"><h2 data-t="過去問"><span class="num">問</span>この章の過去問を解く</h2><p class="koe">この章の決まりから出た過去問は 6 肢です（H19〜R7）。◯か✕かを選ぶと、答えと、元になる決まりが出ます。</p><div class="q"><b>H19-3-ア</b><div>Aが占有する土地に隣接地の樹木が倒れてくるおそれがある場合には、Aは、隣接地の所有者であるBに対し、占有保全の訴えにより、樹木が倒れないようにするための予防措置を講ずるとともに損害賠償の担保を供与することを請求することができる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">占有保全の訴えでは、占有者は妨害の予防又は損害賠償の担保のいずれか一方を請求することができる。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H19-3-ア&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H19-3-イ</b><div>AがBに無断でBの所有する土地上に建物を建築して占有している場合において、Bが当該建物を解体するために重機を当該土地に持ち込もうとしているときは、Aは、Bに対し、占有保全の訴えにより、建物の解体の予防を請求することができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">占有保全の訴えでは、占有者は妨害の予防又は損害賠償の担保のいずれか一方を請求することができる。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H19-3-イ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>R7-2-オ</b><div>甲建物の賃借人であるAから甲建物を転借して占有しているBが、Cによりその占有を奪われたときは、Aは、Cに対し、占有回収の訴えを提起することができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">占有の訴えは占有者が提起することができ、他人のために占有をする者も提起することができる。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=R7-2-オ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>R3-2-ア</b><div>他人のために占有をする者であっても、その占有を奪われたときは、占有回収の訴えを提起することができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">占有の訴えは占有者が提起することができ、他人のために占有をする者も提起することができる。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=R3-2-ア&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H25-3-イ</b><div>悪意の占有者であっても、その占有を奪われたときは、占有回収の訴えを提起することができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">占有の訴えは占有者が提起することができ、他人のために占有をする者も提起することができる。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H25-3-イ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H25-3-ア</b><div>法人の代表者が建物を当該法人の機関として占有しつつ、当該代表者個人のためにも占有していた場合には、当該代表者は、その占有を奪われたときであっても、当該代表者個人としての占有回収の訴えを提起することができない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">自己個人のためにも占有していた代表者は、個人として占有回収の訴えを提起できる。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H25-3-ア&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div></section>
+<div class="foot"><a class="prev" href="c56_11.html"><small>前</small>占有の承継と、占有者の権利・義務</a><a class="next" href="c56_13.html"><small>次の章</small>占有回収の訴え</a></div>
+
+<section class="sheet koe-box" id="koe">
+<style>
+.koe-box{margin-top:28px}
+.koe-box h2{font-family:var(--serif);font-size:18px;margin:0 0 6px}
+.koe-box p{font-size:14px;color:var(--sub);margin:0 0 10px}
+.koe-box textarea{width:100%;min-height:96px;font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);resize:vertical}
+.koe-box button{margin-top:8px;font:inherit;font-weight:700;font-size:14px;padding:8px 18px;border-radius:999px;border:1px solid var(--green);background:var(--green);color:#fff;cursor:pointer}
+.koe-box button:disabled{opacity:.5}
+.koe-box .st{font-size:13px;color:var(--sub);margin-top:6px;min-height:1.4em}
+a[data-mada]{pointer-events:none;opacity:.55}
+a[data-mada] small:after{content:"（準備中）"}
+</style>
+<h2>分かりにくい所・誤りを教えてください</h2>
+<p>作成中の公開版です。分かりにくい所や誤りに気づいたら、場面や節の番号を添えて送ってください（名前は要りません）。</p>
+<form id="koe-form"><textarea id="koe-t" maxlength="500" placeholder="例）節 2 の「〜」が分かりにくい"></textarea><br><button id="koe-b" type="submit">送る</button><div class="st" id="koe-s" aria-live="polite"></div></form>
+<script>
+(function(){
+  var f=document.getElementById('koe-form'),t=document.getElementById('koe-t'),b=document.getElementById('koe-b'),s=document.getElementById('koe-s');
+  f.addEventListener('submit',function(e){e.preventDefault();var v=t.value.trim();if(!v){s.textContent='書いてから送ってください。';return;}
+    b.disabled=true;s.textContent='送信中…';
+    fetch('https://script.google.com/macros/s/AKfycbykTsPoM-VFHtSWZUmS-TTqZyi7gtJd637B94mw5i_rDgeNtd6_XCRLLTQQ7Z6Fj_x9/exec',{method:'POST',mode:'no-cors',body:new URLSearchParams({questionId:'教科書-c56_12',comment:v.slice(0,500)})})
+      .then(function(){t.value='';s.textContent='送りました。ありがとうございます。';if(window.gtag)gtag('event','kyokasho_koe',{chapter:'c56_12'});})
+      .catch(function(){s.textContent='送れませんでした。通信状態を確かめて、もう一度お試しください。';b.disabled=false;});});
+  document.querySelectorAll('.q button').forEach(function(x){x.addEventListener('click',function(){var q=x.closest('.q');if(q.dataset.sent)return;q.dataset.sent='1';
+    if(window.gtag)gtag('event','kyokasho_kakunin',{chapter:'c56_12',seikai:x.hasAttribute('data-ok')?'1':'0'});});});
+})();
+</script>
+</section>
+</main>
+<script>window.YG={"alias": {"善意": "zeni-akui", "代理人": "dairinin-dairiken", "承継人": "hokatsu-shokei", "悪意": "zeni-akui", "承継": "hokatsu-shokei", "物権的請求権": "bukkenteki-seikyuken", "物権": "bukken", "占有保全の訴え": "senyu-no-uttae", "担保": "tanpoken", "占有回収の訴え": "senyu-no-uttae", "特定承継人": "hokatsu-shokei", "保全": "senyu-no-uttae", "占有者": "senyu", "本権の訴え": "honken", "提起": "teiki", "本権": "honken", "権原": "senyu-kengen", "管理": "hozon-koi", "特定承継": "hokatsu-shokei", "所持": "senyu", "賃借人": "chinshakuken", "代理": "dairinin-dairiken", "種類": "shurui-kozo", "損害賠償": "k:損害賠償", "使用": "k:使用", "法人": "k:法人", "代表者": "k:代表者", "代表取締役": "k:代表取締役", "目的": "k:目的", "目的物": "k:目的物", "本人": "k:本人", "占有": "senyu", "占有代理人": "k:占有代理人", "直接占有": "k:直接占有", "占有保持の訴え": "k:占有保持の訴え"}, "ent": {"tanpoken": {"t": "担保権", "m": "債権の担保のために目的物から優先弁済を受けられる権利。不動産登記では先取特権・質権・抵当権がこれにあたり、地上権・永小作権・採石権や賃借権は担保権ではない。", "e": "合筆では、所有権の登記以外の権利に関する登記があると原則として合筆できないが、規則が例外に挙げる担保権の登記（登記の目的・受付の年月日と受付番号・登記原因及びその日付がそろって同一のもの）と信託の登記なら合筆できる。合体では、合体後の建物に存続する登記は所有権の登記以外の所有権に関する登記と先取特権・質権・抵当権の登記に限られる。分筆では、分筆前の土地の担保権の登記を分筆後の各筆に転写し、共同担保目録を作る（仮登記には作らない）。敷地権である旨の登記がある土地には、原則として敷地権を目的とする担保権の登記はできない。抵当権の仮登記も担保権についての登記として扱う。", "c": "c56_01.html", "ct": "33 章「物権とは」"}, "honken": {"t": "本権", "m": "占有を正当化する権利（所有権・賃借権など）のこと。「本権の訴え」はその権利に基づく訴え、「占有の訴え」は権利の有無を問わず占有だけを守る訴え。", "e": "善意の占有者が本権の訴え（所有者からの返還請求）で敗訴したときは、その訴えの提起の時から悪意の占有者とみなされる（民法189条2項）。占有開始時までさかのぼらない。", "c": "c56_11.html", "ct": "42 章「占有の承継と、占有者の権利・義務」"}, "shurui-kozo": {"t": "建物の種類・構造", "m": "種類は建物の主な用途（居宅・店舗・事務所・共同住宅・倉庫など）、構造は材料・屋根・階数（木造かわらぶき2階建など）。", "e": "店舗を居宅に改装すれば種類変更、屋根をかわらからスレートにふき替えれば構造変更で、いずれも1月以内に表題部の変更の登記を申請する。区分建物の専有部分の構造には屋根を書かない。"}, "senyu": {"t": "占有", "m": "物を自分のために事実上支配していること。所有権があるかどうかとは別。占有そのものが法律で守られ、占有の訴えや取得時効の土台になる。", "e": "借りて住んでいる人も占有者。占有者は所有の意思・善意・平穏・公然が推定される（民法186条）。前の占有者の占有を自分の占有に足して主張できるが、その瑕疵（悪意など）も引き継ぐ（民法187条）。", "c": "c56_10.html", "ct": "41 章「占有の成立と種類」"}, "bukkenteki-seikyuken": {"t": "物権的請求権", "m": "所有権などの物権に基づいて、物の支配を邪魔している相手に「返せ」「どけろ」「やめろ」と求める権利。返還請求・妨害排除請求・妨害予防請求の三つ。条文に直接の定めはなく、所有権の内容（民法206条）から当然に認められる。", "e": "自分の土地に他人の物が放置されていれば、その所有者に撤去を請求できる（放置したのが別人でも）。相手の故意・過失は要らない。所有権と一緒に存在するので消滅時効にかからない。建物を譲渡しても登記名義を残している人は、土地所有者からの建物収去請求を免れない（最判平6.2.8）。", "c": "c55_22b.html", "ct": "31 章「取得時効の対象・効果」"}, "hozon-koi": {"t": "保存行為・管理行為・変更行為", "m": "共有物について、現状を守る行為が保存行為（各共有者が一人でできる）、使い方を決めるのが管理（持分の価格の過半数）、形や性質を変えるのが変更（全員の同意。ただし軽微な変更は過半数）。", "e": "不実の登記の抹消請求、無権原の占有者への明渡請求、地積の更正の登記、合体による登記等は保存行為。賃貸借の解除、分筆・合筆の登記は管理（軽微変更）。建物の取壊しや売却は変更・処分で全員。"}, "senyu-no-uttae": {"t": "占有の訴え", "m": "占有を奪われたり妨げられたりした占有者が、所有権の有無にかかわらず占有の回復や妨害の排除を求める訴え。占有回収（奪われた）・占有保持（妨害された）・占有保全（妨害のおそれ）の三つ。", "e": "借りて住んでいる人が追い出されたら、所有者でなくても占有回収の訴えができる（民法197条・200条）。奪われた時から1年以内。占有の訴えに対して本権を理由に裁判することはできないが、本権の訴えを別に起こすことはできる（民法202条）。", "c": "c56_02.html", "ct": "34 章「不動産の物権変動と登記」"}, "dairinin-dairiken": {"t": "代理人・代理権", "m": "代理人は、本人に代わって行為をする人で、その権限を代理権という。代理人が代理権の範囲内でした行為（代理行為）は、本人について効果を生じる。", "e": "民法では、本人の死亡や、代理人の死亡・後見開始の審判で代理権が消える。本人が後見開始の審判を受けても、代理権は消えない。代理人が自分や第三者の利益のために代理権を使い、相手方がそれを知り又は知り得たときは、無権代理とみなす。", "c": "c55_14b.html", "ct": "16 章「詐欺・強迫」"}, "senyu-kengen": {"t": "占有権原", "m": "他人の不動産に物を附属させたり物を占有したりすることを正当づける法律上の原因。賃借権・地上権・共有持分などがこれにあたる。", "e": "付合の肢で出る。不動産に従として付合した物の所有権は不動産の所有者が取得するが、権原によって附属させた他人の権利は妨げられない（動産の付合や加工には権原による例外が置かれていない点と対比される）。共有では、各共有者が自分の持分に基づいて共有物の全部を使用する権原をもつので、持分の多い共有者でも当然には他の共有者の使用を排除できない、という形で出る。登記では、建物の表題登記で確かめるのは建物の所有権なので、敷地を利用する権原や借地権を有することを証する情報は要らない。", "c": "c56_04.html", "ct": "36 章「背信的悪意者と、第三者に当たらない者」"}, "teiki": {"t": "提起", "m": "訴えを裁判所に起こすこと。「訴えの提起の時」は、訴えを起こした時のこと。", "e": "善意の占有者が、所有権など本来の権利（本権）をめぐる訴えで負けたときは、その訴えの提起の時から悪意の占有者とみなされる。占有を始めた時からではない。"}, "zeni-akui": {"t": "善意・悪意", "m": "善意は「その事実を知らないこと」、悪意は「知っていること」。良い悪いの意味ではない。善意無過失は、知らなかったことに落ち度もないこと。", "e": "詐欺による取消しは、取消し前に現れた善意でかつ過失がない第三者には対抗できない（民法96条3項）。強迫の取消しは善意の第三者にも対抗できる。代理人が契約したときの善意・悪意は代理人について判断する（民法101条1項）。", "c": "c55_06.html", "ct": "6 章「制限行為能力者の相手方の保護」"}, "bukken": {"t": "物権", "m": "権利の種類の一つ。地上権や不動産質権も物権に当たる。", "e": "物権の設定と移転は、当事者の意思表示だけで効力を生じる。不動産の物権の得喪と変更は登記、動産の物権の譲渡は引渡しがないと、第三者に対抗できない。", "c": "c56_01.html", "ct": "33 章「物権とは」"}, "chinshakuken": {"t": "賃借権", "m": "賃料を払って他人の物を使用・収益できる債権。登記をすれば、その不動産について物権を取得した者その他の第三者に対抗できる。", "e": "民法の肢では、抵当権に対抗できない賃借権は競売の買受人にも対抗できない、共有物を目的とする賃貸借契約の解除は保存行為ではなく管理行為にあたる（判例）といった形で出る。登記では、賃借権の登記がある土地は合筆できない（存続期間が過ぎていても登記が残っていれば同じ。登記のない賃借権や使用貸借は制限にならない）、合体では同じ賃借権が合体前の両方の建物にあっても存続登記に当たらず申請情報の内容にもしない、区分建物では一棟の建物の敷地について登記された賃借権も敷地利用権になりうる、といった場面で出る。", "c": "c55_21.html", "ct": "28 章「時効の援用・放棄」"}, "hokatsu-shokei": {"t": "包括承継", "m": "相続や合併のように、権利義務を丸ごと引き継ぐこと。引き継ぐ人が包括承継人（一般承継人）。売買のように個別の権利だけを引き継ぐ特定承継と区別する。", "e": "相続人は被相続人の地位をそのまま引き継ぐので、被相続人から土地を買った人に対して相続人は「第三者」ではなく、買主は登記なしで対抗できる。仮装名義人の相続人も第三者に当たらない。不動産登記では、相続人は被相続人名義のまま表示に関する登記を申請できる（法30条）。", "c": "c55_13.html", "ct": "13 章「虚偽表示と第三者」"}, "k:損害賠償": {"t": "損害賠償", "m": "鈴木さんは、不動産業者に、契約どおりにすること（履行）か、損害を償うこと（損害賠償）を求めることができます。", "c": "c55_16.html", "ct": "21 章「無権代理」"}, "k:使用": {"t": "使用", "m": "使用は、自分で使うことです。収益は、人に貸して賃料を得るように、物から利益を得ることです。処分は、「捨てる」の意味ではなく、売る、人にあげる、取り壊すなど、物や権利を手放したり無くしたりすることです。", "c": "c55_01.html", "ct": "1 章「民法の基本原則」"}, "k:法人": {"t": "法人", "m": "法律の規定によって成立し、基本となるきまり（定款など）で定めた目的の範囲内で、権利を持ち義務を負う、人以外のもの。会社など。", "c": "c55_02.html", "ct": "2 章「権利能力・意思能力」"}, "k:代表者": {"t": "代表者", "m": "法人のために行為をする人を代表者と呼び、株式会社の代表者を代表取締役と呼びます。", "c": "c55_08.html", "ct": "8 章「法人」"}, "k:代表取締役": {"t": "代表取締役", "m": "株式会社で、会社のために行為をする人（代表者）。", "c": "c55_08.html", "ct": "8 章「法人」"}, "k:目的": {"t": "目的", "m": "法律で「目的」と言うときは、「ねらい」の意味ではなく、契約や権利の対象を指すことがあります。対象になっている物を、目的物と呼びます。この売買の目的物は、畑です。", "c": "c55_11.html", "ct": "11 章「法律行為」"}, "k:目的物": {"t": "目的物", "m": "法律で「目的」と言うときは、「ねらい」の意味ではなく、契約や権利の対象を指すことがあります。対象になっている物を、目的物と呼びます。この売買の目的物は、畑です。", "c": "c55_11.html", "ct": "11 章「法律行為」"}, "k:本人": {"t": "本人", "m": "代わりに法律行為をしてもらう人を本人、本人に代わって法律行為をする人を代理人と呼びます。", "c": "c55_14b.html", "ct": "16 章「詐欺・強迫」"}, "k:占有代理人": {"t": "占有代理人", "m": "ほかの人（本人）のために物を持っている人。", "c": "c56_08.html", "ct": "40 章「動産の物権変動と即時取得」"}, "k:直接占有": {"t": "直接占有", "m": "自分で物を所持してする占有。", "c": "c56_10.html", "ct": "41 章「占有の成立と種類」"}, "k:占有保持の訴え": {"t": "占有保持の訴え", "m": "占有を妨害されたときに、妨害の停止と損害の賠償を求める訴え。"}}, "skip": ["不動産", "一不動産一登記記録", "非課税"]}</script>
+<script>document.querySelectorAll('.q button').forEach(b=>b.addEventListener('click',()=>{const q=b.closest('.q');q.classList.add('done');q.querySelectorAll('button').forEach(x=>x.classList.toggle('ok',x.hasAttribute('data-ok')));if(!b.hasAttribute('data-ok'))b.classList.add('ng');}));
+const bar=document.querySelector('.bar .prog i'),now=document.querySelector('.bar .now'),hs=[...document.querySelectorAll('.sheet h2')];
+function upd(){const d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?100*d.scrollTop/m:0)+'%';let c='';for(const x of hs){if(x.getBoundingClientRect().top<120)c=x.dataset.t||'';}now.textContent=c;}
+addEventListener('scroll',upd,{passive:true});upd();
+// 用語の小窓。本文に出てくる用語集の語（やさしい版と同じ用語集）に点線を引き、押すと意味を下に出す。
+// 同じ語は、場面ごと（場面の無い章は節ごと）に最初の 1 回。見出し・リンク・ボタン・過去問の一覧・図・表の見出しの中は対象にしない。
+// 太字（その場で教えている語）には点線を引かず、その場面ではもう引かない。教科書の章で教えた語は、小窓に「教えた章」へのリンクが出る。
+(function () {
+  if (!window.YG) return;
+  const A = YG.alias, E = YG.ent;
+  const SK = new Set(YG.skip || []);   // 中に用語を含むが別の語（不動産の中の「動産」など）。先に食わせて、小窓にしない
+  const ks = Object.keys(A).concat([...SK]).sort((a, b) => b.length - a.length);
+  if (!ks.length) return;
+  const re = new RegExp(ks.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g');
+  const NG = 'a,button,summary,.meta,.labs,svg,h1,h2,h3,th,.bamen,.yg,.saki,nav,.stat,.kick,script,style';
+  document.querySelectorAll('.hero,.sheet').forEach(sec => {
+    let seen = new Set();
+    const w = document.createTreeWalker(sec, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+      acceptNode: n => n.nodeType === 1
+        ? (n.classList.contains('bamen') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP)   // 場面の区切りだけ拾う
+        : ((n.parentElement && n.parentElement.closest(NG)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT)
+    });
+    const ns = []; while (w.nextNode()) ns.push(w.currentNode);
+    ns.forEach(n => {
+      if (n.nodeType === 1) { seen = new Set(); return; }   // 場面が変わったら、もう一度引く
+      const s = n.nodeValue; let last = 0, f = null, m; re.lastIndex = 0;
+      const futo = n.parentElement.tagName === 'B';
+      while ((m = re.exec(s))) {
+        if (SK.has(m[0])) continue;
+        const id = A[m[0]]; if (seen.has(id)) continue; seen.add(id);
+        if (futo) continue;
+        f = f || document.createDocumentFragment();
+        f.append(s.slice(last, m.index));
+        const b = document.createElement('span'); b.className = 'yg'; b.tabIndex = 0; b.setAttribute('role', 'button'); b.dataset.y = id; b.textContent = m[0];
+        f.append(b); last = m.index + m[0].length;
+      }
+      if (f) { f.append(s.slice(last)); n.replaceWith(f); }
+    });
+  });
+  const p = document.createElement('div'); p.id = 'ygp'; p.hidden = true; p.setAttribute('role', 'dialog'); document.body.append(p);
+  function show(el) {
+    const e = E[el.dataset.y]; if (!e) return;
+    p.textContent = '';
+    const t = document.createElement('b'); t.textContent = e.t;
+    const m = document.createElement('p'); m.textContent = e.m; p.append(t, m);
+    if (e.e) { const x = document.createElement('p'); x.className = 'e'; x.textContent = e.e; p.append(x); }
+    if (e.c) { const a = document.createElement('a'); a.className = 'c'; a.href = e.c; a.textContent = e.ct + ' で学んだ語 ›'; p.append(a); }
+    const c = document.createElement('button'); c.type = 'button'; c.textContent = '閉じる'; c.addEventListener('click', () => { p.hidden = true; }); p.append(c);
+    p.hidden = false;
+  }
+  document.addEventListener('click', ev => {
+    const y = ev.target.closest('.yg'); if (y) { show(y); return; }
+    if (!ev.target.closest('#ygp')) p.hidden = true;
+  });
+  document.addEventListener('keydown', ev => {
+    if (ev.key === 'Escape') p.hidden = true;
+    if (ev.key === 'Enter' && document.activeElement && document.activeElement.classList.contains('yg')) show(document.activeElement);
+  });
+})();
+</script>
+</html>

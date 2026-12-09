@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>58 章 地積と地積測量図｜不動産登記法の教科書｜ちょらぼ</title>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C34PHRSJN4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-C34PHRSJN4");
+  </script>
+<meta name="description" content="土地家屋調査士試験の無料教科書（不動産登記法・土地）。58 章「地積と地積測量図」。地積と端数／地積測量図を付ける登記／地積測量図の記録事項">
+<meta name="robots" content="index,follow">
+<meta name="bingbot" content="noindex">
+<link rel="canonical" href="https://cholabo.com/kyokasho/c24_1.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ちょらぼ">
+<meta property="og:title" content="58 章 地積と地積測量図｜ちょらぼ教科書">
+<meta property="og:description" content="土地家屋調査士試験の無料教科書（不動産登記法・土地）。58 章「地積と地積測量図」。地積と端数／地積測量図を付ける登記／地積測量図の記録事項">
+<meta property="og:url" content="https://cholabo.com/kyokasho/c24_1.html">
+<meta property="og:image" content="https://cholabo.com/ogimage.png"><meta property="og:locale" content="ja_JP">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>/* 教科書の段の見た目（build/kyokasho_kyo.py が各章に埋め込む）。2026-11-20
+   方針: 色は 3 つまで（緑＝決まり、金＝見方、藍＝基本の考え）。枠線と色面を減らし、余白と文字の大きさで区別する。 */
+:root{
+  --paper:#f6f4ef; --sheet:#fff; --ink:#22262b; --sub:#6b7078; --faint:#9a9ea5; --line:#e7e3da;
+  --green:#1d6b57; --green-w:#eef5f1; --gold:#9a6d12; --gold-w:#fbf5e4; --indigo:#434c9c; --indigo-w:#f1f2fa;
+  --maru:#c0392b; --batsu:#2b4bb0;
+  --serif:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+  --sans:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic UI","Noto Sans JP",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.95;-webkit-font-smoothing:antialiased;font-feature-settings:"palt"}
+a{color:var(--green)}
+main{max-width:700px;margin:0 auto;padding:0 16px 80px}
+
+/* 上の帯: いまの章と、どこまで読んだか */
+.bar{position:sticky;top:0;z-index:10;background:rgba(246,244,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:700px;margin:0 auto;padding:10px 16px 9px;display:flex;align-items:baseline;gap:10px;font-size:13px;color:var(--sub)}
+.bar b{font-family:var(--serif);font-size:15px;color:var(--ink);letter-spacing:.04em}
+.bar .now{margin-left:auto;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:55%}
+.bar .prog{height:2px;background:transparent}.bar .prog i{display:block;height:2px;width:0;background:var(--green);transition:width .1s linear}
+
+/* 章の頭 */
+.hero{padding:44px 4px 20px}
+.hero .kick{font-size:12.5px;letter-spacing:.18em;color:var(--green);font-weight:700}
+.hero h1{font-family:var(--serif);font-size:38px;font-weight:700;letter-spacing:.08em;line-height:1.3;margin:6px 0 10px}
+.hero .sub{color:var(--sub);font-size:15px;line-height:1.8;margin:0 0 16px}
+.hero .stat{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--sub);padding-top:14px;border-top:1px solid var(--line)}
+.hero .stat b{font-family:var(--serif);font-size:20px;color:var(--ink);margin-right:3px;font-weight:700}
+.hero .iri{display:block;margin-top:14px;font-size:13px;line-height:1.6;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:8px 14px;background:var(--sheet)}
+.hero .iri:before{content:"先に読む";display:block;font-size:11px;letter-spacing:.12em;color:var(--faint)}
+.hero .iri:after{content:" ›";color:var(--green)}
+
+.sheet{background:var(--sheet);border-radius:18px;padding:26px 24px 24px;margin:18px 0;box-shadow:0 1px 2px rgba(40,35,20,.04),0 8px 24px -12px rgba(40,35,20,.10)}
+.sheet.fig0{padding:18px 24px 14px}
+.figcap{font-size:12.5px;color:var(--sub);text-align:center;line-height:1.7;margin:6px 0 0}
+.fig{display:block;margin:16px auto;max-width:100%;height:auto}
+
+.toc{padding:18px 24px}
+.toc .t{font-size:12px;letter-spacing:.14em;color:var(--faint)}
+.toc ol{list-style:none;margin:6px 0 0;padding:0;counter-reset:t}
+.toc li{counter-increment:t;border-top:1px solid var(--line)}.toc li:first-child{border-top:0}
+.toc a{display:flex;gap:12px;align-items:baseline;padding:9px 0;color:var(--ink);text-decoration:none;font-size:15px}
+.toc a:before{content:counter(t);font-family:var(--serif);font-size:15px;color:var(--green);width:1.2em;text-align:center}
+.toc a .n{margin-left:auto;font-size:12px;color:var(--faint)}
+
+/* 節 */
+.sheet h2{font-family:var(--serif);font-size:23px;font-weight:700;letter-spacing:.05em;line-height:1.5;margin:0 0 14px;display:flex;gap:12px;align-items:center}
+.sheet h2 .num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font-family:var(--sans);font-size:14px;font-weight:700;display:grid;place-items:center;letter-spacing:0}
+.sheet.yomi h2 .num{background:var(--faint)}
+.sheet.yomi h2:after{content:"読みもの";font-family:var(--sans);font-size:11px;font-weight:400;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:0 9px;letter-spacing:.08em}
+.sheet h3{font-size:15px;margin:22px 0 4px;color:var(--sub)}
+p{margin:14px 0}
+.koe,.hook{margin:18px 0 10px}
+
+/* 決まりの文 */
+.rule{position:relative;margin:16px 0 8px;padding:14px 16px 9px 20px;background:var(--green-w);border-radius:12px;font-weight:600;font-size:16.5px;line-height:1.85}
+.rule:before{content:"";position:absolute;left:8px;top:16px;bottom:14px;width:3px;border-radius:2px;background:var(--green)}
+.rule .meta{display:block;margin-top:5px;font-size:11.5px;font-weight:400;color:var(--faint);line-height:1.6}
+.rule .meta a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+.rule .meta summary{cursor:pointer;list-style:none}.rule .meta summary::-webkit-details-marker{display:none}
+.rule .meta .kq{color:var(--green);font-weight:600;white-space:nowrap;margin-left:2px}
+.rule .meta .kq:after{content:" ▾"}.rule .meta[open] .kq:after{content:" ▴"}
+.rule .meta ul{list-style:none;margin:8px 0 6px;padding:10px 12px;background:#fff;border-radius:10px;font-size:13px;color:#4a4f57;line-height:1.75}
+.rule .meta li{margin:0 0 10px}.rule .meta li:last-child{margin:0}
+.rule .meta .lab{font-weight:700;color:var(--green);text-decoration:none}
+.rule .meta .ans{font-weight:700;margin-left:4px}.rule .meta .o{color:var(--maru)}.rule .meta .x{color:var(--batsu)}
+.ctx{color:var(--faint)}
+
+/* 理由 */
+.why2{margin:6px 0 12px 20px;font-size:14.5px;color:#4a4f57;line-height:1.85}
+.why2 b,.why2 summary{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--green);margin-right:8px}
+.why2.tatamu{margin-top:0}.why2.tatamu summary{cursor:pointer;list-style:none;display:inline-block;color:var(--faint);font-weight:400;letter-spacing:.06em}
+.why2.tatamu summary::-webkit-details-marker{display:none}
+.why2.tatamu summary:after{content:" ▾"}.why2.tatamu[open] summary:after{content:" ▴"}
+.why2.tatamu[open] summary{display:block;color:var(--green);font-weight:700;letter-spacing:.12em}
+
+/* 出題・あとでつながる */
+.deru,.ato{margin:12px 0;padding:10px 0 0;border-top:1px dashed var(--line);font-size:13.5px;color:#4a4f57;line-height:1.8}
+.deru b,.ato b{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;margin-right:8px;color:var(--green)}
+.ato b{color:var(--sub)}
+.deru .labs{display:block;font-size:11.5px;color:var(--faint);margin-top:2px}.deru .labs a{color:var(--faint);text-underline-offset:3px}
+
+/* 見方・基本の考え */
+.back,.kangae{margin:16px 0;padding:12px 16px;border-radius:12px;font-size:14.5px;line-height:1.85}
+.back{background:var(--gold-w)}.back a{color:var(--gold);font-weight:700;text-decoration:none;font-size:14.5px}
+.kangae{background:var(--indigo-w)}.kangae b{color:var(--indigo)}.kangae a{font-size:12px;color:var(--indigo);margin-left:6px;text-decoration:none;white-space:nowrap}
+
+/* 確かめ */
+.q{margin:20px 0 6px;padding:16px 18px 14px;border:1.5px solid var(--line);border-radius:16px;background:#fdfcfa}
+.q>b{display:inline-block;font-size:11px;letter-spacing:.14em;color:#fff;background:var(--ink);border-radius:999px;padding:1px 11px;margin-bottom:6px;font-weight:700}
+.q br:first-of-type{display:none}
+.q .btns{display:flex;gap:10px;margin-top:10px}
+.q button{flex:1;height:46px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-size:20px;font-family:var(--sans);color:var(--ink);cursor:pointer;transition:background .15s,border-color .15s}
+.q button:hover{border-color:#bbb}
+.q.done button.ok{background:#e4f3ea;border-color:#7dbf9c;font-weight:700}
+.q.done button.ng{background:#fbe3e1;border-color:#e3a39c}
+.chu{display:block;color:#9a6d12;font-size:12.5px;line-height:1.7;margin-top:2px}
+.kakomon .q{margin:14px 0 4px}.kakomon .q>b{background:var(--green)}
+.q .kr{display:block;margin:6px 0 4px;padding-left:10px;border-left:3px solid var(--line);color:var(--ink)}.q a.ap{font-size:12.5px;color:var(--green);text-decoration:none;font-weight:700}
+.q .ans{display:none;margin-top:10px;font-size:14px;line-height:1.8;color:#4a4f57}.q.done .ans{display:block}
+
+/* まとめ・表 */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.7;margin:10px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+thead th,tr:first-child th{font-size:12px;color:var(--sub);font-weight:700;letter-spacing:.06em;border-bottom:1.5px solid var(--ink)}
+tr:not(:first-child) th:first-child{color:var(--sub);font-weight:600;white-space:nowrap}
+table{table-layout:auto;word-break:break-all;overflow-wrap:anywhere}
+.matome h2 .num{background:var(--ink)}
+.shiten{margin:6px 0 18px;padding:14px 16px 8px;border-radius:12px;background:var(--green-w)}
+.shiten h3{margin:0 0 6px;font-size:12px;color:var(--green);letter-spacing:.08em}
+.shiten ol{margin:0;padding-left:1.3em}.shiten li{margin:0 0 10px;font-size:14.5px;line-height:1.85}
+.shiten li b{display:block}
+/* 過去問に出ていない決まり（11/24 夜）: 最初の畳んだ版の見た目で、畳まない。灰色の小さな札に、決まりの文を箇条で */
+.hoka{margin:22px 0 4px;padding:12px 16px 8px;border-radius:12px;background:var(--paper)}
+.hoka .hoka-t{font-size:14px;font-weight:700;color:var(--sub)}
+.hoka p{font-size:13px;color:var(--sub);line-height:1.8;margin:6px 0 8px}
+.hoka ul{margin:0;padding-left:1.2em}.hoka li{font-size:14px;line-height:1.85;margin:0 0 8px}
+.hoka li .src{font-size:11.5px;color:var(--faint);white-space:nowrap}.hoka li .src a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+
+.foot{display:flex;justify-content:space-between;gap:12px;margin:26px 0 10px;font-size:14px}
+.foot a,.foot span{flex:1;padding:14px 16px;border-radius:14px;background:var(--sheet);text-decoration:none;color:var(--ink);box-shadow:0 1px 2px rgba(40,35,20,.04)}
+.foot small{display:block;font-size:11px;color:var(--faint);letter-spacing:.1em}
+.foot .next{text-align:right}.foot span{color:var(--faint)}
+.note{font-size:12px;color:var(--faint);line-height:1.8;margin:18px 4px}
+small{color:var(--sub)}
+
+@media (max-width:480px){
+  body{font-size:15.5px}.hero{padding-top:30px}.hero h1{font-size:31px}
+  .sheet{padding:22px 18px 20px;border-radius:16px}.sheet h2{font-size:20.5px}
+  .rule{font-size:16px}
+}
+.rule.saikei{background:#f6f5f1}.rule.saikei:before{background:var(--faint)}.rule .meta .sk{color:var(--sub)}
+.kj{display:flex;gap:10px;flex-wrap:wrap}.kj a{font-size:13.5px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 14px;color:var(--green);background:#fff}
+.sheet h3{font-size:13px;letter-spacing:.1em;color:var(--sub);margin:26px 0 2px;padding-top:14px;border-top:1px solid var(--line)}
+.saki{font-size:12px;color:var(--sub);margin:-2px 0 10px 20px}.saki:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:6px;vertical-align:1px}
+td.grp{font-size:12.5px;font-weight:700;color:var(--green);letter-spacing:.04em;padding-top:16px;border-bottom:1px solid var(--green)}
+table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:38%}
+/* スマホ幅の表（11/22 管理人「スマホだとやたら縦長になる」）: 行の見出しを折り返し、列の幅を決める。札の余白にはみ出して幅をかせぐ。列の数の class（c2〜c5）は build が付ける */
+@media (max-width:520px){
+  table{table-layout:fixed;font-size:13px;line-height:1.6;width:calc(100% + 20px);margin:10px -10px;word-break:normal;line-break:strict}
+  th,td{padding:8px 5px}
+  thead th,tr:first-child th{font-size:11.5px;letter-spacing:0}
+  tr:not(:first-child) th:first-child,table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:auto}
+  table.c2 tr:first-child>:first-child{width:30%}
+  table.c2.sakai tr:first-child>:first-child{width:38%}
+  table.c3 tr:first-child>:first-child{width:23%}
+  table.c4 tr:first-child>:first-child{width:25%}
+  table.c5 tr:first-child>:first-child{width:22%}
+  table.c3,table.c4,table.c5{font-size:12.5px}
+}
+
+/* 用語の小窓 */
+.yg{border-bottom:1px dotted currentColor;cursor:help}
+.yg:focus-visible{outline:2px solid #6b8e4e;outline-offset:2px;border-radius:3px}
+#ygp{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;width:min(560px,calc(100% - 24px));max-height:60vh;overflow:auto;background:#fffdf6;color:#222;border:1px solid #cfc7b0;border-radius:14px;padding:14px 16px 12px;box-shadow:0 10px 34px rgba(0,0,0,.2);z-index:60;font-size:14px;line-height:1.75}
+#ygp[hidden]{display:none}
+#ygp b{display:block;font-size:15px;margin-bottom:4px}
+#ygp p{margin:0 0 6px}
+#ygp p.e{color:#555;font-size:13px}
+#ygp a.c{display:block;margin:2px 0 0;font-size:13px;color:#1d6b57;text-decoration:none;font-weight:700}
+#ygp button{display:block;margin:6px 0 0 auto;border:1px solid #cfc7b0;background:#fff;border-radius:8px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}
+
+/* ことばの箱（まぎらわしい語を並べて説明する） */
+dl.kotoba{margin:18px 0;padding:12px 16px 6px;background:#f7f5ee;border:1px solid #e3ddc9;border-radius:12px}
+dl.kotoba .kt{font-size:12px;letter-spacing:.12em;color:#7a6f52;margin-bottom:6px}
+dl.kotoba dt{font-weight:700;margin-top:8px}
+dl.kotoba dd{margin:2px 0 8px;line-height:1.8}
+
+/* 話の場面 */
+.bamen{margin:34px 0 12px;padding-top:18px;border-top:1px solid #e6e1d2;font-family:"Shippori Mincho",serif;font-weight:700;font-size:19px;line-height:1.5}
+.bamen > span:first-child{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-size:12px;font-weight:500;letter-spacing:.14em;color:#8a7a4f;margin-bottom:2px}
+h2 + .bamen{border-top:0;padding-top:0;margin-top:14px}
+p.ketsu{margin:14px 0;padding:10px 14px;border-left:4px solid #c9a44a;background:#fbf7ea;border-radius:0 10px 10px 0;font-weight:500}
+.sheet > .bamen:first-child{border-top:0;padding-top:0;margin-top:4px}
+/* 11/26 過去問の無い単元のまとめ: 区切りは場面と同じ、札は欄と同じ見た目（場面の中なので、上の余白だけ詰める） */
+.hoka.fuda{margin:14px 0 4px}
+.bamen.tangen > span:first-child{color:var(--sub)}
+/* 11/27 見本: 2 周目に回す所（過去問に出ていない単元のまとめ・章末の欄）を、題だけ出して折りたたむ */
+details.tatamu{margin:26px 0 10px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper)}
+details.tatamu > summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:10px;padding:12px 14px;font-size:15px;line-height:1.5}
+details.tatamu > summary::-webkit-details-marker{display:none}
+details.tatamu > summary:after{content:"開く";margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu[open] > summary:after{content:"閉じる"}
+details.tatamu > summary .nishu{flex:none;font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff}
+details.tatamu > summary b{font-family:"Shippori Mincho",serif;font-size:16px}
+details.tatamu > summary em{font-style:normal;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu .tatamu-in{padding:0 14px 12px}
+details.tatamu .tatamu-in > p.koe:first-child{margin-top:4px}
+details.tatamu .hoka.fuda{background:#fff}
+.toc a .n{margin-left:auto}
+details.tatamu.ko{margin:14px 0 4px}
+details.tatamu.ko > summary b{font-family:inherit;font-size:14px;font-weight:700;color:var(--sub)}
+.nishu-note{margin:14px 0 0;padding:10px 14px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper);font-size:14px;line-height:1.8;color:var(--sub)}
+.nishu-note .nishu{font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff;margin-right:8px;white-space:nowrap}
+.sheet.matome > details.tatamu{margin:0}
+</style>
+<div class="bar"><div class="in"><a href="/" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">トップ</a><a href="./" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">目次</a><span>不動産登記法</span><b>地積と地積測量図</b><span class="now"></span></div><div class="prog"><i></i></div></div>
+<main>
+<header class="hero"><div class="kick">教科書　不動産登記法</div><h1>地積と地積測量図</h1>
+<p class="sub">地積の端数の切り捨て方と、地積測量図を付ける登記、地積測量図に記録することの決まりです。</p>
+<div class="stat"><span><b>12</b>決まり</span><span><b>16</b>過去問の肢</span><span><b>8</b>確かめ</span></div>
+</header>
+<nav class="sheet toc"><div class="t">この章の流れ</div><ol><li><a href="#s1">地積と端数<span class="n">決まり 3</span></a></li><li><a href="#s2">地積測量図を付ける登記<span class="n">決まり 5</span></a></li><li><a href="#s3">地積測量図の記録事項<span class="n">決まり 4</span></a></li><li><a href="#kakomon">この章の過去問を解く<span class="n">16 肢</span></a></li></ol></nav>
+<section class="sheet" id="s1"><h2 data-t="1　地積と端数"><span class="num">1</span>地積と端数</h2>
+<p class="koe">地積は、一筆の土地の面積でした（登記のきほんの章）。地目が宅地に変わると、地積の表し方が細かくなるのでした（地目の変更の登記原因と添付情報の章）。この節では、地積をどの桁まで記録するかを見ます。</p><p class="koe">地積は、所在・地番・地目と並んで、土地の表題部に記録されます。どう定めるかは、法務省令に任されています。</p><div class="rule" id="en-tochi-jiko-chiseki">地積は土地の表示に関する登記の登記事項であり、表題部に記録する（地積に関し必要な事項は法務省令で定める）。<div class="meta"><a href="https://cholabo.jp/jobun/ho34.html" target="_blank" rel="noopener" title="法34条1項4号">法34条1項4号</a>・<a href="https://cholabo.jp/jobun/ho34.html" target="_blank" rel="noopener" title="法34条2項">法34条2項</a></div></div><p class="koe">地積は、平方メートルを単位にして、決まった桁より下の端数を切り捨てます。どの桁で切るかは、地目と面積の 2 つで決まります。</p><table class="c4"><tr><th>地目</th><th>面積</th><th>切り捨てる端数</th><th>例（測った面積 12.3456 ㎡）</th></tr><tr><th>宅地・鉱泉地</th><td>広さを問わない</td><td>1 ㎡の 100 分の 1 未満</td><td>12.34 ㎡</td></tr><tr><th rowspan="2">宅地・鉱泉地以外</th><td>10 ㎡以下</td><td>1 ㎡の 100 分の 1 未満</td><td>（8.7654 ㎡なら）8.76 ㎡</td></tr><tr><td>10 ㎡を超える</td><td>1 ㎡未満</td><td>12 ㎡</td></tr></table><p class="koe">原則は、1 平方メートルの 100 分の 1 未満を切り捨てることです。1 平方メートル未満を切り捨てるのは、宅地・鉱泉地以外の土地で、10 平方メートルを超えるものだけです。宅地・鉱泉地以外でも、10 平方メートル以下なら原則に戻ります。</p><div class="rule" id="chiseki-hasuu">地積は100分の1平方メートル未満を切り捨てるが、宅地・鉱泉地以外で10平方メートルを超える土地は1平方メートル未満を切り捨てる。<details class="meta"><summary><a href="https://cholabo.jp/jobun/kisoku100.html" target="_blank" rel="noopener" title="規則100条">規則100条</a>・<a href="https://cholabo.jp/jobun/kisoku100.html" target="_blank" rel="noopener" title="規則100条1項">規則100条1項</a>　<span class="kq">過去問 7</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=R4-7-オ&mode=year" target="_blank" rel="noopener">R4-7-オ</a>　登記記録の地積が30歩から99平方メートルに換算して書き替えられている土地の地目を宅地に変更する登記を申請する場合には、当該換算による1平方メートルの100分の1までの結果を地積とすることができる。 <span class="ans o">◯</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H28-10-イ&mode=year" target="_blank" rel="noopener">H28-10-イ</a>　甲土地及び乙土地の地目がいずれも雑種地で、甲土地の地積測量図における面積が9.0173平方メートル、乙土地の地積測量図における面積が3.3057平方メートルであるときは、甲土地を乙土地に合筆する合筆の登記の申請情報の内容とする合筆後の地積は、12.32平方メートルである。 <span class="ans x">✕</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H20-6-ア&mode=year" target="_blank" rel="noopener">H20-6-ア</a>　邸宅の敷地及びこれに接続したテニスコートに利用されている甲土地から、テニスコートの部分を分筆して乙土地とする場合において、この部分の実測面積が620.5782平方メートルであるときは、地積は、620平方メートルである。 <span class="ans x">✕</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H20-6-イ&mode=year" target="_blank" rel="noopener">H20-6-イ</a>　居宅の敷地となっている甲土地から、公衆用道路として利用される状態となった部分を分筆して乙土地とする場合において、この部分の実測面積が9.0025平方メートルであるときは、地積は、9.00平方メートルである。 <span class="ans o">◯</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H20-6-ウ&mode=year" target="_blank" rel="noopener">H20-6-ウ</a>　畑として利用されている甲土地から、地役権を設定するため、高圧線下となった土地を分筆して乙土地とする場合において、この部分の実測面積が34.9471平方メートルであるときは、地積は34.94平方メートルである。 <span class="ans x">✕</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H20-6-エ&mode=year" target="_blank" rel="noopener">H20-6-エ</a>　保安林として登記されている甲土地から、温泉の湧出口となっている部分を分筆して乙土地とする場合において、この部分についても保安林の指定解除がなく、かつ、実測面積が56.8703平方メートルであるときは、地積は56.87平方メートルである。 <span class="ans x">✕</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H20-6-オ&mode=year" target="_blank" rel="noopener">H20-6-オ</a>　畑として登記されている甲土地から、宅地造成工事中となっている部分を分筆して乙土地とする場合においてこの部分の実測面積が215.4766平方メートルであるときは、地積は、215平方メートルである。 <span class="ans o">◯</span></li></ul></details></div><p class="koe">過去問は、分筆した土地や合筆した土地の地積を計算させる形で出ます。まず、その土地の地目が何になるかを決めてから、端数を切ります。誤りの肢は、次の形です。</p><p class="koe">1 つ目は、宅地・鉱泉地以外で 10 平方メートルを超える土地に、100 分の 1 までの地積を書いた形です。畑の 34 平方メートル余りの土地や、二筆の雑種地を合筆して 12 平方メートル余りになった土地が出ています。合筆の前のどちらも 10 平方メートル以下でも、合筆後が 10 平方メートルを超えれば、1 平方メートル未満を切り捨てます。温泉の湧き出る口がある部分でも、保安林の指定が解除されていなければ保安林で、1 平方メートル未満を切り捨てます。</p><p class="koe">2 つ目は、宅地になる土地の 1 平方メートル未満を切り捨てた形です。宅地に接続するテニスコートは宅地でした（公共の用に供する地目の章）。その部分を分筆した土地は宅地なので、100 分の 1 まで記録します。</p><div class="hoka fuda"><div class="hoka-t">過去問に出ていない決まり（1）</div><ul><li id="chiseki-zu-cm">地積測量図では各辺の長さをセンチメートルまで求めて面積を計算すればよい。 <span class="src"><span title="昭41.12.21民事甲3640号">昭41.12.21民事甲3640号</span></span></li></ul></div><div class="q"><b>確かめ</b><div>地目が畑で、測った面積が 45.6789 平方メートルの土地の地積は、45.67 平方メートルである。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。宅地・鉱泉地以外で 10 平方メートルを超える土地なので、1 平方メートル未満を切り捨てて 45 平方メートルです。</div></div><div class="q"><b>確かめ</b><div>地目が公衆用道路で、測った面積が 8.1234 平方メートルの土地の地積は、8.12 平方メートルである。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。10 平方メートル以下の土地は、地目にかかわらず、1 平方メートルの 100 分の 1 未満を切り捨てます。</div></div><div class="q"><b>確かめ</b><div>地目が鉱泉地で、測った面積が 30.5678 平方メートルの土地の地積は、30 平方メートルである。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。鉱泉地は宅地と同じく、広さを問わず 100 分の 1 まで記録します。30.56 平方メートルです。</div></div></section>
+<section class="sheet" id="s2"><h2 data-t="2　地積測量図を付ける登記"><span class="num">2</span>地積測量図を付ける登記</h2>
+<p class="koe">地積を記録するには、どう測って、どう計算したかが分からなければなりません。それを示すのが、<b>地積測量図</b>（一筆の土地の地積を測った結果を明らかにする図面）です。この節では、どの登記で地積測量図を出すかと、その作り方の単位を見ます。</p><h3>地積測量図を出す登記</h3><p class="koe">地積測量図を出すのは、新しく地積を記録する登記と、記録した地積を改める登記です。</p><div class="rule" id="chiseki-zu-tenpu-bamen">地積測量図を提供するのは、表題登記・地積の変更・更正・分筆の登記である。<details class="meta"><summary><span title="令別表4項（添付情報ロ）">令別表4項（添付情報ロ）</span>・<span title="令別表6項（添付情報）">令別表6項（添付情報）</span>・<span title="令別表8項（添付情報イ）">令別表8項（添付情報イ）</span>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H18-9-ア&mode=year" target="_blank" rel="noopener">H18-9-ア</a>　<span class="ctx">地積測量図に関する教授と学生との対話である。 土地の表示に関する登記の申請において、地積測量図を添付情報として提供しなければならないのはどのような場合ですか。</span> 土地の表題登記、地積に関する変更の登記若しくは更正の登記又は分筆の登記を申請する場合に添付情報として提供します。 <span class="ans o">◯</span></li></ul></details></div><p class="koe">土地の表題登記では表題部を作るので、地積を初めて記録します（土地の表題登記の申請情報と添付情報の章）。地積の変更・更正の登記は、記録した地積を改める登記です（くわしくは、地積の変更・更正の登記の申請義務の章で見ます）。分筆の登記では、分けた後の土地ごとに地積が要ります（くわしくは、分筆の登記の添付情報の章で見ます）。地目の変更の登記では出さないのでした（地目の変更の登記原因と添付情報の章）。</p><h3>一筆ごとに作る</h3><p class="koe">地積測量図は、一筆の土地ごとに作ります。隣り合う土地を同時に申請するときも、同じです。</p><div class="rule" id="chiseki-zu-ippitsugoto">地積測量図は一筆の土地ごとに作成しなければならず、複数の土地をまとめて1枚に作成することはできない。<details class="meta"><summary><a href="https://cholabo.jp/jobun/kisoku75.html" target="_blank" rel="noopener" title="規則75条1項">規則75条1項</a>・<a href="https://cholabo.jp/jobun/kisoku75.html" target="_blank" rel="noopener" title="規則75条2項">規則75条2項</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H27-7-ア&mode=year" target="_blank" rel="noopener">H27-7-ア</a>　隣接する2筆の土地について同時に土地の表題登記を申請する場合において提供する地積測量図は、当該2筆の土地分をまとめて1枚の図面により作成することができる。 <span class="ans x">✕</span></li></ul></details></div><p class="koe">例外は、土地を分ける登記（分筆の登記）だけです。分筆の登記で出す地積測量図は、分ける前の土地 1 筆につき 1 枚を作り、その 1 枚に、分けた後の土地をどれも描きます（くわしくは、分筆の登記の添付情報の章で見ます）。誤りの肢は、「隣接する 2 筆について同時に土地の表題登記を申請するときは、2 筆分をまとめて 1 枚で作ることができる」とした形です。</p><h3>土地所在図を兼ねる</h3><p class="koe">土地の表題登記では、地積測量図と一緒に、土地所在図（一筆の土地の所在を明らかにする図面。くわしくは、地積測量図の作り方と土地所在図の章で見ます）も出します。二つは目的の違う図面ですが、一枚で足りることがあります。</p><div class="rule" id="chiseki-zu-kaneru">縮尺が同一で所在を明確に表示できるなら、地積測量図が土地所在図を兼ねられる。<details class="meta"><summary><a href="https://cholabo.jp/jobun/junsoku51.html" target="_blank" rel="noopener" title="準則51条2項">準則51条2項</a>・<a href="https://cholabo.jp/jobun/junsoku51.html" target="_blank" rel="noopener" title="準則51条3項">準則51条3項</a>・<a href="https://cholabo.jp/jobun/junsoku51.html" target="_blank" rel="noopener" title="準則51条4項">準則51条4項</a>　<span class="kq">過去問 4</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=R7-9-オ&mode=year" target="_blank" rel="noopener">R7-9-オ</a>　地積測量図の縮尺がその土地について作成すべき土地所在図の縮尺と同一であって、当該地積測量図によって土地の所在を明確に表示することができるときであっても、当該地積測量図をもって土地所在図を兼ねることはできない。 <span class="ans x">✕</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H28-11-ウ&mode=year" target="_blank" rel="noopener">H28-11-ウ</a>　<span class="ctx">なお、これらはいずれも書面であるものとする。</span> 地積測量図の縮尺がその土地について作成すべき土地所在図の縮尺と同一であって、当該地積測量図によって土地の所在を明確に表示することができるときは、当該地積測量図をもって土地所在図を兼ねることができる。 <span class="ans o">◯</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H27-7-オ&mode=year" target="_blank" rel="noopener">H27-7-オ</a>　電子申請により土地の表題登記を申請する場合において提供する地積測量図は、土地所在図を兼ねることができる。 <span class="ans o">◯</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H17-17-オ&mode=year" target="_blank" rel="noopener">H17-17-オ</a>　書面をもって作成された地積測量図の縮尺がその土地について作成すべき土地所在図の縮尺と同一であって、当該地積測量図によって土地の所在を明確に表示することができるときは、当該地積測量図をもって土地所在図を兼ねることができる。 <span class="ans o">◯</span></li></ul></details></div><p class="koe">縮尺が同じで、所在も読み取れるなら、一枚で両方の役を果たせるからです。このときの図面は、「土地所在図兼地積測量図」と表示します。書面の図面でも、電子申請で送る図面でも同じです。誤りの肢は、「縮尺が同じで所在を明確に表示できるときでも、兼ねることはできない」とした形です。</p><div class="hoka fuda"><div class="hoka-t">過去問に出ていない決まり（2）</div><ul><li id="chiseki-zu-enyo-bunpitsu">地積の変更又は更正の登記と同時に分筆の登記を申請するときは、分筆の登記の申請に添付した地積測量図を、地積の変更又は更正の登記の申請で援用して差し支えない。 <span class="src"><span title="昭37.3.12民事甲671号">昭37.3.12民事甲671号</span>・<span title="平18.4.3民二799号">平18.4.3民二799号</span></span></li><li id="chiseki-zu-zenzu">分筆の登記で地積測量図を数葉に分けて表示するとき、総括図として分筆前の土地の全体を表示する図面は「土地所在図」又は「全図」と表示して差し支えない。 <span class="src"><span title="登記研究395号94頁">登記研究395号94頁</span></span></li></ul></div><div class="q"><b>確かめ</b><div>地積測量図は、土地の表題登記、地積の変更・更正の登記、分筆の登記の申請で出す。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。土地の表題登記、地積の変更の登記、地積の更正の登記、分筆の登記で、地積測量図を出します。</div></div><div class="q"><b>確かめ</b><div>隣り合う二筆の土地について同時に表題登記を申請するときは、二筆を一枚の地積測量図にまとめて作ることができる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。地積測量図は、一筆の土地ごとに作ります。</div></div></section>
+<section class="sheet" id="s3"><h2 data-t="3　地積測量図の記録事項"><span class="num">3</span>地積測量図の記録事項</h2>
+<p class="koe">この節では、地積測量図に何を記録するかを見ます。</p><p class="koe">地積測量図には、土地の形と、その形を地上の位置に結びつけるための事柄を記録します。登記された土地と土地の境の線を筆界、筆界が折れ曲がる点などを筆界点と呼ぶのでした（地図の記録事項と建物所在図の章。筆界は、くわしくは、筆界の章で見ます）。筆界点の位置は、平面直角座標系（座標を決める基準）での座標値（位置を数で表した値）で記録します。記録することは、次の 10 です。</p><table class="c2"><tr><th>記録すること</th><th>中身</th></tr><tr><th>地番区域の名称</th><td>地番を付ける区域（市・区・町・村・字など）の名前</td></tr><tr><th>方位</th><td>北がどちらか</td></tr><tr><th>縮尺</th><td>図が実際の何分の 1 か</td></tr><tr><th>地番</th><td>その土地の地番と、隣の土地の地番</td></tr><tr><th>地積とその求積方法</th><td>地積と、それをどう計算して求めたか</td></tr><tr><th>筆界点間の距離</th><td>筆界点と筆界点の間の長さ（辺の長さ）</td></tr><tr><th>平面直角座標系の番号か記号</th><td>座標値を決める基準のどれを使ったか</td></tr><tr><th>筆界点の座標値</th><td>基本三角点等に基づいて測った、筆界点の座標値</td></tr><tr><th>境界標の表示</th><td>筆界点に境界標があるとき</td></tr><tr><th>測量の年月日</th><td>現地で測った日。図面を作った日（作成の年月日）は、これとは別に記録する</td></tr></table><p class="koe">図面にすると、次のような形になります。左に土地の形、右に求積表（地積を計算した表）と作成者の欄が来ます。</p><svg class="fig" viewBox="0 0 360 262" width="360" role="img" aria-label="地積測量図の形。上の段に地番区域の名称・地番・縮尺。左に土地の形と筆界点・辺の長さ・方位・隣の土地の地番。右に求積表・境界標・測量の年月日・作成者の欄"><rect x="4" y="4" width="352" height="254" fill="#fff" stroke="#333" stroke-width="1.5"/><line x1="4" y1="28" x2="356" y2="28" stroke="#333"/><line x1="121" y1="4" x2="121" y2="28" stroke="#333"/><line x1="238" y1="4" x2="238" y2="28" stroke="#333"/><text x="62" y="20" font-size="10" text-anchor="middle">地番区域の名称</text><text x="180" y="20" font-size="10" text-anchor="middle">地番</text><text x="297" y="20" font-size="10" text-anchor="middle">縮尺 1/250</text><line x1="226" y1="28" x2="226" y2="258" stroke="#333"/><polygon points="44,82 182,66 196,204 56,216" fill="#e6efd8" stroke="#333" stroke-width="1.5"/><text x="122" y="145" font-size="11" text-anchor="middle" font-weight="bold">この土地</text><circle cx="44" cy="82" r="3" fill="#c0392b"/><circle cx="182" cy="66" r="3" fill="#c0392b"/><circle cx="196" cy="204" r="3" fill="#c0392b"/><circle cx="56" cy="216" r="3" fill="#c0392b"/><text x="34" y="78" font-size="10" text-anchor="middle" font-weight="bold">K1</text><text x="190" y="60" font-size="10" text-anchor="middle" font-weight="bold">K2</text><text x="208" y="214" font-size="10" text-anchor="middle" font-weight="bold">K3</text><text x="44" y="230" font-size="10" text-anchor="middle" font-weight="bold">K4</text><text x="112" y="88" font-size="10" text-anchor="middle">17.57</text><text x="172" y="138" font-size="10" text-anchor="middle">13.87</text><text x="126" y="202" font-size="10" text-anchor="middle">14.06</text><text x="70" y="152" font-size="10" text-anchor="middle">13.41</text><text x="112" y="56" font-size="10" text-anchor="middle">隣の地番</text><text x="22" y="130" font-size="9" text-anchor="middle">隣の</text><text x="22" y="142" font-size="9" text-anchor="middle">地番</text><text x="126" y="240" font-size="10" text-anchor="middle">隣の地番</text><line x1="206" y1="62" x2="206" y2="38" stroke="#333" stroke-width="1.5"/><polygon points="206,34 201,44 211,44" fill="#333"/><text x="216" y="52" font-size="10" text-anchor="middle" font-weight="bold">北</text><line x1="226" y1="120" x2="356" y2="120" stroke="#333"/><line x1="226" y1="164" x2="356" y2="164" stroke="#333"/><line x1="226" y1="194" x2="356" y2="194" stroke="#333"/><text x="291" y="46" font-size="11" text-anchor="middle" font-weight="bold">求積表</text><text x="291" y="66" font-size="10" text-anchor="middle">筆界点の座標値</text><text x="291" y="84" font-size="10" text-anchor="middle">地積と求積方法</text><text x="291" y="102" font-size="10" text-anchor="middle">座標系の番号</text><text x="291" y="138" font-size="11" text-anchor="middle" font-weight="bold">境界標の表示</text><text x="291" y="155" font-size="10" text-anchor="middle">K1・K3 金属標</text><text x="291" y="184" font-size="11" text-anchor="middle" font-weight="bold">測量の年月日</text><text x="291" y="212" font-size="10" text-anchor="middle">作成の年月日</text><text x="291" y="230" font-size="10" text-anchor="middle">申請人の記名</text><text x="291" y="248" font-size="10" text-anchor="middle">作成者の署名</text></svg><h3>方位</h3><p class="koe">座標値を記録すれば、筆界点の位置は数で決まります。それでも、方位は省けません。</p><div class="rule" id="chiseki-zu-houi">方位は地積測量図の記録事項であり、筆界点の座標値を記録しても省くことはできない。<details class="meta"><summary><a href="https://cholabo.jp/jobun/kisoku77.html" target="_blank" rel="noopener" title="規則77条1項2号">規則77条1項2号</a>・<a href="https://cholabo.jp/jobun/kisoku77.html" target="_blank" rel="noopener" title="規則77条2項">規則77条2項</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H28-11-オ&mode=year" target="_blank" rel="noopener">H28-11-オ</a>　<span class="ctx">なお、これらはいずれも書面であるものとする。</span> 地積測量図に、基本三角点等に基づく測量の成果による筆界点の座標値を記録した場合には、方位を記録することを要しない。 <span class="ans x">✕</span></li></ul></details></div><p class="koe">近くに基本三角点等が無いなど、基本三角点等に基づいて測れないときは、平面直角座標系の番号と、基本三角点等に基づく座標値の 2 つに代えて、近くの動かない地物に基づいて測った座標値を記録します（くわしくは、地積測量図の作り方と土地所在図の章で見ます）。代えられるのはこの 2 つだけで、方位は入っていません。誤りの肢は、「筆界点の座標値を記録したときは、方位を記録しなくてよい」とした形です。</p><h3>境界標</h3><p class="koe">境界標は、筆界点にある、永続性のある石杭や金属標などの目印です。どこにどんな目印があるかを図面に残せば、あとで現地と図面を突き合わせられます。</p><div class="rule" id="chiseki-zu-kyokaihyo">筆界点に境界標があるときは、地積測量図にその種類と位置を記録しなければならない。<details class="meta"><summary><a href="https://cholabo.jp/jobun/kisoku77.html" target="_blank" rel="noopener" title="規則77条1項9号">規則77条1項9号</a>・<a href="https://cholabo.jp/jobun/kisoku77.html" target="_blank" rel="noopener" title="規則77条3項">規則77条3項</a>　<span class="kq">過去問 2</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=R7-9-ウ&mode=year" target="_blank" rel="noopener">R7-9-ウ</a>　筆界点に永続性のある石杭又は金属標があるときは、地積測量図にその表示を記録しなければならない。 <span class="ans o">◯</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H18-9-ウ&mode=year" target="_blank" rel="noopener">H18-9-ウ</a>　<span class="ctx">地積測量図に関する教授と学生との対話である。 では、筆界点に境界標がある場合、その境界標の表示は、地積測量図にどのように記録する必要がありますか。</span> 境界標の存する筆界点に符号を付し、適宜の箇所にその符号及び境界標の種類を記録する方法その他これに準ずる方法によります。 <span class="ans o">◯</span></li></ul></details></div><p class="koe">記録のしかたは、境界標のある筆界点に符号を付け、図面の適当な所に、その符号と境界標の種類を書く方法などです。上の図の「K1・K3 金属標」が、それに当たります。出ている肢は、どれも正しい肢です。</p><div class="hoka fuda"><div class="hoka-t">過去問に出ていない決まり（2）</div><ul><li id="chiseki-zu-kyokaihyo-shinki">地積測量図に記載する境界標には、既設のものだけでなく、分筆や地積更正の登記の際に新たに埋設したものも含まれる。 <span class="src"><span title="登記研究396号104頁">登記研究396号104頁</span>・<a href="https://cholabo.jp/jobun/kisoku77.html" target="_blank" rel="noopener" title="規則77条1項9号">規則77条1項9号</a></span></li><li id="chiseki-zu-hikkai-kijunkui">土地の境界に地籍調査の筆界基準杭があるときは、それを境界標として、地籍調査の筆界基準杭であることを明らかにして地積測量図に記載する。 <span class="src"><span title="昭55.4.24民三2609号">昭55.4.24民三2609号</span>・<a href="https://cholabo.jp/jobun/kisoku77.html" target="_blank" rel="noopener" title="規則77条1項9号">規則77条1項9号</a></span></li></ul></div><div class="q"><b>確かめ</b><div>地積測量図に筆界点の座標値を記録したときは、方位の記録を省くことができる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。方位は、座標値を記録しても省けません。</div></div><div class="q"><b>確かめ</b><div>筆界点に永続性のある金属標があるときは、地積測量図にその表示を記録しなければならない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。境界標があるときは、その表示を記録します。</div></div><div class="q"><b>確かめ</b><div>地積測量図に記録する測量の年月日は、図面を作成した日と同じ日を書く。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。測量の年月日は現地で測った日で、作成の年月日とは別に記録します。</div></div></section>
+<section class="sheet kakomon" id="kakomon"><h2 data-t="過去問"><span class="num">問</span>この章の過去問を解く</h2><p class="koe">この章の決まりから出た過去問は 16 肢です（H17〜R7）。◯か✕かを選ぶと、答えと、元になる決まりが出ます。</p><div class="q"><b>R4-7-オ</b><div>登記記録の地積が30歩から99平方メートルに換算して書き替えられている土地の地目を宅地に変更する登記を申請する場合には、当該換算による1平方メートルの100分の1までの結果を地積とすることができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">地積は100分の1平方メートル未満を切り捨てるが、宅地・鉱泉地以外で10平方メートルを超える土地は1平方メートル未満を切り捨てる。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=R4-7-オ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H28-10-イ</b><div>甲土地及び乙土地の地目がいずれも雑種地で、甲土地の地積測量図における面積が9.0173平方メートル、乙土地の地積測量図における面積が3.3057平方メートルであるときは、甲土地を乙土地に合筆する合筆の登記の申請情報の内容とする合筆後の地積は、12.32平方メートルである。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">地積は100分の1平方メートル未満を切り捨てるが、宅地・鉱泉地以外で10平方メートルを超える土地は1平方メートル未満を切り捨てる。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H28-10-イ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H20-6-ア</b><div>邸宅の敷地及びこれに接続したテニスコートに利用されている甲土地から、テニスコートの部分を分筆して乙土地とする場合において、この部分の実測面積が620.5782平方メートルであるときは、地積は、620平方メートルである。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">地積は100分の1平方メートル未満を切り捨てるが、宅地・鉱泉地以外で10平方メートルを超える土地は1平方メートル未満を切り捨てる。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H20-6-ア&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H20-6-イ</b><div>居宅の敷地となっている甲土地から、公衆用道路として利用される状態となった部分を分筆して乙土地とする場合において、この部分の実測面積が9.0025平方メートルであるときは、地積は、9.00平方メートルである。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">地積は100分の1平方メートル未満を切り捨てるが、宅地・鉱泉地以外で10平方メートルを超える土地は1平方メートル未満を切り捨てる。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H20-6-イ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H20-6-ウ</b><div>畑として利用されている甲土地から、地役権を設定するため、高圧線下となった土地を分筆して乙土地とする場合において、この部分の実測面積が34.9471平方メートルであるときは、地積は34.94平方メートルである。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">地積は100分の1平方メートル未満を切り捨てるが、宅地・鉱泉地以外で10平方メートルを超える土地は1平方メートル未満を切り捨てる。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H20-6-ウ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H20-6-エ</b><div>保安林として登記されている甲土地から、温泉の湧出口となっている部分を分筆して乙土地とする場合において、この部分についても保安林の指定解除がなく、かつ、実測面積が56.8703平方メートルであるときは、地積は56.87平方メートルである。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">地積は100分の1平方メートル未満を切り捨てるが、宅地・鉱泉地以外で10平方メートルを超える土地は1平方メートル未満を切り捨てる。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H20-6-エ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H20-6-オ</b><div>畑として登記されている甲土地から、宅地造成工事中となっている部分を分筆して乙土地とする場合においてこの部分の実測面積が215.4766平方メートルであるときは、地積は、215平方メートルである。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">地積は100分の1平方メートル未満を切り捨てるが、宅地・鉱泉地以外で10平方メートルを超える土地は1平方メートル未満を切り捨てる。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H20-6-オ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H18-9-ア</b><div><span class="ctx">地積測量図に関する教授と学生との対話である。 土地の表示に関する登記の申請において、地積測量図を添付情報として提供しなければならないのはどのような場合ですか。</span> 土地の表題登記、地積に関する変更の登記若しくは更正の登記又は分筆の登記を申請する場合に添付情報として提供します。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">地積測量図を提供するのは、表題登記・地積の変更・更正・分筆の登記である。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H18-9-ア&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H27-7-ア</b><div>隣接する2筆の土地について同時に土地の表題登記を申請する場合において提供する地積測量図は、当該2筆の土地分をまとめて1枚の図面により作成することができる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">地積測量図は一筆の土地ごとに作成しなければならず、複数の土地をまとめて1枚に作成することはできない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H27-7-ア&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>R7-9-オ</b><div>地積測量図の縮尺がその土地について作成すべき土地所在図の縮尺と同一であって、当該地積測量図によって土地の所在を明確に表示することができるときであっても、当該地積測量図をもって土地所在図を兼ねることはできない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">縮尺が同一で所在を明確に表示できるなら、地積測量図が土地所在図を兼ねられる。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=R7-9-オ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H28-11-ウ</b><div><span class="ctx">なお、これらはいずれも書面であるものとする。</span> 地積測量図の縮尺がその土地について作成すべき土地所在図の縮尺と同一であって、当該地積測量図によって土地の所在を明確に表示することができるときは、当該地積測量図をもって土地所在図を兼ねることができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">縮尺が同一で所在を明確に表示できるなら、地積測量図が土地所在図を兼ねられる。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H28-11-ウ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H27-7-オ</b><div>電子申請により土地の表題登記を申請する場合において提供する地積測量図は、土地所在図を兼ねることができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">縮尺が同一で所在を明確に表示できるなら、地積測量図が土地所在図を兼ねられる。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H27-7-オ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H17-17-オ</b><div>書面をもって作成された地積測量図の縮尺がその土地について作成すべき土地所在図の縮尺と同一であって、当該地積測量図によって土地の所在を明確に表示することができるときは、当該地積測量図をもって土地所在図を兼ねることができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">縮尺が同一で所在を明確に表示できるなら、地積測量図が土地所在図を兼ねられる。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H17-17-オ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H28-11-オ</b><div><span class="ctx">なお、これらはいずれも書面であるものとする。</span> 地積測量図に、基本三角点等に基づく測量の成果による筆界点の座標値を記録した場合には、方位を記録することを要しない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">方位は地積測量図の記録事項であり、筆界点の座標値を記録しても省くことはできない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H28-11-オ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>R7-9-ウ</b><div>筆界点に永続性のある石杭又は金属標があるときは、地積測量図にその表示を記録しなければならない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">筆界点に境界標があるときは、地積測量図にその種類と位置を記録しなければならない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=R7-9-ウ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H18-9-ウ</b><div><span class="ctx">地積測量図に関する教授と学生との対話である。 では、筆界点に境界標がある場合、その境界標の表示は、地積測量図にどのように記録する必要がありますか。</span> 境界標の存する筆界点に符号を付し、適宜の箇所にその符号及び境界標の種類を記録する方法その他これに準ずる方法によります。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">筆界点に境界標があるときは、地積測量図にその種類と位置を記録しなければならない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H18-9-ウ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div></section>
+<div class="foot"><a class="prev" href="c23_2.html"><small>前</small>地目の変更の登記原因と添付情報</a><a class="next" href="c24_2.html"><small>次の章</small>地積測量図の作り方と土地所在図</a></div>
+
+<section class="sheet koe-box" id="koe">
+<style>
+.koe-box{margin-top:28px}
+.koe-box h2{font-family:var(--serif);font-size:18px;margin:0 0 6px}
+.koe-box p{font-size:14px;color:var(--sub);margin:0 0 10px}
+.koe-box textarea{width:100%;min-height:96px;font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);resize:vertical}
+.koe-box button{margin-top:8px;font:inherit;font-weight:700;font-size:14px;padding:8px 18px;border-radius:999px;border:1px solid var(--green);background:var(--green);color:#fff;cursor:pointer}
+.koe-box button:disabled{opacity:.5}
+.koe-box .st{font-size:13px;color:var(--sub);margin-top:6px;min-height:1.4em}
+a[data-mada]{pointer-events:none;opacity:.55}
+a[data-mada] small:after{content:"（準備中）"}
+</style>
+<h2>分かりにくい所・誤りを教えてください</h2>
+<p>作成中の公開版です。分かりにくい所や誤りに気づいたら、場面や節の番号を添えて送ってください（名前は要りません）。</p>
+<form id="koe-form"><textarea id="koe-t" maxlength="500" placeholder="例）節 2 の「〜」が分かりにくい"></textarea><br><button id="koe-b" type="submit">送る</button><div class="st" id="koe-s" aria-live="polite"></div></form>
+<script>
+(function(){
+  var f=document.getElementById('koe-form'),t=document.getElementById('koe-t'),b=document.getElementById('koe-b'),s=document.getElementById('koe-s');
+  f.addEventListener('submit',function(e){e.preventDefault();var v=t.value.trim();if(!v){s.textContent='書いてから送ってください。';return;}
+    b.disabled=true;s.textContent='送信中…';
+    fetch('https://script.google.com/macros/s/AKfycbykTsPoM-VFHtSWZUmS-TTqZyi7gtJd637B94mw5i_rDgeNtd6_XCRLLTQQ7Z6Fj_x9/exec',{method:'POST',mode:'no-cors',body:new URLSearchParams({questionId:'教科書-c24_1',comment:v.slice(0,500)})})
+      .then(function(){t.value='';s.textContent='送りました。ありがとうございます。';if(window.gtag)gtag('event','kyokasho_koe',{chapter:'c24_1'});})
+      .catch(function(){s.textContent='送れませんでした。通信状態を確かめて、もう一度お試しください。';b.disabled=false;});});
+  document.querySelectorAll('.q button').forEach(function(x){x.addEventListener('click',function(){var q=x.closest('.q');if(q.dataset.sent)return;q.dataset.sent='1';
+    if(window.gtag)gtag('event','kyokasho_kakunin',{chapter:'c24_1',seikai:x.hasAttribute('data-ok')?'1':'0'});});});
+})();
+</script>
+</section>
+</main>
+<script>window.YG={"alias": {"動産": "fudosan-dosan", "境界標": "kyokaihyo", "援用": "engyo", "地役権": "chiekiken", "合筆": "bunpitsu-gappitsu", "添付情報": "tenpu-joho", "表題登記": "hyoudai-touki", "記名": "shomei-kimei-oin", "署名": "shomei-kimei-oin", "電子申請": "denshi-shinsei", "分筆": "bunpitsu-gappitsu", "表示に関する登記": "hyoji-kenri-toki", "申請情報": "shinsei-joho", "地目": "chimoku", "表題部": "hyoji-kenri-toki", "土地所在図": "tochi-shozaizu", "更正の登記": "henko-kosei", "筆界": "hikkai", "地目の変更の登記": "henko-kosei", "地積の更正の登記": "henko-kosei", "建物所在図": "tatemono-shozaizu", "地図": "chizu", "変更の登記": "henko-kosei", "地積の更正": "henko-kosei", "申請義務": "hokoku-keisei", "登記原因": "toki-genin", "地目の変更": "henko-kosei", "宅地": "takuchi", "雑種地": "zasshuchi", "公衆用道路": "koshuyo-doro", "保安林": "hoanrin", "鉱泉地": "kosenchi", "地番": "chiban", "一筆": "ippitsu", "地積の変更": "henko-kosei", "地番区域": "chiban-kuiki", "土地の表題登記": "hyoudai-touki", "筆界点": "hikkaiten-zahyo", "座標値": "hikkaiten-zahyo", "基本三角点等": "kihon-sankakuten", "求積方法": "zahyoho", "地積に関する変更の登記": "henko-kosei", "符号": "fugo-kigo", "種類": "shurui-kozo", "更正": "henko-kosei", "一筆の土地": "ippitsu", "目的": "k:目的", "添付": "k:添付", "不動産登記法": "k:不動産登記法", "登記事項": "k:登記事項", "所在": "k:所在", "地積": "chiseki"}, "ent": {"hyoudai-touki": {"t": "表題登記", "m": "表示に関する登記のうち、その不動産について表題部に最初にされる登記。", "e": "新築した建物の所有権を取得した人は、取得の日から1か月以内に表題登記を申請しなければならない。表題登記がない区分建物を売買で取得した人は、表題登記の申請義務を負わない。建物の表題登記の登記原因及びその日付は「年月日新築」と記録する。", "c": "c55_09.html", "ct": "9 章「権利能力なき社団」"}, "kyokaihyo": {"t": "境界標", "m": "筆界の位置を現地で示す杭や標識（石杭・金属標など）。相隣者は共同の費用で設置できる。地積測量図には永続性のある境界標の表示を記録する。", "e": "境界標の設置・保存の費用は相隣者が等しく負担する（民法224条）。地積測量図では、境界標のある筆界点に符号を付け、別の箇所に符号と境界標の種類を記録する（規則77条1項9号・3項）。筆界特定では境界標の有無や設置の経緯も考慮される（法143条）。", "c": "c56_15.html", "ct": "46 章「分割で生じた袋地と、その他の相隣関係」"}, "toki-genin": {"t": "登記原因及びその日付", "m": "その登記をすることになった事実や法律行為（原因）と、それが起きた日。表示に関する登記では「年月日新築」「年月日分筆」「年月日地目変更」のように記録する。", "e": "地目の変更の原因日付は、現況が変わった日であって農地法の許可の日ではない。えい行移転による所在の変更の原因は「所在地番変更」ではなく移転したこと。滅失の登記では附属建物の原因欄には何も記録しない。", "c": "c56_04.html", "ct": "36 章「背信的悪意者と、第三者に当たらない者」"}, "ippitsu": {"t": "一筆", "m": "土地を数える単位で、「一筆の土地」のように使う。登記記録は一筆の土地ごとに作られ、地番も一筆の土地ごとに付ける。", "e": "筆界の定義では、「一筆の土地」は表題登記がある一筆の土地をいう。分筆の登記は、一筆の土地を分ける登記である。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "zahyoho": {"t": "座標法（倍面積）", "m": "筆界点の座標値から土地の面積を計算する方法。各点のX座標に「次の点のY座標−前の点のY座標」を掛けて全点分を足すと面積の2倍（倍面積）になり、その半分が面積になる。", "e": "地積測量図には地積とその求積方法を記録するので、座標法で求めたときは各点の座標と計算の途中（倍面積・面積）を表にして載せる。出した面積は、宅地と鉱泉地は0.01㎡未満、それ以外で10㎡を超える土地は1㎡未満を切り捨てて地積にする。"}, "takuchi": {"t": "宅地", "m": "地目の一つ。日常の「住宅地」より広く、ガスタンクや石油タンクの敷地も宅地とする。", "e": "耕作地の中の農具小屋などの敷地は、その建物が永久的設備と認められるものに限り宅地とする。宅地の地積は、広さにかかわらず 1 平方メートルの 100 分の 1 未満を切り捨てる。", "c": "c55_13.html", "ct": "13 章「虚偽表示と第三者」"}, "hikkai": {"t": "筆界・所有権界", "m": "筆界は登記された一筆の土地の境で、分筆や合筆の登記によってしか動かない公法上の境界。所有権界は所有権が及ぶ範囲の境（私法上の境界）で、当事者の合意や時効取得で動く。", "e": "隣どうしが話し合って塀を動かしても筆界は動かず、所有権界が動くだけ。合わせるには分筆して所有権を移す。筆界が分からないときは筆界特定や筆界確定訴訟。", "c": "c15_1.html", "ct": "39 章「却下と補正」"}, "hoanrin": {"t": "保安林", "m": "地目の一つで、森林法に基づき農林水産大臣が保安林として指定した土地。", "e": "指定が解除されない限り、崩れて原野のような見た目になっても、地目は保安林のまま。温泉の湧出口になっても、指定解除の告示が無ければ保安林のまま。どちらも保安林の土地どうしなら、地目が同じなので合筆できる。"}, "henko-kosei": {"t": "変更の登記・更正の登記", "m": "変更の登記は、登記した後に事実が変わったとき（増築、地目が変わった）に記録を直すもの。更正の登記は、登記した時から記録が間違っていたとき（錯誤）に直すもの。", "e": "畑を宅地にしたら地目変更、最初から地積の測り間違いなら地積更正。更正の原因は「錯誤」と書き、いつからの誤りかは問われない。変更は原因の日付（工事完了日など）を書く。図面だけを直す「訂正の申出」とも違う。誤った地積で表題登記がされたなら、地積は登記事項なので地積の更正の登記で直し（地積測量図を添付する）、更正の登記ができる場合は図面の訂正の申出はできない。", "c": "c22_1.html", "ct": "50 章「地目の定め方と田・畑」"}, "chiban-kuiki": {"t": "地番区域", "m": "地番を付ける単位となる区域。市町村の字（大字・小字）や丁目ごとに定める。同じ地番区域の中で地番は一つずつ。", "e": "「〇〇市△△町一丁目」が一つの地番区域で、その中で「1番」「1番1」などと付く。地番区域が違う土地は地目が同じでも合筆できない（法41条2号）。土地の表題登記の地番は、その地番区域の最終の地番の次を付ける（準則67条1項3号）。", "c": "c21.html", "ct": "49 章「地番」"}, "tochi-shozaizu": {"t": "土地所在図", "m": "一筆の土地がどこにあるかを、周りの土地との位置関係で示した図面。", "e": "土地の表題登記（新しく土地を登記するとき）に地積測量図と一緒に添える。埋立地や無番地の国有地の払下げなど。"}, "hikkaiten-zahyo": {"t": "筆界点の座標値", "m": "筆界点は筆界が折れる点、座標値はその位置を数字（X・Y）で表したもの。地積測量図に記録し、地積はこの座標から求積する。", "e": "地積測量図には各筆界点の座標値と、それに基づく求積の方法を記録する（規則77条1項）。土地所在図にはそこまで要らない。基本三角点等に符号を付け、その名称と座標値も適宜の箇所に記録する（準則50条1項）。", "c": "c03_2.html", "ct": "10 章「地図の記録事項と建物所在図」"}, "kihon-sankakuten": {"t": "基本三角点等", "m": "基本三角点等は、国の基本測量の成果である三角点・電子基準点など（規則10条3項）。恒久的地物は、近くに基本三角点等がないときに代わりに使う、動かない目印（マンホール、橋の親柱など）。", "e": "地積測量図の筆界点の座標値は基本三角点等に基づくのが原則（規則77条1項8号）。近傍に無いなど特別の事情があるときは、近傍の恒久的な地物に基づく座標値を記録しなければならない（2項）。使えたのに使わないと却下される。", "c": "c03_1.html", "ct": "9 章「地図と地図に準ずる図面」"}, "tatemono-shozaizu": {"t": "建物所在図", "m": "登記所に備え付ける図面で、1 つ又は 2 つ以上の建物ごとに、各建物の位置と家屋番号を表す。写しの交付などでは、地図・地図に準ずる図面と合わせて「地図等」と呼ぶ。", "e": "建物所在図は、地図と建物図面を使って作ることができるが、地図に準ずる図面は使えない。区分建物を記録するときは、その区分建物が属する一棟の建物の位置を記録する。建物所在図は、閉鎖したものも含めて永久に保存する。", "c": "c03_1.html", "ct": "9 章「地図と地図に準ずる図面」"}, "hokoku-keisei": {"t": "報告的登記・形成的登記", "m": "報告的登記は、現実に起きた変化（新築・滅失・地目の変化・増築・合体）を登記記録に写す登記で、原因の日から1月以内に申請する義務がある。形成的登記は、分筆・合筆・分割・合併のように所有者の意思で登記記録の形を変える登記で、申請義務はない。", "e": "建物を新築したら1月以内に表題登記（怠ると過料）。分筆はしたいときにすればよい。合体は現実の変化なので1月以内。"}, "fugo-kigo": {"t": "附属建物の符号", "m": "一つの登記記録の中で附属建物を区別するための番号（符号1・符号2…）。分割や合併のときにどの附属建物かを示す目印になり、申請情報の内容にもなる。", "e": "附属建物を分割して別の建物にするときは、分割する附属建物の符号を申請情報に書く（規則34条1項3号）。取り壊した附属建物の符号は再使用しない。建物の分割・区分の図面には分割後の各建物に符号を付す（規則84条）。"}, "engyo": {"t": "援用", "m": "時効の効果を受ける人が「時効を主張する」と言うこと。時効は期間が過ぎただけでは効果が出ず、援用して初めて確定する。", "e": "20年占有したBが「時効取得した」と主張するのが援用（民法145条）。援用できるのは正当な利益のある者に限られ、時効完成後に債務を承認した者は援用できない（最大判昭41.4.20）。", "c": "c55_21.html", "ct": "28 章「時効の援用・放棄」"}, "chizu": {"t": "地図・地図に準ずる図面", "m": "登記所が備える、土地の位置と形・地番を示す図面。精度の高いものが法14条1項の地図、それが整うまでの間に使う旧来の図面（公図）が地図に準ずる図面。", "e": "分筆すると登記官が地図や公図に分筆線を書き入れる。図面が現地と合わないときは地図訂正の申出をするが、登記記録そのもの（分筆線など）が誤っているときは地図訂正ではなく登記の更正・抹消で直す。地図には、図郭線とその座標値、各土地の区画と地番、基本三角点等の位置、精度区分なども記録する。", "c": "c03_1.html", "ct": "9 章「地図と地図に準ずる図面」"}, "tenpu-joho": {"t": "添付情報", "m": "申請情報と併せて登記所に提供する、申請を裏付ける情報。図面、所有権を証する情報、承諾を証する情報、代理権限を証する情報など。令別表の各項に登記ごとに列挙されている。どの登記にも共通のものは、申請人が法人のときの会社法人等番号など、代理人によるときの代理権限を証する情報。これに加えて、令別表の各項の添付情報欄がその登記で要るものを定めている。申請情報（申請の中身）とは別のもの。", "e": "建物の表題登記なら建物図面・各階平面図・所有権を証する情報・住所を証する情報（令別表12項）。書面で出したものは原則として原本還付を請求できるが、印鑑証明書とその申請のためだけに作った委任状などは還付できない。", "c": "c01_00c.html", "ct": "2 章「手続の入口」"}, "shurui-kozo": {"t": "建物の種類・構造", "m": "種類は建物の主な用途（居宅・店舗・事務所・共同住宅・倉庫など）、構造は材料・屋根・階数（木造かわらぶき2階建など）。", "e": "店舗を居宅に改装すれば種類変更、屋根をかわらからスレートにふき替えれば構造変更で、いずれも1月以内に表題部の変更の登記を申請する。区分建物の専有部分の構造には屋根を書かない。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "zasshuchi": {"t": "雑種地", "m": "準則68条が挙げる22の地目のどれにも当たらない土地の地目。「その他」の受け皿。", "e": "駐車場、資材置場、テニスコート（宅地に接続しないもの）、鉄塔敷地、建物の設備がない火葬場。ゴルフ場は付随的な建物があっても全部が雑種地。「工場用地」「霊園」のような地目はないので、工場の敷地は宅地、墓地は規模を問わず墓地。"}, "kosenchi": {"t": "鉱泉地", "m": "地目の一つ。ここでいう鉱泉には温泉を含む。", "e": "鉱泉地の地積は、宅地と同じく、広さにかかわらず 1 平方メートルの 100 分の 1 未満を切り捨てる。"}, "denshi-shinsei": {"t": "電子申請・書面申請", "m": "電子申請はオンラインで申請情報と添付情報を送る方法、書面申請は紙で出す方法。添付情報だけを紙で別に出す方式（特例方式、いわゆる半ライン）もある。", "e": "電子申請では申請人や代理人が電子署名し、電子証明書を付ける。第三者が作った書面（承諾書や引渡証明書）はスキャンして作成者の電子署名を付けるか、調査士報告方式で原本提示を省く。特例方式では申請から2日以内に添付書面を持参か送付する。", "c": "c01_2.html", "ct": "4 章「申請人と申請の方法」"}, "chiekiken": {"t": "地役権", "m": "自分の土地（要役地）の便益のために、他人の土地（承役地）を使う権利。通行地役権、引水地役権など。土地の一部にも設定でき、その範囲を登記する。", "e": "承役地の一部に地役権を設定したときは、範囲を申請情報として地役権図面を付ける。一部の地役権者は分筆しなくても登記できるので、所有者に代位して分筆はできない。要役地の側に地役権の登記がある土地は合筆できず、承役地の側にあるだけなら合筆できる。", "c": "c55_23.html", "ct": "32 章「消滅時効」"}, "shinsei-joho": {"t": "申請情報", "m": "登記を申請するときに登記所に提供する、申請の中身の情報（申請人、登記の目的、不動産の表示、登記原因など）。書面申請なら申請書に書く事項。どの登記にも共通の事項は、申請人の氏名又は名称及び住所、代理人によるときは代理人の氏名又は名称及び住所、登記の目的、不動産の表示（建物なら所在・家屋番号・種類・構造・床面積など）。令別表の各項の申請情報欄は、これに加えてその登記で特に書く事項を定めたもの。", "e": "分筆の登記なら分筆後の各土地の地積などが申請情報（令別表8項）。共有者が持分の過半数で分筆するときは申請人の持分も書く。登記識別情報を提供できない理由も申請情報の内容になる（令3条12号）。", "c": "c01_00c.html", "ct": "2 章「手続の入口」"}, "shomei-kimei-oin": {"t": "署名・記名押印", "m": "どれも書面に名前を記す方法で、法令は署名・記名押印・記名を分けて求める。申請書や委任状は記名押印が原則で、署名したときは押印が要らない場合がある。", "e": "委任状に申請人が記名しただけなら、押印は欠かせない。委任による代理人が申請書に署名したときは、申請書への記名押印は要らない。建物図面・各階平面図は、申請人が記名し、作成者が署名か記名押印をする。", "c": "c10_1.html", "ct": "24 章「記名押印と印鑑証明書」"}, "bunpitsu-gappitsu": {"t": "分筆・合筆", "m": "分筆は一筆の土地を二筆以上に分けること、合筆は数筆の土地を一筆にすること。どちらも登記記録の上の話で、土地そのものは変わらない。", "e": "土地の一部を売るために分筆する。隣り合う自分の土地二筆を一筆にまとめる。合筆には制限が多く、接続していない、地目や地番区域が違う、所有者や持分が違う、所有権の登記の有無が違う、抵当権などの登記がある土地は合筆できない（承諾書で外すこともできない）。分筆には地積測量図、合筆には登記識別情報が要る。", "c": "c15_1.html", "ct": "39 章「却下と補正」"}, "chimoku": {"t": "地目", "m": "土地の主な用途による分類。宅地・田・畑・山林・雑種地など23種類に限られ、土地全体の現況で一筆ごとに定める。", "e": "建物の敷地とその維持に必要な土地は宅地、駐車場は雑種地、学校の敷地は学校用地。造成が終わり近い将来建物が建つことが確実なら着工前でも宅地。地目が変わったら1月以内に地目変更の登記を申請し、一筆の一部だけ変わったら分筆と一緒に申請する。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "hyoji-kenri-toki": {"t": "表示に関する登記・権利に関する登記", "m": "表示に関する登記は、不動産がどこにどんな形であるか（所在・地番・地目・地積、種類・構造・床面積）を表題部に記録するもの。権利に関する登記は、所有権（甲区）や抵当権など（乙区）を権利部に記録するもの。", "e": "土地家屋調査士が代理するのは表示に関する登記、司法書士が代理するのは権利に関する登記。表示に関する登記は申請義務があり、登記官が職権でもできる。登録免許税は原則かからない（分筆・合筆など一部を除く）。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "fudosan-dosan": {"t": "不動産・動産", "m": "不動産は、民法では土地とその定着物、不動産登記法では土地か建物をいう。動産は不動産と区別される物で、民法の加工の規定は動産についてのもの。", "e": "建物に改装を加えても加工の規定は使えず、改装部分は建物の所有者のものになる。動産の物権の譲渡は、引渡しが無いと第三者に対抗できない。", "c": "c55_10.html", "ct": "10 章「物」"}, "chiban": {"t": "地番・地番区域", "m": "地番は一筆ごとに登記官が付ける番号。地番区域は地番を付ける単位で、市町村の字（あざ）や丁目ごとに定める。", "e": "1番の土地を分筆すると1番1と1番2になる（支号）。すでに1番1・1番2があるなら新しい筆は最後の支号の次の1番3。合筆すると若い地番が残る。地番区域が違う土地は合筆できない。合筆や滅失で閉鎖された地番は原則再使用しない。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "koshuyo-doro": {"t": "公衆用道路", "m": "一般の人の通行に使われている道路の地目。道路法の道路（国道・市道など）かどうかは問わない。私道でも一般の通行に使われていれば公衆用道路。", "e": "地積の端数は、公衆用道路で10平方メートルを超えるものは1平方メートル未満を切り捨てる（宅地・鉱泉地以外）。公衆用道路の上に屋根を架けただけのアーケード付街路は建物にならない（準則77条2号）。"}, "k:目的": {"t": "目的", "m": "法律で「目的」と言うときは、「ねらい」の意味ではなく、契約や権利の対象を指すことがあります。対象になっている物を、目的物と呼びます。この売買の目的物は、畑です。", "c": "c55_11.html", "ct": "11 章「法律行為」"}, "k:添付": {"t": "添付", "m": "付合・混和・加工をまとめて、添付と呼びます。", "c": "c56_16.html", "ct": "47 章「所有権の取得（無主物・付合・加工）」"}, "k:不動産登記法": {"t": "不動産登記法", "m": "不動産の表示と、不動産についての権利を、登記で公示するための仕組みを定める法律。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "k:登記事項": {"t": "登記事項", "m": "登記は、登記官が、登記簿に登記事項（登記記録として登記すべき事柄）を記録することでします。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "k:所在": {"t": "所在", "m": "土地の所在は、土地のある市・区・郡・町・村と字（あざ。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "chiseki": {"t": "地積", "m": "一筆の土地の面積。水平投影面積を平方メートルで表し、宅地と鉱泉地は100分の1平方メートル未満を切り捨て、それ以外で10平方メートルを超える土地は1平方メートル未満を切り捨てる。", "e": "畑215.4766平方メートルなら215、宅地なら215.47。地目が宅地に変わると小数第2位まで書く。登記記録の地積と実測が公差を超えて違えば地積更正の登記をしてから（または一緒に）分筆する。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}}, "skip": ["不動産", "一不動産一登記記録", "非課税"]}</script>
+<script>document.querySelectorAll('.q button').forEach(b=>b.addEventListener('click',()=>{const q=b.closest('.q');q.classList.add('done');q.querySelectorAll('button').forEach(x=>x.classList.toggle('ok',x.hasAttribute('data-ok')));if(!b.hasAttribute('data-ok'))b.classList.add('ng');}));
+const bar=document.querySelector('.bar .prog i'),now=document.querySelector('.bar .now'),hs=[...document.querySelectorAll('.sheet h2')];
+function upd(){const d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?100*d.scrollTop/m:0)+'%';let c='';for(const x of hs){if(x.getBoundingClientRect().top<120)c=x.dataset.t||'';}now.textContent=c;}
+addEventListener('scroll',upd,{passive:true});upd();
+// 用語の小窓。本文に出てくる用語集の語（やさしい版と同じ用語集）に点線を引き、押すと意味を下に出す。
+// 同じ語は、場面ごと（場面の無い章は節ごと）に最初の 1 回。見出し・リンク・ボタン・過去問の一覧・図・表の見出しの中は対象にしない。
+// 太字（その場で教えている語）には点線を引かず、その場面ではもう引かない。教科書の章で教えた語は、小窓に「教えた章」へのリンクが出る。
+(function () {
+  if (!window.YG) return;
+  const A = YG.alias, E = YG.ent;
+  const SK = new Set(YG.skip || []);   // 中に用語を含むが別の語（不動産の中の「動産」など）。先に食わせて、小窓にしない
+  const ks = Object.keys(A).concat([...SK]).sort((a, b) => b.length - a.length);
+  if (!ks.length) return;
+  const re = new RegExp(ks.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g');
+  const NG = 'a,button,summary,.meta,.labs,svg,h1,h2,h3,th,.bamen,.yg,.saki,nav,.stat,.kick,script,style';
+  document.querySelectorAll('.hero,.sheet').forEach(sec => {
+    let seen = new Set();
+    const w = document.createTreeWalker(sec, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+      acceptNode: n => n.nodeType === 1
+        ? (n.classList.contains('bamen') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP)   // 場面の区切りだけ拾う
+        : ((n.parentElement && n.parentElement.closest(NG)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT)
+    });
+    const ns = []; while (w.nextNode()) ns.push(w.currentNode);
+    ns.forEach(n => {
+      if (n.nodeType === 1) { seen = new Set(); return; }   // 場面が変わったら、もう一度引く
+      const s = n.nodeValue; let last = 0, f = null, m; re.lastIndex = 0;
+      const futo = n.parentElement.tagName === 'B';
+      while ((m = re.exec(s))) {
+        if (SK.has(m[0])) continue;
+        const id = A[m[0]]; if (seen.has(id)) continue; seen.add(id);
+        if (futo) continue;
+        f = f || document.createDocumentFragment();
+        f.append(s.slice(last, m.index));
+        const b = document.createElement('span'); b.className = 'yg'; b.tabIndex = 0; b.setAttribute('role', 'button'); b.dataset.y = id; b.textContent = m[0];
+        f.append(b); last = m.index + m[0].length;
+      }
+      if (f) { f.append(s.slice(last)); n.replaceWith(f); }
+    });
+  });
+  const p = document.createElement('div'); p.id = 'ygp'; p.hidden = true; p.setAttribute('role', 'dialog'); document.body.append(p);
+  function show(el) {
+    const e = E[el.dataset.y]; if (!e) return;
+    p.textContent = '';
+    const t = document.createElement('b'); t.textContent = e.t;
+    const m = document.createElement('p'); m.textContent = e.m; p.append(t, m);
+    if (e.e) { const x = document.createElement('p'); x.className = 'e'; x.textContent = e.e; p.append(x); }
+    if (e.c) { const a = document.createElement('a'); a.className = 'c'; a.href = e.c; a.textContent = e.ct + ' で学んだ語 ›'; p.append(a); }
+    const c = document.createElement('button'); c.type = 'button'; c.textContent = '閉じる'; c.addEventListener('click', () => { p.hidden = true; }); p.append(c);
+    p.hidden = false;
+  }
+  document.addEventListener('click', ev => {
+    const y = ev.target.closest('.yg'); if (y) { show(y); return; }
+    if (!ev.target.closest('#ygp')) p.hidden = true;
+  });
+  document.addEventListener('keydown', ev => {
+    if (ev.key === 'Escape') p.hidden = true;
+    if (ev.key === 'Enter' && document.activeElement && document.activeElement.classList.contains('yg')) show(document.activeElement);
+  });
+})();
+</script>
+</html>

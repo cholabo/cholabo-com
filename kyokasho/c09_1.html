@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>22 章 電子申請と電子署名｜不動産登記法の教科書｜ちょらぼ</title>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C34PHRSJN4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-C34PHRSJN4");
+  </script>
+<meta name="description" content="土地家屋調査士試験の無料教科書（不動産登記法・総則）。22 章「電子申請と電子署名」。電子申請の対象／電子署名と電子証明書／書面をスキャンして出す">
+<meta name="robots" content="index,follow">
+<meta name="bingbot" content="noindex">
+<link rel="canonical" href="https://cholabo.com/kyokasho/c09_1.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ちょらぼ">
+<meta property="og:title" content="22 章 電子申請と電子署名｜ちょらぼ教科書">
+<meta property="og:description" content="土地家屋調査士試験の無料教科書（不動産登記法・総則）。22 章「電子申請と電子署名」。電子申請の対象／電子署名と電子証明書／書面をスキャンして出す">
+<meta property="og:url" content="https://cholabo.com/kyokasho/c09_1.html">
+<meta property="og:image" content="https://cholabo.com/ogimage.png"><meta property="og:locale" content="ja_JP">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>/* 教科書の段の見た目（build/kyokasho_kyo.py が各章に埋め込む）。2026-11-20
+   方針: 色は 3 つまで（緑＝決まり、金＝見方、藍＝基本の考え）。枠線と色面を減らし、余白と文字の大きさで区別する。 */
+:root{
+  --paper:#f6f4ef; --sheet:#fff; --ink:#22262b; --sub:#6b7078; --faint:#9a9ea5; --line:#e7e3da;
+  --green:#1d6b57; --green-w:#eef5f1; --gold:#9a6d12; --gold-w:#fbf5e4; --indigo:#434c9c; --indigo-w:#f1f2fa;
+  --maru:#c0392b; --batsu:#2b4bb0;
+  --serif:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+  --sans:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic UI","Noto Sans JP",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.95;-webkit-font-smoothing:antialiased;font-feature-settings:"palt"}
+a{color:var(--green)}
+main{max-width:700px;margin:0 auto;padding:0 16px 80px}
+
+/* 上の帯: いまの章と、どこまで読んだか */
+.bar{position:sticky;top:0;z-index:10;background:rgba(246,244,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:700px;margin:0 auto;padding:10px 16px 9px;display:flex;align-items:baseline;gap:10px;font-size:13px;color:var(--sub)}
+.bar b{font-family:var(--serif);font-size:15px;color:var(--ink);letter-spacing:.04em}
+.bar .now{margin-left:auto;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:55%}
+.bar .prog{height:2px;background:transparent}.bar .prog i{display:block;height:2px;width:0;background:var(--green);transition:width .1s linear}
+
+/* 章の頭 */
+.hero{padding:44px 4px 20px}
+.hero .kick{font-size:12.5px;letter-spacing:.18em;color:var(--green);font-weight:700}
+.hero h1{font-family:var(--serif);font-size:38px;font-weight:700;letter-spacing:.08em;line-height:1.3;margin:6px 0 10px}
+.hero .sub{color:var(--sub);font-size:15px;line-height:1.8;margin:0 0 16px}
+.hero .stat{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--sub);padding-top:14px;border-top:1px solid var(--line)}
+.hero .stat b{font-family:var(--serif);font-size:20px;color:var(--ink);margin-right:3px;font-weight:700}
+.hero .iri{display:block;margin-top:14px;font-size:13px;line-height:1.6;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:8px 14px;background:var(--sheet)}
+.hero .iri:before{content:"先に読む";display:block;font-size:11px;letter-spacing:.12em;color:var(--faint)}
+.hero .iri:after{content:" ›";color:var(--green)}
+
+.sheet{background:var(--sheet);border-radius:18px;padding:26px 24px 24px;margin:18px 0;box-shadow:0 1px 2px rgba(40,35,20,.04),0 8px 24px -12px rgba(40,35,20,.10)}
+.sheet.fig0{padding:18px 24px 14px}
+.figcap{font-size:12.5px;color:var(--sub);text-align:center;line-height:1.7;margin:6px 0 0}
+.fig{display:block;margin:16px auto;max-width:100%;height:auto}
+
+.toc{padding:18px 24px}
+.toc .t{font-size:12px;letter-spacing:.14em;color:var(--faint)}
+.toc ol{list-style:none;margin:6px 0 0;padding:0;counter-reset:t}
+.toc li{counter-increment:t;border-top:1px solid var(--line)}.toc li:first-child{border-top:0}
+.toc a{display:flex;gap:12px;align-items:baseline;padding:9px 0;color:var(--ink);text-decoration:none;font-size:15px}
+.toc a:before{content:counter(t);font-family:var(--serif);font-size:15px;color:var(--green);width:1.2em;text-align:center}
+.toc a .n{margin-left:auto;font-size:12px;color:var(--faint)}
+
+/* 節 */
+.sheet h2{font-family:var(--serif);font-size:23px;font-weight:700;letter-spacing:.05em;line-height:1.5;margin:0 0 14px;display:flex;gap:12px;align-items:center}
+.sheet h2 .num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font-family:var(--sans);font-size:14px;font-weight:700;display:grid;place-items:center;letter-spacing:0}
+.sheet.yomi h2 .num{background:var(--faint)}
+.sheet.yomi h2:after{content:"読みもの";font-family:var(--sans);font-size:11px;font-weight:400;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:0 9px;letter-spacing:.08em}
+.sheet h3{font-size:15px;margin:22px 0 4px;color:var(--sub)}
+p{margin:14px 0}
+.koe,.hook{margin:18px 0 10px}
+
+/* 決まりの文 */
+.rule{position:relative;margin:16px 0 8px;padding:14px 16px 9px 20px;background:var(--green-w);border-radius:12px;font-weight:600;font-size:16.5px;line-height:1.85}
+.rule:before{content:"";position:absolute;left:8px;top:16px;bottom:14px;width:3px;border-radius:2px;background:var(--green)}
+.rule .meta{display:block;margin-top:5px;font-size:11.5px;font-weight:400;color:var(--faint);line-height:1.6}
+.rule .meta a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+.rule .meta summary{cursor:pointer;list-style:none}.rule .meta summary::-webkit-details-marker{display:none}
+.rule .meta .kq{color:var(--green);font-weight:600;white-space:nowrap;margin-left:2px}
+.rule .meta .kq:after{content:" ▾"}.rule .meta[open] .kq:after{content:" ▴"}
+.rule .meta ul{list-style:none;margin:8px 0 6px;padding:10px 12px;background:#fff;border-radius:10px;font-size:13px;color:#4a4f57;line-height:1.75}
+.rule .meta li{margin:0 0 10px}.rule .meta li:last-child{margin:0}
+.rule .meta .lab{font-weight:700;color:var(--green);text-decoration:none}
+.rule .meta .ans{font-weight:700;margin-left:4px}.rule .meta .o{color:var(--maru)}.rule .meta .x{color:var(--batsu)}
+.ctx{color:var(--faint)}
+
+/* 理由 */
+.why2{margin:6px 0 12px 20px;font-size:14.5px;color:#4a4f57;line-height:1.85}
+.why2 b,.why2 summary{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--green);margin-right:8px}
+.why2.tatamu{margin-top:0}.why2.tatamu summary{cursor:pointer;list-style:none;display:inline-block;color:var(--faint);font-weight:400;letter-spacing:.06em}
+.why2.tatamu summary::-webkit-details-marker{display:none}
+.why2.tatamu summary:after{content:" ▾"}.why2.tatamu[open] summary:after{content:" ▴"}
+.why2.tatamu[open] summary{display:block;color:var(--green);font-weight:700;letter-spacing:.12em}
+
+/* 出題・あとでつながる */
+.deru,.ato{margin:12px 0;padding:10px 0 0;border-top:1px dashed var(--line);font-size:13.5px;color:#4a4f57;line-height:1.8}
+.deru b,.ato b{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;margin-right:8px;color:var(--green)}
+.ato b{color:var(--sub)}
+.deru .labs{display:block;font-size:11.5px;color:var(--faint);margin-top:2px}.deru .labs a{color:var(--faint);text-underline-offset:3px}
+
+/* 見方・基本の考え */
+.back,.kangae{margin:16px 0;padding:12px 16px;border-radius:12px;font-size:14.5px;line-height:1.85}
+.back{background:var(--gold-w)}.back a{color:var(--gold);font-weight:700;text-decoration:none;font-size:14.5px}
+.kangae{background:var(--indigo-w)}.kangae b{color:var(--indigo)}.kangae a{font-size:12px;color:var(--indigo);margin-left:6px;text-decoration:none;white-space:nowrap}
+
+/* 確かめ */
+.q{margin:20px 0 6px;padding:16px 18px 14px;border:1.5px solid var(--line);border-radius:16px;background:#fdfcfa}
+.q>b{display:inline-block;font-size:11px;letter-spacing:.14em;color:#fff;background:var(--ink);border-radius:999px;padding:1px 11px;margin-bottom:6px;font-weight:700}
+.q br:first-of-type{display:none}
+.q .btns{display:flex;gap:10px;margin-top:10px}
+.q button{flex:1;height:46px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-size:20px;font-family:var(--sans);color:var(--ink);cursor:pointer;transition:background .15s,border-color .15s}
+.q button:hover{border-color:#bbb}
+.q.done button.ok{background:#e4f3ea;border-color:#7dbf9c;font-weight:700}
+.q.done button.ng{background:#fbe3e1;border-color:#e3a39c}
+.chu{display:block;color:#9a6d12;font-size:12.5px;line-height:1.7;margin-top:2px}
+.kakomon .q{margin:14px 0 4px}.kakomon .q>b{background:var(--green)}
+.q .kr{display:block;margin:6px 0 4px;padding-left:10px;border-left:3px solid var(--line);color:var(--ink)}.q a.ap{font-size:12.5px;color:var(--green);text-decoration:none;font-weight:700}
+.q .ans{display:none;margin-top:10px;font-size:14px;line-height:1.8;color:#4a4f57}.q.done .ans{display:block}
+
+/* まとめ・表 */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.7;margin:10px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+thead th,tr:first-child th{font-size:12px;color:var(--sub);font-weight:700;letter-spacing:.06em;border-bottom:1.5px solid var(--ink)}
+tr:not(:first-child) th:first-child{color:var(--sub);font-weight:600;white-space:nowrap}
+table{table-layout:auto;word-break:break-all;overflow-wrap:anywhere}
+.matome h2 .num{background:var(--ink)}
+.shiten{margin:6px 0 18px;padding:14px 16px 8px;border-radius:12px;background:var(--green-w)}
+.shiten h3{margin:0 0 6px;font-size:12px;color:var(--green);letter-spacing:.08em}
+.shiten ol{margin:0;padding-left:1.3em}.shiten li{margin:0 0 10px;font-size:14.5px;line-height:1.85}
+.shiten li b{display:block}
+/* 過去問に出ていない決まり（11/24 夜）: 最初の畳んだ版の見た目で、畳まない。灰色の小さな札に、決まりの文を箇条で */
+.hoka{margin:22px 0 4px;padding:12px 16px 8px;border-radius:12px;background:var(--paper)}
+.hoka .hoka-t{font-size:14px;font-weight:700;color:var(--sub)}
+.hoka p{font-size:13px;color:var(--sub);line-height:1.8;margin:6px 0 8px}
+.hoka ul{margin:0;padding-left:1.2em}.hoka li{font-size:14px;line-height:1.85;margin:0 0 8px}
+.hoka li .src{font-size:11.5px;color:var(--faint);white-space:nowrap}.hoka li .src a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+
+.foot{display:flex;justify-content:space-between;gap:12px;margin:26px 0 10px;font-size:14px}
+.foot a,.foot span{flex:1;padding:14px 16px;border-radius:14px;background:var(--sheet);text-decoration:none;color:var(--ink);box-shadow:0 1px 2px rgba(40,35,20,.04)}
+.foot small{display:block;font-size:11px;color:var(--faint);letter-spacing:.1em}
+.foot .next{text-align:right}.foot span{color:var(--faint)}
+.note{font-size:12px;color:var(--faint);line-height:1.8;margin:18px 4px}
+small{color:var(--sub)}
+
+@media (max-width:480px){
+  body{font-size:15.5px}.hero{padding-top:30px}.hero h1{font-size:31px}
+  .sheet{padding:22px 18px 20px;border-radius:16px}.sheet h2{font-size:20.5px}
+  .rule{font-size:16px}
+}
+.rule.saikei{background:#f6f5f1}.rule.saikei:before{background:var(--faint)}.rule .meta .sk{color:var(--sub)}
+.kj{display:flex;gap:10px;flex-wrap:wrap}.kj a{font-size:13.5px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 14px;color:var(--green);background:#fff}
+.sheet h3{font-size:13px;letter-spacing:.1em;color:var(--sub);margin:26px 0 2px;padding-top:14px;border-top:1px solid var(--line)}
+.saki{font-size:12px;color:var(--sub);margin:-2px 0 10px 20px}.saki:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:6px;vertical-align:1px}
+td.grp{font-size:12.5px;font-weight:700;color:var(--green);letter-spacing:.04em;padding-top:16px;border-bottom:1px solid var(--green)}
+table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:38%}
+/* スマホ幅の表（11/22 管理人「スマホだとやたら縦長になる」）: 行の見出しを折り返し、列の幅を決める。札の余白にはみ出して幅をかせぐ。列の数の class（c2〜c5）は build が付ける */
+@media (max-width:520px){
+  table{table-layout:fixed;font-size:13px;line-height:1.6;width:calc(100% + 20px);margin:10px -10px;word-break:normal;line-break:strict}
+  th,td{padding:8px 5px}
+  thead th,tr:first-child th{font-size:11.5px;letter-spacing:0}
+  tr:not(:first-child) th:first-child,table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:auto}
+  table.c2 tr:first-child>:first-child{width:30%}
+  table.c2.sakai tr:first-child>:first-child{width:38%}
+  table.c3 tr:first-child>:first-child{width:23%}
+  table.c4 tr:first-child>:first-child{width:25%}
+  table.c5 tr:first-child>:first-child{width:22%}
+  table.c3,table.c4,table.c5{font-size:12.5px}
+}
+
+/* 用語の小窓 */
+.yg{border-bottom:1px dotted currentColor;cursor:help}
+.yg:focus-visible{outline:2px solid #6b8e4e;outline-offset:2px;border-radius:3px}
+#ygp{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;width:min(560px,calc(100% - 24px));max-height:60vh;overflow:auto;background:#fffdf6;color:#222;border:1px solid #cfc7b0;border-radius:14px;padding:14px 16px 12px;box-shadow:0 10px 34px rgba(0,0,0,.2);z-index:60;font-size:14px;line-height:1.75}
+#ygp[hidden]{display:none}
+#ygp b{display:block;font-size:15px;margin-bottom:4px}
+#ygp p{margin:0 0 6px}
+#ygp p.e{color:#555;font-size:13px}
+#ygp a.c{display:block;margin:2px 0 0;font-size:13px;color:#1d6b57;text-decoration:none;font-weight:700}
+#ygp button{display:block;margin:6px 0 0 auto;border:1px solid #cfc7b0;background:#fff;border-radius:8px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}
+
+/* ことばの箱（まぎらわしい語を並べて説明する） */
+dl.kotoba{margin:18px 0;padding:12px 16px 6px;background:#f7f5ee;border:1px solid #e3ddc9;border-radius:12px}
+dl.kotoba .kt{font-size:12px;letter-spacing:.12em;color:#7a6f52;margin-bottom:6px}
+dl.kotoba dt{font-weight:700;margin-top:8px}
+dl.kotoba dd{margin:2px 0 8px;line-height:1.8}
+
+/* 話の場面 */
+.bamen{margin:34px 0 12px;padding-top:18px;border-top:1px solid #e6e1d2;font-family:"Shippori Mincho",serif;font-weight:700;font-size:19px;line-height:1.5}
+.bamen > span:first-child{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-size:12px;font-weight:500;letter-spacing:.14em;color:#8a7a4f;margin-bottom:2px}
+h2 + .bamen{border-top:0;padding-top:0;margin-top:14px}
+p.ketsu{margin:14px 0;padding:10px 14px;border-left:4px solid #c9a44a;background:#fbf7ea;border-radius:0 10px 10px 0;font-weight:500}
+.sheet > .bamen:first-child{border-top:0;padding-top:0;margin-top:4px}
+/* 11/26 過去問の無い単元のまとめ: 区切りは場面と同じ、札は欄と同じ見た目（場面の中なので、上の余白だけ詰める） */
+.hoka.fuda{margin:14px 0 4px}
+.bamen.tangen > span:first-child{color:var(--sub)}
+/* 11/27 見本: 2 周目に回す所（過去問に出ていない単元のまとめ・章末の欄）を、題だけ出して折りたたむ */
+details.tatamu{margin:26px 0 10px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper)}
+details.tatamu > summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:10px;padding:12px 14px;font-size:15px;line-height:1.5}
+details.tatamu > summary::-webkit-details-marker{display:none}
+details.tatamu > summary:after{content:"開く";margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu[open] > summary:after{content:"閉じる"}
+details.tatamu > summary .nishu{flex:none;font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff}
+details.tatamu > summary b{font-family:"Shippori Mincho",serif;font-size:16px}
+details.tatamu > summary em{font-style:normal;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu .tatamu-in{padding:0 14px 12px}
+details.tatamu .tatamu-in > p.koe:first-child{margin-top:4px}
+details.tatamu .hoka.fuda{background:#fff}
+.toc a .n{margin-left:auto}
+details.tatamu.ko{margin:14px 0 4px}
+details.tatamu.ko > summary b{font-family:inherit;font-size:14px;font-weight:700;color:var(--sub)}
+.nishu-note{margin:14px 0 0;padding:10px 14px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper);font-size:14px;line-height:1.8;color:var(--sub)}
+.nishu-note .nishu{font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff;margin-right:8px;white-space:nowrap}
+.sheet.matome > details.tatamu{margin:0}
+</style>
+<div class="bar"><div class="in"><a href="/" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">トップ</a><a href="./" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">目次</a><span>不動産登記法</span><b>電子申請と電子署名</b><span class="now"></span></div><div class="prog"><i></i></div></div>
+<main>
+<header class="hero"><div class="kick">教科書　不動産登記法</div><h1>電子申請と電子署名</h1>
+<p class="sub">電子申請で申請するときの決まりです。電子署名と電子証明書と、書面に書かれた添付情報をスキャンして出すときの決まりを見ます。</p>
+<div class="stat"><span><b>10</b>決まり</span><span><b>17</b>過去問の肢</span><span><b>7</b>確かめ</span></div>
+</header>
+<nav class="sheet toc"><div class="t">この章の流れ</div><ol><li><a href="#s1">電子申請の対象<span class="n">決まり 1</span></a></li><li><a href="#s2">電子署名と電子証明書<span class="n">決まり 4</span></a></li><li><a href="#s3">書面をスキャンして出す<span class="n">決まり 5</span></a></li><li><a href="#kakomon">この章の過去問を解く<span class="n">17 肢</span></a></li></ol></nav>
+<section class="sheet" id="s1"><h2 data-t="1　電子申請の対象"><span class="num">1</span>電子申請の対象</h2>
+<p class="koe">申請情報の出し方には、インターネットで登記所のコンピュータに送る電子申請と、申請書を出す書面申請があるのでした（申請人と申請の方法の章）。この章は、電子申請の決まりです。</p><p class="koe">この節で決めるのは、電子申請が使えない不動産です。</p><p class="koe">登記簿は、今は磁気ディスクで作られています（登記のきほんの章）。紙の登記簿は、コンピュータの登記簿に作り直されました。この作り直しを、改製と呼びます。ただし、コンピュータでの扱いに合わない登記簿は、改製されずに残っています。そうした不動産を、改製不適合物件と呼んでいます。コンピュータの登記記録が無いので、電子申請の対象になりません。</p><div class="rule" id="kaisei-futekigo">いわゆる改製不適合物件は、オンライン申請の対象とならない。<div class="meta"><span title="登記研究738号183頁">登記研究738号183頁</span></div></div><div class="q"><b>確かめ</b><div>紙の登記簿のまま改製されていない不動産についても、電子申請で登記を申請することができる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。改製不適合物件は、電子申請の対象になりません。</div></div></section>
+<section class="sheet" id="s2"><h2 data-t="2　電子署名と電子証明書"><span class="num">2</span>電子署名と電子証明書</h2>
+<p class="koe">書面申請では、申請書に名前を書いて印を押します（くわしくは、記名押印と印鑑証明書の章で見ます）。電子申請では、その代わりに、送る情報に、だれが作ったかを示す電子のしるしを付けます。このしるしを、<b>電子署名</b>と呼びます。この節で決めるのは、だれが、どの情報に電子署名をするかと、電子署名と一緒に何を送るかです。</p><h3>申請情報と添付情報の電子署名</h3><p class="koe">申請情報への電子署名は、だれが申請したかを示す部分です。だから、申請をする人がします。法人なら代表者が、代理人が申請するなら代理人がします。調査士が代理人として申請するときは、その調査士が電子署名をします。</p><div class="rule" id="denshi-shinsei-joho-shomei">電子申請では、申請人又はその代表者若しくは代理人が申請情報に電子署名を行わなければならない。<details class="meta"><summary><a href="https://cholabo.jp/jobun/rei12.html" target="_blank" rel="noopener" title="令12条1項">令12条1項</a>　<span class="kq">過去問 2</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H29-8-ア&mode=year" target="_blank" rel="noopener">H29-8-ア</a>　<span class="ctx">表示に関する登記の電子申請（書面を提出する方法により添付情報を提供する場合を除く。）についての土地家屋調査士と補助者との対話。 申請情報には電子署名が必要か。</span> はい。申請人又はその代表者若しくは代理人(以下「申請人等」という。)が、申請情報に電子署名を行わなければなりません。 <span class="ans o">◯</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H20-10-ア&mode=year" target="_blank" rel="noopener">H20-10-ア</a>　電子申請により土地家屋調査士が代理人として表示に関する登記を申請するときは、その土地家屋調査士が申請情報に電子署名をしなければならない。 <span class="ans o">◯</span></li></ul></details></div><p class="koe">申請情報に代理人が電子署名をしても、示されるのは、申請情報を代理人が作ったことだけです。添付情報の中身をだれが作ったかは、作った人の電子署名でしか示せません。承諾書なら承諾した人が、証明書なら発行した人が、電子署名をします。</p><div class="rule" id="denshi-tenpu-joho-shomei">電子申請の添付情報は、その作成者による電子署名が行われているものでなければならない。<details class="meta"><summary><a href="https://cholabo.jp/jobun/rei12.html" target="_blank" rel="noopener" title="令12条2項">令12条2項</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H29-8-イ&mode=year" target="_blank" rel="noopener">H29-8-イ</a>　<span class="ctx">表示に関する登記の電子申請（書面を提出する方法により添付情報を提供する場合を除く。）についての土地家屋調査士と補助者との対話。 申請情報と併せて提供する添付情報には、電子署名が必要か。</span> いいえ。添付情報は、電子署名が行われている必要はありません。 <span class="ans x">✕</span></li></ul></details></div><p class="koe">誤りの肢は、「添付情報は、電子署名が行われている必要はない」とした形で出ています。</p><h3>電子証明書</h3><p class="koe">電子署名だけでは、そのしるしを付けたのが本当にその人かまでは、登記官に分かりません。そこで、電子署名をした人を確かめるための電子のデータを、一緒に送ります。このデータを、<b>電子証明書</b>と呼びます。電子署名と人を結び付けるもので、紙の申請書なら、押した印が本人の印だと示す印鑑証明書に当たります。</p><div class="rule" id="denshi-shomeisho-soshin">電子署名が行われている情報を送信するときは、電子証明書を併せて送信する。<details class="meta"><summary><a href="https://cholabo.jp/jobun/rei14.html" target="_blank" rel="noopener" title="令14条">令14条</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H29-8-ウ&mode=year" target="_blank" rel="noopener">H29-8-ウ</a>　<span class="ctx">表示に関する登記の電子申請（書面を提出する方法により添付情報を提供する場合を除く。）についての土地家屋調査士と補助者との対話。 電子署名が行われている情報を送信するとき、他に送信しなければならないものがあるか。</span> はい。電子署名を行った者を確認するために、電子証明書を送信しなければなりません。 <span class="ans o">◯</span></li></ul></details></div><p class="koe">書面申請なら申請書に記名押印して印鑑証明書を付けなければならない申請人（合筆の登記を申請する所有権の登記名義人など。くわしくは、記名押印と印鑑証明書の章で見ます）や、その代表者・法定代理人が電子署名をしたときは、使える電子証明書が次のものに限られます。申請情報だけでなく、委任による代理人の権限を証する情報に電子署名をしたときも同じです。</p><table class="c2"><tr><th>電子証明書</th><th>使えるとき</th></tr><tr><th>地方公共団体情報システム機構の署名用電子証明書</th><td>いつでも</td></tr><tr><th>商業登記にもとづく電子証明書</th><td>会社などの代表者が電子署名をしたとき</td></tr><tr><th>認定認証事業者が作った電子証明書など、法務大臣が定めるもの</th><td>上の 2 つを取れないときだけ</td></tr><tr><th>官庁・公署が作った電子証明書</th><td>官庁・公署が嘱託するとき</td></tr></table><h3>登記事項証明書に代わる情報</h3><p class="koe">登記の申請で、登記事項証明書を一緒に出すことになっている場合があります。紙の証明書は、インターネットでは送れません。そこで電子申請では、登記官が、決められた機関（指定法人）から登記の情報を受け取るのに必要な情報を送ります。登記官は、証明書と同じ中身を自分で取り寄せて確かめます。</p><div class="rule" id="denshi-toki-joho-soshin">電子申請で登記事項証明書に代えるのは、登記情報の送信を受けるための情報である。<details class="meta"><summary><a href="https://cholabo.jp/jobun/rei11.html" target="_blank" rel="noopener" title="令11条">令11条</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=R3-5-オ&mode=year" target="_blank" rel="noopener">R3-5-オ</a>　電子申請の方法によって登記を申請する場合において、登記事項証明書を併せて提供しなければならないものとされているときは、登記事項証明書の提供に代えて、当該申請に係る不動産の不動産番号を送信しなければならない。 <span class="ans x">✕</span></li></ul></details></div><p class="koe">誤りの肢は、「登記事項証明書の提供に代えて、不動産番号を送信する」とした形で出ています。不動産番号を伝えるだけの仕組みではありません。</p><div class="q"><b>確かめ</b><div>調査士が代理人として電子申請をするときは、申請人本人が申請情報に電子署名をしなければならない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。代理人が申請するときは、代理人である調査士が申請情報に電子署名をします。</div></div><div class="q"><b>確かめ</b><div>電子申請で、電子署名がされた添付情報を送るときは、その電子署名をした人の電子証明書も一緒に送る。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。電子署名がされた情報を送るときは、電子証明書を一緒に送ります。</div></div><div class="q"><b>確かめ</b><div>電子申請の添付情報は、申請情報に申請人が電子署名をしていれば、それを作った人の電子署名は要らない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。添付情報は、それを作った人の電子署名がされたものでなければなりません。</div></div></section>
+<section class="sheet" id="s3"><h2 data-t="3　書面をスキャンして出す"><span class="num">3</span>書面をスキャンして出す</h2>
+<p class="koe">添付情報は、作った人の電子署名がされたものでなければなりませんでした。けれども、紙に書かれた証明書などには、作った人の電子署名を付けられません。この節で決めるのは、表示に関する登記の電子申請で、紙に書かれた添付情報をスキャナで読み取って、電子のデータ（電磁的記録）にして出す方法です。</p><h3>使える書面・使えない書面</h3><p class="koe">使えるのは、申請人の側でない人が作った書面です。所有権を証する情報や、工事をした施工者が作る工事完了引渡証明情報、承役地の分筆で地役権者が作る地役権設定の範囲を証する情報が、これに当たります。</p><div class="rule" id="denshi-scan-daisansha">第三者が作成した書面に記載されている添付情報は、これを電磁的記録に記録したものを添付情報とすることができる。<details class="meta"><summary><a href="https://cholabo.jp/jobun/rei13.html" target="_blank" rel="noopener" title="令13条1項">令13条1項</a>・<a href="https://cholabo.jp/jobun/rei13.html" target="_blank" rel="noopener" title="令13条2項">令13条2項</a>　<span class="kq">過去問 3</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H22-16-イ&mode=year" target="_blank" rel="noopener">H22-16-イ</a>　<span class="ctx">電子申請の方法（書面を提出する方法により添付情報を提供する場合を除く。）により表示に関する登記を申請する場合に、書面に記載されている情報を電磁的記録に記録し、当該電磁的記録の作成者の電子署名が行われているものを添付情報とすることができるか。</span> 建物を増築したことにより建物の表題部の変更の登記を申請する場合に所有者が所有権を有することを証明する情報として提供する工事完了引渡証明情報 <span class="ans o">◯</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H22-16-ウ&mode=year" target="_blank" rel="noopener">H22-16-ウ</a>　<span class="ctx">電子申請の方法（書面を提出する方法により添付情報を提供する場合を除く。）により表示に関する登記を申請する場合に、書面に記載されている情報を電磁的記録に記録し、当該電磁的記録の作成者の電子署名が行われているものを添付情報とすることができるか。</span> 地役権の登記がある承役地の分筆の登記を申請する場合において、地役権設定の範囲が分筆後の土地の一部であるときに提供する、当該地役権設定の範囲を証する地役権者が作成した情報 <span class="ans o">◯</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H20-10-エ&mode=year" target="_blank" rel="noopener">H20-10-エ</a>　電子申請により表題登記を申請する場合において、所有権を証する情報が書面に記載されているときは、当該書面をスキャナにより電磁的記録に記録して、申請代理人がこれに電子署名をし、添付情報として提供することができる。 <span class="ans o">◯</span></li></ul></details></div><p class="koe">使えないものとして名指しされているのは、申請人・その代表者・代理人が作ったものと、図面です。図面は、決められた方式で電磁的記録として作ったものでなければなりません（くわしくは、地積と地積測量図の章、建物図面と各階平面図を出す場面の章で見ます）。</p><div class="rule" id="denshi-scan-jogai">申請人側が作成した書面と各種の図面は、書面をスキャンする方法の対象外である。<details class="meta"><summary><a href="https://cholabo.jp/jobun/rei13.html" target="_blank" rel="noopener" title="令13条1項">令13条1項</a>・<span title="令附則5条1項">令附則5条1項</span>・<span title="令和元年10月7日法務省民二第187号民事第二課長通知　2(1)（代理人がスキャンした委任状等の取扱い）">令和元年10月7日法務省民二第187号民事第二課長通知</span>　<span class="kq">過去問 5</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=R3-4-ウ&mode=year" target="_blank" rel="noopener">R3-4-ウ</a>　<span class="ctx">調査士：調査士が代理人として電子申請の方法により土地の合筆の登記の申請をする場合において、申請人が代理人の権限を証する情報が記載された委任状をスキャナにより読み取って当該情報が記録された電磁的記録を作成したときは、調査士は、調査士による電子署名を付した上で、当該電磁的記録に記録した情報を添付情報とすることができますか。</span> 申請人による電子署名が付されていませんので、添付情報とすることはできません。 <span class="ans o">◯</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H27-14-イ&mode=year" target="_blank" rel="noopener">H27-14-イ</a>　電子申請により建物の表題登記を申請する場合において、建物図面及び各階平面図が書面で作成されているときは、当該書面で作成された情報を電磁的記録に記録したものを添付情報とすることができる。 <span class="ans x">✕</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H22-16-エ&mode=year" target="_blank" rel="noopener">H22-16-エ</a>　<span class="ctx">電子申請の方法（書面を提出する方法により添付情報を提供する場合を除く。）により表示に関する登記を申請する場合に、書面に記載されている情報を電磁的記録に記録し、当該電磁的記録の作成者の電子署名が行われているものを添付情報とすることができるか。</span> 建物を取り壊したことにより建物の滅失の登記を代理人によって申請する場合に提供する代理人が作成した不動産登記規則第93条に規定する調査報告情報 <span class="ans x">✕</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H22-16-オ&mode=year" target="_blank" rel="noopener">H22-16-オ</a>　<span class="ctx">電子申請の方法（書面を提出する方法により添付情報を提供する場合を除く。）により表示に関する登記を申請する場合に、書面に記載されている情報を電磁的記録に記録し、当該電磁的記録の作成者の電子署名が行われているものを添付情報とすることができるか。</span> 建物の合体の登記を申請する場合に提供する建物図面及び各階平面図 <span class="ans x">✕</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H20-10-オ&mode=year" target="_blank" rel="noopener">H20-10-オ</a>　電子申請により地積に関する更正の登記をする場合において、地積測量図が書面で作成されているときは、当該図面をスキャナにより電磁的記録に記録して、当該図面の作成者がこれに電子署名をし、添付情報として提供しなければならない。 <span class="ans x">✕</span></li></ul></details></div><p class="koe">誤りの肢は、2 つの形で出ています。地積測量図・建物図面・各階平面図を、スキャンして出せる（出さなければならない）とした形と、代理人の調査士が作った調査報告情報（建物の滅失の登記などで、調査士が調べた結果を報告する情報）をスキャンして出せるとした形です。</p><p class="koe">申請人が紙で作った委任状は、どうでしょうか。除かれる「代理人が作ったもの」は、代理人が申請するときは、その代理人が作ったものを指すとされています。申請人が作った委任状は、それに当たりません。代理人が読み取って、代理人の電子署名を付ければ、出せます。</p><div class="rule" id="denshi-scan-ininjo-dairinin">代理人による申請では、申請人作成の委任状を代理人が電磁的記録にして提供できる。<details class="meta"><summary><a href="https://cholabo.jp/jobun/rei13.html" target="_blank" rel="noopener" title="令13条1項">令13条1項</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H22-16-ア&mode=year" target="_blank" rel="noopener">H22-16-ア</a>　<span class="ctx">電子申請の方法（書面を提出する方法により添付情報を提供する場合を除く。）により表示に関する登記を申請する場合に、書面に記載されている情報を電磁的記録に記録し、当該電磁的記録の作成者の電子署名が行われているものを添付情報とすることができるか。</span> 建物の表題登記を代理人によって申請する場合に提供する当該建物の所有者が作成した代理権限を証する情報 <span class="ans o">◯</span></li></ul></details></div><h3>作成した者の電子署名</h3><p class="koe">スキャンしたデータにも、電子署名は要ります。署名をするのは、元の書面を作った人ではなく、データを作った（読み取った）人です。緩められているのは、だれが署名をするかであって、電子署名そのものは省けません。</p><div class="rule" id="denshi-scan-sakuseisha-shomei">書面をスキャンした電磁的記録には、これを作成した者の電子署名が要る。<details class="meta"><summary><a href="https://cholabo.jp/jobun/rei13.html" target="_blank" rel="noopener" title="令13条1項">令13条1項</a>・<a href="https://cholabo.jp/jobun/rei12.html" target="_blank" rel="noopener" title="令12条2項">令12条2項</a>　<span class="kq">過去問 2</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=R7-14-イ&mode=year" target="_blank" rel="noopener">R7-14-イ</a>　電子情報処理組織を使用する方法により建物の表題登記を申請する場合において、書面に記載された建築基準法に基づく確認済証をスキャナにより電磁的記録に記録したものを添付情報とするときは、当該電磁的記録は、当該電磁的記録を作成した者による電子署名を要しない。 <span class="ans x">✕</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H29-8-エ&mode=year" target="_blank" rel="noopener">H29-8-エ</a>　<span class="ctx">表示に関する登記の電子申請（書面を提出する方法により添付情報を提供する場合を除く。）についての土地家屋調査士と補助者との対話。 申請人等が電子申請の方法により申請する場合において、書面に記載された情報を電磁的記録に記録したものを添付情報とするとき、当該電磁的記録には電子署名が必要か。</span> はい。当該電磁的記録を作成した者による電子署名が行われているものでなければなりません。 <span class="ans o">◯</span></li></ul></details></div><p class="koe">誤りの肢は、建築確認の確認済証（建物の計画が法令に合うと確かめられたことを示す書面）をスキャンしたデータについて、「作成した者の電子署名を要しない」とした形で出ています。</p><p class="koe">このため、申請人が委任状を読み取ってデータを作ったときは、データを作ったのは申請人です。申請人の電子署名が無ければ、代理人の調査士が電子署名を付けても、添付情報になりません。代理人が自分で読み取ったときと、ここが違います。</p><table class="c2"><tr><th>書面に書かれた添付情報</th><th>スキャンして出せるか</th></tr><tr><th>ほかの人が作ったもの（所有権を証する情報・工事完了引渡証明情報・地役権者が作った情報など）</th><td>出せる</td></tr><tr><th>申請人が作った委任状</th><td>代理人が読み取って、代理人の電子署名をすれば出せる。申請人が読み取ったものに代理人が電子署名をしても出せない</td></tr><tr><th>代理人が作ったもの（調査士が作る調査報告情報など）</th><td>出せない</td></tr><tr><th>図面（土地所在図・地積測量図・地役権図面・建物図面・各階平面図）</th><td>出せない</td></tr></table><h3>原本の提示</h3><p class="koe">データを作ったのは申請人の側なので、それだけでは、元の書面に本当にそう書いてあったかを確かめられません。そこで、元の書面を登記官に見せることになっています。</p><div class="rule" id="denshi-genpon-teiji">書面をスキャンして添付情報としたときは、定められた期間内に原本を提示する。<details class="meta"><summary><a href="https://cholabo.jp/jobun/rei13.html" target="_blank" rel="noopener" title="令13条2項">令13条2項</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H29-8-オ&mode=year" target="_blank" rel="noopener">H29-8-オ</a>　<span class="ctx">表示に関する登記の電子申請（書面を提出する方法により添付情報を提供する場合を除く。）についての土地家屋調査士と補助者との対話。 申請人等が電子申請の方法により申請する場合において、書面に記載された情報を電磁的記録に記録したものを添付情報とするとき、当該申請人等は当該書面を登記官に提示する必要があるか。</span> いいえ。飽くまで当該電磁的記録に記録したものが添付情報となりますので、当該書面を登記官に提示する必要はありません。 <span class="ans x">✕</span></li></ul></details></div><p class="koe">誤りの肢は、「スキャンしたものが添付情報になるので、元の書面を登記官に提示する必要はない」とした形で出ています。</p><div class="q"><b>確かめ</b><div>表示に関する登記の電子申請で、建物図面が紙で作られているときは、それをスキャンしたデータを添付情報として出すことができる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。図面は、スキャンして出す方法の対象から除かれています。</div></div><div class="q"><b>確かめ</b><div>申請人が紙で作った委任状を、代理人の調査士がスキャナで読み取り、調査士の電子署名を付けたものは、添付情報として出すことができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。代理人が自分で読み取って、自分の電子署名を付けたものは、出せます。</div></div><div class="q"><b>確かめ</b><div>紙の書面をスキャンしたデータを添付情報として出したときは、元の書面を登記官に見せる必要はない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。登記官が定めた相当の期間内に、元の書面を見せなければなりません。</div></div></section>
+<section class="sheet kakomon" id="kakomon"><h2 data-t="過去問"><span class="num">問</span>この章の過去問を解く</h2><p class="koe">この章の決まりから出た過去問は 17 肢です（H20〜R7）。◯か✕かを選ぶと、答えと、元になる決まりが出ます。</p><div class="q"><b>H29-8-ア</b><div><span class="ctx">表示に関する登記の電子申請（書面を提出する方法により添付情報を提供する場合を除く。）についての土地家屋調査士と補助者との対話。 申請情報には電子署名が必要か。</span> はい。申請人又はその代表者若しくは代理人(以下「申請人等」という。)が、申請情報に電子署名を行わなければなりません。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">電子申請では、申請人又はその代表者若しくは代理人が申請情報に電子署名を行わなければならない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H29-8-ア&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H20-10-ア</b><div>電子申請により土地家屋調査士が代理人として表示に関する登記を申請するときは、その土地家屋調査士が申請情報に電子署名をしなければならない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">電子申請では、申請人又はその代表者若しくは代理人が申請情報に電子署名を行わなければならない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H20-10-ア&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H29-8-イ</b><div><span class="ctx">表示に関する登記の電子申請（書面を提出する方法により添付情報を提供する場合を除く。）についての土地家屋調査士と補助者との対話。 申請情報と併せて提供する添付情報には、電子署名が必要か。</span> いいえ。添付情報は、電子署名が行われている必要はありません。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">電子申請の添付情報は、その作成者による電子署名が行われているものでなければならない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H29-8-イ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H29-8-ウ</b><div><span class="ctx">表示に関する登記の電子申請（書面を提出する方法により添付情報を提供する場合を除く。）についての土地家屋調査士と補助者との対話。 電子署名が行われている情報を送信するとき、他に送信しなければならないものがあるか。</span> はい。電子署名を行った者を確認するために、電子証明書を送信しなければなりません。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">電子署名が行われている情報を送信するときは、電子証明書を併せて送信する。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H29-8-ウ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>R3-5-オ</b><div>電子申請の方法によって登記を申請する場合において、登記事項証明書を併せて提供しなければならないものとされているときは、登記事項証明書の提供に代えて、当該申請に係る不動産の不動産番号を送信しなければならない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">電子申請で登記事項証明書に代えるのは、登記情報の送信を受けるための情報である。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=R3-5-オ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H22-16-イ</b><div><span class="ctx">電子申請の方法（書面を提出する方法により添付情報を提供する場合を除く。）により表示に関する登記を申請する場合に、書面に記載されている情報を電磁的記録に記録し、当該電磁的記録の作成者の電子署名が行われているものを添付情報とすることができるか。</span> 建物を増築したことにより建物の表題部の変更の登記を申請する場合に所有者が所有権を有することを証明する情報として提供する工事完了引渡証明情報</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">第三者が作成した書面に記載されている添付情報は、これを電磁的記録に記録したものを添付情報とすることができる。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H22-16-イ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H22-16-ウ</b><div><span class="ctx">電子申請の方法（書面を提出する方法により添付情報を提供する場合を除く。）により表示に関する登記を申請する場合に、書面に記載されている情報を電磁的記録に記録し、当該電磁的記録の作成者の電子署名が行われているものを添付情報とすることができるか。</span> 地役権の登記がある承役地の分筆の登記を申請する場合において、地役権設定の範囲が分筆後の土地の一部であるときに提供する、当該地役権設定の範囲を証する地役権者が作成した情報</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">第三者が作成した書面に記載されている添付情報は、これを電磁的記録に記録したものを添付情報とすることができる。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H22-16-ウ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H20-10-エ</b><div>電子申請により表題登記を申請する場合において、所有権を証する情報が書面に記載されているときは、当該書面をスキャナにより電磁的記録に記録して、申請代理人がこれに電子署名をし、添付情報として提供することができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">第三者が作成した書面に記載されている添付情報は、これを電磁的記録に記録したものを添付情報とすることができる。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H20-10-エ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>R3-4-ウ</b><div><span class="ctx">調査士：調査士が代理人として電子申請の方法により土地の合筆の登記の申請をする場合において、申請人が代理人の権限を証する情報が記載された委任状をスキャナにより読み取って当該情報が記録された電磁的記録を作成したときは、調査士は、調査士による電子署名を付した上で、当該電磁的記録に記録した情報を添付情報とすることができますか。</span> 申請人による電子署名が付されていませんので、添付情報とすることはできません。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">申請人側が作成した書面と各種の図面は、書面をスキャンする方法の対象外である。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=R3-4-ウ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H27-14-イ</b><div>電子申請により建物の表題登記を申請する場合において、建物図面及び各階平面図が書面で作成されているときは、当該書面で作成された情報を電磁的記録に記録したものを添付情報とすることができる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">申請人側が作成した書面と各種の図面は、書面をスキャンする方法の対象外である。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H27-14-イ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H22-16-エ</b><div><span class="ctx">電子申請の方法（書面を提出する方法により添付情報を提供する場合を除く。）により表示に関する登記を申請する場合に、書面に記載されている情報を電磁的記録に記録し、当該電磁的記録の作成者の電子署名が行われているものを添付情報とすることができるか。</span> 建物を取り壊したことにより建物の滅失の登記を代理人によって申請する場合に提供する代理人が作成した不動産登記規則第93条に規定する調査報告情報</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">申請人側が作成した書面と各種の図面は、書面をスキャンする方法の対象外である。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H22-16-エ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H22-16-オ</b><div><span class="ctx">電子申請の方法（書面を提出する方法により添付情報を提供する場合を除く。）により表示に関する登記を申請する場合に、書面に記載されている情報を電磁的記録に記録し、当該電磁的記録の作成者の電子署名が行われているものを添付情報とすることができるか。</span> 建物の合体の登記を申請する場合に提供する建物図面及び各階平面図</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">申請人側が作成した書面と各種の図面は、書面をスキャンする方法の対象外である。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H22-16-オ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H20-10-オ</b><div>電子申請により地積に関する更正の登記をする場合において、地積測量図が書面で作成されているときは、当該図面をスキャナにより電磁的記録に記録して、当該図面の作成者がこれに電子署名をし、添付情報として提供しなければならない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">申請人側が作成した書面と各種の図面は、書面をスキャンする方法の対象外である。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H20-10-オ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H22-16-ア</b><div><span class="ctx">電子申請の方法（書面を提出する方法により添付情報を提供する場合を除く。）により表示に関する登記を申請する場合に、書面に記載されている情報を電磁的記録に記録し、当該電磁的記録の作成者の電子署名が行われているものを添付情報とすることができるか。</span> 建物の表題登記を代理人によって申請する場合に提供する当該建物の所有者が作成した代理権限を証する情報</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">代理人による申請では、申請人作成の委任状を代理人が電磁的記録にして提供できる。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H22-16-ア&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>R7-14-イ</b><div>電子情報処理組織を使用する方法により建物の表題登記を申請する場合において、書面に記載された建築基準法に基づく確認済証をスキャナにより電磁的記録に記録したものを添付情報とするときは、当該電磁的記録は、当該電磁的記録を作成した者による電子署名を要しない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">書面をスキャンした電磁的記録には、これを作成した者の電子署名が要る。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=R7-14-イ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H29-8-エ</b><div><span class="ctx">表示に関する登記の電子申請（書面を提出する方法により添付情報を提供する場合を除く。）についての土地家屋調査士と補助者との対話。 申請人等が電子申請の方法により申請する場合において、書面に記載された情報を電磁的記録に記録したものを添付情報とするとき、当該電磁的記録には電子署名が必要か。</span> はい。当該電磁的記録を作成した者による電子署名が行われているものでなければなりません。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">書面をスキャンした電磁的記録には、これを作成した者の電子署名が要る。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H29-8-エ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H29-8-オ</b><div><span class="ctx">表示に関する登記の電子申請（書面を提出する方法により添付情報を提供する場合を除く。）についての土地家屋調査士と補助者との対話。 申請人等が電子申請の方法により申請する場合において、書面に記載された情報を電磁的記録に記録したものを添付情報とするとき、当該申請人等は当該書面を登記官に提示する必要があるか。</span> いいえ。飽くまで当該電磁的記録に記録したものが添付情報となりますので、当該書面を登記官に提示する必要はありません。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">書面をスキャンして添付情報としたときは、定められた期間内に原本を提示する。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H29-8-オ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div></section>
+<div class="foot"><a class="prev" href="c08_2.html"><small>前</small>復代理と委任の範囲</a><a class="next" href="c09_2.html"><small>次の章</small>調査士報告方式と特例方式</a></div>
+
+<section class="sheet koe-box" id="koe">
+<style>
+.koe-box{margin-top:28px}
+.koe-box h2{font-family:var(--serif);font-size:18px;margin:0 0 6px}
+.koe-box p{font-size:14px;color:var(--sub);margin:0 0 10px}
+.koe-box textarea{width:100%;min-height:96px;font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);resize:vertical}
+.koe-box button{margin-top:8px;font:inherit;font-weight:700;font-size:14px;padding:8px 18px;border-radius:999px;border:1px solid var(--green);background:var(--green);color:#fff;cursor:pointer}
+.koe-box button:disabled{opacity:.5}
+.koe-box .st{font-size:13px;color:var(--sub);margin-top:6px;min-height:1.4em}
+a[data-mada]{pointer-events:none;opacity:.55}
+a[data-mada] small:after{content:"（準備中）"}
+</style>
+<h2>分かりにくい所・誤りを教えてください</h2>
+<p>作成中の公開版です。分かりにくい所や誤りに気づいたら、場面や節の番号を添えて送ってください（名前は要りません）。</p>
+<form id="koe-form"><textarea id="koe-t" maxlength="500" placeholder="例）節 2 の「〜」が分かりにくい"></textarea><br><button id="koe-b" type="submit">送る</button><div class="st" id="koe-s" aria-live="polite"></div></form>
+<script>
+(function(){
+  var f=document.getElementById('koe-form'),t=document.getElementById('koe-t'),b=document.getElementById('koe-b'),s=document.getElementById('koe-s');
+  f.addEventListener('submit',function(e){e.preventDefault();var v=t.value.trim();if(!v){s.textContent='書いてから送ってください。';return;}
+    b.disabled=true;s.textContent='送信中…';
+    fetch('https://script.google.com/macros/s/AKfycbykTsPoM-VFHtSWZUmS-TTqZyi7gtJd637B94mw5i_rDgeNtd6_XCRLLTQQ7Z6Fj_x9/exec',{method:'POST',mode:'no-cors',body:new URLSearchParams({questionId:'教科書-c09_1',comment:v.slice(0,500)})})
+      .then(function(){t.value='';s.textContent='送りました。ありがとうございます。';if(window.gtag)gtag('event','kyokasho_koe',{chapter:'c09_1'});})
+      .catch(function(){s.textContent='送れませんでした。通信状態を確かめて、もう一度お試しください。';b.disabled=false;});});
+  document.querySelectorAll('.q button').forEach(function(x){x.addEventListener('click',function(){var q=x.closest('.q');if(q.dataset.sent)return;q.dataset.sent='1';
+    if(window.gtag)gtag('event','kyokasho_kakunin',{chapter:'c09_1',seikai:x.hasAttribute('data-ok')?'1':'0'});});});
+})();
+</script>
+</section>
+</main>
+<script>window.YG={"alias": {"第三者": "daisansha", "代理権": "dairinin-dairiken", "代理人": "dairinin-dairiken", "動産": "fudosan-dosan", "登記名義": "shoyuken-toki-meiginin", "法定代理人": "hotei-dairinin", "滅失": "messhitsu", "所有権の登記名義人": "shoyuken-toki-meiginin", "承諾": "shodaku", "増築": "zochiku", "登記名義人": "shoyuken-toki-meiginin", "地役権": "chiekiken", "承役地": "yoekichi-shoekichi", "地役権者": "chiekiken", "代理": "dairinin-dairiken", "委任による代理人": "nini-dairinin", "合筆": "bunpitsu-gappitsu", "添付情報": "tenpu-joho", "代理人の権限を証する情報": "dairi-kengen", "土地家屋調査士": "shikakusha-dairinin", "委任状": "dairi-kengen", "表題登記": "hyoudai-touki", "記名押印": "shomei-kimei-oin", "記名": "shomei-kimei-oin", "申請書": "shinsei-joho", "書面申請": "denshi-shinsei", "電子証明書": "denshi-shomeisho", "所有権を証する情報": "shoyuken-shomei", "分筆": "bunpitsu-gappitsu", "所有権の登記": "shoyuken-no-touki", "表示に関する登記": "hyoji-kenri-toki", "申請情報": "shinsei-joho", "嘱託": "shokutaku", "官庁": "kanchou-kousho", "公署": "kanchou-kousho", "表題部": "hyoji-kenri-toki", "代理権限を証する情報": "dairi-kengen", "登記事項証明書": "toki-jiko-shomei", "電子情報処理組織": "denshi-shinsei", "電磁的記録": "denjiteki-kiroku", "土地所在図": "tochi-shozaizu", "建物図面": "tatemono-zumen", "各階平面図": "kakukai-heimenzu", "特例方式": "chosashi-hokoku", "調査士報告方式": "chosashi-hokoku", "滅失の登記": "messhitsu", "更正の登記": "henko-kosei", "承諾書": "shodaku-shomei", "確認済証": "kakuninzumisho", "不動産番号": "fudosan-bango", "地積に関する更正の登記": "henko-kosei", "地積測量図": "chiseki-sokuryozu", "変更の登記": "henko-kosei", "地積": "chiseki", "地役権図面": "chiekiken-zumen", "表題部の変更の登記": "henko-kosei", "更正": "henko-kosei", "合体": "gattai", "補助者": "hojosha", "使用": "k:使用", "法人": "k:法人", "代表者": "k:代表者", "本人": "k:本人", "法定代理": "k:法定代理", "復代理": "k:復代理", "添付": "k:添付", "不動産登記法": "k:不動産登記法", "登記簿": "k:登記簿", "登記事項": "k:登記事項", "所在": "k:所在", "電子申請": "denshi-shinsei"}, "ent": {"daisansha": {"t": "第三者", "m": "当事者以外の人。ただし条文ごとに範囲が違う。民法177条の「第三者」は、登記が無いことを主張する正当な利益のある人に限られ、無権原の占有者や前の所有者は含まない。", "e": "AからBへの売買の後にAから同じ土地を買ったCは177条の第三者（Bは登記がないと負ける）。土地を不法に占有しているDは第三者でない（Bは登記がなくても明渡しを請求できる）。", "c": "c55_06.html", "ct": "6 章「制限行為能力者の相手方の保護」"}, "hyoji-kenri-toki": {"t": "表示に関する登記・権利に関する登記", "m": "表示に関する登記は、不動産がどこにどんな形であるか（所在・地番・地目・地積、種類・構造・床面積）を表題部に記録するもの。権利に関する登記は、所有権（甲区）や抵当権など（乙区）を権利部に記録するもの。", "e": "土地家屋調査士が代理するのは表示に関する登記、司法書士が代理するのは権利に関する登記。表示に関する登記は申請義務があり、登記官が職権でもできる。登録免許税は原則かからない（分筆・合筆など一部を除く）。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "shomei-kimei-oin": {"t": "署名・記名押印", "m": "どれも書面に名前を記す方法で、法令は署名・記名押印・記名を分けて求める。申請書や委任状は記名押印が原則で、署名したときは押印が要らない場合がある。", "e": "委任状に申請人が記名しただけなら、押印は欠かせない。委任による代理人が申請書に署名したときは、申請書への記名押印は要らない。建物図面・各階平面図は、申請人が記名し、作成者が署名か記名押印をする。", "c": "c04_3.html", "ct": "13 章「地図訂正の申出情報と添付情報」"}, "shikakusha-dairinin": {"t": "資格者代理人", "m": "土地家屋調査士や司法書士など、法律で登記の代理を業として認められた専門家。", "e": "表示に関する登記の代理は土地家屋調査士の仕事。登記識別情報を出せないときの本人確認情報を作れる。電子申請では、調査士が原本を確認して報告する方法（調査士報告方式）で書面の原本提示を省ける。"}, "shinsei-joho": {"t": "申請情報", "m": "登記を申請するときに登記所に提供する、申請の中身の情報（申請人、登記の目的、不動産の表示、登記原因など）。書面申請なら申請書に書く事項。どの登記にも共通の事項は、申請人の氏名又は名称及び住所、代理人によるときは代理人の氏名又は名称及び住所、登記の目的、不動産の表示（建物なら所在・家屋番号・種類・構造・床面積など）。令別表の各項の申請情報欄は、これに加えてその登記で特に書く事項を定めたもの。", "e": "分筆の登記なら分筆後の各土地の地積などが申請情報（令別表8項）。共有者が持分の過半数で分筆するときは申請人の持分も書く。登記識別情報を提供できない理由も申請情報の内容になる（令3条12号）。", "c": "c01_2.html", "ct": "4 章「申請人と申請の方法」"}, "tenpu-joho": {"t": "添付情報", "m": "申請情報と併せて登記所に提供する、申請を裏付ける情報。図面、所有権を証する情報、承諾を証する情報、代理権限を証する情報など。令別表の各項に登記ごとに列挙されている。どの登記にも共通のものは、申請人が法人のときの会社法人等番号など、代理人によるときの代理権限を証する情報。これに加えて、令別表の各項の添付情報欄がその登記で要るものを定めている。申請情報（申請の中身）とは別のもの。", "e": "建物の表題登記なら建物図面・各階平面図・所有権を証する情報・住所を証する情報（令別表12項）。書面で出したものは原則として原本還付を請求できるが、印鑑証明書とその申請のためだけに作った委任状などは還付できない。", "c": "c01_00c.html", "ct": "2 章「手続の入口」"}, "chiekiken": {"t": "地役権", "m": "自分の土地（要役地）の便益のために、他人の土地（承役地）を使う権利。通行地役権、引水地役権など。土地の一部にも設定でき、その範囲を登記する。", "e": "承役地の一部に地役権を設定したときは、範囲を申請情報として地役権図面を付ける。一部の地役権者は分筆しなくても登記できるので、所有者に代位して分筆はできない。要役地の側に地役権の登記がある土地は合筆できず、承役地の側にあるだけなら合筆できる。", "c": "c56_20b.html", "ct": "52 章「地役権・入会権」"}, "kakuninzumisho": {"t": "確認済証", "m": "工事を始める前に、建築計画が建築基準法に適合していると確認を受けたことを示す書面（建築基準法6条）。建築主の名前が載る。", "e": "建物の表題登記の所有権を証する情報の一つ。確認は着工前のものなので、建物ができたことまでは示さず、検査済証か工事完了引渡証明書と合わせて出すのが通例。地目の認定では、造成が終わり建築確認も済んでいれば着工前でも宅地と認められる材料になる。"}, "yoekichi-shoekichi": {"t": "要役地・承役地", "m": "要役地は地役権によって便益を受ける側の土地、承役地は使われる側の土地。地役権の登記は承役地についてされ、要役地にも職権で記録される。", "e": "甲土地から公道に出るために乙土地を通る通行地役権なら、甲が要役地、乙が承役地。合筆の制限の例外になるのは「承役地についてする地役権の登記」だけで、要役地の地役権の登記がある土地は合筆できない。", "c": "c56_20b.html", "ct": "52 章「地役権・入会権」"}, "hotei-dairinin": {"t": "法定代理人", "m": "本人の意思によらず法律で代理権を持つ人。未成年者の親権者、成年被後見人の成年後見人など。", "e": "未成年者が所有する土地の分筆は親権者が本人に代わって申請でき、家庭裁判所の許可は要らない。申請書には法定代理人が記名押印すれば足り、本人の押印は要らない。代理権限を証する情報は戸籍謄本や後見登記の登記事項証明書。", "c": "c55_03.html", "ct": "3 章「未成年者」"}, "shodaku": {"t": "承諾（第三者の承諾）", "m": "その登記で不利益を受ける第三者が同意すること。承諾を証する情報（承諾書＋印鑑証明書）で示す。", "e": "分筆後の一方の土地の抵当権を消滅させるときの抵当権者、持分の更正で持分を更正される他の共有者（増える側も減る側も）、共用部分にする建物に権利を持つ人。合筆の制限は承諾では外せない（承諾書を付けても抵当権のある土地は合筆できない）。", "c": "c55_11.html", "ct": "11 章「法律行為」"}, "shoyuken-no-touki": {"t": "所有権の登記", "m": "不動産の所有権についてされた登記。所有権の登記がない不動産では、表題部に所有者が記録され、その人を表題部所有者という。", "e": "所有権の登記がある土地の合筆などでは、登記識別情報の提供が要る。所有権の登記がある建物の合併では、どれか1個の建物の所有権の登記名義人の登記識別情報を出す。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "hojosha": {"t": "補助者", "m": "調査士が業務を手伝わせるために雇う人。置いたときは所属する調査士会に届け出る。補助者は調査士の指示で補助的な仕事をするだけで、調査士の業務そのものはできない。", "e": "補助者を置いたときや辞めさせたときは調査士会に届け出て、調査士会は法務局・地方法務局の長に通知する（調査士規則23条）。"}, "henko-kosei": {"t": "変更の登記・更正の登記", "m": "変更の登記は、登記した後に事実が変わったとき（増築、地目が変わった）に記録を直すもの。更正の登記は、登記した時から記録が間違っていたとき（錯誤）に直すもの。", "e": "畑を宅地にしたら地目変更、最初から地積の測り間違いなら地積更正。更正の原因は「錯誤」と書き、いつからの誤りかは問われない。変更は原因の日付（工事完了日など）を書く。図面だけを直す「訂正の申出」とも違う。誤った地積で表題登記がされたなら、地積は登記事項なので地積の更正の登記で直し（地積測量図を添付する）、更正の登記ができる場合は図面の訂正の申出はできない。", "c": "c04_2.html", "ct": "12 章「申出ができる場合と申出の単位」"}, "gattai": {"t": "合体", "m": "別々に登記されている二つ以上の建物が、増築で壁をつなぐなどして物理的に一つの建物になること。合併（登記記録上だけ一つにする）と違い、実際に建物がくっついた場合の話。", "e": "隣り合う甲建物と乙建物の間を増築してつないだ。登記は「合体による登記等」として、合体後の建物の表題登記と合体前の建物の登記の抹消を一の申請でする。所有権の登記がある建物が含まれていれば所有権の登記も併せて申請し、抵当権などは合体後の建物の持分に存続させる（受付番号で特定）。"}, "shoyuken-shomei": {"t": "所有権証明情報", "m": "建物の表題登記などで、表題部所有者になる人が本当にその建物の所有者だと登記官に示す書類。登記記録に所有者が初めて載る場面で要る。", "e": "建物なら、確認済証と検査済証の組、工事施工会社が作る工事完了引渡証明書（会社の印鑑証明書を添える）、敷地所有者の証明書、固定資産税の納付証明など。土地の表題登記なら公有水面埋立の竣功認可書や官公署の証明書。増築で床面積が増える変更登記や合体でも、増えた部分・合体後の建物について要る。"}, "tochi-shozaizu": {"t": "土地所在図", "m": "一筆の土地がどこにあるかを、周りの土地との位置関係で示した図面。", "e": "土地の表題登記（新しく土地を登記するとき）に地積測量図と一緒に添える。埋立地や無番地の国有地の払下げなど。", "c": "c06_1.html", "ct": "16 章「登記記録と図面の保存期間」"}, "chiseki": {"t": "地積", "m": "一筆の土地の面積。水平投影面積を平方メートルで表し、宅地と鉱泉地は100分の1平方メートル未満を切り捨て、それ以外で10平方メートルを超える土地は1平方メートル未満を切り捨てる。", "e": "畑215.4766平方メートルなら215、宅地なら215.47。地目が宅地に変わると小数第2位まで書く。登記記録の地積と実測が公差を超えて違えば地積更正の登記をしてから（または一緒に）分筆する。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "tatemono-zumen": {"t": "建物図面", "m": "建物がどの土地のどこに建っているかを、敷地の地番と建物の位置で示した図面。", "e": "建物の表題登記、増築などの変更登記、合体、合併、分割、区分で各階平面図と一緒に添える。滅失の登記には要らない。", "c": "c01_00c.html", "ct": "2 章「手続の入口」"}, "denshi-shomeisho": {"t": "電子証明書", "m": "電子申請で、電子署名をした人が本人だと証明する電子データ。個人は公的個人認証（マイナンバーカード）、法人は商業登記に基づく電子証明書。", "e": "公的個人認証の電子証明書を出せば住所を証する情報を省ける。商業登記に基づく電子証明書を出せば会社法人等番号の提供に代えられる。会社の電子署名が委任状に付いているだけでは、商業登記に基づくものとは限らないので番号は別に要る。"}, "shoyuken-toki-meiginin": {"t": "所有権の登記名義人", "m": "権利部（甲区）に所有権の登記（保存・移転）がされていて、そこに所有者として記録されている人。", "e": "所有権の登記がある土地の合筆や建物の合併では、登記名義人が申請人で、登記識別情報も要る。表題部所有者と違い、所有権証明情報は要らない（すでに登記で公示されているから）。", "c": "c07_1.html", "ct": "18 章「登記事項証明書と要約書」"}, "fudosan-bango": {"t": "不動産番号", "m": "登記記録ごとに登記官が付ける13桁の番号。土地なら所在・地番、建物なら所在・家屋番号の代わりに申請情報に書ける。", "e": "申請情報の中の不動産の表示を省くだけの仕組みで、添付情報（他管轄の土地の登記事項証明書など）を省く根拠にはならない。", "c": "c01_1.html", "ct": "3 章「登記のしくみ」"}, "denshi-shinsei": {"t": "電子申請・書面申請", "m": "電子申請はオンラインで申請情報と添付情報を送る方法、書面申請は紙で出す方法。添付情報だけを紙で別に出す方式（特例方式、いわゆる半ライン）もある。", "e": "電子申請では申請人や代理人が電子署名し、電子証明書を付ける。第三者が作った書面（承諾書や引渡証明書）はスキャンして作成者の電子署名を付けるか、調査士報告方式で原本提示を省く。特例方式では申請から2日以内に添付書面を持参か送付する。", "c": "c07_1.html", "ct": "18 章「登記事項証明書と要約書」"}, "chiseki-sokuryozu": {"t": "地積測量図", "m": "一筆の土地の地積（面積）を、境界点の座標と辺長で示した図面。調査士が測量して作る。", "e": "分筆、地積更正、土地の表題登記で添える。分筆では分筆後の各筆について作り、地積の求め方（座標法）や基準点との関係も書く。登記所に永久保存され、あとの分筆でも参照される。", "c": "c06_1.html", "ct": "16 章「登記記録と図面の保存期間」"}, "shodaku-shomei": {"t": "承諾証明情報", "m": "登記によって不利益を受ける第三者が「それでよい」と承諾したことを示す書面。承諾した人の印鑑証明書を添える。", "e": "分筆後の一方の土地について抵当権を消滅させるときの抵当権者の承諾書。持分の更正で、持分を更正される他の共有者の承諾書（持分が増える側か減る側かを問わない）。合体で抵当権を持分に存続させるときの抵当権者の承諾書。申請のためだけに作った書面なので原本還付できず、電子申請の調査士報告方式の対象にもならない。"}, "bunpitsu-gappitsu": {"t": "分筆・合筆", "m": "分筆は一筆の土地を二筆以上に分けること、合筆は数筆の土地を一筆にすること。どちらも登記記録の上の話で、土地そのものは変わらない。", "e": "土地の一部を売るために分筆する。隣り合う自分の土地二筆を一筆にまとめる。合筆には制限が多く、接続していない、地目や地番区域が違う、所有者や持分が違う、所有権の登記の有無が違う、抵当権などの登記がある土地は合筆できない（承諾書で外すこともできない）。分筆には地積測量図、合筆には登記識別情報が要る。", "c": "c55_22.html", "ct": "30 章「取得時効の要件」"}, "chiekiken-zumen": {"t": "地役権図面", "m": "承役地のどの範囲に地役権が設定されているかを示す図面。地役権者が署名または記名押印する。", "e": "地役権の登記がある承役地を分筆・合筆して、地役権の範囲が分筆後の土地の一部になるときに、範囲を証する地役権者作成の情報と一緒に添える。分筆後の土地の全部が範囲なら要らない。誤差の限度の定めはない。"}, "zochiku": {"t": "増築", "m": "既存の建物に部分を建て足して床面積が増えること。表題部の変更の登記（原因は「増築」）で、変更後の建物図面・各階平面図と、増えた部分の所有権を証する情報が要る。", "e": "増築部分は建物に付合するので、費用を出した人ではなく建物の所有者が申請人。増築で隣の登記所の管轄区域にまたがっても管轄は元のまま（準則5条）。二つの建物が増築で接続して区分建物の要件を備えたときは、合体ではなく区分建物となった変更の登記。"}, "kanchou-kousho": {"t": "官庁・公署", "m": "登記を嘱託する側として法令に出てくる役所。登記は、法令に別段の定めがある場合を除き、当事者の申請か官庁・公署の嘱託でする。", "e": "国や地方公共団体の土地で官庁・公署が表題登記を嘱託するときは、所有権を証する情報を便宜省略してよい。登記識別情報の通知を受けるべき者が官庁・公署のときは、あらかじめ希望を申し出ない限り通知しない。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "messhitsu": {"t": "滅失", "m": "建物や土地が物理的に無くなること。建物なら取壊し・焼失・倒壊、土地なら海没など。", "e": "建物を取り壊したら、表題部所有者か所有権の登記名義人が1月以内に滅失の登記を申請する。抵当権があっても抵当権者の承諾は要らず、抵当権の登記は登記官が職権で抹消する。区分建物のある一棟の建物が全部滅失したときは、区分所有者の一人から申請できる。", "c": "c01_00b.html", "ct": "1 章「4 つの見方」"}, "dairi-kengen": {"t": "代理権限証明情報", "m": "代理人が申請するとき、その権限があることを示す書類。", "e": "調査士が代理するなら申請人からの委任状。未成年者の親権者や成年後見人（法定代理人）なら戸籍や後見登記の登記事項証明書。法人の代表者なら会社法人等番号か登記事項証明書。委任状は申請のためだけに作った書面なので原本還付できない。", "c": "c01_4.html", "ct": "6 章「添付情報」"}, "kakukai-heimenzu": {"t": "各階平面図", "m": "建物の各階の形と寸法、床面積を階ごとに示した図面。", "e": "建物図面とセットで添える。床面積が変わる増築や一部取壊しの変更登記でも要る。区分建物では専有部分の形と一棟の建物の各階の形を示す。", "c": "c06_1.html", "ct": "16 章「登記記録と図面の保存期間」"}, "fudosan-dosan": {"t": "不動産・動産", "m": "不動産は、民法では土地とその定着物、不動産登記法では土地か建物をいう。動産は不動産と区別される物で、民法の加工の規定は動産についてのもの。", "e": "建物に改装を加えても加工の規定は使えず、改装部分は建物の所有者のものになる。動産の物権の譲渡は、引渡しが無いと第三者に対抗できない。", "c": "c55_10.html", "ct": "10 章「物」"}, "dairinin-dairiken": {"t": "代理人・代理権", "m": "代理人は、本人に代わって行為をする人で、その権限を代理権という。代理人が代理権の範囲内でした行為（代理行為）は、本人について効果を生じる。", "e": "民法では、本人の死亡や、代理人の死亡・後見開始の審判で代理権が消える。本人が後見開始の審判を受けても、代理権は消えない。代理人が自分や第三者の利益のために代理権を使い、相手方がそれを知り又は知り得たときは、無権代理とみなす。", "c": "c55_14b.html", "ct": "16 章「詐欺・強迫」"}, "shokutaku": {"t": "嘱託", "m": "官庁や公署（国・地方公共団体・裁判所など）が登記所に登記を頼むこと。私人がするのは「申請」、官公署がするのは「嘱託」。", "e": "市町村が自分の土地の表題登記をするのは嘱託で、その場合は所有権を証する情報を省略できる（準則71条2項）。裁判所が処分制限の登記をするのも嘱託。嘱託でも私人の土地について代位でするときは所有権を証する情報が要る。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "hyoudai-touki": {"t": "表題登記", "m": "表示に関する登記のうち、その不動産について表題部に最初にされる登記。", "e": "新築した建物の所有権を取得した人は、取得の日から1か月以内に表題登記を申請しなければならない。表題登記がない区分建物を売買で取得した人は、表題登記の申請義務を負わない。建物の表題登記の登記原因及びその日付は「年月日新築」と記録する。", "c": "c55_09.html", "ct": "9 章「権利能力なき社団」"}, "nini-dairinin": {"t": "任意代理人", "m": "本人から委任を受けて代理人になった人。条文では「委任による代理人」ともいう。", "e": "任意代理人は、本人の許諾を得たときか、やむを得ない事由があるときでなければ、復代理人を選べない。登記の申請の委任による代理人の権限は、本人が死亡しても消えない。", "c": "c55_15.html", "ct": "18 章「代理」"}, "toki-jiko-shomei": {"t": "登記事項証明書", "m": "登記記録の内容を登記官が証明した書面。法人の登記事項証明書は代表者が誰かを示すのに使い、不動産の登記事項証明書は他の登記所の管轄にある不動産の状態を示すのに使う。", "e": "会社法人等番号を持たない法人の代表者の資格を証する情報。支配人が申請するときの権限を証する情報。区分建物の表題登記で、敷地権の目的である土地が他の登記所の管轄にあるときに添える土地の登記事項証明書。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "chosashi-hokoku": {"t": "調査士報告方式", "m": "土地家屋調査士等が代理人として電子申請で表示に関する登記を申請するとき、添付情報の基になった書面の提示を原則として求めない取扱い。調査士が書面の原本を確認したことを規則93条ただし書の報告（調査報告情報）の「補足・特記事項」欄に記して提供することが条件で、通達がこの名で呼んでいる。調査報告情報は、規則93条ただし書の「申請に係る不動産の調査に関する報告」で、代理人の土地家屋調査士（法人なら代表者）が作るもの。", "e": "電子申請の肢で出る。委任状のように代理人がスキャナで読み取って電子署名を付けた添付情報は対象になるが、申請人でない第三者が作る承諾に類する情報（表題部所有者の更正の承諾、分筆・合体で権利を消滅させる承諾、地役権設定の範囲を証する情報、共用部分である旨の登記の承諾）は通達の別紙で対象から外れていて、原本の提示を省けない。読み取りは原寸・PDF・300dpi が目安、登録免許税は電子納付による。"}, "denjiteki-kiroku": {"t": "電磁的記録", "m": "電子的・磁気的な方式など、人が見ても直接は読み取れない方式で作られる記録。コンピュータで情報を処理するために使うものをいう。", "e": "登記記録は、一筆の土地又は一個の建物ごとに作られる電磁的記録である。地図を電磁的記録に記録したときは、従前の地図を閉鎖する。書面に書かれた添付情報を電磁的記録にしたものを、添付情報にできる場合がある。その電磁的記録には、作った人の電子署名が要る。"}, "k:使用": {"t": "使用", "m": "使用は、自分で使うことです。収益は、人に貸して賃料を得るように、物から利益を得ることです。処分は、「捨てる」の意味ではなく、売る、人にあげる、取り壊すなど、物や権利を手放したり無くしたりすることです。", "c": "c55_01.html", "ct": "1 章「民法の基本原則」"}, "k:法人": {"t": "法人", "m": "法律の規定によって成立し、基本となるきまり（定款など）で定めた目的の範囲内で、権利を持ち義務を負う、人以外のもの。会社など。", "c": "c55_02.html", "ct": "2 章「権利能力・意思能力」"}, "k:代表者": {"t": "代表者", "m": "法人のために行為をする人を代表者と呼び、株式会社の代表者を代表取締役と呼びます。", "c": "c55_08.html", "ct": "8 章「法人」"}, "k:本人": {"t": "本人", "m": "代わりに法律行為をしてもらう人を本人、本人に代わって法律行為をする人を代理人と呼びます。", "c": "c55_14b.html", "ct": "16 章「詐欺・強迫」"}, "k:法定代理": {"t": "法定代理", "m": "本人が頼むのではなく、法律の定めで代理権が生じる代理を、法定代理と呼びます。", "c": "c55_15.html", "ct": "18 章「代理」"}, "k:復代理": {"t": "復代理", "m": "代理人が、自分に任された行為をさせるために、さらに代理人を選ぶことを復代理と呼び、選ばれた人を復代理人と呼びます。", "c": "c55_15c.html", "ct": "20 章「復代理・代理権の消滅」"}, "k:添付": {"t": "添付", "m": "付合・混和・加工をまとめて、添付と呼びます。", "c": "c56_16.html", "ct": "47 章「所有権の取得（無主物・付合・加工）」"}, "k:不動産登記法": {"t": "不動産登記法", "m": "不動産の表示と、不動産についての権利を、登記で公示するための仕組みを定める法律。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "k:登記簿": {"t": "登記簿", "m": "登記記録をおさめる帳簿を、登記簿と呼びます。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "k:登記事項": {"t": "登記事項", "m": "登記は、登記官が、登記簿に登記事項（登記記録として登記すべき事柄）を記録することでします。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "k:所在": {"t": "所在", "m": "土地の所在は、土地のある市・区・郡・町・村と字（あざ。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}}, "skip": ["不動産", "一不動産一登記記録", "非課税"]}</script>
+<script>document.querySelectorAll('.q button').forEach(b=>b.addEventListener('click',()=>{const q=b.closest('.q');q.classList.add('done');q.querySelectorAll('button').forEach(x=>x.classList.toggle('ok',x.hasAttribute('data-ok')));if(!b.hasAttribute('data-ok'))b.classList.add('ng');}));
+const bar=document.querySelector('.bar .prog i'),now=document.querySelector('.bar .now'),hs=[...document.querySelectorAll('.sheet h2')];
+function upd(){const d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?100*d.scrollTop/m:0)+'%';let c='';for(const x of hs){if(x.getBoundingClientRect().top<120)c=x.dataset.t||'';}now.textContent=c;}
+addEventListener('scroll',upd,{passive:true});upd();
+// 用語の小窓。本文に出てくる用語集の語（やさしい版と同じ用語集）に点線を引き、押すと意味を下に出す。
+// 同じ語は、場面ごと（場面の無い章は節ごと）に最初の 1 回。見出し・リンク・ボタン・過去問の一覧・図・表の見出しの中は対象にしない。
+// 太字（その場で教えている語）には点線を引かず、その場面ではもう引かない。教科書の章で教えた語は、小窓に「教えた章」へのリンクが出る。
+(function () {
+  if (!window.YG) return;
+  const A = YG.alias, E = YG.ent;
+  const SK = new Set(YG.skip || []);   // 中に用語を含むが別の語（不動産の中の「動産」など）。先に食わせて、小窓にしない
+  const ks = Object.keys(A).concat([...SK]).sort((a, b) => b.length - a.length);
+  if (!ks.length) return;
+  const re = new RegExp(ks.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g');
+  const NG = 'a,button,summary,.meta,.labs,svg,h1,h2,h3,th,.bamen,.yg,.saki,nav,.stat,.kick,script,style';
+  document.querySelectorAll('.hero,.sheet').forEach(sec => {
+    let seen = new Set();
+    const w = document.createTreeWalker(sec, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+      acceptNode: n => n.nodeType === 1
+        ? (n.classList.contains('bamen') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP)   // 場面の区切りだけ拾う
+        : ((n.parentElement && n.parentElement.closest(NG)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT)
+    });
+    const ns = []; while (w.nextNode()) ns.push(w.currentNode);
+    ns.forEach(n => {
+      if (n.nodeType === 1) { seen = new Set(); return; }   // 場面が変わったら、もう一度引く
+      const s = n.nodeValue; let last = 0, f = null, m; re.lastIndex = 0;
+      const futo = n.parentElement.tagName === 'B';
+      while ((m = re.exec(s))) {
+        if (SK.has(m[0])) continue;
+        const id = A[m[0]]; if (seen.has(id)) continue; seen.add(id);
+        if (futo) continue;
+        f = f || document.createDocumentFragment();
+        f.append(s.slice(last, m.index));
+        const b = document.createElement('span'); b.className = 'yg'; b.tabIndex = 0; b.setAttribute('role', 'button'); b.dataset.y = id; b.textContent = m[0];
+        f.append(b); last = m.index + m[0].length;
+      }
+      if (f) { f.append(s.slice(last)); n.replaceWith(f); }
+    });
+  });
+  const p = document.createElement('div'); p.id = 'ygp'; p.hidden = true; p.setAttribute('role', 'dialog'); document.body.append(p);
+  function show(el) {
+    const e = E[el.dataset.y]; if (!e) return;
+    p.textContent = '';
+    const t = document.createElement('b'); t.textContent = e.t;
+    const m = document.createElement('p'); m.textContent = e.m; p.append(t, m);
+    if (e.e) { const x = document.createElement('p'); x.className = 'e'; x.textContent = e.e; p.append(x); }
+    if (e.c) { const a = document.createElement('a'); a.className = 'c'; a.href = e.c; a.textContent = e.ct + ' で学んだ語 ›'; p.append(a); }
+    const c = document.createElement('button'); c.type = 'button'; c.textContent = '閉じる'; c.addEventListener('click', () => { p.hidden = true; }); p.append(c);
+    p.hidden = false;
+  }
+  document.addEventListener('click', ev => {
+    const y = ev.target.closest('.yg'); if (y) { show(y); return; }
+    if (!ev.target.closest('#ygp')) p.hidden = true;
+  });
+  document.addEventListener('keydown', ev => {
+    if (ev.key === 'Escape') p.hidden = true;
+    if (ev.key === 'Enter' && document.activeElement && document.activeElement.classList.contains('yg')) show(document.activeElement);
+  });
+})();
+</script>
+</html>

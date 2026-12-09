@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>81 章 遺留分と特別の寄与｜民法の教科書｜ちょらぼ</title>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C34PHRSJN4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-C34PHRSJN4");
+  </script>
+<meta name="description" content="土地家屋調査士試験の無料教科書（民法・相続）。81 章「遺留分と特別の寄与」。遺留分の割合と放棄／遺留分侵害額請求権／特別の寄与">
+<meta name="robots" content="index,follow">
+<meta name="bingbot" content="noindex">
+<link rel="canonical" href="https://cholabo.com/kyokasho/c59_12.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ちょらぼ">
+<meta property="og:title" content="81 章 遺留分と特別の寄与｜ちょらぼ教科書">
+<meta property="og:description" content="土地家屋調査士試験の無料教科書（民法・相続）。81 章「遺留分と特別の寄与」。遺留分の割合と放棄／遺留分侵害額請求権／特別の寄与">
+<meta property="og:url" content="https://cholabo.com/kyokasho/c59_12.html">
+<meta property="og:image" content="https://cholabo.com/ogimage.png"><meta property="og:locale" content="ja_JP">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>/* 教科書の段の見た目（build/kyokasho_kyo.py が各章に埋め込む）。2026-11-20
+   方針: 色は 3 つまで（緑＝決まり、金＝見方、藍＝基本の考え）。枠線と色面を減らし、余白と文字の大きさで区別する。 */
+:root{
+  --paper:#f6f4ef; --sheet:#fff; --ink:#22262b; --sub:#6b7078; --faint:#9a9ea5; --line:#e7e3da;
+  --green:#1d6b57; --green-w:#eef5f1; --gold:#9a6d12; --gold-w:#fbf5e4; --indigo:#434c9c; --indigo-w:#f1f2fa;
+  --maru:#c0392b; --batsu:#2b4bb0;
+  --serif:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+  --sans:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic UI","Noto Sans JP",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.95;-webkit-font-smoothing:antialiased;font-feature-settings:"palt"}
+a{color:var(--green)}
+main{max-width:700px;margin:0 auto;padding:0 16px 80px}
+
+/* 上の帯: いまの章と、どこまで読んだか */
+.bar{position:sticky;top:0;z-index:10;background:rgba(246,244,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:700px;margin:0 auto;padding:10px 16px 9px;display:flex;align-items:baseline;gap:10px;font-size:13px;color:var(--sub)}
+.bar b{font-family:var(--serif);font-size:15px;color:var(--ink);letter-spacing:.04em}
+.bar .now{margin-left:auto;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:55%}
+.bar .prog{height:2px;background:transparent}.bar .prog i{display:block;height:2px;width:0;background:var(--green);transition:width .1s linear}
+
+/* 章の頭 */
+.hero{padding:44px 4px 20px}
+.hero .kick{font-size:12.5px;letter-spacing:.18em;color:var(--green);font-weight:700}
+.hero h1{font-family:var(--serif);font-size:38px;font-weight:700;letter-spacing:.08em;line-height:1.3;margin:6px 0 10px}
+.hero .sub{color:var(--sub);font-size:15px;line-height:1.8;margin:0 0 16px}
+.hero .stat{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--sub);padding-top:14px;border-top:1px solid var(--line)}
+.hero .stat b{font-family:var(--serif);font-size:20px;color:var(--ink);margin-right:3px;font-weight:700}
+.hero .iri{display:block;margin-top:14px;font-size:13px;line-height:1.6;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:8px 14px;background:var(--sheet)}
+.hero .iri:before{content:"先に読む";display:block;font-size:11px;letter-spacing:.12em;color:var(--faint)}
+.hero .iri:after{content:" ›";color:var(--green)}
+
+.sheet{background:var(--sheet);border-radius:18px;padding:26px 24px 24px;margin:18px 0;box-shadow:0 1px 2px rgba(40,35,20,.04),0 8px 24px -12px rgba(40,35,20,.10)}
+.sheet.fig0{padding:18px 24px 14px}
+.figcap{font-size:12.5px;color:var(--sub);text-align:center;line-height:1.7;margin:6px 0 0}
+.fig{display:block;margin:16px auto;max-width:100%;height:auto}
+
+.toc{padding:18px 24px}
+.toc .t{font-size:12px;letter-spacing:.14em;color:var(--faint)}
+.toc ol{list-style:none;margin:6px 0 0;padding:0;counter-reset:t}
+.toc li{counter-increment:t;border-top:1px solid var(--line)}.toc li:first-child{border-top:0}
+.toc a{display:flex;gap:12px;align-items:baseline;padding:9px 0;color:var(--ink);text-decoration:none;font-size:15px}
+.toc a:before{content:counter(t);font-family:var(--serif);font-size:15px;color:var(--green);width:1.2em;text-align:center}
+.toc a .n{margin-left:auto;font-size:12px;color:var(--faint)}
+
+/* 節 */
+.sheet h2{font-family:var(--serif);font-size:23px;font-weight:700;letter-spacing:.05em;line-height:1.5;margin:0 0 14px;display:flex;gap:12px;align-items:center}
+.sheet h2 .num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font-family:var(--sans);font-size:14px;font-weight:700;display:grid;place-items:center;letter-spacing:0}
+.sheet.yomi h2 .num{background:var(--faint)}
+.sheet.yomi h2:after{content:"読みもの";font-family:var(--sans);font-size:11px;font-weight:400;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:0 9px;letter-spacing:.08em}
+.sheet h3{font-size:15px;margin:22px 0 4px;color:var(--sub)}
+p{margin:14px 0}
+.koe,.hook{margin:18px 0 10px}
+
+/* 決まりの文 */
+.rule{position:relative;margin:16px 0 8px;padding:14px 16px 9px 20px;background:var(--green-w);border-radius:12px;font-weight:600;font-size:16.5px;line-height:1.85}
+.rule:before{content:"";position:absolute;left:8px;top:16px;bottom:14px;width:3px;border-radius:2px;background:var(--green)}
+.rule .meta{display:block;margin-top:5px;font-size:11.5px;font-weight:400;color:var(--faint);line-height:1.6}
+.rule .meta a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+.rule .meta summary{cursor:pointer;list-style:none}.rule .meta summary::-webkit-details-marker{display:none}
+.rule .meta .kq{color:var(--green);font-weight:600;white-space:nowrap;margin-left:2px}
+.rule .meta .kq:after{content:" ▾"}.rule .meta[open] .kq:after{content:" ▴"}
+.rule .meta ul{list-style:none;margin:8px 0 6px;padding:10px 12px;background:#fff;border-radius:10px;font-size:13px;color:#4a4f57;line-height:1.75}
+.rule .meta li{margin:0 0 10px}.rule .meta li:last-child{margin:0}
+.rule .meta .lab{font-weight:700;color:var(--green);text-decoration:none}
+.rule .meta .ans{font-weight:700;margin-left:4px}.rule .meta .o{color:var(--maru)}.rule .meta .x{color:var(--batsu)}
+.ctx{color:var(--faint)}
+
+/* 理由 */
+.why2{margin:6px 0 12px 20px;font-size:14.5px;color:#4a4f57;line-height:1.85}
+.why2 b,.why2 summary{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--green);margin-right:8px}
+.why2.tatamu{margin-top:0}.why2.tatamu summary{cursor:pointer;list-style:none;display:inline-block;color:var(--faint);font-weight:400;letter-spacing:.06em}
+.why2.tatamu summary::-webkit-details-marker{display:none}
+.why2.tatamu summary:after{content:" ▾"}.why2.tatamu[open] summary:after{content:" ▴"}
+.why2.tatamu[open] summary{display:block;color:var(--green);font-weight:700;letter-spacing:.12em}
+
+/* 出題・あとでつながる */
+.deru,.ato{margin:12px 0;padding:10px 0 0;border-top:1px dashed var(--line);font-size:13.5px;color:#4a4f57;line-height:1.8}
+.deru b,.ato b{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;margin-right:8px;color:var(--green)}
+.ato b{color:var(--sub)}
+.deru .labs{display:block;font-size:11.5px;color:var(--faint);margin-top:2px}.deru .labs a{color:var(--faint);text-underline-offset:3px}
+
+/* 見方・基本の考え */
+.back,.kangae{margin:16px 0;padding:12px 16px;border-radius:12px;font-size:14.5px;line-height:1.85}
+.back{background:var(--gold-w)}.back a{color:var(--gold);font-weight:700;text-decoration:none;font-size:14.5px}
+.kangae{background:var(--indigo-w)}.kangae b{color:var(--indigo)}.kangae a{font-size:12px;color:var(--indigo);margin-left:6px;text-decoration:none;white-space:nowrap}
+
+/* 確かめ */
+.q{margin:20px 0 6px;padding:16px 18px 14px;border:1.5px solid var(--line);border-radius:16px;background:#fdfcfa}
+.q>b{display:inline-block;font-size:11px;letter-spacing:.14em;color:#fff;background:var(--ink);border-radius:999px;padding:1px 11px;margin-bottom:6px;font-weight:700}
+.q br:first-of-type{display:none}
+.q .btns{display:flex;gap:10px;margin-top:10px}
+.q button{flex:1;height:46px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-size:20px;font-family:var(--sans);color:var(--ink);cursor:pointer;transition:background .15s,border-color .15s}
+.q button:hover{border-color:#bbb}
+.q.done button.ok{background:#e4f3ea;border-color:#7dbf9c;font-weight:700}
+.q.done button.ng{background:#fbe3e1;border-color:#e3a39c}
+.chu{display:block;color:#9a6d12;font-size:12.5px;line-height:1.7;margin-top:2px}
+.kakomon .q{margin:14px 0 4px}.kakomon .q>b{background:var(--green)}
+.q .kr{display:block;margin:6px 0 4px;padding-left:10px;border-left:3px solid var(--line);color:var(--ink)}.q a.ap{font-size:12.5px;color:var(--green);text-decoration:none;font-weight:700}
+.q .ans{display:none;margin-top:10px;font-size:14px;line-height:1.8;color:#4a4f57}.q.done .ans{display:block}
+
+/* まとめ・表 */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.7;margin:10px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+thead th,tr:first-child th{font-size:12px;color:var(--sub);font-weight:700;letter-spacing:.06em;border-bottom:1.5px solid var(--ink)}
+tr:not(:first-child) th:first-child{color:var(--sub);font-weight:600;white-space:nowrap}
+table{table-layout:auto;word-break:break-all;overflow-wrap:anywhere}
+.matome h2 .num{background:var(--ink)}
+.shiten{margin:6px 0 18px;padding:14px 16px 8px;border-radius:12px;background:var(--green-w)}
+.shiten h3{margin:0 0 6px;font-size:12px;color:var(--green);letter-spacing:.08em}
+.shiten ol{margin:0;padding-left:1.3em}.shiten li{margin:0 0 10px;font-size:14.5px;line-height:1.85}
+.shiten li b{display:block}
+/* 過去問に出ていない決まり（11/24 夜）: 最初の畳んだ版の見た目で、畳まない。灰色の小さな札に、決まりの文を箇条で */
+.hoka{margin:22px 0 4px;padding:12px 16px 8px;border-radius:12px;background:var(--paper)}
+.hoka .hoka-t{font-size:14px;font-weight:700;color:var(--sub)}
+.hoka p{font-size:13px;color:var(--sub);line-height:1.8;margin:6px 0 8px}
+.hoka ul{margin:0;padding-left:1.2em}.hoka li{font-size:14px;line-height:1.85;margin:0 0 8px}
+.hoka li .src{font-size:11.5px;color:var(--faint);white-space:nowrap}.hoka li .src a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+
+.foot{display:flex;justify-content:space-between;gap:12px;margin:26px 0 10px;font-size:14px}
+.foot a,.foot span{flex:1;padding:14px 16px;border-radius:14px;background:var(--sheet);text-decoration:none;color:var(--ink);box-shadow:0 1px 2px rgba(40,35,20,.04)}
+.foot small{display:block;font-size:11px;color:var(--faint);letter-spacing:.1em}
+.foot .next{text-align:right}.foot span{color:var(--faint)}
+.note{font-size:12px;color:var(--faint);line-height:1.8;margin:18px 4px}
+small{color:var(--sub)}
+
+@media (max-width:480px){
+  body{font-size:15.5px}.hero{padding-top:30px}.hero h1{font-size:31px}
+  .sheet{padding:22px 18px 20px;border-radius:16px}.sheet h2{font-size:20.5px}
+  .rule{font-size:16px}
+}
+.rule.saikei{background:#f6f5f1}.rule.saikei:before{background:var(--faint)}.rule .meta .sk{color:var(--sub)}
+.kj{display:flex;gap:10px;flex-wrap:wrap}.kj a{font-size:13.5px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 14px;color:var(--green);background:#fff}
+.sheet h3{font-size:13px;letter-spacing:.1em;color:var(--sub);margin:26px 0 2px;padding-top:14px;border-top:1px solid var(--line)}
+.saki{font-size:12px;color:var(--sub);margin:-2px 0 10px 20px}.saki:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:6px;vertical-align:1px}
+td.grp{font-size:12.5px;font-weight:700;color:var(--green);letter-spacing:.04em;padding-top:16px;border-bottom:1px solid var(--green)}
+table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:38%}
+/* スマホ幅の表（11/22 管理人「スマホだとやたら縦長になる」）: 行の見出しを折り返し、列の幅を決める。札の余白にはみ出して幅をかせぐ。列の数の class（c2〜c5）は build が付ける */
+@media (max-width:520px){
+  table{table-layout:fixed;font-size:13px;line-height:1.6;width:calc(100% + 20px);margin:10px -10px;word-break:normal;line-break:strict}
+  th,td{padding:8px 5px}
+  thead th,tr:first-child th{font-size:11.5px;letter-spacing:0}
+  tr:not(:first-child) th:first-child,table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:auto}
+  table.c2 tr:first-child>:first-child{width:30%}
+  table.c2.sakai tr:first-child>:first-child{width:38%}
+  table.c3 tr:first-child>:first-child{width:23%}
+  table.c4 tr:first-child>:first-child{width:25%}
+  table.c5 tr:first-child>:first-child{width:22%}
+  table.c3,table.c4,table.c5{font-size:12.5px}
+}
+
+/* 用語の小窓 */
+.yg{border-bottom:1px dotted currentColor;cursor:help}
+.yg:focus-visible{outline:2px solid #6b8e4e;outline-offset:2px;border-radius:3px}
+#ygp{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;width:min(560px,calc(100% - 24px));max-height:60vh;overflow:auto;background:#fffdf6;color:#222;border:1px solid #cfc7b0;border-radius:14px;padding:14px 16px 12px;box-shadow:0 10px 34px rgba(0,0,0,.2);z-index:60;font-size:14px;line-height:1.75}
+#ygp[hidden]{display:none}
+#ygp b{display:block;font-size:15px;margin-bottom:4px}
+#ygp p{margin:0 0 6px}
+#ygp p.e{color:#555;font-size:13px}
+#ygp a.c{display:block;margin:2px 0 0;font-size:13px;color:#1d6b57;text-decoration:none;font-weight:700}
+#ygp button{display:block;margin:6px 0 0 auto;border:1px solid #cfc7b0;background:#fff;border-radius:8px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}
+
+/* ことばの箱（まぎらわしい語を並べて説明する） */
+dl.kotoba{margin:18px 0;padding:12px 16px 6px;background:#f7f5ee;border:1px solid #e3ddc9;border-radius:12px}
+dl.kotoba .kt{font-size:12px;letter-spacing:.12em;color:#7a6f52;margin-bottom:6px}
+dl.kotoba dt{font-weight:700;margin-top:8px}
+dl.kotoba dd{margin:2px 0 8px;line-height:1.8}
+
+/* 話の場面 */
+.bamen{margin:34px 0 12px;padding-top:18px;border-top:1px solid #e6e1d2;font-family:"Shippori Mincho",serif;font-weight:700;font-size:19px;line-height:1.5}
+.bamen > span:first-child{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-size:12px;font-weight:500;letter-spacing:.14em;color:#8a7a4f;margin-bottom:2px}
+h2 + .bamen{border-top:0;padding-top:0;margin-top:14px}
+p.ketsu{margin:14px 0;padding:10px 14px;border-left:4px solid #c9a44a;background:#fbf7ea;border-radius:0 10px 10px 0;font-weight:500}
+.sheet > .bamen:first-child{border-top:0;padding-top:0;margin-top:4px}
+/* 11/26 過去問の無い単元のまとめ: 区切りは場面と同じ、札は欄と同じ見た目（場面の中なので、上の余白だけ詰める） */
+.hoka.fuda{margin:14px 0 4px}
+.bamen.tangen > span:first-child{color:var(--sub)}
+/* 11/27 見本: 2 周目に回す所（過去問に出ていない単元のまとめ・章末の欄）を、題だけ出して折りたたむ */
+details.tatamu{margin:26px 0 10px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper)}
+details.tatamu > summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:10px;padding:12px 14px;font-size:15px;line-height:1.5}
+details.tatamu > summary::-webkit-details-marker{display:none}
+details.tatamu > summary:after{content:"開く";margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu[open] > summary:after{content:"閉じる"}
+details.tatamu > summary .nishu{flex:none;font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff}
+details.tatamu > summary b{font-family:"Shippori Mincho",serif;font-size:16px}
+details.tatamu > summary em{font-style:normal;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu .tatamu-in{padding:0 14px 12px}
+details.tatamu .tatamu-in > p.koe:first-child{margin-top:4px}
+details.tatamu .hoka.fuda{background:#fff}
+.toc a .n{margin-left:auto}
+details.tatamu.ko{margin:14px 0 4px}
+details.tatamu.ko > summary b{font-family:inherit;font-size:14px;font-weight:700;color:var(--sub)}
+.nishu-note{margin:14px 0 0;padding:10px 14px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper);font-size:14px;line-height:1.8;color:var(--sub)}
+.nishu-note .nishu{font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff;margin-right:8px;white-space:nowrap}
+.sheet.matome > details.tatamu{margin:0}
+</style>
+<div class="bar"><div class="in"><a href="/" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">トップ</a><a href="./" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">目次</a><span>民法</span><b>遺留分と特別の寄与</b><span class="now"></span></div><div class="prog"><i></i></div></div>
+<main>
+<header class="hero"><div class="kick">教科書　民法</div><h1>遺留分と特別の寄与</h1>
+<p class="sub">兄弟姉妹以外の相続人に残される取り分（遺留分）と、それが侵害されたときのお金の請求を見ます。相続人でない親族が、療養看護などで尽くしたときの特別の寄与も見ます。</p>
+<p class="nishu-note"><span class="nishu">2 周目</span>この章の決まりは、これまでの過去問に出ていません。1 周目は、読まずに先へ進んでかまいません。</p>
+<div class="stat"><span><b>14</b>決まり</span><span><b>0</b>過去問の肢</span><span><b>0</b>確かめ</span></div>
+</header>
+<nav class="sheet toc"><div class="t">この章の流れ</div><ol><li><a href="#b51">遺留分の割合と放棄<span class="n">2 周目</span></a></li><li><a href="#b52">遺留分侵害額請求権<span class="n">2 周目</span></a></li><li><a href="#b53">特別の寄与<span class="n">2 周目</span></a></li></ol></nav>
+<section class="sheet" id="s1">
+<details class="tatamu" id="b51"><summary><span class="nishu">2 周目</span><b>遺留分の割合と放棄</b><em>決まり 3</em></summary><div class="tatamu-in"><p class="koe">兄弟姉妹以外の相続人は、遺留分を持ちます。遺留分を持つ相続人を遺留分権利者と呼びます。遺留分の額は、遺留分を算定するための財産の価額に、直系尊属だけが相続人のときは 3 分の 1、それ以外のときは 2 分の 1 を掛けて出します。相続人が数人いるときは、この割合に、各自の法定相続分（相続の効力と相続分の章）を掛けます。兄弟姉妹には、遺留分がありません。相続開始前に遺留分を放棄するには、家庭裁判所の許可が要ります。</p><table class="c3"><tr><th>相続人</th><th>掛ける割合</th><th>各自の遺留分（法定相続分を掛けたもの）</th></tr><tr><th>直系尊属だけ（父母）</th><td>3 分の 1</td><td>父と母が、6 分の 1 ずつ</td></tr><tr><th>配偶者と子二人</th><td>2 分の 1</td><td>配偶者が 4 分の 1、子が 8 分の 1 ずつ</td></tr><tr><th>配偶者と父母</th><td>2 分の 1</td><td>配偶者が 3 分の 1、父と母が 12 分の 1 ずつ</td></tr></table><div class="hoka fuda"><div class="hoka-t">この単元の条文（3）</div><ul><li id="mt-sozoku-iryubun-kenrisha">兄弟姉妹以外の相続人は、遺留分を有する。 <span class="src"><span title="民法1042条1項">民法1042条1項</span></span></li><li id="mt-sozoku-iryubun-wariai-santei">遺留分は、遺留分を算定するための財産の価額に、直系尊属のみが相続人であるときは3分の1、それ以外のときは2分の1を乗じた額であり、相続人が数人あるときは、この割合に各自の法定相続分を乗じる。 <span class="src"><span title="民法1042条1項">民法1042条1項</span>・<span title="民法1042条2項">民法1042条2項</span></span></li><li id="minpo-sozoku-iryubun-houki">相続開始前の遺留分の放棄は家庭裁判所の許可を受けたときに限り効力を生じ、共同相続人の一人が遺留分を放棄しても他の共同相続人の遺留分には影響しない。 <span class="src"><span title="民法1049条1項">民法1049条1項</span>・<span title="民法1049条2項">民法1049条2項</span></span></li></ul></div></div></details><details class="tatamu" id="b52"><summary><span class="nishu">2 周目</span><b>遺留分侵害額請求権</b><em>決まり 7</em></summary><div class="tatamu-in"><p class="koe">被相続人が遺贈や贈与をしたために、遺留分権利者の受ける額が、遺留分に足りなくなることがあります。このとき、遺留分権利者とその承継人は、受遺者（特定財産承継遺言で財産を受け継いだ相続人や、相続分の指定を受けた相続人を含みます）や受贈者に、遺留分侵害額（遺留分を侵害された額）に当たるお金の支払を請求できます。この権利を遺留分侵害額請求権と呼びます。遺留分を出す元になる財産は、相続開始の時の財産に一定の贈与を足し、債務を引いて出します。</p><table class="c2"><tr><th></th><th>遺留分を算定するための財産</th></tr><tr><th>元になる額</th><td>被相続人が相続開始の時に持っていた財産の価額</td></tr><tr><th>足す</th><td>相続開始前の 1 年間にした贈与の価額</td></tr><tr><th>足す（損害を知ってした贈与）</th><td>当事者双方が遺留分権利者に損害を加えると知ってした贈与は、1 年より前のものも</td></tr><tr><th>足す（相続人への贈与）</th><td>婚姻・養子縁組のため、または生計の資本としての贈与は、相続開始前の 10 年間のもの</td></tr><tr><th>引く</th><td>債務の全額</td></tr></table><div class="hoka fuda"><div class="hoka-t">請求と、算定の財産（3）</div><ul><li id="minpo-sozoku-iryubun-kinsen-seikyu">遺留分権利者とその承継人は、受遺者又は受贈者に対し、遺留分侵害額に相当する金銭の支払を請求することができる。 <span class="src"><span title="民法1046条1項">民法1046条1項</span></span></li><li id="minpo-sozoku-iryubun-santei-zaisan">遺留分を算定するための財産の価額は、被相続人が相続開始の時に有した財産の価額に贈与した財産の価額を加え、そこから債務の全額を控除した額である。 <span class="src"><span title="民法1043条1項">民法1043条1項</span></span></li><li id="minpo-sozoku-iryubun-zoyo-kikan">遺留分を算定するための財産に加える贈与は相続開始前の1年間にしたものに限られるが、当事者双方が遺留分権利者に損害を加えることを知ってした贈与はそれより前のものも加え、相続人に対する婚姻・養子縁組・生計の資本としての贈与は相続開始前の10年間のものを加える。 <span class="src"><span title="民法1044条1項">民法1044条1項</span>・<span title="民法1044条3項">民法1044条3項</span></span></li></ul></div><div class="hoka fuda"><div class="hoka-t">だれが負担するか・期限・消滅（4）</div><ul><li id="mt-sozoku-iryubun-futan-junjo">受遺者又は受贈者は、遺贈又は贈与の目的の価額（相続人であるときは自己の遺留分額を控除した額）を限度として、①受遺者と受贈者とがあるときは受遺者が先に、②受遺者が複数あるとき又は同時にされた贈与の受贈者が複数あるときは目的の価額の割合に応じて（遺言者が遺言で別段の意思を表示したときはそれに従う）、③それ以外で受贈者が複数あるときは後の贈与の受贈者から順次前の贈与の受贈者が、遺留分侵害額を負担する。 <span class="src"><span title="民法1047条1項">民法1047条1項</span></span></li><li id="mt-sozoku-iryubun-kigen-kyoyo">遺留分侵害額の請求を受けた受遺者又は受贈者の請求により、裁判所は、負担する債務の全部又は一部の支払につき相当の期限を許与することができる。 <span class="src"><span title="民法1047条5項">民法1047条5項</span></span></li><li id="mp-sozoku-iryubun-kikan">遺留分侵害額の請求権は、遺留分権利者が相続の開始及び遺留分を侵害する贈与又は遺贈があったことを知った時から一年間行使しないとき、又は相続開始の時から十年を経過したときは、消滅する。 <span class="src"><span title="民法1048条">民法1048条</span></span></li><li id="mt-sozoku-iryubun-daii-fuka">遺留分侵害額請求権は、遺留分権利者がこれを第三者に譲渡するなど権利行使の確定的意思を外部に表明したと認められる特段の事情がある場合を除き、債権者代位の目的とすることができない。 <span class="src"><a href="https://cholabo.jp/jobun/minpo423.html" target="_blank" rel="noopener" title="民法423条1項">民法423条1項</a>・<span title="民法1046条1項">民法1046条1項</span>・<span title="最判平13.11.22">最判平13.11.22</span></span></li></ul></div></div></details><details class="tatamu" id="b53"><summary><span class="nishu">2 周目</span><b>特別の寄与</b><em>決まり 4</em></summary><div class="tatamu-in"><p class="koe">ただで療養看護などの労務を提供して、被相続人の財産の維持や増加に特別の寄与をした被相続人の親族は、相続開始後、相続人に、寄与に応じたお金の支払を請求できます。このお金を特別寄与料、請求できる親族を特別寄与者と呼びます。相続人、相続の放棄をした人、相続欠格に当たる人、廃除で相続権を失った人は、除かれます。話合いが調わないときや、話合いができないときは、決まった期間のうちなら、家庭裁判所に、話合いに代わる処分を求められます。</p><div class="hoka fuda"><div class="hoka-t">この単元の条文（4）</div><ul><li id="mp-sozoku-tokubetsu-kiyo">被相続人に対して無償で療養看護その他の労務を提供したことにより被相続人の財産の維持又は増加について特別の寄与をした親族（相続人・相続の放棄をした者・欠格者・被廃除者を除く）は、相続の開始後、相続人に対し、寄与に応じた特別寄与料の支払を請求することができる。 <span class="src"><span title="民法1050条1項">民法1050条1項</span></span></li><li id="mt-sozoku-tokubetsu-kiyo-shobun">特別寄与料の支払について当事者間に協議が調わないとき又は協議をすることができないときは、特別寄与者は家庭裁判所に協議に代わる処分を請求することができるが、特別寄与者が相続の開始及び相続人を知った時から六か月を経過したとき、又は相続開始の時から一年を経過したときは、請求することができない。 <span class="src"><span title="民法1050条2項">民法1050条2項</span></span></li><li id="mt-sozoku-tokubetsu-kiyo-gaku">家庭裁判所は、寄与の時期・方法・程度、相続財産の額その他一切の事情を考慮して特別寄与料の額を定め、特別寄与料の額は、被相続人が相続開始の時に有した財産の価額から遺贈の価額を控除した残額を超えることができない。 <span class="src"><span title="民法1050条3項">民法1050条3項</span>・<span title="民法1050条4項">民法1050条4項</span></span></li><li id="mt-sozoku-tokubetsu-kiyo-futan">相続人が数人あるときは、各相続人は、特別寄与料の額に法定相続分又は指定相続分により算定した自己の相続分を乗じた額を負担する。 <span class="src"><span title="民法1050条5項">民法1050条5項</span></span></li></ul></div></div></details></section>
+<section class="sheet matome"><details class="tatamu"><summary><span class="nishu">2 周目</span><b>この章のまとめ</b></summary><div class="tatamu-in"><div class="shiten"><h3>この章を通して</h3><ol><li><b>兄弟姉妹以外の相続人には、遺留分がある。</b>遺留分を算定するための財産の価額に、直系尊属だけが相続人のときは 3 分の 1、それ以外のときは 2 分の 1 を掛け、相続人が数人いれば、各自の法定相続分を掛けます。</li><li><b>相続開始前の遺留分の放棄には、家庭裁判所の許可が要る。</b>一人が放棄しても、ほかの共同相続人の遺留分は変わりません。</li><li><b>遺留分が侵害されたら、お金の支払を請求する。</b>受遺者や受贈者に、遺留分侵害額に当たる金銭の支払を請求します。相続の開始と侵害する贈与・遺贈を知った時から 1 年間行使しないとき、または相続開始の時から 10 年を経過したときは、消滅します。</li><li><b>相続人でない親族も、特別の寄与をすれば、お金を請求できる。</b>ただで療養看護などの労務を提供して、被相続人の財産の維持や増加に特別の寄与をした親族は、相続人に特別寄与料を請求できます（相続人・相続の放棄をした人・相続欠格に当たる人・廃除された人を除く）。</li></ol></div></div></details></section>
+<div class="foot"><a class="prev" href="c59_11.html"><small>前</small>配偶者居住権</a><a class="next" href="c01_00.html"><small>次の章</small>登記のきほん</a></div>
+
+<section class="sheet koe-box" id="koe">
+<style>
+.koe-box{margin-top:28px}
+.koe-box h2{font-family:var(--serif);font-size:18px;margin:0 0 6px}
+.koe-box p{font-size:14px;color:var(--sub);margin:0 0 10px}
+.koe-box textarea{width:100%;min-height:96px;font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);resize:vertical}
+.koe-box button{margin-top:8px;font:inherit;font-weight:700;font-size:14px;padding:8px 18px;border-radius:999px;border:1px solid var(--green);background:var(--green);color:#fff;cursor:pointer}
+.koe-box button:disabled{opacity:.5}
+.koe-box .st{font-size:13px;color:var(--sub);margin-top:6px;min-height:1.4em}
+a[data-mada]{pointer-events:none;opacity:.55}
+a[data-mada] small:after{content:"（準備中）"}
+</style>
+<h2>分かりにくい所・誤りを教えてください</h2>
+<p>作成中の公開版です。分かりにくい所や誤りに気づいたら、場面や節の番号を添えて送ってください（名前は要りません）。</p>
+<form id="koe-form"><textarea id="koe-t" maxlength="500" placeholder="例）節 2 の「〜」が分かりにくい"></textarea><br><button id="koe-b" type="submit">送る</button><div class="st" id="koe-s" aria-live="polite"></div></form>
+<script>
+(function(){
+  var f=document.getElementById('koe-form'),t=document.getElementById('koe-t'),b=document.getElementById('koe-b'),s=document.getElementById('koe-s');
+  f.addEventListener('submit',function(e){e.preventDefault();var v=t.value.trim();if(!v){s.textContent='書いてから送ってください。';return;}
+    b.disabled=true;s.textContent='送信中…';
+    fetch('https://script.google.com/macros/s/AKfycbykTsPoM-VFHtSWZUmS-TTqZyi7gtJd637B94mw5i_rDgeNtd6_XCRLLTQQ7Z6Fj_x9/exec',{method:'POST',mode:'no-cors',body:new URLSearchParams({questionId:'教科書-c59_12',comment:v.slice(0,500)})})
+      .then(function(){t.value='';s.textContent='送りました。ありがとうございます。';if(window.gtag)gtag('event','kyokasho_koe',{chapter:'c59_12'});})
+      .catch(function(){s.textContent='送れませんでした。通信状態を確かめて、もう一度お試しください。';b.disabled=false;});});
+  document.querySelectorAll('.q button').forEach(function(x){x.addEventListener('click',function(){var q=x.closest('.q');if(q.dataset.sent)return;q.dataset.sent='1';
+    if(window.gtag)gtag('event','kyokasho_kakunin',{chapter:'c59_12',seikai:x.hasAttribute('data-ok')?'1':'0'});});});
+})();
+</script>
+</section>
+</main>
+<script>window.YG={"alias": {"第三者": "daisansha", "承継人": "hokatsu-shokei", "相続人": "sozoku-sozokunin", "親族": "shinzoku-shinto", "承継": "hokatsu-shokei", "債権": "saimusha", "債権者": "saimusha", "法定相続分": "hotei-sozokubun", "代位": "daii", "被相続人": "hisouzokunin", "共同相続": "kyoudou-souzoku", "共同相続人": "kyoudou-souzoku", "相続分": "hotei-sozokubun", "遺贈": "izo", "遺言": "igon", "相続の放棄": "sozoku-hoki", "相続欠格": "sozoku-kekkaku", "廃除": "haijo", "受遺者": "izo", "縁組": "engumi", "直系尊属": "chokkei", "配偶者居住権": "haigusha-kyojuken", "家庭裁判所": "k:家庭裁判所", "価額": "k:価額", "相続の開始": "k:相続の開始", "放棄": "k:放棄", "目的": "k:目的", "期限": "k:期限", "受贈者": "k:受贈者", "無償": "k:無償", "贈与": "k:贈与", "配偶者": "k:配偶者", "直系": "k:直系", "尊属": "k:尊属", "養子縁組": "k:養子縁組", "養子": "k:養子", "婚姻": "k:婚姻", "相続財産": "k:相続財産", "遺留分": "k:遺留分", "相続分の指定": "k:相続分の指定", "生計の資本": "k:生計の資本", "遺言者": "k:遺言者"}, "ent": {"saimusha": {"t": "債務者・債権者", "m": "債務者は、相手に対して物を渡す・お金を払うなどの義務（債務）を負う人。その相手で、それを求めることができる人が債権者。", "e": "贈与の約束なら、物をあげる側が債務者、もらう側が債権者。債務者が約束どおりにしないとき、債権者は損害賠償を請求できる。停止条件付法律行為は、条件が単に債務者の意思のみに係るときは無効になる。", "c": "c55_21.html", "ct": "28 章「時効の援用・放棄」"}, "hotei-sozokubun": {"t": "法定相続分", "m": "遺言で相続分の指定が無いときに、民法が定める相続分。配偶者と子なら2分の1ずつ、配偶者と直系尊属なら3分の2と3分の1、配偶者と兄弟姉妹なら4分の3と4分の1。", "e": "相続人が妻と兄のとき、妻4分の3・兄4分の1（民法900条3号）。遺言で一部の相続人の相続分だけ定めてもよく、残りは法定相続分による（民法902条）。法定相続分を超える部分は登記がなければ第三者に対抗できない（民法899条の2）。", "c": "c59_02.html", "ct": "71 章「代襲相続」"}, "daii": {"t": "代位（代位申請）", "m": "本来の申請人（被代位者）が申請してくれないとき、その人に対して債権を持つ人（代位者）が、自分の権利を守るために本人に代わって登記を申請すること。", "e": "土地の一部を買った人が、売主に代位して分筆を申請する（分筆しないと自分への移転登記ができないから）。抵当権者が順次代位して分筆を申請する。代位できるのは「その登記をしないと自分の権利の登記ができない」関係があるときで、地役権者は一筆の一部にも登記できるので代位できない。申請情報に代位者・被代位者・代位原因を書き、代位原因を証する情報を添える。", "c": "c56_25.html", "ct": "56 章「法定地上権と、抵当権の侵害・利用権」"}, "sozoku-hoki": {"t": "相続放棄", "m": "相続人が家庭裁判所に申述して、相続をしないと決めること。放棄した人は初めから相続人でなかったものとみなされ、その子は代襲しない。", "e": "熟慮期間（知った時から3か月）内に家庭裁判所に申述する（民法915条・938条）。各相続人が単独ででき、他の相続人の承諾は要らない。一度した放棄は期間内でも撤回できない（民法919条1項）。放棄の効果は登記なしで第三者にも及ぶ（最判昭42.1.20）。", "c": "c59_06.html", "ct": "75 章「熟慮期間と単純承認」"}, "daisansha": {"t": "第三者", "m": "当事者以外の人。ただし条文ごとに範囲が違う。民法177条の「第三者」は、登記が無いことを主張する正当な利益のある人に限られ、無権原の占有者や前の所有者は含まない。", "e": "AからBへの売買の後にAから同じ土地を買ったCは177条の第三者（Bは登記がないと負ける）。土地を不法に占有しているDは第三者でない（Bは登記がなくても明渡しを請求できる）。", "c": "c55_06.html", "ct": "6 章「制限行為能力者の相手方の保護」"}, "shinzoku-shinto": {"t": "親族・親等", "m": "親族は、六親等内の血族、配偶者、三親等内の姻族。親等は親族間の世代の数で数え、兄弟姉妹やおじ・おばのような傍系は、一方から共通の祖先までさかのぼり、そこから他方まで下る世代の数で数える。", "e": "親と子は一親等、祖父母・孫・兄弟姉妹は二親等、おじ・おば・甥・姪は三親等、いとこは四親等。登記官は、自分の四親等内の親族が申請人である登記をすることができない（登記官の除斥）。", "c": "c58_01.html", "ct": "67 章「親族と婚姻」"}, "engumi": {"t": "縁組", "m": "養子縁組のこと。縁組の日から、養子と、養親やその血族との間に、血族と同じ親族関係が生じる。", "e": "養子は、縁組の日から養親の親とも血族と同じ関係になるので、養親が先に死亡していれば、養親の親の代襲相続人になる。", "c": "c58_01.html", "ct": "67 章「親族と婚姻」"}, "kyoudou-souzoku": {"t": "共同相続", "m": "相続人が二人以上いて、一緒に相続すること。その相続人を共同相続人という。", "e": "共同相続人の一人が単独名義の登記をして第三者に譲渡しても、他の共同相続人は自分の持分を登記なしで対抗できる。建物の滅失の登記に、他の共同相続人の同意を証する情報を付ける規定はない。", "c": "c55_18.html", "ct": "23 章「無権代理と相続」"}, "sozoku-kekkaku": {"t": "相続欠格", "m": "被相続人や先順位・同順位の相続人を故意に死亡させて刑に処せられた、遺言を偽造・破棄したなど、法律で定めた事由に当たる人が当然に相続人になれなくなること。裁判所の手続は要らない。", "e": "Aの子BがAを殺して刑に処せられたときBは欠格。この場合Bの子Cは代襲相続できる（民法887条2項）。欠格事由は民法891条に列挙されている。", "c": "c59_01.html", "ct": "70 章「相続人」"}, "chokkei": {"t": "直系尊属・直系卑属", "m": "直系は、親子の関係でたどれる親族。自分より上の世代（父母・祖父母）が直系尊属、下の世代（子・孫）が直系卑属。", "e": "相続では、子やその代襲者がいないときに直系尊属が相続人になり、親等の近い者が先になる。父母がいないときの祖父母は、父母を代襲するのではなく、自分が直系尊属として相続人になる。子を代襲できるのは被相続人の直系卑属である者に限られる。", "c": "c59_02.html", "ct": "71 章「代襲相続」"}, "haigusha-kyojuken": {"t": "配偶者居住権", "m": "亡くなった人の配偶者が、相続開始の時に住んでいた亡くなった人の建物の全部を、無償で使用・収益できる権利。遺産の分割で取得するとされたときか、遺贈の目的とされたときに取得する。", "e": "夫の家に住んでいた妻が遺産分割協議で配偶者居住権を、子が建物の所有権を取得する、という分け方ができる。配偶者居住権は不動産登記法で登記できる権利の一つ。表題登記の申請義務を負うのは建物の所有権を取得した者なので、配偶者居住権を取得しただけの人は表題登記の申請義務を負わない。", "c": "c59_11.html", "ct": "80 章「配偶者居住権」"}, "igon": {"t": "遺言", "m": "死後の財産の行き先などを、法律の方式に従って生前に定めておく一方的な意思表示。自筆証書（全文・日付・氏名を自書し押印）、公正証書などの方式がある。15歳になれば一人でできる。", "e": "「年月吉日」の日付は無効（最判昭54.5.31）。押印は指印でもよい。二人以上が同じ証書でした遺言は無効（民法975条）。後の遺言が前の遺言と抵触すれば、その部分は撤回したものとみなす（民法1023条）。「相続させる」遺言は遺産分割方法の指定で、死亡時に当然に承継される。", "c": "c59_08.html", "ct": "77 章「遺言の能力と方式・自筆証書遺言」"}, "haijo": {"t": "廃除", "m": "被相続人が、自分を虐待・侮辱するなど著しい非行のあった推定相続人を、家庭裁判所に請求して相続人から外すこと。遺言でもできる。廃除された人の子は代襲相続する。", "e": "AがBを廃除した後にAが死亡すると、Bは相続できないがBの子Cは代襲してAを相続する。廃除の後にCが生まれていても同じ。遺言による廃除は被相続人の死亡の時にさかのぼって効力を生ずる（民法893条）。", "c": "c59_01.html", "ct": "70 章「相続人」"}, "sozoku-sozokunin": {"t": "相続・相続人", "m": "相続は、亡くなった人（被相続人）の地位を相続人が受け継ぐこと。「相続人その他の一般承継人」のように、一般承継の一つに当たる。", "e": "表題部所有者や所有権の登記名義人が亡くなると、相続人は相続の登記をせずに、その人が申請できた表示の登記を申請できる。表題部所有者や所有権の登記名義人の相続人も、地図の区画や地番の誤りの訂正を申し出られる。", "c": "c55_00.html", "ct": "0 章「民法の全体像」"}, "hisouzokunin": {"t": "被相続人", "m": "相続で、財産を受け継がれる側の人。被相続人の子や配偶者などが相続人になる。", "e": "被相続人は、遺言で遺産の分割の方法を定めたり、相続開始から5年を超えない期間で分割を禁じたりできる。被相続人の占有で取得時効が完成していても、共同相続人の1人が援用できるのは自分の相続分の限度まで。", "c": "c55_02.html", "ct": "2 章「権利能力・意思能力」"}, "izo": {"t": "遺贈", "m": "遺言で財産を無償で与えること。もらう人が受遺者。相続人でない人にもできる。遺贈による不動産の取得は、登記がなければ第三者に対抗できない。", "e": "Aが遺言で友人Bに土地を遺贈したとき、Bは登記をしないと相続人の債権者などの第三者に対抗できない（最判昭39.3.6）。負担付遺贈の受遺者は目的物の価額を超えない限度で負担を履行する（民法1002条）。", "c": "c59_05.html", "ct": "74 章「相続・遺贈と登記」"}, "hokatsu-shokei": {"t": "包括承継", "m": "相続や合併のように、権利義務を丸ごと引き継ぐこと。引き継ぐ人が包括承継人（一般承継人）。売買のように個別の権利だけを引き継ぐ特定承継と区別する。", "e": "相続人は被相続人の地位をそのまま引き継ぐので、被相続人から土地を買った人に対して相続人は「第三者」ではなく、買主は登記なしで対抗できる。仮装名義人の相続人も第三者に当たらない。不動産登記では、相続人は被相続人名義のまま表示に関する登記を申請できる（法30条）。"}, "k:家庭裁判所": {"t": "家庭裁判所", "m": "家庭や親族の争い・相続などの事件を扱う裁判所。", "c": "c59_01.html", "ct": "70 章「相続人」"}, "k:価額": {"t": "価額", "m": "財産の値打ちを、お金に直した額。", "c": "c59_04.html", "ct": "73 章「遺産分割」"}, "k:相続の開始": {"t": "相続の開始", "m": "相続は、人が亡くなった時に始まります。これを相続の開始と呼びます（くわしくは、相続人の章で見ます）。", "c": "c56_11.html", "ct": "42 章「占有の承継と、占有者の権利・義務」"}, "k:放棄": {"t": "放棄", "m": "人の力では防げない出来事を不可抗力と呼び、権利を持つ人が、自分からその権利を手放すことを放棄と呼びます。", "c": "c56_20.html", "ct": "51 章「地上権・永小作権」"}, "k:目的": {"t": "目的", "m": "法律で「目的」と言うときは、「ねらい」の意味ではなく、契約や権利の対象を指すことがあります。対象になっている物を、目的物と呼びます。この売買の目的物は、畑です。", "c": "c55_11.html", "ct": "11 章「法律行為」"}, "k:期限": {"t": "期限", "m": "将来必ず来る時期に、法律行為の効力や、約束したことを実際にすること（履行）をかからせる定めを、期限と呼びます。", "c": "c55_20b.html", "ct": "27 章「期限・期間」"}, "k:受贈者": {"t": "受贈者", "m": "贈与を受けた人。", "c": "c56_05.html", "ct": "37 章「取消し・解除・相続と登記」"}, "k:無償": {"t": "無償", "m": "ただであること。", "c": "c57_06.html", "ct": "63 章「贈与・売買・買戻し」"}, "k:贈与": {"t": "贈与", "m": "一方が、ある財産をただで（無償で）相手方に与える意思を表示し、相手方が受諾をすることで成り立つ契約を贈与と呼びます。", "c": "c57_06.html", "ct": "63 章「贈与・売買・買戻し」"}, "k:配偶者": {"t": "配偶者", "m": "夫婦の一方から見た他方。", "c": "c58_01.html", "ct": "67 章「親族と婚姻」"}, "k:直系": {"t": "直系", "m": "親子や祖父母と孫のように、世代が上下にまっすぐつながる関係を直系、兄弟姉妹のように同じ祖先から分かれた関係を傍系と呼びます。", "c": "c58_01.html", "ct": "67 章「親族と婚姻」"}, "k:尊属": {"t": "尊属", "m": "父母や祖父母のように、自分より前の世代の血族を尊属、子や孫のように、後の世代の血族を卑属と呼びます。", "c": "c58_01.html", "ct": "67 章「親族と婚姻」"}, "k:養子縁組": {"t": "養子縁組", "m": "親子でない人との間に、法律の上の親子の関係をつくることを養子縁組、縮めて縁組と呼びます。", "c": "c58_01.html", "ct": "67 章「親族と婚姻」"}, "k:養子": {"t": "養子", "m": "親子でない人との間に、法律の上の親子の関係をつくることを養子縁組、縮めて縁組と呼びます。子となる人が養子、親となる人が養親です。", "c": "c58_01.html", "ct": "67 章「親族と婚姻」"}, "k:婚姻": {"t": "婚姻", "m": "法律の上で夫婦になることを婚姻と呼びます。", "c": "c58_01.html", "ct": "67 章「親族と婚姻」"}, "k:相続財産": {"t": "相続財産", "m": "相続で引き継がれる財産を、相続財産と呼びます。", "c": "c59_01.html", "ct": "70 章「相続人」"}, "k:遺留分": {"t": "遺留分", "m": "遺言や贈与によっても奪われない、最低限の取り分。", "c": "c59_01.html", "ct": "70 章「相続人」"}, "k:相続分の指定": {"t": "相続分の指定", "m": "決めることを、第三者に任せる（委託する）こともできます。これを、相続分の指定と呼びます。", "c": "c59_03.html", "ct": "72 章「相続の効力と相続分」"}, "k:生計の資本": {"t": "生計の資本", "m": "暮らしを立てるためのもとでとなる財産。", "c": "c59_03.html", "ct": "72 章「相続の効力と相続分」"}, "k:遺言者": {"t": "遺言者", "m": "遺言は、亡くなったあとに財産をどうするかなどを決めておく意思表示でした（相続人の章）。遺言をする人を、遺言者と呼びます。", "c": "c59_08.html", "ct": "77 章「遺言の能力と方式・自筆証書遺言」"}}, "skip": ["不動産", "一不動産一登記記録", "非課税"]}</script>
+<script>document.querySelectorAll('.q button').forEach(b=>b.addEventListener('click',()=>{const q=b.closest('.q');q.classList.add('done');q.querySelectorAll('button').forEach(x=>x.classList.toggle('ok',x.hasAttribute('data-ok')));if(!b.hasAttribute('data-ok'))b.classList.add('ng');}));
+const bar=document.querySelector('.bar .prog i'),now=document.querySelector('.bar .now'),hs=[...document.querySelectorAll('.sheet h2')];
+function upd(){const d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?100*d.scrollTop/m:0)+'%';let c='';for(const x of hs){if(x.getBoundingClientRect().top<120)c=x.dataset.t||'';}now.textContent=c;}
+addEventListener('scroll',upd,{passive:true});upd();
+// 用語の小窓。本文に出てくる用語集の語（やさしい版と同じ用語集）に点線を引き、押すと意味を下に出す。
+// 同じ語は、場面ごと（場面の無い章は節ごと）に最初の 1 回。見出し・リンク・ボタン・過去問の一覧・図・表の見出しの中は対象にしない。
+// 太字（その場で教えている語）には点線を引かず、その場面ではもう引かない。教科書の章で教えた語は、小窓に「教えた章」へのリンクが出る。
+(function () {
+  if (!window.YG) return;
+  const A = YG.alias, E = YG.ent;
+  const SK = new Set(YG.skip || []);   // 中に用語を含むが別の語（不動産の中の「動産」など）。先に食わせて、小窓にしない
+  const ks = Object.keys(A).concat([...SK]).sort((a, b) => b.length - a.length);
+  if (!ks.length) return;
+  const re = new RegExp(ks.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g');
+  const NG = 'a,button,summary,.meta,.labs,svg,h1,h2,h3,th,.bamen,.yg,.saki,nav,.stat,.kick,script,style';
+  document.querySelectorAll('.hero,.sheet').forEach(sec => {
+    let seen = new Set();
+    const w = document.createTreeWalker(sec, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+      acceptNode: n => n.nodeType === 1
+        ? (n.classList.contains('bamen') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP)   // 場面の区切りだけ拾う
+        : ((n.parentElement && n.parentElement.closest(NG)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT)
+    });
+    const ns = []; while (w.nextNode()) ns.push(w.currentNode);
+    ns.forEach(n => {
+      if (n.nodeType === 1) { seen = new Set(); return; }   // 場面が変わったら、もう一度引く
+      const s = n.nodeValue; let last = 0, f = null, m; re.lastIndex = 0;
+      const futo = n.parentElement.tagName === 'B';
+      while ((m = re.exec(s))) {
+        if (SK.has(m[0])) continue;
+        const id = A[m[0]]; if (seen.has(id)) continue; seen.add(id);
+        if (futo) continue;
+        f = f || document.createDocumentFragment();
+        f.append(s.slice(last, m.index));
+        const b = document.createElement('span'); b.className = 'yg'; b.tabIndex = 0; b.setAttribute('role', 'button'); b.dataset.y = id; b.textContent = m[0];
+        f.append(b); last = m.index + m[0].length;
+      }
+      if (f) { f.append(s.slice(last)); n.replaceWith(f); }
+    });
+  });
+  const p = document.createElement('div'); p.id = 'ygp'; p.hidden = true; p.setAttribute('role', 'dialog'); document.body.append(p);
+  function show(el) {
+    const e = E[el.dataset.y]; if (!e) return;
+    p.textContent = '';
+    const t = document.createElement('b'); t.textContent = e.t;
+    const m = document.createElement('p'); m.textContent = e.m; p.append(t, m);
+    if (e.e) { const x = document.createElement('p'); x.className = 'e'; x.textContent = e.e; p.append(x); }
+    if (e.c) { const a = document.createElement('a'); a.className = 'c'; a.href = e.c; a.textContent = e.ct + ' で学んだ語 ›'; p.append(a); }
+    const c = document.createElement('button'); c.type = 'button'; c.textContent = '閉じる'; c.addEventListener('click', () => { p.hidden = true; }); p.append(c);
+    p.hidden = false;
+  }
+  document.addEventListener('click', ev => {
+    const y = ev.target.closest('.yg'); if (y) { show(y); return; }
+    if (!ev.target.closest('#ygp')) p.hidden = true;
+  });
+  document.addEventListener('keydown', ev => {
+    if (ev.key === 'Escape') p.hidden = true;
+    if (ev.key === 'Enter' && document.activeElement && document.activeElement.classList.contains('yg')) show(document.activeElement);
+  });
+})();
+</script>
+</html>

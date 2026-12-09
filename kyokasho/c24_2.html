@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>59 章 地積測量図の作り方と土地所在図｜不動産登記法の教科書｜ちょらぼ</title>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C34PHRSJN4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-C34PHRSJN4");
+  </script>
+<meta name="description" content="土地家屋調査士試験の無料教科書（不動産登記法・土地）。59 章「地積測量図の作り方と土地所在図」。筆界点の座標値／縮尺・線・署名／土地所在図／登記所での図面の扱い">
+<meta name="robots" content="index,follow">
+<meta name="bingbot" content="noindex">
+<link rel="canonical" href="https://cholabo.com/kyokasho/c24_2.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ちょらぼ">
+<meta property="og:title" content="59 章 地積測量図の作り方と土地所在図｜ちょらぼ教科書">
+<meta property="og:description" content="土地家屋調査士試験の無料教科書（不動産登記法・土地）。59 章「地積測量図の作り方と土地所在図」。筆界点の座標値／縮尺・線・署名／土地所在図／登記所での図面の扱い">
+<meta property="og:url" content="https://cholabo.com/kyokasho/c24_2.html">
+<meta property="og:image" content="https://cholabo.com/ogimage.png"><meta property="og:locale" content="ja_JP">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>/* 教科書の段の見た目（build/kyokasho_kyo.py が各章に埋め込む）。2026-11-20
+   方針: 色は 3 つまで（緑＝決まり、金＝見方、藍＝基本の考え）。枠線と色面を減らし、余白と文字の大きさで区別する。 */
+:root{
+  --paper:#f6f4ef; --sheet:#fff; --ink:#22262b; --sub:#6b7078; --faint:#9a9ea5; --line:#e7e3da;
+  --green:#1d6b57; --green-w:#eef5f1; --gold:#9a6d12; --gold-w:#fbf5e4; --indigo:#434c9c; --indigo-w:#f1f2fa;
+  --maru:#c0392b; --batsu:#2b4bb0;
+  --serif:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+  --sans:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic UI","Noto Sans JP",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.95;-webkit-font-smoothing:antialiased;font-feature-settings:"palt"}
+a{color:var(--green)}
+main{max-width:700px;margin:0 auto;padding:0 16px 80px}
+
+/* 上の帯: いまの章と、どこまで読んだか */
+.bar{position:sticky;top:0;z-index:10;background:rgba(246,244,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:700px;margin:0 auto;padding:10px 16px 9px;display:flex;align-items:baseline;gap:10px;font-size:13px;color:var(--sub)}
+.bar b{font-family:var(--serif);font-size:15px;color:var(--ink);letter-spacing:.04em}
+.bar .now{margin-left:auto;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:55%}
+.bar .prog{height:2px;background:transparent}.bar .prog i{display:block;height:2px;width:0;background:var(--green);transition:width .1s linear}
+
+/* 章の頭 */
+.hero{padding:44px 4px 20px}
+.hero .kick{font-size:12.5px;letter-spacing:.18em;color:var(--green);font-weight:700}
+.hero h1{font-family:var(--serif);font-size:38px;font-weight:700;letter-spacing:.08em;line-height:1.3;margin:6px 0 10px}
+.hero .sub{color:var(--sub);font-size:15px;line-height:1.8;margin:0 0 16px}
+.hero .stat{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--sub);padding-top:14px;border-top:1px solid var(--line)}
+.hero .stat b{font-family:var(--serif);font-size:20px;color:var(--ink);margin-right:3px;font-weight:700}
+.hero .iri{display:block;margin-top:14px;font-size:13px;line-height:1.6;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:8px 14px;background:var(--sheet)}
+.hero .iri:before{content:"先に読む";display:block;font-size:11px;letter-spacing:.12em;color:var(--faint)}
+.hero .iri:after{content:" ›";color:var(--green)}
+
+.sheet{background:var(--sheet);border-radius:18px;padding:26px 24px 24px;margin:18px 0;box-shadow:0 1px 2px rgba(40,35,20,.04),0 8px 24px -12px rgba(40,35,20,.10)}
+.sheet.fig0{padding:18px 24px 14px}
+.figcap{font-size:12.5px;color:var(--sub);text-align:center;line-height:1.7;margin:6px 0 0}
+.fig{display:block;margin:16px auto;max-width:100%;height:auto}
+
+.toc{padding:18px 24px}
+.toc .t{font-size:12px;letter-spacing:.14em;color:var(--faint)}
+.toc ol{list-style:none;margin:6px 0 0;padding:0;counter-reset:t}
+.toc li{counter-increment:t;border-top:1px solid var(--line)}.toc li:first-child{border-top:0}
+.toc a{display:flex;gap:12px;align-items:baseline;padding:9px 0;color:var(--ink);text-decoration:none;font-size:15px}
+.toc a:before{content:counter(t);font-family:var(--serif);font-size:15px;color:var(--green);width:1.2em;text-align:center}
+.toc a .n{margin-left:auto;font-size:12px;color:var(--faint)}
+
+/* 節 */
+.sheet h2{font-family:var(--serif);font-size:23px;font-weight:700;letter-spacing:.05em;line-height:1.5;margin:0 0 14px;display:flex;gap:12px;align-items:center}
+.sheet h2 .num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font-family:var(--sans);font-size:14px;font-weight:700;display:grid;place-items:center;letter-spacing:0}
+.sheet.yomi h2 .num{background:var(--faint)}
+.sheet.yomi h2:after{content:"読みもの";font-family:var(--sans);font-size:11px;font-weight:400;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:0 9px;letter-spacing:.08em}
+.sheet h3{font-size:15px;margin:22px 0 4px;color:var(--sub)}
+p{margin:14px 0}
+.koe,.hook{margin:18px 0 10px}
+
+/* 決まりの文 */
+.rule{position:relative;margin:16px 0 8px;padding:14px 16px 9px 20px;background:var(--green-w);border-radius:12px;font-weight:600;font-size:16.5px;line-height:1.85}
+.rule:before{content:"";position:absolute;left:8px;top:16px;bottom:14px;width:3px;border-radius:2px;background:var(--green)}
+.rule .meta{display:block;margin-top:5px;font-size:11.5px;font-weight:400;color:var(--faint);line-height:1.6}
+.rule .meta a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+.rule .meta summary{cursor:pointer;list-style:none}.rule .meta summary::-webkit-details-marker{display:none}
+.rule .meta .kq{color:var(--green);font-weight:600;white-space:nowrap;margin-left:2px}
+.rule .meta .kq:after{content:" ▾"}.rule .meta[open] .kq:after{content:" ▴"}
+.rule .meta ul{list-style:none;margin:8px 0 6px;padding:10px 12px;background:#fff;border-radius:10px;font-size:13px;color:#4a4f57;line-height:1.75}
+.rule .meta li{margin:0 0 10px}.rule .meta li:last-child{margin:0}
+.rule .meta .lab{font-weight:700;color:var(--green);text-decoration:none}
+.rule .meta .ans{font-weight:700;margin-left:4px}.rule .meta .o{color:var(--maru)}.rule .meta .x{color:var(--batsu)}
+.ctx{color:var(--faint)}
+
+/* 理由 */
+.why2{margin:6px 0 12px 20px;font-size:14.5px;color:#4a4f57;line-height:1.85}
+.why2 b,.why2 summary{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--green);margin-right:8px}
+.why2.tatamu{margin-top:0}.why2.tatamu summary{cursor:pointer;list-style:none;display:inline-block;color:var(--faint);font-weight:400;letter-spacing:.06em}
+.why2.tatamu summary::-webkit-details-marker{display:none}
+.why2.tatamu summary:after{content:" ▾"}.why2.tatamu[open] summary:after{content:" ▴"}
+.why2.tatamu[open] summary{display:block;color:var(--green);font-weight:700;letter-spacing:.12em}
+
+/* 出題・あとでつながる */
+.deru,.ato{margin:12px 0;padding:10px 0 0;border-top:1px dashed var(--line);font-size:13.5px;color:#4a4f57;line-height:1.8}
+.deru b,.ato b{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;margin-right:8px;color:var(--green)}
+.ato b{color:var(--sub)}
+.deru .labs{display:block;font-size:11.5px;color:var(--faint);margin-top:2px}.deru .labs a{color:var(--faint);text-underline-offset:3px}
+
+/* 見方・基本の考え */
+.back,.kangae{margin:16px 0;padding:12px 16px;border-radius:12px;font-size:14.5px;line-height:1.85}
+.back{background:var(--gold-w)}.back a{color:var(--gold);font-weight:700;text-decoration:none;font-size:14.5px}
+.kangae{background:var(--indigo-w)}.kangae b{color:var(--indigo)}.kangae a{font-size:12px;color:var(--indigo);margin-left:6px;text-decoration:none;white-space:nowrap}
+
+/* 確かめ */
+.q{margin:20px 0 6px;padding:16px 18px 14px;border:1.5px solid var(--line);border-radius:16px;background:#fdfcfa}
+.q>b{display:inline-block;font-size:11px;letter-spacing:.14em;color:#fff;background:var(--ink);border-radius:999px;padding:1px 11px;margin-bottom:6px;font-weight:700}
+.q br:first-of-type{display:none}
+.q .btns{display:flex;gap:10px;margin-top:10px}
+.q button{flex:1;height:46px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-size:20px;font-family:var(--sans);color:var(--ink);cursor:pointer;transition:background .15s,border-color .15s}
+.q button:hover{border-color:#bbb}
+.q.done button.ok{background:#e4f3ea;border-color:#7dbf9c;font-weight:700}
+.q.done button.ng{background:#fbe3e1;border-color:#e3a39c}
+.chu{display:block;color:#9a6d12;font-size:12.5px;line-height:1.7;margin-top:2px}
+.kakomon .q{margin:14px 0 4px}.kakomon .q>b{background:var(--green)}
+.q .kr{display:block;margin:6px 0 4px;padding-left:10px;border-left:3px solid var(--line);color:var(--ink)}.q a.ap{font-size:12.5px;color:var(--green);text-decoration:none;font-weight:700}
+.q .ans{display:none;margin-top:10px;font-size:14px;line-height:1.8;color:#4a4f57}.q.done .ans{display:block}
+
+/* まとめ・表 */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.7;margin:10px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+thead th,tr:first-child th{font-size:12px;color:var(--sub);font-weight:700;letter-spacing:.06em;border-bottom:1.5px solid var(--ink)}
+tr:not(:first-child) th:first-child{color:var(--sub);font-weight:600;white-space:nowrap}
+table{table-layout:auto;word-break:break-all;overflow-wrap:anywhere}
+.matome h2 .num{background:var(--ink)}
+.shiten{margin:6px 0 18px;padding:14px 16px 8px;border-radius:12px;background:var(--green-w)}
+.shiten h3{margin:0 0 6px;font-size:12px;color:var(--green);letter-spacing:.08em}
+.shiten ol{margin:0;padding-left:1.3em}.shiten li{margin:0 0 10px;font-size:14.5px;line-height:1.85}
+.shiten li b{display:block}
+/* 過去問に出ていない決まり（11/24 夜）: 最初の畳んだ版の見た目で、畳まない。灰色の小さな札に、決まりの文を箇条で */
+.hoka{margin:22px 0 4px;padding:12px 16px 8px;border-radius:12px;background:var(--paper)}
+.hoka .hoka-t{font-size:14px;font-weight:700;color:var(--sub)}
+.hoka p{font-size:13px;color:var(--sub);line-height:1.8;margin:6px 0 8px}
+.hoka ul{margin:0;padding-left:1.2em}.hoka li{font-size:14px;line-height:1.85;margin:0 0 8px}
+.hoka li .src{font-size:11.5px;color:var(--faint);white-space:nowrap}.hoka li .src a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+
+.foot{display:flex;justify-content:space-between;gap:12px;margin:26px 0 10px;font-size:14px}
+.foot a,.foot span{flex:1;padding:14px 16px;border-radius:14px;background:var(--sheet);text-decoration:none;color:var(--ink);box-shadow:0 1px 2px rgba(40,35,20,.04)}
+.foot small{display:block;font-size:11px;color:var(--faint);letter-spacing:.1em}
+.foot .next{text-align:right}.foot span{color:var(--faint)}
+.note{font-size:12px;color:var(--faint);line-height:1.8;margin:18px 4px}
+small{color:var(--sub)}
+
+@media (max-width:480px){
+  body{font-size:15.5px}.hero{padding-top:30px}.hero h1{font-size:31px}
+  .sheet{padding:22px 18px 20px;border-radius:16px}.sheet h2{font-size:20.5px}
+  .rule{font-size:16px}
+}
+.rule.saikei{background:#f6f5f1}.rule.saikei:before{background:var(--faint)}.rule .meta .sk{color:var(--sub)}
+.kj{display:flex;gap:10px;flex-wrap:wrap}.kj a{font-size:13.5px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 14px;color:var(--green);background:#fff}
+.sheet h3{font-size:13px;letter-spacing:.1em;color:var(--sub);margin:26px 0 2px;padding-top:14px;border-top:1px solid var(--line)}
+.saki{font-size:12px;color:var(--sub);margin:-2px 0 10px 20px}.saki:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:6px;vertical-align:1px}
+td.grp{font-size:12.5px;font-weight:700;color:var(--green);letter-spacing:.04em;padding-top:16px;border-bottom:1px solid var(--green)}
+table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:38%}
+/* スマホ幅の表（11/22 管理人「スマホだとやたら縦長になる」）: 行の見出しを折り返し、列の幅を決める。札の余白にはみ出して幅をかせぐ。列の数の class（c2〜c5）は build が付ける */
+@media (max-width:520px){
+  table{table-layout:fixed;font-size:13px;line-height:1.6;width:calc(100% + 20px);margin:10px -10px;word-break:normal;line-break:strict}
+  th,td{padding:8px 5px}
+  thead th,tr:first-child th{font-size:11.5px;letter-spacing:0}
+  tr:not(:first-child) th:first-child,table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:auto}
+  table.c2 tr:first-child>:first-child{width:30%}
+  table.c2.sakai tr:first-child>:first-child{width:38%}
+  table.c3 tr:first-child>:first-child{width:23%}
+  table.c4 tr:first-child>:first-child{width:25%}
+  table.c5 tr:first-child>:first-child{width:22%}
+  table.c3,table.c4,table.c5{font-size:12.5px}
+}
+
+/* 用語の小窓 */
+.yg{border-bottom:1px dotted currentColor;cursor:help}
+.yg:focus-visible{outline:2px solid #6b8e4e;outline-offset:2px;border-radius:3px}
+#ygp{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;width:min(560px,calc(100% - 24px));max-height:60vh;overflow:auto;background:#fffdf6;color:#222;border:1px solid #cfc7b0;border-radius:14px;padding:14px 16px 12px;box-shadow:0 10px 34px rgba(0,0,0,.2);z-index:60;font-size:14px;line-height:1.75}
+#ygp[hidden]{display:none}
+#ygp b{display:block;font-size:15px;margin-bottom:4px}
+#ygp p{margin:0 0 6px}
+#ygp p.e{color:#555;font-size:13px}
+#ygp a.c{display:block;margin:2px 0 0;font-size:13px;color:#1d6b57;text-decoration:none;font-weight:700}
+#ygp button{display:block;margin:6px 0 0 auto;border:1px solid #cfc7b0;background:#fff;border-radius:8px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}
+
+/* ことばの箱（まぎらわしい語を並べて説明する） */
+dl.kotoba{margin:18px 0;padding:12px 16px 6px;background:#f7f5ee;border:1px solid #e3ddc9;border-radius:12px}
+dl.kotoba .kt{font-size:12px;letter-spacing:.12em;color:#7a6f52;margin-bottom:6px}
+dl.kotoba dt{font-weight:700;margin-top:8px}
+dl.kotoba dd{margin:2px 0 8px;line-height:1.8}
+
+/* 話の場面 */
+.bamen{margin:34px 0 12px;padding-top:18px;border-top:1px solid #e6e1d2;font-family:"Shippori Mincho",serif;font-weight:700;font-size:19px;line-height:1.5}
+.bamen > span:first-child{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-size:12px;font-weight:500;letter-spacing:.14em;color:#8a7a4f;margin-bottom:2px}
+h2 + .bamen{border-top:0;padding-top:0;margin-top:14px}
+p.ketsu{margin:14px 0;padding:10px 14px;border-left:4px solid #c9a44a;background:#fbf7ea;border-radius:0 10px 10px 0;font-weight:500}
+.sheet > .bamen:first-child{border-top:0;padding-top:0;margin-top:4px}
+/* 11/26 過去問の無い単元のまとめ: 区切りは場面と同じ、札は欄と同じ見た目（場面の中なので、上の余白だけ詰める） */
+.hoka.fuda{margin:14px 0 4px}
+.bamen.tangen > span:first-child{color:var(--sub)}
+/* 11/27 見本: 2 周目に回す所（過去問に出ていない単元のまとめ・章末の欄）を、題だけ出して折りたたむ */
+details.tatamu{margin:26px 0 10px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper)}
+details.tatamu > summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:10px;padding:12px 14px;font-size:15px;line-height:1.5}
+details.tatamu > summary::-webkit-details-marker{display:none}
+details.tatamu > summary:after{content:"開く";margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu[open] > summary:after{content:"閉じる"}
+details.tatamu > summary .nishu{flex:none;font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff}
+details.tatamu > summary b{font-family:"Shippori Mincho",serif;font-size:16px}
+details.tatamu > summary em{font-style:normal;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu .tatamu-in{padding:0 14px 12px}
+details.tatamu .tatamu-in > p.koe:first-child{margin-top:4px}
+details.tatamu .hoka.fuda{background:#fff}
+.toc a .n{margin-left:auto}
+details.tatamu.ko{margin:14px 0 4px}
+details.tatamu.ko > summary b{font-family:inherit;font-size:14px;font-weight:700;color:var(--sub)}
+.nishu-note{margin:14px 0 0;padding:10px 14px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper);font-size:14px;line-height:1.8;color:var(--sub)}
+.nishu-note .nishu{font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff;margin-right:8px;white-space:nowrap}
+.sheet.matome > details.tatamu{margin:0}
+</style>
+<div class="bar"><div class="in"><a href="/" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">トップ</a><a href="./" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">目次</a><span>不動産登記法</span><b>地積測量図の作り方と土地所在図</b><span class="now"></span></div><div class="prog"><i></i></div></div>
+<main>
+<header class="hero"><div class="kick">教科書　不動産登記法</div><h1>地積測量図の作り方と土地所在図</h1>
+<p class="sub">地積測量図の筆界点の座標値を何にもとづいて測るか、縮尺・線・署名の決まりと、土地所在図の決まりです。登記所に出た図面の扱いも挙げます。</p>
+<div class="stat"><span><b>17</b>決まり</span><span><b>11</b>過去問の肢</span><span><b>6</b>確かめ</span></div>
+</header>
+<nav class="sheet toc"><div class="t">この章の流れ</div><ol><li><a href="#s1">筆界点の座標値<span class="n">決まり 5</span></a></li><li><a href="#s2">縮尺・線・署名<span class="n">決まり 6</span></a></li><li><a href="#s3">土地所在図<span class="n">決まり 3</span></a></li><li><a href="#s4">登記所での図面の扱い<span class="n">決まり 3</span></a></li><li><a href="#kakomon">この章の過去問を解く<span class="n">11 肢</span></a></li></ol></nav>
+<section class="sheet" id="s1"><h2 data-t="1　筆界点の座標値"><span class="num">1</span>筆界点の座標値</h2>
+<p class="koe">地積測量図には、筆界点の座標値を記録するのでした（地積と地積測量図の章）。この節では、その座標値を何にもとづいて測るかと、許される誤差を見ます。</p><h3>基本三角点等によるのが原則</h3><p class="koe">測量は、位置が正確に分かっている点を基礎にして行い、その点をまとめて基本三角点等と呼ぶのでした（地図と地図に準ずる図面の章）。基本三角点等にもとづいて測れば、筆界点の位置が、地上のどこに当たるかまで決まります。</p><div class="rule" id="chiseki-zu-kihon-sankakuten">筆界点の座標値は基本三角点等によるのが原則で、近傍の恒久的地物は例外である。<details class="meta"><summary><a href="https://cholabo.jp/jobun/kisoku77.html" target="_blank" rel="noopener" title="規則77条1項8号">規則77条1項8号</a>・<a href="https://cholabo.jp/jobun/kisoku77.html" target="_blank" rel="noopener" title="規則77条2項">規則77条2項</a>・<a href="https://cholabo.jp/jobun/junsoku50.html" target="_blank" rel="noopener" title="準則50条1項">準則50条1項</a>　<span class="kq">過去問 4</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=R3-6-ウ&mode=year" target="_blank" rel="noopener">R3-6-ウ</a>　土地の分筆の登記の申請があった場合において、その添付情報として提供された地積測量図が、基本三角点等の成果を利用することができたにもかかわらず、これを利用することなく作成されたものであるときは、当該登記の申請は却下される。 <span class="ans o">◯</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=R1-7-ア&mode=year" target="_blank" rel="noopener">R1-7-ア</a>　地積測量図には、基本三角点等に基づく測量の成果による筆界点の座標値を記録しなければならないが、近傍に基本三角点等が存しない場合その他の基本三角点等に基づく測量ができない特別の事情がある場合には、近傍の恒久的な地物に基づく測量の成果による筆界点の座標値を記録しなければならない。 <span class="ans o">◯</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H20-11-オ&mode=year" target="_blank" rel="noopener">H20-11-オ</a>　地積測量図を作成する際には、基本三角点等に基づく測量の成果による筆界点の座標値を記録しなければならないが、近傍に基本三角点等が存しない場合その他の基本三角点等に基づく測量ができない特別の事情がある場合には、近傍の地物に基づく測量の成果による筆界点の座標値を記録しなければならない。 <span class="ans o">◯</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H18-9-イ&mode=year" target="_blank" rel="noopener">H18-9-イ</a>　<span class="ctx">地積測量図に関する教授と学生との対話である。 地積測量図に記録する筆界点の座標値は、どのような測量の成果によらなければなりませんか。</span> 近傍の恒久的な地物に基づく測量の成果による必要があります。 <span class="ans x">✕</span></li></ul></details></div><p class="koe">近くの動かない地物（恒久的な地物）にもとづいてよいのは、近くに基本三角点等が無いなど、基本三角点等にもとづいて測れない特別の事情があるときだけです。選べるわけではありません。このときも、筆界点の座標値は省けません。基本三角点等に基づく座標値と平面直角座標系の番号に代えて、その地物に基づいて測った座標値を記録します。</p><p class="koe">誤りの肢は、「筆界点の座標値は、近傍の恒久的な地物に基づく測量の成果によらなければならない」と、原則と例外を逆にした形です。基本三角点等を利用できたのに利用しないで作った地積測量図は、出すべき情報が出ていないことになり、申請は却下されます。「利用できたのに利用しないで作った地積測量図を出した申請は、却下される」という肢は、正しい肢として出ています。</p><h3>誤差の限度</h3><p class="koe">地図の誤差の限度は、地域ごとに精度区分で決まっていて、市街地地域は甲二まででした（地図と地図に準ずる図面の章）。地積測量図の誤差の限度も、地図の例によります。</p><div class="rule" id="chiseki-zu-seido-kubun">地図について定められた誤差の限度は地積測量図にも準用されるが、特定の精度区分により作成することを義務づけるものではない。<details class="meta"><summary><a href="https://cholabo.jp/jobun/kisoku77.html" target="_blank" rel="noopener" title="規則77条5項">規則77条5項</a>・<a href="https://cholabo.jp/jobun/kisoku10.html" target="_blank" rel="noopener" title="規則10条4項">規則10条4項</a>・<a href="https://cholabo.jp/jobun/kisoku10.html" target="_blank" rel="noopener" title="規則10条4項1号">規則10条4項1号</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H20-11-ア&mode=year" target="_blank" rel="noopener">H20-11-ア</a>　不動産登記法第14条の地図が乙1の精度区分により作成され、登記所に備え付けられている地域について分筆の登記を申請する場合であっても、申請地が市街地であるときは、地積測量図は甲2の精度区分により作成しなければならない。 <span class="ans x">✕</span></li></ul></details></div><p class="koe">甲二は、許される誤差の上限です。それより高い精度で作っても差し支えありません。登記所にある地図がどの精度区分で作られているかも、地積測量図の誤差の限度を左右しません。誤りの肢は、「地図が乙一で作られている地域でも、市街地なら甲二の精度区分で作らなければならない」とした形です。</p><div class="hoka fuda"><div class="hoka-t">過去問に出ていない決まり（3）</div><ul><li id="chiseki-zu-gaiku-kijunten">街区基準点の成果が登記所に備え付けられた地域で、街区基準点を利用できるのにそれに基づかない地積測量図を添付した分筆の登記等の申請は、基本三角点等に基づく測量ができない特段の事情に当たらないとして却下して差し支えない。 <span class="src"><span title="平18.8.15民二1794号">平18.8.15民二1794号</span>・<a href="https://cholabo.jp/jobun/kisoku77.html" target="_blank" rel="noopener" title="規則77条1項7号">規則77条1項7号</a></span></li><li id="chiseki-zu-touki-kijunten">土地家屋調査士等が公共基準点のない地域で一筆地測量の与点として設置・維持管理する登記基準点のうち、日本土地家屋調査士会連合会が認定した一定の要件を満たすものは、測量の基礎とする「基本三角点等」に該当するものとして扱ってよい。 <span class="src"><span title="平20.6.12民二1670号">平20.6.12民二1670号</span>・<a href="https://cholabo.jp/jobun/kisoku10.html" target="_blank" rel="noopener" title="規則10条3項">規則10条3項</a></span></li><li id="chiseki-zu-inshoten">登記所に備え付けられた地積測量図の引照点が基本三角点等に基づいて測量されていても、新たな地積測量図の作成でその引照点を与点とした一筆地測量の筆界点の座標値は、基本三角点等に基づく測量の成果とはならない。 <span class="src"><span title="登記研究729号179頁">登記研究729号179頁</span>・<a href="https://cholabo.jp/jobun/kisoku77.html" target="_blank" rel="noopener" title="規則77条1項7号">規則77条1項7号</a></span></li></ul></div><p class="kj"><a href="https://cholabo.jp/keisan/" target="_blank" rel="noopener">座標計算の教材（地積・辺長の求め方） ›</a></p><div class="q"><b>確かめ</b><div>地積測量図に記録する筆界点の座標値は、近くの動かない地物にもとづく測量の成果によるのが原則である。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。基本三角点等にもとづく測量の成果によるのが原則です。動かない地物によるのは、特別の事情があるときだけです。</div></div><div class="q"><b>確かめ</b><div>基本三角点等の成果を利用できたのに、利用しないで作った地積測量図を出した分筆の登記の申請は、却下される。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。出すべき情報が出ていないことになり、却下されます。</div></div></section>
+<section class="sheet" id="s2"><h2 data-t="2　縮尺・線・署名"><span class="num">2</span>縮尺・線・署名</h2>
+<p class="koe">この節では、地積測量図をどの縮尺で、どんな線で描き、だれが名前を書くかを見ます。線と名前の決まりは、書面の土地所在図・建物図面・各階平面図にも共通です。</p><h3>縮尺と線</h3><p class="koe">地積測量図の縮尺は、決まっています。土地の状況によっては、別の縮尺にすることもできます。</p><div class="rule" id="en-chiseki-zu-shukushaku-250">地積測量図は250分の1の縮尺で作成するのが原則で、土地の状況などからその縮尺が適当でないときは別の縮尺によることができる。<div class="meta"><a href="https://cholabo.jp/jobun/kisoku77.html" target="_blank" rel="noopener" title="規則77条4項">規則77条4項</a></div></div><p class="koe">書面の図面は、細い線で描きます。登記所の図面は縮小して写すことがあり、線が太いと、縮小したときに潰れて読めなくなるからです。</p><div class="rule" id="chiseki-zu-hosonsen">書面の地積測量図等は、0.2ミリメートル以下の細線により、図形を鮮明に表示しなければならない。<details class="meta"><summary><a href="https://cholabo.jp/jobun/kisoku74.html" target="_blank" rel="noopener" title="規則74条1項">規則74条1項</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H28-11-ア&mode=year" target="_blank" rel="noopener">H28-11-ア</a>　<span class="ctx">なお、これらはいずれも書面であるものとする。</span> 地積測量図は、0.2ミリメートル以下の細線により、図形を鮮明に表示しなければならない。 <span class="ans o">◯</span></li></ul></details></div><p class="koe">出ている肢は、正しい肢です。</p><h3>申請人と作成者</h3><p class="koe">書面の図面には、作成の年月日を記録し、申請人と作成者が名前を書きます。申請人は記名でよく、作成者は署名か記名押印です。</p><div class="rule" id="chiseki-zu-shomei-ouin">書面の地積測量図等は、申請人が記名し、作成者が署名又は記名押印する。<details class="meta"><summary><a href="https://cholabo.jp/jobun/kisoku74.html" target="_blank" rel="noopener" title="規則74条2項">規則74条2項</a>・<span title="調査士規則26条1項">調査士規則26条1項</span>　<span class="kq">過去問 3</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=R7-9-イ&mode=year" target="_blank" rel="noopener">R7-9-イ</a>　書面を提出する方法により地積に関する更正の登記を申請した場合に、作成者が署名した地積測量図には、その作成者の押印は要しない。 <span class="ans o">◯</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H19-15-オ&mode=year" target="_blank" rel="noopener">H19-15-オ</a>　<span class="ctx">次の表の登記欄に掲げる登記の申請を書面によってする場合において、対象書面欄に掲げる書面について、押印者欄に掲げる者が押印をする必要があるか。</span> 登記: 土地の分筆の登記
+対象書面: 申請書に添付する地積測量図であって、その作成者が署名したもの
+押印者: 地積測量図の作成者 <span class="ans x">✕</span></li><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H17-17-エ&mode=year" target="_blank" rel="noopener">H17-17-エ</a>　書面申請において提出する土地所在図(書面である場合に限る。)には、作成の年月日を記録し、申請人が記名するとともにその作成者が署名し、又は記名押印しなければならない。 <span class="ans o">◯</span></li></ul></details></div><p class="koe">署名は、本人が自分の手で書くものです。だから、署名がある図面に、押印まで重ねて求めてはいません。誤りの肢は、「作成者が署名した地積測量図にも、作成者の押印が要る」とした形です。</p><div class="hoka fuda"><div class="hoka-t">過去問に出ていない決まり（3）</div><ul><li id="chiseki-zu-yoshi-shukushaku">所定の縮尺で作図すると規格の用紙に作成できないときは、縮尺を小さくして規格の用紙で作成する。 <span class="src"><span title="昭37.3.12民事甲671号">昭37.3.12民事甲671号</span>・<a href="https://cholabo.jp/jobun/kisoku77.html" target="_blank" rel="noopener" title="規則77条4項">規則77条4項</a></span></li><li id="zumen-shinseinin-kimei">地積測量図・土地所在図・建物図面・各階平面図の申請人欄には申請人の氏名を記名すれば足り（住所や持分は要らない）、申請人が多数なら「何某（申請書の筆頭の者）外何名」と記録する方法や、余白・別紙に記名して契印する方法でもよい。 <span class="src"><span title="登記研究427号103頁">登記研究427号103頁</span>・<span title="登記研究375号79頁">登記研究375号79頁</span>・<span title="昭37.10.8民事甲2885号">昭37.10.8民事甲2885号</span></span></li><li id="chiseki-zu-sakuseisha">地積測量図に作成者として署名押印すべき者は、その図面の土地を実際に調査・測量した者である。 <span class="src"><span title="昭61.9.29民三7272号">昭61.9.29民三7272号</span>・<a href="https://cholabo.jp/jobun/kisoku74.html" target="_blank" rel="noopener" title="規則74条2項">規則74条2項</a></span></li></ul></div><div class="q"><b>確かめ</b><div>書面の地積測量図は、0.2 ミリメートル以下の細線で、図形を鮮明に表示しなければならない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。書面の図面に共通する決まりです。</div></div><div class="q"><b>確かめ</b><div>書面の地積測量図に作成者が署名したときは、さらに作成者の押印が要る。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。作成者は、署名か記名押印のどちらかです。署名したときは、押印は要りません。</div></div></section>
+<section class="sheet" id="s3"><h2 data-t="3　土地所在図"><span class="num">3</span>土地所在図</h2>
+<p class="koe">土地所在図は、一筆の土地の所在を明らかにする図面でした（地積と地積測量図の章）。この節では、何を記録し、どの縮尺で作るかを見ます。</p><p class="koe">土地所在図は、土地がどこにあるかを示すための図面です。場所が特定できればよいので、地積測量図より記録することが少なくなります。</p><div class="rule" id="chiseki-zu-shozaizu-kiroku">土地所在図には、方位、縮尺、土地の形状及び隣地の地番を記録しなければならない。<details class="meta"><summary><a href="https://cholabo.jp/jobun/kisoku76.html" target="_blank" rel="noopener" title="規則76条1項">規則76条1項</a>・<a href="https://cholabo.jp/jobun/rei2.html" target="_blank" rel="noopener" title="令2条2号">令2条2号</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H17-17-ア&mode=year" target="_blank" rel="noopener">H17-17-ア</a>　土地所在図には、方位、縮尺、土地の形状及び隣地の地番を記録しなければならない。 <span class="ans o">◯</span></li></ul></details></div><p class="koe">方位と縮尺は、地積測量図と同じです。土地の形状と隣地の地番で、その土地の場所が分かるようにします。出ている肢は、正しい肢です。</p><p class="koe">縮尺は、地積測量図のように数で決まってはいません。近くの似た土地について登記所に備え付けている地図に、合わせます。</p><div class="rule" id="chiseki-zu-shozaizu-shukushaku">土地所在図は、近傍類似の土地についての登記所備付けの地図と同一の縮尺により作成する。<details class="meta"><summary><a href="https://cholabo.jp/jobun/kisoku76.html" target="_blank" rel="noopener" title="規則76条2項">規則76条2項</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="https://cholabo.jp/quiz.html?start=H17-17-イ&mode=year" target="_blank" rel="noopener">H17-17-イ</a>　市街地地域においては、土地所在図は、200分の1又は500分の1の縮尺により作成しなければならない。 <span class="ans x">✕</span></li></ul></details></div><p class="koe">地域ごとに 250 分の 1 や 500 分の 1 などと決まっているのは、地図の縮尺のほうでした（地図と地図に準ずる図面の章）。誤りの肢は、「市街地地域では、土地所在図は 200 分の 1 か 500 分の 1 の縮尺で作らなければならない」とした形です。</p><div class="hoka fuda"><div class="hoka-t">過去問に出ていない決まり（1）</div><ul><li id="tochi-shozaizu-shukushaku">土地所在図は地図に記入するためのものなので地図の縮尺で作成させるのが相当で、旧土地台帳附属地図（600分の1）が備え付けられている地域でも、土地所在図は原則として500分の1で作成する。 <span class="src"><span title="登記研究166号52頁">登記研究166号52頁</span>・<span title="登記研究406号92頁">登記研究406号92頁</span></span></li></ul></div><div class="q"><b>確かめ</b><div>土地所在図には、方位・縮尺・土地の形状・隣地の地番を記録する。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。この 4 つを記録します。</div></div><div class="q"><b>確かめ</b><div>市街地地域の土地所在図は、500 分の 1 の縮尺で作らなければならない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。土地所在図は、近くの似た土地の地図と同じ縮尺で作ります。地域ごとの縮尺の決まりはありません。</div></div></section>
+<section class="sheet" id="s4"><h2 data-t="4　登記所での図面の扱い"><span class="num">4</span>登記所での図面の扱い</h2>
+<p class="koe">登記所に出された地積測量図は、登記所で保管されます（登記記録と図面の保存期間の章）。この節は、あとで地積や分筆が改められたときなどに、もとの地積測量図をどう扱うかの決まりです。どれも過去問には出ていません。</p><div class="hoka fuda"><div class="hoka-t">過去問に出ていない決まり（3）</div><ul><li id="chiseki-hikkai-tokutei-zumen">筆界特定に基づいて職権で地積の更正の登記や地図等の訂正をしたときは、地積測量図に記録する事項を記載した図面を作成して土地図面つづり込み帳につづり込み、更正前の地積測量図は閉鎖する。 <span class="src"><span title="平18.1.6民二27号 第3の五">平18.1.6民二27号 第3の五</span>・<a href="https://cholabo.jp/jobun/kisoku85.html" target="_blank" rel="noopener" title="規則85条2項">規則85条2項</a>・<a href="https://cholabo.jp/jobun/kisoku77.html" target="_blank" rel="noopener" title="規則77条1項">規則77条1項</a></span></li><li id="bunpitsu-massho-zumen-jokyaku">分筆錯誤により分筆の登記を抹消したときは、提出されていた地積測量図を土地図面つづり込み帳から除却する。 <span class="src"><span title="登記研究416号131頁">登記研究416号131頁</span></span></li><li id="jb-junsoku-kokudo-zen-teishutsu">国土調査の成果に基づく登記をしたときは、その実施地区内の土地について、その登記の前に提出された地積測量図に「国土調査実施前提出」と記録する。その土地について成果に基づく登記をしたかどうかは問わない。 <span class="src"><a href="https://cholabo.jp/jobun/junsoku57.html" target="_blank" rel="noopener" title="準則57条">準則57条</a></span></li></ul></div></section>
+<section class="sheet matome"><h2 data-t="まとめ"><span class="num">✓</span>この章のまとめ</h2><table class="c3"><tr><th></th><th>地積測量図</th><th>土地所在図</th></tr><tr><th>明らかにすること</th><td>一筆の土地の地積を測った結果</td><td>一筆の土地の所在</td></tr><tr><th>主な記録事項</th><td>地番区域・方位・縮尺・地番・地積と求積方法・筆界点間の距離・座標系の番号・筆界点の座標値・境界標・測量の年月日</td><td>方位・縮尺・土地の形状・隣地の地番</td></tr><tr><th>縮尺</th><td>250 分の 1 が原則</td><td>近くの似た土地の地図と同じ縮尺</td></tr><tr><th>共通</th><td colspan="2">一筆ごとに作る。書面のときは、0.2 ミリメートル以下の細線で書き、作成の年月日・申請人の記名・作成者の署名か記名押印が要る</td></tr></table></section>
+<section class="sheet kakomon" id="kakomon"><h2 data-t="過去問"><span class="num">問</span>この章の過去問を解く</h2><p class="koe">この章の決まりから出た過去問は 11 肢です（H17〜R7）。◯か✕かを選ぶと、答えと、元になる決まりが出ます。</p><div class="q"><b>R3-6-ウ</b><div>土地の分筆の登記の申請があった場合において、その添付情報として提供された地積測量図が、基本三角点等の成果を利用することができたにもかかわらず、これを利用することなく作成されたものであるときは、当該登記の申請は却下される。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">筆界点の座標値は基本三角点等によるのが原則で、近傍の恒久的地物は例外である。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=R3-6-ウ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>R1-7-ア</b><div>地積測量図には、基本三角点等に基づく測量の成果による筆界点の座標値を記録しなければならないが、近傍に基本三角点等が存しない場合その他の基本三角点等に基づく測量ができない特別の事情がある場合には、近傍の恒久的な地物に基づく測量の成果による筆界点の座標値を記録しなければならない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">筆界点の座標値は基本三角点等によるのが原則で、近傍の恒久的地物は例外である。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=R1-7-ア&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H20-11-オ</b><div>地積測量図を作成する際には、基本三角点等に基づく測量の成果による筆界点の座標値を記録しなければならないが、近傍に基本三角点等が存しない場合その他の基本三角点等に基づく測量ができない特別の事情がある場合には、近傍の地物に基づく測量の成果による筆界点の座標値を記録しなければならない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">筆界点の座標値は基本三角点等によるのが原則で、近傍の恒久的地物は例外である。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H20-11-オ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H18-9-イ</b><div><span class="ctx">地積測量図に関する教授と学生との対話である。 地積測量図に記録する筆界点の座標値は、どのような測量の成果によらなければなりませんか。</span> 近傍の恒久的な地物に基づく測量の成果による必要があります。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">筆界点の座標値は基本三角点等によるのが原則で、近傍の恒久的地物は例外である。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H18-9-イ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H20-11-ア</b><div>不動産登記法第14条の地図が乙1の精度区分により作成され、登記所に備え付けられている地域について分筆の登記を申請する場合であっても、申請地が市街地であるときは、地積測量図は甲2の精度区分により作成しなければならない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">地図について定められた誤差の限度は地積測量図にも準用されるが、特定の精度区分により作成することを義務づけるものではない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H20-11-ア&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H28-11-ア</b><div><span class="ctx">なお、これらはいずれも書面であるものとする。</span> 地積測量図は、0.2ミリメートル以下の細線により、図形を鮮明に表示しなければならない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">書面の地積測量図等は、0.2ミリメートル以下の細線により、図形を鮮明に表示しなければならない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H28-11-ア&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>R7-9-イ</b><div>書面を提出する方法により地積に関する更正の登記を申請した場合に、作成者が署名した地積測量図には、その作成者の押印は要しない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">書面の地積測量図等は、申請人が記名し、作成者が署名又は記名押印する。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=R7-9-イ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H19-15-オ</b><div><span class="ctx">次の表の登記欄に掲げる登記の申請を書面によってする場合において、対象書面欄に掲げる書面について、押印者欄に掲げる者が押印をする必要があるか。</span> 登記: 土地の分筆の登記
+対象書面: 申請書に添付する地積測量図であって、その作成者が署名したもの
+押印者: 地積測量図の作成者</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">書面の地積測量図等は、申請人が記名し、作成者が署名又は記名押印する。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H19-15-オ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H17-17-エ</b><div>書面申請において提出する土地所在図(書面である場合に限る。)には、作成の年月日を記録し、申請人が記名するとともにその作成者が署名し、又は記名押印しなければならない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">書面の地積測量図等は、申請人が記名し、作成者が署名又は記名押印する。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H17-17-エ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H17-17-ア</b><div>土地所在図には、方位、縮尺、土地の形状及び隣地の地番を記録しなければならない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">土地所在図には、方位、縮尺、土地の形状及び隣地の地番を記録しなければならない。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H17-17-ア&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H17-17-イ</b><div>市街地地域においては、土地所在図は、200分の1又は500分の1の縮尺により作成しなければならない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">土地所在図は、近傍類似の土地についての登記所備付けの地図と同一の縮尺により作成する。</span><a class="ap" href="https://cholabo.jp/quiz.html?start=H17-17-イ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div></section>
+<div class="foot"><a class="prev" href="c24_1.html"><small>前</small>地積と地積測量図</a><a class="next" href="c25_1.html"><small>次の章</small>地積の変更・更正の登記の申請義務</a></div>
+
+<section class="sheet koe-box" id="koe">
+<style>
+.koe-box{margin-top:28px}
+.koe-box h2{font-family:var(--serif);font-size:18px;margin:0 0 6px}
+.koe-box p{font-size:14px;color:var(--sub);margin:0 0 10px}
+.koe-box textarea{width:100%;min-height:96px;font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);resize:vertical}
+.koe-box button{margin-top:8px;font:inherit;font-weight:700;font-size:14px;padding:8px 18px;border-radius:999px;border:1px solid var(--green);background:var(--green);color:#fff;cursor:pointer}
+.koe-box button:disabled{opacity:.5}
+.koe-box .st{font-size:13px;color:var(--sub);margin-top:6px;min-height:1.4em}
+a[data-mada]{pointer-events:none;opacity:.55}
+a[data-mada] small:after{content:"（準備中）"}
+</style>
+<h2>分かりにくい所・誤りを教えてください</h2>
+<p>作成中の公開版です。分かりにくい所や誤りに気づいたら、場面や節の番号を添えて送ってください（名前は要りません）。</p>
+<form id="koe-form"><textarea id="koe-t" maxlength="500" placeholder="例）節 2 の「〜」が分かりにくい"></textarea><br><button id="koe-b" type="submit">送る</button><div class="st" id="koe-s" aria-live="polite"></div></form>
+<script>
+(function(){
+  var f=document.getElementById('koe-form'),t=document.getElementById('koe-t'),b=document.getElementById('koe-b'),s=document.getElementById('koe-s');
+  f.addEventListener('submit',function(e){e.preventDefault();var v=t.value.trim();if(!v){s.textContent='書いてから送ってください。';return;}
+    b.disabled=true;s.textContent='送信中…';
+    fetch('https://script.google.com/macros/s/AKfycbykTsPoM-VFHtSWZUmS-TTqZyi7gtJd637B94mw5i_rDgeNtd6_XCRLLTQQ7Z6Fj_x9/exec',{method:'POST',mode:'no-cors',body:new URLSearchParams({questionId:'教科書-c24_2',comment:v.slice(0,500)})})
+      .then(function(){t.value='';s.textContent='送りました。ありがとうございます。';if(window.gtag)gtag('event','kyokasho_koe',{chapter:'c24_2'});})
+      .catch(function(){s.textContent='送れませんでした。通信状態を確かめて、もう一度お試しください。';b.disabled=false;});});
+  document.querySelectorAll('.q button').forEach(function(x){x.addEventListener('click',function(){var q=x.closest('.q');if(q.dataset.sent)return;q.dataset.sent='1';
+    if(window.gtag)gtag('event','kyokasho_kakunin',{chapter:'c24_2',seikai:x.hasAttribute('data-ok')?'1':'0'});});});
+})();
+</script>
+</section>
+</main>
+<script>window.YG={"alias": {"動産": "fudosan-dosan", "境界標": "kyokaihyo", "錯誤": "sakugo", "持分": "mochibun", "抹消": "masshou", "管理": "hozon-koi", "準用": "junyo", "添付情報": "tenpu-joho", "土地家屋調査士": "shikakusha-dairinin", "却下": "kyakka-torisage", "記名押印": "shomei-kimei-oin", "記名": "shomei-kimei-oin", "署名": "shomei-kimei-oin", "契印": "keiin", "申請書": "shinsei-joho", "書面申請": "denshi-shinsei", "分筆": "bunpitsu-gappitsu", "土地家屋調査士会": "chosashikai", "保存期間": "hozon-kikan", "建物図面": "tatemono-zumen", "各階平面図": "kakukai-heimenzu", "更正の登記": "henko-kosei", "地積に関する更正の登記": "henko-kosei", "筆界": "hikkai", "職権": "shokken", "地積の更正の登記": "henko-kosei", "閉鎖": "heisa", "地図": "chizu", "地図に準ずる図面": "chizu", "地図等": "chizu", "筆界特定": "hikkai-tokutei", "地積の更正": "henko-kosei", "申請義務": "hokoku-keisei", "地番": "chiban", "一筆": "ippitsu", "地積の変更": "henko-kosei", "地番区域": "chiban-kuiki", "筆界点": "hikkaiten-zahyo", "座標値": "hikkaiten-zahyo", "基本三角点等": "kihon-sankakuten", "恒久的な地物": "nini-zahyo", "誤差の限度": "gosa-gendo", "精度区分": "gosa-gendo", "市街地地域": "gosa-gendo", "求積方法": "zahyoho", "更正": "henko-kosei", "一筆の土地": "ippitsu", "土地台帳附属地図": "kozu", "調査士会": "chosashikai", "連合会": "chosashikai", "本人": "k:本人", "添付": "k:添付", "不動産登記法": "k:不動産登記法", "所在": "k:所在", "地積": "chiseki", "地積測量図": "chiseki-sokuryozu", "土地所在図": "tochi-shozaizu"}, "ent": {"shokken": {"t": "職権", "m": "申請がなくても登記官が自分の判断で登記をすること。表示に関する登記は現状を正しく記録することが目的なので、職権でできる場面が多い。", "e": "滅失した建物の登記、地目の変更、錯誤による更正、河川区域内の旨の記録、合筆後の抵当権の登記の移記。権利に関する登記は原則職権でできない。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "hikkai-tokutei": {"t": "筆界特定", "m": "土地の所有権登記名義人などの申請で、筆界特定登記官が筆界調査委員の意見を聞いて筆界の位置を特定する手続。裁判より早く、費用も安い。", "e": "隣地との境が分からず分筆できないとき、所有者が法務局に申請する。特定の結果に不服でも審査請求はできず、筆界確定訴訟による。申請の却下は登記官の処分とみなされ審査請求できる。代位で申請することはできない。", "c": "c18.html", "ct": "44 章「審査請求」"}, "chosashikai": {"t": "調査士会・連合会", "m": "調査士会は法務局・地方法務局ごとに設立される調査士の団体で、調査士は登録と同時に所属する会の会員になる。日本土地家屋調査士会連合会は全国の調査士会で作る団体で、調査士の登録事務を行う。", "e": "登録は連合会に備える名簿にされ、登録の申請は入会しようとする調査士会を経由してする。事務所を移して調査士会が変わるときは変更の登録。調査士法人は成立によって当然に会員になる。", "c": "c10_1.html", "ct": "24 章「記名押印と印鑑証明書」"}, "kyokaihyo": {"t": "境界標", "m": "筆界の位置を現地で示す杭や標識（石杭・金属標など）。相隣者は共同の費用で設置できる。地積測量図には永続性のある境界標の表示を記録する。", "e": "境界標の設置・保存の費用は相隣者が等しく負担する（民法224条）。地積測量図では、境界標のある筆界点に符号を付け、別の箇所に符号と境界標の種類を記録する（規則77条1項9号・3項）。筆界特定では境界標の有無や設置の経緯も考慮される（法143条）。", "c": "c56_15.html", "ct": "46 章「分割で生じた袋地と、その他の相隣関係」"}, "ippitsu": {"t": "一筆", "m": "土地を数える単位で、「一筆の土地」のように使う。登記記録は一筆の土地ごとに作られ、地番も一筆の土地ごとに付ける。", "e": "筆界の定義では、「一筆の土地」は表題登記がある一筆の土地をいう。分筆の登記は、一筆の土地を分ける登記である。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "zahyoho": {"t": "座標法（倍面積）", "m": "筆界点の座標値から土地の面積を計算する方法。各点のX座標に「次の点のY座標−前の点のY座標」を掛けて全点分を足すと面積の2倍（倍面積）になり、その半分が面積になる。", "e": "地積測量図には地積とその求積方法を記録するので、座標法で求めたときは各点の座標と計算の途中（倍面積・面積）を表にして載せる。出した面積は、宅地と鉱泉地は0.01㎡未満、それ以外で10㎡を超える土地は1㎡未満を切り捨てて地積にする。"}, "keiin": {"t": "契印", "m": "申請書が2枚以上のとき、申請人やその代表者・代理人が、各用紙のつづり目にする印。", "e": "申請人が2人以上いても、契印は原則としてそのうち1人がすれば足りる。", "c": "c10_1.html", "ct": "24 章「記名押印と印鑑証明書」"}, "kozu": {"t": "公図", "m": "明治の地租改正のころ作られた古い図面で、法14条1項の地図が備え付けられるまでの間、登記所に備えられている「地図に準ずる図面」の代表。土地の位置・形状・地番を示すが、精度は低く方位も無い。", "e": "地図に準ずる図面が表示するのは位置・形状・地番で、方位は入らない（法14条5項）。平成5年の改正で法律上の根拠を得た。地図に準ずる図面も閉鎖したものを含めて永久保存。"}, "heisa": {"t": "閉鎖", "m": "登記記録や図面を現に使う状態から外して保管に回すこと。合筆や滅失で無くなった土地・建物の登記記録は閉鎖する。閉鎖したものにも保存期間があり、証明書の交付は受けられる。", "e": "閉鎖登記記録は閉鎖した日から50年（土地）・30年（建物）保存。地図・地図に準ずる図面は閉鎖したものも永久。地役権図面は閉鎖した日から30年。閉鎖した登記記録の証明書も請求できる。"}, "tatemono-zumen": {"t": "建物図面", "m": "建物がどの土地のどこに建っているかを、敷地の地番と建物の位置で示した図面。", "e": "建物の表題登記、増築などの変更登記、合体、合併、分割、区分で各階平面図と一緒に添える。滅失の登記には要らない。", "c": "c01_00c.html", "ct": "2 章「手続の入口」"}, "masshou": {"t": "抹消", "m": "記録されている登記を消すこと。権利の消滅（中身の効果）とは別で、登記記録の上で消す扱いをいう。", "e": "共用部分である旨の登記をするとき、登記官は職権で、表題部所有者の登記や権利に関する登記を抹消する。河川区域内の土地でなくなったときは、河川管理者が登記の抹消を嘱託する。", "c": "c56_18.html", "ct": "49 章「共有（ほかの共有者・第三者との関係）」"}, "hikkai": {"t": "筆界・所有権界", "m": "筆界は登記された一筆の土地の境で、分筆や合筆の登記によってしか動かない公法上の境界。所有権界は所有権が及ぶ範囲の境（私法上の境界）で、当事者の合意や時効取得で動く。", "e": "隣どうしが話し合って塀を動かしても筆界は動かず、所有権界が動くだけ。合わせるには分筆して所有権を移す。筆界が分からないときは筆界特定や筆界確定訴訟。", "c": "c15_1.html", "ct": "39 章「却下と補正」"}, "junyo": {"t": "準用", "m": "ある場面のために書かれた条文を、似た別の場面にも当てはめて使うこと。条文に「〜の規定は〜について準用する」と書いてある。", "e": "子の代襲相続を定めた民法887条2項は、889条2項によって兄弟姉妹の場合に準用される（だから甥・姪は代襲できる）。直系尊属には準用されていないので祖父母は代襲しない。令16条2項の印鑑証明書の定めは、地図訂正の申出には準用されていない。", "c": "c56_14.html", "ct": "45 章「隣地の使用と囲繞地通行権」"}, "sakugo": {"t": "錯誤", "m": "思い違い。民法では、意思表示が思い違いに基づいてされたときに取り消せる場合を定める。不動産登記では、登記事項が最初から間違っていたことを「錯誤」といい、更正の登記の原因になる。", "e": "民法95条: 重大な過失による錯誤は取り消せないが、相手方が悪意または重過失なら取り消せる。不動産登記: 地積を測り間違えて登記したときは「錯誤」を原因に地積の更正の登記をする。後から状況が変わった「変更」とは区別する。", "c": "c55_14.html", "ct": "15 章「錯誤」"}, "henko-kosei": {"t": "変更の登記・更正の登記", "m": "変更の登記は、登記した後に事実が変わったとき（増築、地目が変わった）に記録を直すもの。更正の登記は、登記した時から記録が間違っていたとき（錯誤）に直すもの。", "e": "畑を宅地にしたら地目変更、最初から地積の測り間違いなら地積更正。更正の原因は「錯誤」と書き、いつからの誤りかは問われない。変更は原因の日付（工事完了日など）を書く。図面だけを直す「訂正の申出」とも違う。誤った地積で表題登記がされたなら、地積は登記事項なので地積の更正の登記で直し（地積測量図を添付する）、更正の登記ができる場合は図面の訂正の申出はできない。", "c": "c18.html", "ct": "44 章「審査請求」"}, "chiban-kuiki": {"t": "地番区域", "m": "地番を付ける単位となる区域。市町村の字（大字・小字）や丁目ごとに定める。同じ地番区域の中で地番は一つずつ。", "e": "「〇〇市△△町一丁目」が一つの地番区域で、その中で「1番」「1番1」などと付く。地番区域が違う土地は地目が同じでも合筆できない（法41条2号）。土地の表題登記の地番は、その地番区域の最終の地番の次を付ける（準則67条1項3号）。", "c": "c21.html", "ct": "49 章「地番」"}, "hozon-kikan": {"t": "保存期間・閉鎖", "m": "登記記録や図面を登記所がいつまで保存するかの定め。合筆や滅失で使われなくなった登記記録は閉鎖され、閉鎖登記記録として保存される。", "e": "地図・地積測量図・建物図面は永久保存。閉鎖した登記記録は閉鎖の日から永久（土地・建物とも）、申請書類は30年など。閉鎖登記記録の証明書は請求できる。", "c": "c06_1.html", "ct": "16 章「登記記録と図面の保存期間」"}, "hikkaiten-zahyo": {"t": "筆界点の座標値", "m": "筆界点は筆界が折れる点、座標値はその位置を数字（X・Y）で表したもの。地積測量図に記録し、地積はこの座標から求積する。", "e": "地積測量図には各筆界点の座標値と、それに基づく求積の方法を記録する（規則77条1項）。土地所在図にはそこまで要らない。基本三角点等に符号を付け、その名称と座標値も適宜の箇所に記録する（準則50条1項）。", "c": "c03_2.html", "ct": "10 章「地図の記録事項と建物所在図」"}, "kihon-sankakuten": {"t": "基本三角点等", "m": "基本三角点等は、国の基本測量の成果である三角点・電子基準点など（規則10条3項）。恒久的地物は、近くに基本三角点等がないときに代わりに使う、動かない目印（マンホール、橋の親柱など）。", "e": "地積測量図の筆界点の座標値は基本三角点等に基づくのが原則（規則77条1項8号）。近傍に無いなど特別の事情があるときは、近傍の恒久的な地物に基づく座標値を記録しなければならない（2項）。使えたのに使わないと却下される。", "c": "c03_1.html", "ct": "9 章「地図と地図に準ずる図面」"}, "nini-zahyo": {"t": "任意座標", "m": "近くに基本三角点等がないなど、基本三角点等に基づく測量ができない特別の事情があるときに、近くの恒久的な地物を基準にして求めた筆界点の座標。", "e": "地積測量図には原則として平面直角座標系の番号と、基本三角点等に基づく筆界点の座標値を記録する。それができない特別の事情があるときは、その二つの代わりに恒久的な地物に基づく座標値を記録する。"}, "hokoku-keisei": {"t": "報告的登記・形成的登記", "m": "報告的登記は、現実に起きた変化（新築・滅失・地目の変化・増築・合体）を登記記録に写す登記で、原因の日から1月以内に申請する義務がある。形成的登記は、分筆・合筆・分割・合併のように所有者の意思で登記記録の形を変える登記で、申請義務はない。", "e": "建物を新築したら1月以内に表題登記（怠ると過料）。分筆はしたいときにすればよい。合体は現実の変化なので1月以内。"}, "kakukai-heimenzu": {"t": "各階平面図", "m": "建物の各階の形と寸法、床面積を階ごとに示した図面。", "e": "建物図面とセットで添える。床面積が変わる増築や一部取壊しの変更登記でも要る。区分建物では専有部分の形と一棟の建物の各階の形を示す。", "c": "c06_1.html", "ct": "16 章「登記記録と図面の保存期間」"}, "shikakusha-dairinin": {"t": "資格者代理人", "m": "土地家屋調査士や司法書士など、法律で登記の代理を業として認められた専門家。", "e": "表示に関する登記の代理は土地家屋調査士の仕事。登記識別情報を出せないときの本人確認情報を作れる。電子申請では、調査士が原本を確認して報告する方法（調査士報告方式）で書面の原本提示を省ける。"}, "chizu": {"t": "地図・地図に準ずる図面", "m": "登記所が備える、土地の位置と形・地番を示す図面。精度の高いものが法14条1項の地図、それが整うまでの間に使う旧来の図面（公図）が地図に準ずる図面。", "e": "分筆すると登記官が地図や公図に分筆線を書き入れる。図面が現地と合わないときは地図訂正の申出をするが、登記記録そのもの（分筆線など）が誤っているときは地図訂正ではなく登記の更正・抹消で直す。地図には、図郭線とその座標値、各土地の区画と地番、基本三角点等の位置、精度区分なども記録する。", "c": "c03_1.html", "ct": "9 章「地図と地図に準ずる図面」"}, "tenpu-joho": {"t": "添付情報", "m": "申請情報と併せて登記所に提供する、申請を裏付ける情報。図面、所有権を証する情報、承諾を証する情報、代理権限を証する情報など。令別表の各項に登記ごとに列挙されている。どの登記にも共通のものは、申請人が法人のときの会社法人等番号など、代理人によるときの代理権限を証する情報。これに加えて、令別表の各項の添付情報欄がその登記で要るものを定めている。申請情報（申請の中身）とは別のもの。", "e": "建物の表題登記なら建物図面・各階平面図・所有権を証する情報・住所を証する情報（令別表12項）。書面で出したものは原則として原本還付を請求できるが、印鑑証明書とその申請のためだけに作った委任状などは還付できない。", "c": "c01_00c.html", "ct": "2 章「手続の入口」"}, "gosa-gendo": {"t": "誤差の限度（精度区分）", "m": "測量で許される誤差の範囲。地域ごとに精度区分（甲一〜乙三。甲一が最も厳しい）で定められ、地図と地積測量図に使う。「公差」とも呼ぶ。", "e": "市街地地域は甲二まで、村落・農耕地域は乙一まで、山林・原野は乙三まで（規則10条4項）。分筆前後の地積の差が誤差の限度内なら地積の更正をせずに分筆できる（準則72条1項）。限度内でも更正の登記を申請することは禁じられていない。", "c": "c03_1.html", "ct": "9 章「地図と地図に準ずる図面」"}, "mochibun": {"t": "持分", "m": "共有者それぞれが共有物について持つ割合。持分は自由に処分でき、持分だけに抵当権を設定することもできる。「持分の価格の過半数」は、頭数ではなく持分の割合で数える。", "e": "持分3分の1ずつのA・B・Cなら、AとBで過半数になる。共有地の分筆は持分の価格の過半数の共有者から申請でき、持分2分の1のAは他方の承諾書を付けても単独では申請できない。持分の譲受人は、登記がなければ他の共有者にも持分の取得を対抗できない。", "c": "c56_17.html", "ct": "48 章「共有（持分・使用・管理）」"}, "kyakka-torisage": {"t": "却下・取下げ", "m": "却下は、申請に不備があり補正もされないときに登記官が申請を退けること。取下げは、申請人が自分で申請を引っ込めること。民法の時効で出てくる「訴えの却下」は登記の却下とは別で、裁判所が訴えを要件を欠くとして中身を判断せずに退けること。", "e": "添付情報が足りないときは、登記官が補正の期間を定めて直させ、直らなければ却下する。取下げは登記が完了する前まででき、書面申請なら添付書面が返される。却下されたときの決定書は交付され、審査請求ができる。裁判上の請求が、権利が確定しないまま却下や取下げで終わったときは、その終了の時から6か月を経過するまで時効は完成しない（H28-1-ウ）。", "c": "c15_2.html", "ct": "40 章「取下げと却下の処理」"}, "shinsei-joho": {"t": "申請情報", "m": "登記を申請するときに登記所に提供する、申請の中身の情報（申請人、登記の目的、不動産の表示、登記原因など）。書面申請なら申請書に書く事項。どの登記にも共通の事項は、申請人の氏名又は名称及び住所、代理人によるときは代理人の氏名又は名称及び住所、登記の目的、不動産の表示（建物なら所在・家屋番号・種類・構造・床面積など）。令別表の各項の申請情報欄は、これに加えてその登記で特に書く事項を定めたもの。", "e": "分筆の登記なら分筆後の各土地の地積などが申請情報（令別表8項）。共有者が持分の過半数で分筆するときは申請人の持分も書く。登記識別情報を提供できない理由も申請情報の内容になる（令3条12号）。", "c": "c14_1.html", "ct": "34 章「事前通知」"}, "denshi-shinsei": {"t": "電子申請・書面申請", "m": "電子申請はオンラインで申請情報と添付情報を送る方法、書面申請は紙で出す方法。添付情報だけを紙で別に出す方式（特例方式、いわゆる半ライン）もある。", "e": "電子申請では申請人や代理人が電子署名し、電子証明書を付ける。第三者が作った書面（承諾書や引渡証明書）はスキャンして作成者の電子署名を付けるか、調査士報告方式で原本提示を省く。特例方式では申請から2日以内に添付書面を持参か送付する。", "c": "c01_2.html", "ct": "4 章「申請人と申請の方法」"}, "hozon-koi": {"t": "保存行為・管理行為・変更行為", "m": "共有物について、現状を守る行為が保存行為（各共有者が一人でできる）、使い方を決めるのが管理（持分の価格の過半数）、形や性質を変えるのが変更（全員の同意。ただし軽微な変更は過半数）。", "e": "不実の登記の抹消請求、無権原の占有者への明渡請求、地積の更正の登記、合体による登記等は保存行為。賃貸借の解除、分筆・合筆の登記は管理（軽微変更）。建物の取壊しや売却は変更・処分で全員。", "c": "c01_00b.html", "ct": "1 章「4 つの見方」"}, "shomei-kimei-oin": {"t": "署名・記名押印", "m": "どれも書面に名前を記す方法で、法令は署名・記名押印・記名を分けて求める。申請書や委任状は記名押印が原則で、署名したときは押印が要らない場合がある。", "e": "委任状に申請人が記名しただけなら、押印は欠かせない。委任による代理人が申請書に署名したときは、申請書への記名押印は要らない。建物図面・各階平面図は、申請人が記名し、作成者が署名か記名押印をする。", "c": "c10_1.html", "ct": "24 章「記名押印と印鑑証明書」"}, "bunpitsu-gappitsu": {"t": "分筆・合筆", "m": "分筆は一筆の土地を二筆以上に分けること、合筆は数筆の土地を一筆にすること。どちらも登記記録の上の話で、土地そのものは変わらない。", "e": "土地の一部を売るために分筆する。隣り合う自分の土地二筆を一筆にまとめる。合筆には制限が多く、接続していない、地目や地番区域が違う、所有者や持分が違う、所有権の登記の有無が違う、抵当権などの登記がある土地は合筆できない（承諾書で外すこともできない）。分筆には地積測量図、合筆には登記識別情報が要る。", "c": "c55_22.html", "ct": "30 章「取得時効の要件」"}, "fudosan-dosan": {"t": "不動産・動産", "m": "不動産は、民法では土地とその定着物、不動産登記法では土地か建物をいう。動産は不動産と区別される物で、民法の加工の規定は動産についてのもの。", "e": "建物に改装を加えても加工の規定は使えず、改装部分は建物の所有者のものになる。動産の物権の譲渡は、引渡しが無いと第三者に対抗できない。", "c": "c55_10.html", "ct": "10 章「物」"}, "chiban": {"t": "地番・地番区域", "m": "地番は一筆ごとに登記官が付ける番号。地番区域は地番を付ける単位で、市町村の字（あざ）や丁目ごとに定める。", "e": "1番の土地を分筆すると1番1と1番2になる（支号）。すでに1番1・1番2があるなら新しい筆は最後の支号の次の1番3。合筆すると若い地番が残る。地番区域が違う土地は合筆できない。合筆や滅失で閉鎖された地番は原則再使用しない。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "k:本人": {"t": "本人", "m": "代わりに法律行為をしてもらう人を本人、本人に代わって法律行為をする人を代理人と呼びます。", "c": "c55_14b.html", "ct": "16 章「詐欺・強迫」"}, "k:添付": {"t": "添付", "m": "付合・混和・加工をまとめて、添付と呼びます。", "c": "c56_16.html", "ct": "47 章「所有権の取得（無主物・付合・加工）」"}, "k:不動産登記法": {"t": "不動産登記法", "m": "不動産の表示と、不動産についての権利を、登記で公示するための仕組みを定める法律。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "k:所在": {"t": "所在", "m": "土地の所在は、土地のある市・区・郡・町・村と字（あざ。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "chiseki": {"t": "地積", "m": "一筆の土地の面積。水平投影面積を平方メートルで表し、宅地と鉱泉地は100分の1平方メートル未満を切り捨て、それ以外で10平方メートルを超える土地は1平方メートル未満を切り捨てる。", "e": "畑215.4766平方メートルなら215、宅地なら215.47。地目が宅地に変わると小数第2位まで書く。登記記録の地積と実測が公差を超えて違えば地積更正の登記をしてから（または一緒に）分筆する。", "c": "c01_00.html", "ct": "0 章「登記のきほん」"}, "chiseki-sokuryozu": {"t": "地積測量図", "m": "一筆の土地の地積（面積）を、境界点の座標と辺長で示した図面。調査士が測量して作る。", "e": "分筆、地積更正、土地の表題登記で添える。分筆では分筆後の各筆について作り、地積の求め方（座標法）や基準点との関係も書く。登記所に永久保存され、あとの分筆でも参照される。", "c": "c24_1.html", "ct": "58 章「地積と地積測量図」"}, "tochi-shozaizu": {"t": "土地所在図", "m": "一筆の土地がどこにあるかを、周りの土地との位置関係で示した図面。", "e": "土地の表題登記（新しく土地を登記するとき）に地積測量図と一緒に添える。埋立地や無番地の国有地の払下げなど。", "c": "c24_1.html", "ct": "58 章「地積と地積測量図」"}}, "skip": ["不動産", "一不動産一登記記録", "非課税"]}</script>
+<script>document.querySelectorAll('.q button').forEach(b=>b.addEventListener('click',()=>{const q=b.closest('.q');q.classList.add('done');q.querySelectorAll('button').forEach(x=>x.classList.toggle('ok',x.hasAttribute('data-ok')));if(!b.hasAttribute('data-ok'))b.classList.add('ng');}));
+const bar=document.querySelector('.bar .prog i'),now=document.querySelector('.bar .now'),hs=[...document.querySelectorAll('.sheet h2')];
+function upd(){const d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?100*d.scrollTop/m:0)+'%';let c='';for(const x of hs){if(x.getBoundingClientRect().top<120)c=x.dataset.t||'';}now.textContent=c;}
+addEventListener('scroll',upd,{passive:true});upd();
+// 用語の小窓。本文に出てくる用語集の語（やさしい版と同じ用語集）に点線を引き、押すと意味を下に出す。
+// 同じ語は、場面ごと（場面の無い章は節ごと）に最初の 1 回。見出し・リンク・ボタン・過去問の一覧・図・表の見出しの中は対象にしない。
+// 太字（その場で教えている語）には点線を引かず、その場面ではもう引かない。教科書の章で教えた語は、小窓に「教えた章」へのリンクが出る。
+(function () {
+  if (!window.YG) return;
+  const A = YG.alias, E = YG.ent;
+  const SK = new Set(YG.skip || []);   // 中に用語を含むが別の語（不動産の中の「動産」など）。先に食わせて、小窓にしない
+  const ks = Object.keys(A).concat([...SK]).sort((a, b) => b.length - a.length);
+  if (!ks.length) return;
+  const re = new RegExp(ks.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g');
+  const NG = 'a,button,summary,.meta,.labs,svg,h1,h2,h3,th,.bamen,.yg,.saki,nav,.stat,.kick,script,style';
+  document.querySelectorAll('.hero,.sheet').forEach(sec => {
+    let seen = new Set();
+    const w = document.createTreeWalker(sec, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+      acceptNode: n => n.nodeType === 1
+        ? (n.classList.contains('bamen') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP)   // 場面の区切りだけ拾う
+        : ((n.parentElement && n.parentElement.closest(NG)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT)
+    });
+    const ns = []; while (w.nextNode()) ns.push(w.currentNode);
+    ns.forEach(n => {
+      if (n.nodeType === 1) { seen = new Set(); return; }   // 場面が変わったら、もう一度引く
+      const s = n.nodeValue; let last = 0, f = null, m; re.lastIndex = 0;
+      const futo = n.parentElement.tagName === 'B';
+      while ((m = re.exec(s))) {
+        if (SK.has(m[0])) continue;
+        const id = A[m[0]]; if (seen.has(id)) continue; seen.add(id);
+        if (futo) continue;
+        f = f || document.createDocumentFragment();
+        f.append(s.slice(last, m.index));
+        const b = document.createElement('span'); b.className = 'yg'; b.tabIndex = 0; b.setAttribute('role', 'button'); b.dataset.y = id; b.textContent = m[0];
+        f.append(b); last = m.index + m[0].length;
+      }
+      if (f) { f.append(s.slice(last)); n.replaceWith(f); }
+    });
+  });
+  const p = document.createElement('div'); p.id = 'ygp'; p.hidden = true; p.setAttribute('role', 'dialog'); document.body.append(p);
+  function show(el) {
+    const e = E[el.dataset.y]; if (!e) return;
+    p.textContent = '';
+    const t = document.createElement('b'); t.textContent = e.t;
+    const m = document.createElement('p'); m.textContent = e.m; p.append(t, m);
+    if (e.e) { const x = document.createElement('p'); x.className = 'e'; x.textContent = e.e; p.append(x); }
+    if (e.c) { const a = document.createElement('a'); a.className = 'c'; a.href = e.c; a.textContent = e.ct + ' で学んだ語 ›'; p.append(a); }
+    const c = document.createElement('button'); c.type = 'button'; c.textContent = '閉じる'; c.addEventListener('click', () => { p.hidden = true; }); p.append(c);
+    p.hidden = false;
+  }
+  document.addEventListener('click', ev => {
+    const y = ev.target.closest('.yg'); if (y) { show(y); return; }
+    if (!ev.target.closest('#ygp')) p.hidden = true;
+  });
+  document.addEventListener('keydown', ev => {
+    if (ev.key === 'Escape') p.hidden = true;
+    if (ev.key === 'Enter' && document.activeElement && document.activeElement.classList.contains('yg')) show(document.activeElement);
+  });
+})();
+</script>
+</html>
